@@ -449,3 +449,9 @@
 **Hỏi:** "Update BBA-67 lên drive nhé"
 
 **Trả lời:** Trên Drive không còn file BBA-67 (bản 27/11 user đã đưa vào thùng rác). Đọc file trong thùng rác để không sót: không còn comment; user đã sửa 3 chỗ (bỏ bước chọn "⋯" ở luồng chính, xóa tên control "Nút ⋯", xóa ô When ở AC-002) → gộp vào (luồng còn 2 bước; control đặt tên "Menu Start a case on this child"; AC-002 When "chọn Start transfer"). Upload bản mới (có tab Finance theo wireframe) → 12E1Gmu1lqe7Q6EIIoWcQHrsa6mKZiCGr trong thư mục FRS; cập nhật _drive.json; commit Git. Không cập nhật Plane.
+
+## 30/11/2026 — BBA-67: mục 5, BR-003, bỏ BR-006, mô tả gọn các khối Finance
+
+**Hỏi:** Mục 5 khác format các tài liệu khác → sửa theo format (Phân hệ / Chức năng / Mô tả / User Story); BR-003 US-001 viết dễ hiểu, phần phân quyền bỏ; bỏ BR-006 (thứ tự) ở US-002; BR-015..018 (Finance) mô tả sơ bộ danh sách, không liệt kê cột, tham khảo BR-013, BR-014 user đã sửa.
+
+**Trả lời:** Gộp trước sửa của user trên Drive (30/11 07:08; file đã chuyển sang thư mục 1vqr-4orV…): rút gọn BR-001/002/003, BR-005, BR-008, BR-013/014, BR-019..021; bỏ FR / BR xe đưa rước ở Attendance; bỏ VAL Malaysia; bỏ mục UX / UI của Finance; xóa link wireframe ở UI Reference. Dọn chỗ còn sót (dòng UI xe đưa rước, AC xe bus, AC Malaysia). Mục 5 đổi sang bảng Phân hệ / Chức năng / Mô tả / User Story như BBA-66. BR-003: "Withdrawal, temporary withdrawal, transfer được tạo và xử lý ở Joining & leaving; tab Enrolment chỉ mở sang màn hình đó. Trạng thái ghi danh chỉ thay đổi qua Joining & leaving." Bỏ BR-006 cũ (thứ tự) và sửa các chỗ tham chiếu, AC-004 không còn thứ tự. Deposit / Invoices / Payments / Discounts mô tả một câu. Đánh số lại (Finance giờ là BR-009..BR-016). Chưa đẩy Drive.
