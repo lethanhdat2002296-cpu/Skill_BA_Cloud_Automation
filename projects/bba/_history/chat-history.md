@@ -461,3 +461,9 @@
 **Hỏi:** "Update BBA-67 lên drive nhé"
 
 **Trả lời:** Drive có sửa mới 07:10 (user bỏ mục 7 Câu hỏi mở, Phụ lục thành mục 7) → gộp vào. Upload vào thư mục user đã chuyển file (1vqr-4orV…) → 12Yf51hsinDuAA4bR2oGdV5DQMlnIBzFU; file cũ 12E1Gmu1… vào thùng rác; cập nhật _drive.json; commit Git. Không cập nhật Plane.
+
+## 30/11/2026 — BBA-67 big update: US-001..004 theo sửa của user, US-005 Communication
+
+**Hỏi:** US-001..004 user có sửa nhỏ → đọc và chỉnh cho khớp. US-005: Communication chỉ hiển thị cuộc trò chuyện của lớp trẻ đang học, không phải cuộc trò chuyện riêng của từng trẻ; cuộc trò chuyện của các lớp trẻ đã học được giáo viên quản lý trẻ xem (ví dụ lớp 1→4, lên lớp 5 thì GVCN lớp 5 thấy 4 cuộc — chỉ để tham khảo, không đưa vào tài liệu). Không bịa, câu dễ đọc, tránh từ kỹ thuật.
+
+**Trả lời:** Gộp sửa của user trên Drive (07:26): bỏ BR Status ở Enrolment, bỏ dòng Tóm tắt Enrolment, bỏ mục UX / UI Enrichment, rút gọn BR-006 Enrichment, VAL-002 Attendance, User Story Communication. Chỉnh cho khớp: FR-001 / Status không còn trỏ BR đã bỏ; AC-001 bỏ dòng tóm tắt; AC-005 bỏ ý "cùng một nội dung". US-005 viết lại: FR hiển thị cuộc trò chuyện lớp hiện tại; FR giáo viên đang phụ trách trẻ xem cuộc trò chuyện các lớp trước; BR không phải cuộc trò chuyện riêng; BR mỗi lớp một cuộc trò chuyện, lên lớp mới thì giáo viên phụ trách xem được các lớp trước; BR tab chỉ xem (theo User Story user đã bỏ phần "nhắn tin"). Bỏ Start a message, Reply / Send, Private / Group chat, "Waiting on a reply". AC dùng ví dụ khác (Little Stars, Sunbeams → Bumblebees). Mục 5 cập nhật. Chưa đẩy Drive.
