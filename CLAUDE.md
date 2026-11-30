@@ -39,6 +39,7 @@ Số đánh 2 chữ số, tăng dần, **không tái sử dụng** mã đã xóa
 | "Làm SRS / làm tài liệu cho X" | `srs-pipeline` (tạo mới v0.1) | `srs-update` |
 | "Cập nhật SRS cho X", "cập nhật sau khảo sát/demo" | `srs-pipeline` | `srs-update` (nhanh, không vẽ, không docx) |
 | "Xuất bản / xuất docx / gửi khách / phát hành" | `srs-pipeline` | `srs-publish` (vẽ màn đang chờ, docx, PR) |
+| "Review tài liệu BBA-xx trước khi gửi sếp", "chốt", "checkpoint", "sang sprint mới" | `doc-review-harness` | `doc-review-harness` |
 
 ## Chế độ tự động
 - Chỉ `ba-intake` (khi không chạy trong pipeline) được hỏi user — và chỉ ở bước xử lý khác biệt cũ/mới, gộp trong **một** lần hỏi.
