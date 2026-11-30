@@ -437,3 +437,9 @@
 **Hỏi:** Dựa vào 2 file FRS (EN) user gửi, update BBA-73 và BBA-74 cho cả bản tiếng Anh và tiếng Việt.
 
 **Trả lời:** So 2 file với bản EN hiện có: phần đầu bỏ "Reviewed by", thêm "Sign-off by: BBA". BBA-73: thêm Attendance (Not Marked, Present, Absent, On leave, Voided) vào danh sách (BR-003), UI và cột xuất (cột 6, In building thành cột 9); "Still at the centre" / In building = có ghi nhận đưa nhưng chưa có ghi nhận đón. BBA-74: Feature để trống theo user; BR-002 ngưỡng sốt cấu hình theo quốc gia, mặc định 37.5 °C, vượt ngưỡng tô đỏ + thông báo giáo viên và CD (nội dung, kênh Teacher app / CD app / SMS); AC-003 thêm ý thông báo. Sửa chính tả "attandance", "Chanel". Áp tương tự vào bản VI; BBA-73 VI gộp thêm sửa của user trên Drive 27/11 06:44 (BR-004 "Khi người đưa…"). Upload 4 file: VI 73 → 1CAggI53…, VI 74 → 1R4BtxGB… (thư mục 18AJ7fN7…), EN 73 → 1YmMcq8_…, EN 74 → 10r8mibp… (thư mục 1KqkgghH…). 4 file cũ vào thùng rác; commit Git. Không cập nhật Plane.
+
+## 30/11/2026 — BBA-67 tab Finance theo wireframe
+
+**Hỏi:** Tab Finance của BBA-67 hiển thị theo file HTML; mọi thông tin chỉ xem, ngoại lệ Bill to được thêm, sửa, xóa và mọi bước phải qua duyệt.
+
+**Trả lời:** File BBA-67 trên Drive đã bị đưa vào thùng rác, không có bản mới → làm trên bản repo. Viết lại US-004 Finance theo wireframe: 7 khối (Billing To, GIRO and CDA accounts, Payment Schedule, Deposit, Invoices, Payments / Transactions, Discounts) kèm cột từng khối; tất cả chỉ xem; Bill to (Parent / Company) thêm, sửa, xóa qua duyệt (BBA-53 / My approvals BBA-52), chỉ đổi khi được duyệt, ghi lịch sử; thêm mục UX / UI (khối thu gọn / mở, Billing To mở sẵn, nút Edit mở form Bill to). Bỏ các thao tác cũ (gửi nhắc phí, review trợ cấp, xuất GIRO, quản lý đặt cọc, thêm giảm giá) và các khối không có trong wireframe (What needs doing, flag, trợ cấp, công nợ). Giữ VAL ẩn GIRO/CDA ở Malaysia, VAL không có quyền thì không thấy tab. Chưa đẩy Drive.
