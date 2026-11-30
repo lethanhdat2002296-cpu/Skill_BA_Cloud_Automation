@@ -473,3 +473,9 @@
 **Hỏi:** "Update BBA-67 lên drive nhé"
 
 **Trả lời:** Drive không có sửa mới sau 07:26. Upload → 1XtRibOOx2_60chXyEFArAgWkSAPrhfSu (thư mục 1vqr-4orV…); file cũ 12Yf51hs… vào thùng rác; cập nhật _drive.json; commit Git. Không cập nhật Plane.
+
+## 30/11/2026 — BBA-67 theo review (nhánh docs/bba-67-review)
+
+**Hỏi:** Checkout nhánh docs/bba-67-review, đọc CLAUDE_HANDOFF.md và bản nháp review v2, cập nhật FRS BBA-67 theo quyết định đã chốt, giữ điểm còn mở chờ xác nhận, trả diff để review. Sau đó: "Update BBA-67 lên drive nhé".
+
+**Trả lời:** Áp lên FRS v0.1 (giữ mã cũ, thêm AC-023..029): mục 2/3/5 nhất quán 5 tab của một trẻ; US-001 mở đúng loại / đúng trẻ, History chỉ ghi khi lưu thành công (loại yêu cầu, người thực hiện, thời điểm lưu); US-002 giữ chỉ xem, đề xuất hiển thị rút / hoàn tiền / đổi chương trình vào Phụ lục C (OQ-02); US-003 mỗi ngày một dòng, 2 cột nhiệt độ lúc đưa / lúc đón, "—" khi thiếu; US-004 "tạo yêu cầu" xuyên suốt, giữ giá trị hiện hành khi chờ / từ chối, duyệt xóa hiện "—", thêm 2 AC thêm / xóa được duyệt, BR-018 giữ nguyên; US-005 chỉ mở và đọc, OQ-01 quyền xem Centre cũ. Gửi diff cho user review. Drive không có sửa mới → upload 1d7dFYxQRczVX5vljcY6e-ycoieJIhmX9 (thư mục 1vqr-4orV…), file cũ 1XtRibOO… vào thùng rác; commit và push nhánh docs/bba-67-review. Không cập nhật Plane.

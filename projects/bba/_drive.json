@@ -515,14 +515,14 @@
       "note": "27/11/2026: gộp sửa của user trên Drive 26/11 08:11 và 27/11 09:21 (Bulk Class Promotion, bỏ Retry, bỏ OQ); đánh số lại AC; sửa lỗi gõ. Comment chị Hải đã được user resolve, không gắn lại. File cũ 1QB6mSpP… trong thùng rác. Không cập nhật Plane."
     },
     "FSD/Sprint 4/BBA-67_Child_Record_Tabs_VI": {
-      "file_id": "1XtRibOOx2_60chXyEFArAgWkSAPrhfSu",
-      "url": "https://drive.google.com/file/d/1XtRibOOx2_60chXyEFArAgWkSAPrhfSu/view",
+      "file_id": "1d7dFYxQRczVX5vljcY6e-ycoieJIhmX9",
+      "url": "https://drive.google.com/file/d/1d7dFYxQRczVX5vljcY6e-ycoieJIhmX9/view",
       "folder_id": "1vqr-4orVQTgkA0oXESBlLpo5pVwl1PlV",
       "title": "[FRS] BBA-67-3.1.1.02-Child Record Tabs – All_V0.1_VI.docx",
       "version": "0.1",
-      "source_sha256": "c1c71f4e23674e5c5e62b77c86de5fdb6c96489ce05005c983a41a104a107724",
-      "synced_at": "2026-11-30T07:41:45+00:00",
-      "note": "30/11/2026: gộp sửa của user trên Drive 07:26 (US-001..004) và chỉnh cho khớp; US-005 Communication viết lại (cuộc trò chuyện lớp hiện tại, giáo viên phụ trách xem các lớp trước, chỉ xem). File cũ 12Yf51hs… trong thùng rác. Không cập nhật Plane."
+      "source_sha256": "4ef5469477db375942d45744d61b005334ed433cab2063585b1e2217d572fb8a",
+      "synced_at": "2026-11-30T08:25:30+00:00",
+      "note": "30/11/2026: áp quyết định review (CLAUDE_HANDOFF + bản nháp v2, nhánh docs/bba-67-review): Enrolment ghi History khi lưu thành công; Attendance 2 cột nhiệt độ; Finance tạo yêu cầu Bill to, hiển thị khi chờ / từ chối / duyệt xóa; Communication chỉ mở và đọc; OQ-01 Centre cũ, OQ-02 + Phụ lục C Enrichment. File cũ 1XtRibOO… trong thùng rác. Không cập nhật Plane."
     },
     "FSD/Sprint 4/BBA-73_Handover_Recording_EN": {
       "file_id": "1YmMcq8_Mz6vizA9XgdT91bNDHcN67JUj",
@@ -1521,6 +1521,18 @@
       "note": "30/11/2026: gộp sửa của user trên Drive 07:08 và 07:10 (bỏ mục Câu hỏi mở); mục 5 theo format Phân hệ / Chức năng / Mô tả / User Story; BR-003 viết lại; bỏ BR thứ tự Enrichment; BR các khối Finance mô tả một câu. Thư mục mới 1vqr-4orV… (user đã chuyển). File cũ 12E1Gmu1… trong thùng rác. Không cập nhật Plane.",
       "key": "FSD/Sprint 4/BBA-67_Child_Record_Tabs_VI",
       "replaced_at": "2026-11-30T07:41:45+00:00"
+    },
+    {
+      "file_id": "1XtRibOOx2_60chXyEFArAgWkSAPrhfSu",
+      "url": "https://drive.google.com/file/d/1XtRibOOx2_60chXyEFArAgWkSAPrhfSu/view",
+      "folder_id": "1vqr-4orVQTgkA0oXESBlLpo5pVwl1PlV",
+      "title": "[FRS] BBA-67-3.1.1.02-Child Record Tabs – All_V0.1_VI.docx",
+      "version": "0.1",
+      "source_sha256": "c1c71f4e23674e5c5e62b77c86de5fdb6c96489ce05005c983a41a104a107724",
+      "synced_at": "2026-11-30T07:41:45+00:00",
+      "note": "30/11/2026: gộp sửa của user trên Drive 07:26 (US-001..004) và chỉnh cho khớp; US-005 Communication viết lại (cuộc trò chuyện lớp hiện tại, giáo viên phụ trách xem các lớp trước, chỉ xem). File cũ 12Yf51hs… trong thùng rác. Không cập nhật Plane.",
+      "key": "FSD/Sprint 4/BBA-67_Child_Record_Tabs_VI",
+      "replaced_at": "2026-11-30T08:25:30+00:00"
     }
   ]
 }
