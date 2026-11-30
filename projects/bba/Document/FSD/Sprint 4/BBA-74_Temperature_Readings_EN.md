@@ -4,15 +4,15 @@
 |---|---|
 | Project | Busy Bees Asia SMS |
 | Module | Daily Operations — Temperature |
-| Feature | BBA-74 Temperature readings (≥3/day) |
+| Feature | |
 | Document code | FRD-3.2.1.02_Temperature_Readings |
 | Sprint | 4 |
 | Version | 0.1 |
 | Status | DRAFT FOR CONFIRMATION |
 | Date | 10/11/2026 |
 | Prepared by | Business Analysis |
-| Reviewed by | HaiNguyen |
 | Approved by | HaiNguyen |
+| Sign-off by | BBA |
 
 ## 1. Document control
 
@@ -85,7 +85,7 @@ As an authorised SMS user, I want to see every temperature reading for each chil
 | BR ID | Rule |
 |---|---|
 | BR-001 | The Temperature tab holds every reading for each child in every Round. Each row is one reading; the list does not show only the latest reading. Viewing the list does not create a reading. |
-| BR-002 | Each row shows: child name, class, brand, centre, Round, Temperature (°C, 1 decimal place), Time, Measurement method, and the reason for an extra reading (when Extra). Readings of 37.5 °C or higher are shown in red. |
+| BR-002 | Each row shows: child name, class, brand, centre, Round, Temperature (°C, 1 decimal place), Time, Measurement method, and the reason for an extra reading (when Extra). The fever threshold is configurable by country, with a default value of 37.5 °C. Temperature readings above the configured fever threshold are shown in red, and notifications are sent to the teacher and Centre Director (CD). Notification for teacher, CD: "{Child Name} – {Class Name} has a temperature above the fever threshold of {X}°C. Current temperature: {Y}°C." Channel: Teacher app, CD app, notification in SMS. |
 | BR-003 | Rounds are: On arrival, Before nap, After nap, Before pickup, Extra. The required Rounds each day are On arrival, After nap and Before pickup; "x of 3" counts how many required Rounds have a reading that day. |
 | BR-004 | Brand, centre, class, date and name search apply together. The date filter uses the time the reading was taken. A child on temporary withdrawal does not appear on the days within the withdrawal period. |
 
@@ -124,7 +124,7 @@ As an authorised SMS user, I want to see every temperature reading for each chil
 |---|---|---|---|---|
 | AC-001 | There are readings for children in several brands, centres and dates | the user filters by brand, centre and date and searches by name | only readings that match all conditions within the user's scope are shown | FR-002; BR-004; VAL-001 |
 | AC-002 | Ethan has 4 readings on 24/11/2026, 2 of them in the Extra Round | the user views the list | all 4 rows are shown, not only the latest | FR-001; BR-001; DATA-001 |
-| AC-003 | Noah has a reading of 37.9 °C | the user views the list | 37.9 is shown in red | BR-002 |
+| AC-003 | Noah has a reading of 37.9 °C; the fever threshold is 37.5 °C | the reading is saved and the user views the list | 37.9 is shown in red; Noah's teacher and the CD receive the fever notification | BR-002 |
 | AC-004 | Ethan has On arrival and After nap readings on 24/11/2026 | the user views Ethan's readings for that day | "2 of 3" is shown | FR-003; BR-003 |
 | AC-005 | Millie is on temporary withdrawal from 24/11 to 01/12/2026 | the user selects 25/11/2026 | there are no readings for Millie | BR-004 |
 

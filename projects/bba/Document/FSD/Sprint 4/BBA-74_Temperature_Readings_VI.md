@@ -4,15 +4,15 @@
 |---|---|
 | Dự án | Busy Bees Asia SMS |
 | Module | Daily Operations — Temperature |
-| Tính năng | BBA-74 Temperature readings (≥3/day) |
+| Tính năng | |
 | Mã tài liệu | FRD-3.2.1.02_Temperature_Readings |
 | Sprint | 4 |
 | Phiên bản | 0.1 |
 | Trạng thái | BẢN NHÁP CHỜ XÁC NHẬN |
 | Ngày | 10/11/2026 |
 | Người soạn | Business Analysis |
-| Người review | HaiNguyen |
 | Người duyệt | HaiNguyen |
+| Ký duyệt (Sign-off) | BBA |
 
 ## 1. Kiểm soát tài liệu
 
@@ -85,7 +85,7 @@ Là người dùng có quyền trên SMS, tôi muốn xem mọi lần đo nhiệ
 | BR ID | Quy tắc |
 |---|---|
 | BR-001 | Tab Temperature chứa mọi lần đo của trẻ ở mọi Round. Mỗi dòng là một lần đo; không chỉ hiện lần đo mới nhất. Xem danh sách không tạo lần đo. |
-| BR-002 | Mỗi dòng gồm: tên trẻ, lớp, Brand, Centre, Round, Temperature (°C, 1 chữ số thập phân), Time, Measurement method, lý do đo thêm (khi Extra). Lần đo từ 37.5 °C trở lên được tô đỏ. |
+| BR-002 | Mỗi dòng gồm: tên trẻ, lớp, Brand, Centre, Round, Temperature (°C, 1 chữ số thập phân), Time, Measurement method, lý do đo thêm (khi Extra). Ngưỡng sốt cấu hình theo quốc gia, mặc định 37.5 °C. Lần đo vượt ngưỡng sốt được tô đỏ và hệ thống gửi thông báo cho giáo viên và Centre Director (CD). Nội dung thông báo: "{Child Name} – {Class Name} has a temperature above the fever threshold of {X}°C. Current temperature: {Y}°C." Kênh: Teacher app, CD app, thông báo trong SMS. |
 | BR-003 | Round gồm: On arrival, Before nap, After nap, Before pickup, Extra. Round bắt buộc mỗi ngày: On arrival, After nap, Before pickup; "x of 3" đếm số Round bắt buộc đã có lần đo trong ngày. |
 | BR-004 | Áp dụng Brand, Centre, lớp, ngày và tìm theo tên cùng lúc. Lọc ngày theo thời điểm đo. Trẻ đang tạm nghỉ (Temporary Withdrawal) không hiện trong các ngày thuộc thời gian tạm nghỉ. |
 
@@ -124,7 +124,7 @@ Là người dùng có quyền trên SMS, tôi muốn xem mọi lần đo nhiệ
 |---|---|---|---|---|
 | AC-001 | Có lần đo của trẻ ở nhiều Brand, Centre, ngày | người dùng lọc Brand, Centre, ngày và tìm theo tên | chỉ hiện lần đo khớp mọi điều kiện trong phạm vi được cấp | FR-002; BR-004; VAL-001 |
 | AC-002 | Ethan có 4 lần đo ngày 24/11/2026, trong đó 2 lần cùng Round Extra | người dùng xem danh sách | hiện đủ 4 dòng, không chỉ lần mới nhất | FR-001; BR-001; DATA-001 |
-| AC-003 | Noah có lần đo 37.9 °C | người dùng xem danh sách | nhiệt độ 37.9 tô đỏ | BR-002 |
+| AC-003 | Noah có lần đo 37.9 °C; ngưỡng sốt 37.5 °C | lần đo được lưu và người dùng xem danh sách | nhiệt độ 37.9 tô đỏ; giáo viên của Noah và CD nhận thông báo sốt | BR-002 |
 | AC-004 | Ethan có On arrival và After nap ngày 24/11/2026 | người dùng xem lần đo của Ethan ngày đó | hiện "2 of 3" | FR-003; BR-003 |
 | AC-005 | Millie tạm nghỉ từ 24/11 đến 01/12/2026 | người dùng chọn ngày 25/11/2026 | không có lần đo của Millie | BR-004 |
 

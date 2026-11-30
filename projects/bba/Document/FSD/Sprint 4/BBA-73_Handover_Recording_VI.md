@@ -11,8 +11,8 @@
 | Trạng thái | BẢN NHÁP CHỜ XÁC NHẬN |
 | Ngày | 10/11/2026 |
 | Người soạn | Business Analysis |
-| Người review | HaiNguyen |
 | Người duyệt | HaiNguyen |
+| Ký duyệt (Sign-off) | BBA |
 
 ## 1. Kiểm soát tài liệu
 
@@ -92,8 +92,8 @@ Là người dùng có quyền trên SMS, tôi muốn xem thông tin đưa / đ�
 |---|---|
 | BR-001 | Xem dữ liệu, mở ảnh và xuất dữ liệu theo quyền người dùng và phạm vi dữ liệu Centre. |
 | BR-002 | Trẻ được coi là đang ở trường khi có giờ đến và chưa có giờ về. |
-| BR-003 | Danh sách gồm: ngày, tên trẻ, lớp, Centre, giờ đến, người đưa, quan hệ, nhiệt độ lúc đưa, giờ về, người đón, quan hệ, nhiệt độ lúc đón, ảnh lúc đưa, ảnh lúc đón, lý do (với thông tin thêm trên SMS). Ô thiếu hiển thị “—”; ảnh có sẵn thì mở được. |
-| BR-004 | Người đưa là người thân của trẻ: chọn từ danh sách người thân. Người đưa không có trong danh sách thì người dùng chọn “Someone else” và nhập họ tên, quan hệ với trẻ (bắt buộc). |
+| BR-003 | Danh sách gồm: ngày, tên trẻ, lớp, Centre, kết quả điểm danh, giờ đến, người đưa, quan hệ, nhiệt độ lúc đưa, giờ về, người đón, quan hệ, nhiệt độ lúc đón, ảnh lúc đưa, ảnh lúc đón, lý do (với thông tin thêm trên SMS). Ô thiếu hiển thị “—”; ảnh có sẵn thì mở được. |
+| BR-004 | Người đưa là người thân của trẻ: chọn từ danh sách người thân. Khi người đưa không có trong danh sách thì người dùng chọn “Someone else” và nhập họ tên, quan hệ với trẻ (bắt buộc). |
 | BR-005 | Người đón chỉ chọn từ danh sách người được phép đón; không có lựa chọn người lạ hay đón tạm thời. |
 | BR-006 | Giờ đến / giờ về là ngày giờ lúc nhân viên lưu trên App (hoặc giờ người dùng thêm trên SMS), hiển thị theo múi giờ của người dùng, không gắn với buổi hay giờ cố định trong ngày. |
 | BR-007 | Xuất dữ liệu dùng các cột ở Phụ lục B, theo khoảng ngày đã chọn và phạm vi dữ liệu được cấp; theo chức năng xuất dữ liệu chuẩn. |
@@ -121,6 +121,7 @@ Là người dùng có quyền trên SMS, tôi muốn xem thông tin đưa / đ�
 | Class | Chọn | Tất cả | — | Lọc theo lớp. |
 | Date | Chọn ngày | Ngày hiện tại | BR-006 | Lọc theo ngày, theo múi giờ của người dùng. |
 | Tên trẻ, lớp, Centre | Hiển thị | Từ hồ sơ trẻ | BR-003 | Xác định trẻ. |
+| Kết quả điểm danh (Attendance) | Hiển thị | | BR-003 | Not Marked, Present, Absent, On leave, Voided. |
 | Giờ đến / Giờ về | Hiển thị | “—” khi thiếu | BR-006 | Ngày giờ ghi nhận, theo múi giờ của người dùng. |
 | Người đưa / Người đón | Hiển thị | “—” khi thiếu | BR-004; BR-005 | Tên người đưa / người đón. |
 | Quan hệ | Hiển thị | “—” khi thiếu | BR-004 | Quan hệ với trẻ; Someone else. |
@@ -269,7 +270,7 @@ US-001; danh sách người được phép đón (Children & Families); lý do (
 | Đón trẻ (Pick-up) | Trẻ được đón về, kèm giờ về và người đón. |
 | Người được phép đón | Người có trong danh sách đón của trẻ (dữ liệu có sẵn ở hồ sơ trẻ). |
 | Someone else | Người đưa trẻ không có trong danh sách người thân của trẻ; người dùng nhập họ tên và quan hệ với trẻ. |
-| Đang ở trường | Trẻ có giờ đến và chưa có giờ về. |
+| Đang ở trường | Trẻ đã có ghi nhận đưa nhưng chưa có ghi nhận đón. |
 | Nguồn ghi | App hoặc tài khoản thêm dữ liệu trên SMS. |
 
 ### Phụ lục B. Cột xuất dữ liệu đưa / đón
@@ -283,6 +284,7 @@ File xuất gồm các cột sau, theo khoảng ngày đã chọn và phạm vi 
 | 3 | Child | Họ tên trẻ. |
 | 4 | Class | Lớp của trẻ. |
 | 5 | Centre | Centre của trẻ. |
-| 6 | Arrival | Giờ đến. |
-| 7 | Departure | Giờ về. |
-| 8 | In building | Yes khi trẻ đang ở trường (BR-002), No trong trường hợp khác. |
+| 6 | Attendance | Kết quả điểm danh. |
+| 7 | Arrival | Giờ đến. |
+| 8 | Departure | Giờ về. |
+| 9 | In building | Trẻ đã có ghi nhận đưa nhưng chưa có ghi nhận đón. |

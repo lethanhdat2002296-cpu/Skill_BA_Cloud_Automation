@@ -11,8 +11,8 @@
 | Status | DRAFT FOR CONFIRMATION |
 | Date | 10/11/2026 |
 | Prepared by | Business Analysis |
-| Reviewed by | HaiNguyen |
 | Approved by | HaiNguyen |
+| Sign-off by | BBA |
 
 ## 1. Document control
 
@@ -92,7 +92,7 @@ As an authorised SMS user, I want to view drop-off / pick-up information and han
 |---|---|
 | BR-001 | Viewing data, opening photos and exporting data follow the user's permissions and centre data scope. |
 | BR-002 | A child is treated as still at the centre when they have an arrival time and no departure time. |
-| BR-003 | The list shows: date, child name, class, centre, arrival time, drop-off adult, relationship, temperature at drop-off, departure time, pick-up adult, relationship, temperature at pick-up, drop-off photo, pick-up photo, and reason (for information added in the SMS). Empty cells show "—"; available photos can be opened. |
+| BR-003 | The list shows: date, child name, class, centre, attendance, arrival time, drop-off adult, relationship, temperature at drop-off, departure time, pick-up adult, relationship, temperature at pick-up, drop-off photo, pick-up photo, and reason (for information added in the SMS). Empty cells show "—"; available photos can be opened. |
 | BR-004 | The drop-off adult is a family member of the child: the user selects them from the child's family list. If the adult is not on the list, the user selects "Someone else" and enters their full name and relationship to the child (required). |
 | BR-005 | The pick-up adult can only be selected from the child's authorised collector list; there is no option for a stranger or a one-off collector. |
 | BR-006 | Arrival / departure time is the date and time staff saved the record in the App (or the time the user added in the SMS). It is shown in the user's time zone and is not tied to a session or fixed time of day. |
@@ -121,6 +121,7 @@ As an authorised SMS user, I want to view drop-off / pick-up information and han
 | Class | Dropdown | All | — | Filter by class. |
 | Date | Date picker | Today | BR-006 | Filter by date, in the user's time zone. |
 | Child name, class, centre | Display | From the child record | BR-003 | Identify the child. |
+| Attendance | Display | | BR-003 | Not Marked, Present, Absent, On leave, Voided. |
 | Arrival time / Departure time | Display | "—" when missing | BR-006 | Recorded date and time, in the user's time zone. |
 | Drop-off adult / Pick-up adult | Display | "—" when missing | BR-004; BR-005 | Name of the drop-off / pick-up adult. |
 | Relationship | Display | "—" when missing | BR-004 | Relationship to the child; Someone else. |
@@ -269,7 +270,7 @@ US-001; authorised collector list (Children & Families); reasons (BBA-77); appro
 | Pick-up | The child is collected from the centre, with a departure time and a pick-up adult. |
 | Authorised collector | A person on the child's authorised collector list (already held on the child record). |
 | Someone else | A drop-off adult who is not on the child's family list; the user enters their full name and relationship to the child. |
-| Still at the centre | The child has an arrival time and no departure time. |
+| Still at the centre | The child has a recorded drop-off but no recorded pick-up. |
 | Record source | The App, or the SMS account that added the data. |
 
 ### Appendix B. Drop-off / pick-up export columns
@@ -283,6 +284,7 @@ The export file has the following columns, for the selected date range and the u
 | 3 | Child | Child's full name. |
 | 4 | Class | Child's class. |
 | 5 | Centre | Child's centre. |
-| 6 | Arrival | Arrival time. |
-| 7 | Departure | Departure time. |
-| 8 | In building | Yes when the child is still at the centre (BR-002); otherwise No. |
+| 6 | Attendance | Attendance result. |
+| 7 | Arrival | Arrival time. |
+| 8 | Departure | Departure time. |
+| 9 | In building | The child has a recorded drop-off but no recorded pick-up. |
