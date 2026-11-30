@@ -49,7 +49,7 @@ Hồ sơ trẻ gom về một chỗ những gì các module ghi nhận về tr�
 | **Enrolment** | Bảng các lần ghi danh của trẻ. | Tạo withdrawal, temporary withdrawal, transfer (chuyển sang màn hình module); ghi change log. | Enrolment; Joining & leaving | US-001 |
 | **Enrichment** | Lớp enrichment trẻ đang chờ, đang học, đã học. | Không có; chỉ hiển thị. | Learning | US-002 |
 | **Attendance** | Bảng giờ vào, giờ ra, nhiệt độ theo ngày; xe đưa rước (chỉ xem). | Không có; chỉ hiển thị. | Daily Operations | US-003 |
-| **Finance** | Việc cần làm, trợ cấp, GIRO/CDA, cách thanh toán, lịch thanh toán, đặt cọc, hoá đơn, công nợ, giảm giá. | Gửi nhắc phí, review trợ cấp, đổi Bill to, xuất GIRO, quản lý đặt cọc, thêm giảm giá. | Fees & Payments | US-004 |
+| **Finance** | Billing To, GIRO and CDA accounts, Payment Schedule, Deposit, Invoices, Payments / Transactions, Discounts. | Chỉ xem; riêng Bill to được thêm, sửa, xóa, mỗi thao tác phải qua duyệt. | Fees & Payments | US-004 |
 | **Communication** | Các cuộc chat có phụ huynh của trẻ. | Bắt đầu tin nhắn, trả lời. | Communication | US-005 |
 
 ## 6. Yêu cầu chức năng theo User Story
@@ -71,8 +71,7 @@ Là người dùng, tôi muốn xem lịch sử quá trình ghi danh của trẻ
 #### Functional Flow - Main (Luồng chính)
 
 1. Người dùng mở tab Enrolment; hệ thống hiển thị bảng Enrolments (FR-001).
-2. Người dùng chọn nút “⋯” ở góc phải bảng, chọn Start withdrawal / Start temporary withdrawal / Start transfer (FR-002).
-3. Hệ thống chuyển sang màn hình tạo yêu cầu của Joining & leaving cho trẻ và ghi change log (FR-002, FR-003).
+2. Hệ thống chuyển sang màn hình tạo yêu cầu của Joining & leaving cho trẻ và ghi change log (FR-002, FR-003).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
@@ -103,7 +102,7 @@ Là người dùng, tôi muốn xem lịch sử quá trình ghi danh của trẻ
 |---|---|---|---|---|---|
 | Tiêu đề | Display | — | “Enrolments” | — | Dòng phụ “One row per enrolment, newest first. Enrolments and changes are never deleted.” |
 | Tóm tắt | Display | — | — | — | “n enrolments · n running now” (BR-002). |
-| Nút “⋯” | Menu | — | Ẩn với người chỉ có quyền xem | — | Góc phải bảng; mục Start withdrawal, Start temporary withdrawal, Start transfer (BR-003). |
+| Menu Start a case on this child | Menu | — | Ẩn với người chỉ có quyền xem | — | Góc phải bảng; mục Start withdrawal, Start temporary withdrawal, Start transfer (BR-003). |
 | Bảng Enrolments | Bảng | — | Mới nhất trước | — | Cột theo BR-001; chỉ xem. |
 | Status | Nhãn | — | — | — | Active, Transferred, Completed (BR-002). |
 
@@ -118,7 +117,7 @@ Là người dùng, tôi muốn xem lịch sử quá trình ghi danh của trẻ
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
 | AC-001 | Ethan có 3 lần ghi danh: N2 Sunbeams 2026 đang học, N1 Little Stars 2025 đã chuyển Centre, Infant care Little Stars 2024 đã kết thúc | người dùng mở tab Enrolment | bảng có 3 dòng, mới nhất trước; dòng 2026 End date “ongoing”, Status Active; dòng 2025 Transferred; dòng 2024 Completed; tóm tắt “3 enrolments · 1 running now” | FR-001; BR-001; BR-002; DATA-001 |
-| AC-002 | người dùng có quyền | chọn “⋯” › Start transfer | hệ thống chuyển sang màn hình tạo Transfer của Joining & leaving cho Ethan; History có dòng tạo yêu cầu transfer kèm người thực hiện, thời điểm | FR-002; FR-003; BR-003; BR-004 |
+| AC-002 | người dùng có quyền | chọn Start transfer | hệ thống chuyển sang màn hình tạo Transfer của Joining & leaving cho Ethan; History có dòng tạo yêu cầu transfer kèm người thực hiện, thời điểm | FR-002; FR-003; BR-003; BR-004 |
 | AC-003 | người dùng chỉ có quyền xem | mở tab Enrolment | không có nút “⋯”; bảng Enrolments hiển thị đầy đủ | BR-003 |
 
 #### Dependencies (Phụ thuộc)
@@ -286,77 +285,110 @@ Là người dùng, tôi muốn xem giờ vào, giờ ra và nhiệt độ của
 
 #### User Story
 
-Là người dùng, tôi muốn thấy tình hình tài chính của trẻ và xử lý các việc tài chính thường gặp ngay trên hồ sơ, để không phải mở từng màn của Fees & Payments.
+Là người dùng, tôi muốn xem thông tin tài chính của trẻ ở một chỗ và cập nhật người nhận hóa đơn (Bill to) khi cần, để trả lời phụ huynh mà không phải mở từng màn của Fees & Payments.
 
 #### Functional Requirements (Yêu cầu chức năng)
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-008 | Tab hiển thị tổng quan tài chính của trẻ (BR-011, BR-012). |
-| FR-009 | Người dùng có quyền thực hiện các thao tác tài chính trên tab hoặc mở màn tương ứng của Fees & Payments (BR-013). |
+| FR-008 | Tab hiển thị thông tin tài chính của trẻ theo các khối, chỉ xem (BR-011 đến BR-018; VAL-003, VAL-004). |
+| FR-009 | Người dùng có quyền thêm, sửa, xóa Bill to; mỗi thao tác phải qua duyệt (BR-019, BR-020, BR-021). |
 
 #### Functional Flow - Main (Luồng chính)
 
-1. Người dùng mở tab Finance; hệ thống hiển thị các khối tài chính (FR-008).
-2. Người dùng chọn một thao tác ở khối tương ứng (FR-009).
+1. Người dùng mở tab Finance; hệ thống hiển thị các khối, khối Billing To mở sẵn, các khối khác thu gọn (FR-008).
+2. Người dùng bấm tên khối để mở hoặc thu gọn khối đó (FR-008).
+3. Người dùng có quyền chọn Edit ở khối Billing To, chọn Parent hoặc Company, chọn Save (FR-009).
+4. Hệ thống gửi yêu cầu đi duyệt; người duyệt chọn Approve trong My approvals; hệ thống cập nhật Bill to và ghi lịch sử (FR-009; BR-020, BR-021).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. Người dùng chọn See what the parent sees: hệ thống hiển thị tài chính như phụ huynh thấy (FR-008).
-2. Người dùng chọn số hoá đơn: hệ thống mở chi tiết hoá đơn (FR-009).
+1. Trẻ chưa có Bill to: người dùng có quyền thêm Bill to; yêu cầu thêm được gửi đi duyệt (FR-009; BR-019).
+2. Người dùng xóa Bill to: yêu cầu xóa được gửi đi duyệt (FR-009; BR-019).
+3. Người duyệt chọn Reject: Bill to giữ nguyên như trước (BR-020).
+4. Người dùng chọn Cancel hoặc “×”: đóng form, không gửi yêu cầu.
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
-1. Trẻ thuộc Centre Malaysia: không có khối GIRO and CDA accounts và trợ cấp ECDA (VAL-003).
+1. Người dùng không có quyền: không thấy Edit ở khối Billing To; các khối khác chỉ xem (BR-011).
 
 #### Business Rules (Quy tắc nghiệp vụ)
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-011 | Các khối: What needs doing (hoá đơn quá hạn); What the flags have done; Subsidies; Bill to; GIRO and CDA accounts; How this family pays (Payment method, citizenship tính phí, tiền đặt cọc đang giữ); Payment schedule; Deposit; Invoices (theo loại); Outstanding and chasing (theo nhóm tuổi nợ); Discounts. |
-| BR-012 | Số tài khoản ngân hàng và tiền đặt cọc là trường được bảo vệ: hiển thị đầy đủ, che hoặc ẩn theo quyền; mỗi lần xem đầy đủ ghi History. |
-| BR-013 | Thao tác trên tab: Send a reminder (hoá đơn quá hạn), Review child (trợ cấp), Bill to Parent / Company (Save), Export GIRO, Manage (đặt cọc), Add a discount, Open schedule, Open (công nợ). Quy tắc nghiệp vụ của từng thao tác theo Fees & Payments. |
+| BR-011 | Mọi khối trong tab chỉ xem, không có thao tác thêm, sửa, xóa. Ngoại lệ duy nhất là Bill to (BR-019). |
+| BR-012 | Billing To: bảng Information / Value, dòng Bill to với giá trị Parent hoặc Company. |
+| BR-013 | GIRO and CDA accounts: các ủy quyền trích nợ đã đăng ký, không phải lịch sử thanh toán. Cột: Family, Account holder, Child, Channel, Account type (CDA / non-CDA), Status, Bank, Bank account (che, chỉ hiện 4 số cuối), DDA reference, Legal entity, Alert. |
+| BR-014 | Payment Schedule: các khoản phí dự kiến theo kỳ; khoản đã thanh toán xem ở Payments / Transactions. Cột: Period, Fee, Discount, Billing period (Full month / Half month), Total. |
+| BR-015 | Deposit: bảng Information / Value gồm Reference, Received on, Status, Amount held, Remaining. |
+| BR-016 | Invoices: cột Type, Invoice, Period, Due date, Payment method, Status (ví dụ Paid, Overdue), Amount. |
+| BR-017 | Payments / Transactions: cột Transaction date, Reference, Invoice, Method, Amount, Status. |
+| BR-018 | Discounts: cột Discount, Effective from, Effective to, Value, Status. |
+| BR-019 | Người dùng có quyền được thêm, sửa, xóa Bill to. Giá trị Bill to: Parent hoặc Company. |
+| BR-020 | Mỗi lần thêm, sửa, xóa Bill to phải qua duyệt theo approval route (BBA-53), duyệt trong My approvals (BBA-52). Bill to chỉ thay đổi khi được duyệt; bị từ chối thì giữ nguyên. |
+| BR-021 | Mỗi lần thêm, sửa, xóa Bill to ghi lịch sử: giá trị cũ, giá trị mới, người thực hiện, người duyệt, kết quả duyệt, thời điểm. |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-003 | Trẻ thuộc Centre Malaysia. | Ẩn khối GIRO and CDA accounts và trợ cấp ECDA. |
+| VAL-003 | Trẻ thuộc Centre Malaysia. | Ẩn khối GIRO and CDA accounts. |
 | VAL-004 | Vai trò không có quyền xem Fees & Payments. | Không hiển thị tab Finance. |
 
 #### UI Reference (Tham chiếu giao diện)
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| Child record › Finance | Prototype: Records › Child › Finance |
+| Child record › Finance | Wireframe BBA-67 › tab Finance |
+
+#### UX / UI
+
+1. Tab Finance gồm 7 khối xếp dọc theo thứ tự: Billing To, GIRO and CDA accounts, Payment Schedule, Deposit, Invoices, Payments / Transactions, Discounts.
+2. Mỗi khối có mũi tên ở đầu tên khối; bấm tên khối để mở hoặc thu gọn. Khi mở tab, Billing To mở sẵn, các khối khác thu gọn.
+3. Khối GIRO and CDA accounts và Payment Schedule có dòng ghi chú ngắn dưới tên khối, nói rõ khối này hiển thị gì.
+4. Chỉ khối Billing To có nút “✎ Edit” ở góc phải. Bấm Edit mở form “Billing To” gồm ô chọn Bill to (Parent / Company), nút Cancel, Save và nút “×” để đóng.
+5. Các khối khác không có nút, không có ô nhập; số tiền hiển thị kèm đơn vị tiền tệ (ví dụ “SGD 1,800.00”), ngày dạng “10 Nov 2026”.
 
 #### UI Components / Field Specification (Thành phần giao diện)
 
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| See what the parent sees | Nút | — | — | — | Xem như phụ huynh. |
-| Các khối tài chính | Section | — | — | VAL-003. | BR-011. |
-| Nút thao tác | Nút / liên kết | — | Theo quyền | — | BR-013. |
+| Khối Billing To | Section | — | Mở sẵn | — | Bảng Information / Value (BR-012). |
+| Edit | Nút | — | Theo quyền | — | Mở form Billing To (BR-019). |
+| Bill to | Chọn | Có | Giá trị hiện tại | — | Parent / Company (BR-019). |
+| Save / Cancel / × | Nút | — | Trong form | — | Save gửi yêu cầu đi duyệt (BR-020); Cancel và × đóng form, không gửi yêu cầu. |
+| Khối GIRO and CDA accounts | Section | — | Thu gọn | VAL-003. | Chỉ xem (BR-013). |
+| Khối Payment Schedule | Section | — | Thu gọn | — | Chỉ xem (BR-014). |
+| Khối Deposit | Section | — | Thu gọn | — | Chỉ xem (BR-015). |
+| Khối Invoices | Section | — | Thu gọn | — | Chỉ xem (BR-016). |
+| Khối Payments / Transactions | Section | — | Thu gọn | — | Chỉ xem (BR-017). |
+| Khối Discounts | Section | — | Thu gọn | — | Chỉ xem (BR-018). |
 
 #### Data and Audit (Dữ liệu và audit)
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-004 | Thao tác làm trên tab (Bill to, giảm giá, đặt cọc, nhắc phí) lưu theo Fees & Payments và ghi History của trẻ. |
+| DATA-004 | Các khối đọc dữ liệu của Fees & Payments; tab không lưu dữ liệu riêng, trừ yêu cầu thay đổi Bill to. |
+| DATA-005 | Lưu yêu cầu thêm, sửa, xóa Bill to kèm kết quả duyệt; ghi lịch sử theo BR-021. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
-| AC-012 | hoá đơn SW-TAM-ADH-2026-10-0003 quá hạn 37 ngày, SGD 34.88 | người dùng mở tab Finance | What needs doing hiện hoá đơn kèm số ngày quá hạn, số tiền và nút Send a reminder; Outstanding hiện nhóm 31–60 days | FR-008; BR-011 |
-| AC-013 | người dùng không có quyền xem đầy đủ tiền đặt cọc | mở tab Finance | tiền đặt cọc bị che | BR-012 |
-| AC-014 | Bill to chưa chọn | người dùng có quyền chọn Company, Save | Bill to = Company; History có dòng thay đổi | FR-009; BR-013; DATA-004 |
-| AC-015 | trẻ thuộc Centre Malaysia | mở tab Finance | không có khối GIRO and CDA accounts và trợ cấp ECDA | VAL-003 |
-| AC-016 | vai trò không có quyền Fees & Payments | mở hồ sơ trẻ | không có tab Finance | VAL-004 |
+| AC-012 | Ethan có Bill to = Parent, 1 tài khoản eGIRO non-CDA, 2 hóa đơn, 1 khoản đặt cọc DEP-001 | người dùng mở tab Finance | 7 khối hiển thị đúng thứ tự; Billing To mở sẵn với Bill to = Parent; các khối khác thu gọn | FR-008; BR-012; DATA-004 |
+| AC-013 | khối GIRO and CDA accounts đang thu gọn | người dùng bấm tên khối | khối mở ra, hiện tài khoản DBS với số tài khoản “•••• 1234”, DDA reference DDA-001 | FR-008; BR-013 |
+| AC-014 | hóa đơn INV-2026-10 quá hạn | người dùng mở khối Invoices | dòng INV-2026-10 có Status Overdue, số tiền SGD 180.00; không có thao tác trên dòng | BR-011; BR-016 |
+| AC-015 | người dùng có quyền xem tab | mở các khối GIRO and CDA accounts, Payment Schedule, Deposit, Invoices, Payments / Transactions, Discounts | không có nút thêm, sửa, xóa ở các khối này | BR-011; BR-014; BR-015; BR-017; BR-018 |
+| AC-016 | Bill to = Parent | người dùng có quyền chọn Edit, chọn Company, Save | yêu cầu được gửi đi duyệt; Bill to vẫn là Parent cho tới khi được duyệt | FR-009; BR-019; BR-020 |
+| AC-017 | yêu cầu đổi Bill to sang Company đang chờ duyệt | người duyệt chọn Approve | Bill to = Company; lịch sử có giá trị cũ, giá trị mới, người thực hiện, người duyệt, thời điểm | BR-020; BR-021; DATA-005 |
+| AC-018 | yêu cầu xóa Bill to đang chờ duyệt | người duyệt chọn Reject | Bill to giữ nguyên; lịch sử có kết quả Reject | BR-020; BR-021 |
+| AC-019 | người dùng không có quyền sửa Bill to | mở tab Finance | không có nút Edit ở khối Billing To | BR-011 |
+| AC-020 | trẻ thuộc Centre Malaysia | mở tab Finance | không có khối GIRO and CDA accounts | VAL-003 |
+| AC-021 | vai trò không có quyền Fees & Payments | mở hồ sơ trẻ | không có tab Finance | VAL-004 |
 
 #### Dependencies (Phụ thuộc)
 
-Fees & Payments (hoá đơn, công nợ, GIRO, trợ cấp, giảm giá, đặt cọc, lịch thanh toán).
+Fees & Payments (GIRO / CDA, lịch thanh toán, đặt cọc, hóa đơn, giao dịch, giảm giá); approval route (BBA-53); My approvals (BBA-52).
 
 ### 6.5 BBA-67: US-005 - Tab Communication
 
@@ -368,8 +400,8 @@ Là người dùng, tôi muốn xem các cuộc trao đổi với phụ huynh c�
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-010 | Tab hiển thị các cuộc chat có phụ huynh của trẻ, giống phụ huynh thấy trong app (BR-014, BR-015). |
-| FR-011 | Người dùng có quyền bắt đầu tin nhắn và trả lời (BR-016). |
+| FR-010 | Tab hiển thị các cuộc chat có phụ huynh của trẻ, giống phụ huynh thấy trong app (BR-022, BR-023). |
+| FR-011 | Người dùng có quyền bắt đầu tin nhắn và trả lời (BR-024). |
 
 #### Functional Flow - Main (Luồng chính)
 
@@ -383,15 +415,15 @@ Là người dùng, tôi muốn xem các cuộc trao đổi với phụ huynh c�
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
-1. Thread lớp cũ: chỉ đọc, không có ô trả lời (BR-015).
+1. Thread lớp cũ: chỉ đọc, không có ô trả lời (BR-023).
 
 #### Business Rules (Quy tắc nghiệp vụ)
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-014 | Mỗi cuộc chat hiện tên, loại (Class, Group, Private), người tham gia, ngày bắt đầu, tin gần nhất; tin cuối của phụ huynh chưa được trả lời hiện “Waiting on a reply · n days”. |
-| BR-015 | Người dùng chỉ thấy cuộc chat theo quyền của Communication; Teacher không thấy Private chat Centre Director – phụ huynh. Thread lớp cũ chỉ đọc. |
-| BR-016 | Gửi tin, bắt đầu cuộc chat theo quy tắc của Communication. |
+| BR-022 | Mỗi cuộc chat hiện tên, loại (Class, Group, Private), người tham gia, ngày bắt đầu, tin gần nhất; tin cuối của phụ huynh chưa được trả lời hiện “Waiting on a reply · n days”. |
+| BR-023 | Người dùng chỉ thấy cuộc chat theo quyền của Communication; Teacher không thấy Private chat Centre Director – phụ huynh. Thread lớp cũ chỉ đọc. |
+| BR-024 | Gửi tin, bắt đầu cuộc chat theo quy tắc của Communication. |
 
 #### UI Reference (Tham chiếu giao diện)
 
@@ -404,22 +436,22 @@ Là người dùng, tôi muốn xem các cuộc trao đổi với phụ huynh c�
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Start a message | Nút | — | Theo quyền | — | FR-011. |
-| Danh sách cuộc chat | Danh sách | — | — | — | BR-014. |
-| Reply / Send | Ô nhập + nút | — | Ẩn ở thread chỉ đọc | — | BR-015; BR-016. |
+| Danh sách cuộc chat | Danh sách | — | — | — | BR-022. |
+| Reply / Send | Ô nhập + nút | — | Ẩn ở thread chỉ đọc | — | BR-023; BR-024. |
 
 #### Data and Audit (Dữ liệu và audit)
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-005 | Tin gửi từ tab lưu ở Communication như tin gửi từ màn Communication. |
+| DATA-006 | Tin gửi từ tab lưu ở Communication như tin gửi từ màn Communication. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
-| AC-017 | tin cuối của Mr Wong trong class thread Bumblebees chưa được trả lời 67 ngày | người dùng mở tab Communication | cuộc chat hiện loại Class, người tham gia, “Waiting on a reply · 67 days” | FR-010; BR-014 |
-| AC-018 | người dùng có quyền | nhập trả lời, chọn Send | tin hiện trong cuộc chat | FR-011; BR-016; DATA-005 |
-| AC-019 | Teacher của lớp | mở tab Communication | không thấy Private chat Centre Director – phụ huynh; thread lớp cũ không có ô trả lời | BR-015 |
+| AC-022 | tin cuối của Mr Wong trong class thread Bumblebees chưa được trả lời 67 ngày | người dùng mở tab Communication | cuộc chat hiện loại Class, người tham gia, “Waiting on a reply · 67 days” | FR-010; BR-022 |
+| AC-023 | người dùng có quyền | nhập trả lời, chọn Send | tin hiện trong cuộc chat | FR-011; BR-024; DATA-006 |
+| AC-024 | Teacher của lớp | mở tab Communication | không thấy Private chat Centre Director – phụ huynh; thread lớp cũ không có ô trả lời | BR-023 |
 
 #### Dependencies (Phụ thuộc)
 

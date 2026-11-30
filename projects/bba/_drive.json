@@ -515,14 +515,14 @@
       "note": "27/11/2026: gộp sửa của user trên Drive 26/11 08:11 và 27/11 09:21 (Bulk Class Promotion, bỏ Retry, bỏ OQ); đánh số lại AC; sửa lỗi gõ. Comment chị Hải đã được user resolve, không gắn lại. File cũ 1QB6mSpP… trong thùng rác. Không cập nhật Plane."
     },
     "FSD/Sprint 4/BBA-67_Child_Record_Tabs_VI": {
-      "file_id": "1ymK7zSO_K0TiISFcJz5WGfWcWBZPH4Cf",
-      "url": "https://drive.google.com/file/d/1ymK7zSO_K0TiISFcJz5WGfWcWBZPH4Cf/view",
+      "file_id": "12E1Gmu1lqe7Q6EIIoWcQHrsa6mKZiCGr",
+      "url": "https://drive.google.com/file/d/12E1Gmu1lqe7Q6EIIoWcQHrsa6mKZiCGr/view",
       "folder_id": "1uZpPo7_llnNwvzQrLIbVcp8sYXk3jkwn",
       "title": "[FRS] BBA-67-3.1.1.02-Child Record Tabs – All_V0.1_VI.docx",
       "version": "0.1",
-      "source_sha256": "527c6df3e2742ef46ec0a236b501a50fb2d17191b2927bc731401acfe94ca413",
-      "synced_at": "2026-11-27T07:15:51+00:00",
-      "note": "27/11/2026: rút còn 5 tab (Enrolment, Enrichment, Attendance, Finance, Communication); Enrolment theo wireframe (bỏ Flag); Enrichment theo wireframe + mục UX/UI; gắn lại 3 comment còn liên quan. File cũ 1hcaY9mO… trong thùng rác. Không cập nhật Plane."
+      "source_sha256": "9636d1275c35a1a1a5d375e96b24ca05090c78175eab85faa7b8ba359970a686",
+      "synced_at": "2026-11-30T04:42:51+00:00",
+      "note": "30/11/2026: tab Finance theo wireframe (7 khối, chỉ xem; Bill to thêm/sửa/xóa qua duyệt); gộp sửa của user trong file cũ (27/11 07:47, bỏ ký hiệu ⋯ ở luồng chính, UI, AC-002). Không còn comment mở. Không cập nhật Plane."
     },
     "FSD/Sprint 4/BBA-73_Handover_Recording_EN": {
       "file_id": "1YmMcq8_Mz6vizA9XgdT91bNDHcN67JUj",
@@ -1485,6 +1485,18 @@
       "note": "27/11/2026: bản tiếng Anh dịch từ bản VI mới nhất (từ ngữ dễ hiểu, thuật ngữ giáo dục mầm non). Không cập nhật Plane.",
       "key": "FSD/Sprint 4/BBA-74_Temperature_Readings_EN",
       "replaced_at": "2026-11-30T02:04:52+00:00"
+    },
+    {
+      "file_id": "1ymK7zSO_K0TiISFcJz5WGfWcWBZPH4Cf",
+      "url": "https://drive.google.com/file/d/1ymK7zSO_K0TiISFcJz5WGfWcWBZPH4Cf/view",
+      "folder_id": "1uZpPo7_llnNwvzQrLIbVcp8sYXk3jkwn",
+      "title": "[FRS] BBA-67-3.1.1.02-Child Record Tabs – All_V0.1_VI.docx",
+      "version": "0.1",
+      "source_sha256": "527c6df3e2742ef46ec0a236b501a50fb2d17191b2927bc731401acfe94ca413",
+      "synced_at": "2026-11-27T07:15:51+00:00",
+      "note": "27/11/2026: rút còn 5 tab (Enrolment, Enrichment, Attendance, Finance, Communication); Enrolment theo wireframe (bỏ Flag); Enrichment theo wireframe + mục UX/UI; gắn lại 3 comment còn liên quan. File cũ 1hcaY9mO… trong thùng rác. Không cập nhật Plane. (user đã đưa vào thùng rác trước 30/11)",
+      "key": "FSD/Sprint 4/BBA-67_Child_Record_Tabs_VI",
+      "replaced_at": "2026-11-30T04:42:51+00:00"
     }
   ]
 }

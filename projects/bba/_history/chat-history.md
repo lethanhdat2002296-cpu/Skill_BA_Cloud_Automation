@@ -443,3 +443,9 @@
 **Hỏi:** Tab Finance của BBA-67 hiển thị theo file HTML; mọi thông tin chỉ xem, ngoại lệ Bill to được thêm, sửa, xóa và mọi bước phải qua duyệt.
 
 **Trả lời:** File BBA-67 trên Drive đã bị đưa vào thùng rác, không có bản mới → làm trên bản repo. Viết lại US-004 Finance theo wireframe: 7 khối (Billing To, GIRO and CDA accounts, Payment Schedule, Deposit, Invoices, Payments / Transactions, Discounts) kèm cột từng khối; tất cả chỉ xem; Bill to (Parent / Company) thêm, sửa, xóa qua duyệt (BBA-53 / My approvals BBA-52), chỉ đổi khi được duyệt, ghi lịch sử; thêm mục UX / UI (khối thu gọn / mở, Billing To mở sẵn, nút Edit mở form Bill to). Bỏ các thao tác cũ (gửi nhắc phí, review trợ cấp, xuất GIRO, quản lý đặt cọc, thêm giảm giá) và các khối không có trong wireframe (What needs doing, flag, trợ cấp, công nợ). Giữ VAL ẩn GIRO/CDA ở Malaysia, VAL không có quyền thì không thấy tab. Chưa đẩy Drive.
+
+## 30/11/2026 — Update BBA-67 (tab Finance) lên Drive
+
+**Hỏi:** "Update BBA-67 lên drive nhé"
+
+**Trả lời:** Trên Drive không còn file BBA-67 (bản 27/11 user đã đưa vào thùng rác). Đọc file trong thùng rác để không sót: không còn comment; user đã sửa 3 chỗ (bỏ bước chọn "⋯" ở luồng chính, xóa tên control "Nút ⋯", xóa ô When ở AC-002) → gộp vào (luồng còn 2 bước; control đặt tên "Menu Start a case on this child"; AC-002 When "chọn Start transfer"). Upload bản mới (có tab Finance theo wireframe) → 12E1Gmu1lqe7Q6EIIoWcQHrsa6mKZiCGr trong thư mục FRS; cập nhật _drive.json; commit Git. Không cập nhật Plane.
