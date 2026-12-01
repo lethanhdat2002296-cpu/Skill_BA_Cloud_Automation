@@ -521,3 +521,9 @@
 **Hỏi:** "ra bản word cho tao luôn đi"
 
 **Trả lời:** Xuất file Word BBA-73 tiếng Việt (nội dung theo file user gửi, đã đánh số lại) và gửi trực tiếp trong chat. Chưa đẩy Drive / Git.
+
+## 01/12/2026 — BBA-73 bản tiếng Anh theo bản VI user gửi
+
+**Hỏi:** "Thêm bản translate sang TA nữa"
+
+**Trả lời:** Sửa bản EN cho khớp bản VI (nội dung user gửi): bỏ Approver, FR-006, bước Save / Approve / Reject, BR duyệt và BR lịch sử, dòng Save trong UI, AC chờ duyệt và AC chỉ nhập phần về; DATA-003 rút gọn; đánh số lại AC giống bản VI (AC-012..018). Giữ nguyên các chỗ còn sót giống bản VI (DATA-003 trỏ BR-013, "request is not sent", BBA-52/53). Xuất Word gửi trong chat. Chưa đẩy Drive / Git.
