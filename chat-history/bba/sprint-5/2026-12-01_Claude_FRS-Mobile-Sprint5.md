@@ -1545,3 +1545,11 @@ Gửi đề xuất viết lại mục 2 và BR-001 theo 2 điều kiện (liên 
 ## Claude (01/12)
 
 Dựng bản nháp BBA-145 v0.3 (chỉ tô vàng thay đổi của v0.3): mục 2, Ngoài phạm vi, Tác nhân, luồng ngoại lệ 2, BR-001 (2 điều kiện, quyền theo từng trẻ), AC-010 sửa, AC-011/012 mới, Dependencies (người cấp, màn hình, mặc định: chờ xác nhận), Phụ lục A. Gửi BA xem; chưa đưa lên Drive.
+
+## Người dùng (01/12)
+
+> Ok nhưng tao đã update thủ công tay rồi. Giờ nhiệm vụ của mày là đồng bộ từ Drive xuống Git lại nhen. Link đây [đường dẫn Google Docs nội bộ đã lược bỏ]
+
+## Claude (01/12)
+
+Đồng bộ nguyên văn file BBA-145 BA sửa tay trên Drive (`…_V0.1_VI.docx`, sửa lúc 14:39 ngày 01/12) xuống `outputs/bba-sms/sprint-5/FRS-BBA-145-child-switcher.md`; chỉ đổi định dạng sang Markdown, không sửa nội dung. Báo lại các điểm lệch thấy trong file (header vẫn 0.1, tham chiếu OQ treo, Phụ lục A định nghĩa cũ, còn file V0.2 song song trên Drive).

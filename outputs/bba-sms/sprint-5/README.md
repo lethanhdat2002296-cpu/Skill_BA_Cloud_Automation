@@ -4,7 +4,7 @@ FRS cho các task Mobile Sprint 5. Bản làm việc chính: Google Doc (mỗi t
 
 | Task | Tính năng | Phiên bản | File |
 |---|---|---|---|
-| BBA-145 | Child Switcher | 0.2 (01/12/2026) — đồng bộ với Drive `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.2_VI.docx` | [FRS-BBA-145-child-switcher.md](FRS-BBA-145-child-switcher.md) |
+| BBA-145 | Child Switcher | Bản BA sửa tay 01/12/2026 (header ghi 0.1) — đồng bộ từ Drive `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.1_VI.docx` | [FRS-BBA-145-child-switcher.md](FRS-BBA-145-child-switcher.md) |
 | BBA-146 | Routines (Parents App) | 0.2 (01/12/2026) — đồng bộ với Drive `[FRS] BBA-146-4.1.2.01_Routines_V0.2_VI.docx` | [FRS-BBA-146-routines-parents-app.md](FRS-BBA-146-routines-parents-app.md) |
 | BBA-148 | Routines – Bulk Record | 0.2 (01/12/2026) — đồng bộ với Drive `[FRS] BBA-148-4.2.1.04_Routines_Bulk_Record_V0.2_VI.docx` | [FRS-BBA-148-routines-bulk-record.md](FRS-BBA-148-routines-bulk-record.md) |
 | BBA-149 | Handover Photo Capture | 0.2 | [FRS-BBA-149-handover-photo-capture.md](FRS-BBA-149-handover-photo-capture.md) |
