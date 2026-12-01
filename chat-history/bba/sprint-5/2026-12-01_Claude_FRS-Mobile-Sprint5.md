@@ -1509,3 +1509,11 @@ Nhận lỗi: không nâng phiên bản / ghi lịch sử thay đổi khi update
 - BBA-145 v0.2 (01/12/2026) dựng trên nền bản V0.1 BA đã sửa trên Drive; mọi chỗ thay đổi tô vàng: phiên bản/ngày, lịch sử thay đổi, bối cảnh, phạm vi tác nhân, BR-001 mới, bảng VAL-001, UI Components (bỏ tham chiếu OQ-04), AC-010, Dependencies, Phụ lục A.
 - Drive: chuyển V0.1 vào thùng rác; tải lên `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.2_VI.docx`.
 - Git: cập nhật `outputs/bba-sms/sprint-5/FRS-BBA-145-child-switcher.md` và README theo bản v0.2.
+
+## Người dùng (01/12)
+
+> Mình đã gom toàn bộ phần cần sửa cho FRS BBA-148 vào một file và push lên branch `harness` (EDIT_BRIEF.md, FINAL.md, REVIEW.md, DECISIONS.md, ref/BBA-78, ref/BBA-146). Mình chưa sửa gì trên file Drive v0.1. Task BBA-148 đã chuyển sang trạng thái Chốt trong sprint-05.
+
+## Claude (01/12)
+
+Đọc EDIT_BRIEF (đường dẫn thực tế trên branch `harness`: `sprints/sprint-05/BBA-148/`), REVIEW, DECISIONS và bản v0.1 trên Drive; dựng bản nháp BBA-148 v0.2 theo mục A–G, tô vàng chỗ thay đổi, gửi BA duyệt. Chưa đưa lên Drive.
