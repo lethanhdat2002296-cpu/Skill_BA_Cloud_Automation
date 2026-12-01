@@ -1517,3 +1517,12 @@ Nhận lỗi: không nâng phiên bản / ghi lịch sử thay đổi khi update
 ## Claude (01/12)
 
 Đọc EDIT_BRIEF (đường dẫn thực tế trên branch `harness`: `sprints/sprint-05/BBA-148/`), REVIEW, DECISIONS và bản v0.1 trên Drive; dựng bản nháp BBA-148 v0.2 theo mục A–G, tô vàng chỗ thay đổi, gửi BA duyệt. Chưa đưa lên Drive.
+
+## Người dùng (01/12)
+
+> Ok duyệt, update lên Drive
+
+## Claude (01/12)
+
+- Drive: chuyển `[FRS] BBA-148-4.2.1.04_Routines_Bulk_Record_V0.1_VI.docx` vào thùng rác; tải lên `[FRS] BBA-148-4.2.1.04_Routines_Bulk_Record_V0.2_VI.docx`.
+- Git: cập nhật `outputs/bba-sms/sprint-5/FRS-BBA-148-routines-bulk-record.md` và README theo bản v0.2.
