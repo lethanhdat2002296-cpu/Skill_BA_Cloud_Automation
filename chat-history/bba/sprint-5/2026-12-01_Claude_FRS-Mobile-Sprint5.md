@@ -1572,3 +1572,15 @@ Dựng bản nháp BBA-145 v0.3 (chỉ tô vàng thay đổi của v0.3): mục 
 ## Claude (01/12)
 
 Hỏi Quill 2 lượt (cùng conversation). Kết quả: kho Quill không có tài liệu BBA-145; không tài liệu nào quy định phụ huynh phải được cấp quyền mới xem thông tin trẻ (theo trẻ hay theo tài khoản, ai cấp, mặc định). Chỉ có thông tin gần: liên kết guardian – trẻ và gửi lời mời app (SRS Children & Families), School Admin có thao tác "Link a guardian" (FRD 3.1 Child Record Overview), ghi chú họp "Link siblings for family-based access", "right now they can see only sibling within the same centre". Quill gợi ý đây là khoảng trống yêu cầu.
+
+## Người dùng (01/12)
+
+> Tạm thời BBA-145 đến đây. Giờ đi tiếp BBA-148. Tao có review qua rồi. Tuy nhiên, tao thấy mày mô tả đang theo thiên tech và các thông tin tao đọc vào không biết mày lấy từ đâu
+> 1. Đọc lại tài liệu BBA-78 mà tao đã gửi. Và tài liệu BBA-146, và các comment trong tài liệu của tao nữa
+> 2. Sau đó, check trên Let Quill xem coi có thông tin nào không
+> 3. Rồi output ra cho tao bản nháp nhé để tao review.
+
+## Claude (01/12)
+
+- Đọc 6 comment của BA trên file BBA-148 V0.2 (Drive) và các chỗ BA sửa tay; đọc lại BBA-78 (VI), BBA-146 v0.2, Plane, SRS Teacher App; tra Let Quill (tìm thêm PRD Teacher Mobile App Module 3, BR-3.1–3.8; SRS Parents App có thông báo "Daily routines updated" mỗi ngày khi check-out).
+- Dựng bản nháp viết lại: chỉ giữ nội dung có nguồn, ghi nguồn trong từng quy tắc, thêm Phụ lục B nguồn tham chiếu; bỏ phần không có nguồn (Gone home, Still sleeping at check-out, Wake up/Sleeping, chọn lớp trước khi ghi ở All my classes, giới hạn ml/ký tự, lưu lại khi mất mạng, ảnh chỉ khi ghi 1 trẻ, giờ ghi không trước check-in); chuyển các điểm chưa rõ thành OQ-01..08. Gửi BA review; chưa đưa lên Drive.
