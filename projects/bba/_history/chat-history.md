@@ -485,3 +485,9 @@
 **Hỏi:** Check log tài liệu BBA-73 xem có duyệt không.
 
 **Trả lời:** Git: không có log review cho BBA-73 (harness chỉ có Sprint 5: BBA-145, BBA-148). Plane (chỉ đọc): task BA BBA-605 — 14/11 dat.le comment "Chị review giúp em nha"; 23/11 hai.nguyen Backlog → In Review; 24/11 hai.nguyen In Review → In Progress (trả lại sửa); 26/11 dat.le → In Review; 30/11 dat.le → Done → Delivered (do dat.le tự chuyển). Không có comment hay thao tác duyệt nào của hai.nguyen sau 24/11. Task dev BBA-73: lap.nguyen chuyển In Progress ngày 01/12. Link trên BBA-605 trỏ Google Doc 1qq1uThr…, không phải file docx mới nhất trên Drive.
+
+## 01/12/2026 — File doc BBA-73 user gửi 30/11 còn xem được không
+
+**Hỏi:** Tài liệu doc BBA-73 (bản user gửi 30/11) còn xem lại được không.
+
+**Trả lời:** Còn: file gốc [FRS] BBA-73-3.2.1.01_Handover_Recording_v0.1.docx vẫn nằm trong thư mục upload của session (cùng mã băm với bản đã đối chiếu hôm 30/11). So lại với bản EN hiện tại trong repo: chỉ khác 3 chỗ sửa chính tả "attandance" → "attendance".
