@@ -1,242 +1,143 @@
 # Functional Requirements Specification — Routines (Parents App)
 
 **Dự án:** Busy Bees Asia SMS · **Module:** Parents App — Daily life · **Tính năng:** BBA-146 Routines  
-**Mã tài liệu:** FRD-4.1.2.01_Routines · **Sprint:** 5 · **Phiên bản:** 0.2 · **Trạng thái:** Bản nháp chờ xác nhận · **Ngày:** 27/11/2026  
-**Người soạn:** Business Analysis · **Người review:** HaiNguyen · **Người duyệt:** HaiNguyen
+**Mã tài liệu:** FRD-4.1.2.01_Routines · **Sprint:** 5 · **Phiên bản:** 0.2 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 01/12/2026  
+**Người soạn:** Business Analysis · **Người review:** HaiNguyen · **Người duyệt:** BBA
 
 ## 1. Kiểm soát tài liệu
 
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
 | 0.1 | 26/11/2026 | Business Analysis | Khởi tạo | HaiNguyen |
-| 0.2 | 27/11/2026 | Business Analysis | Bỏ Mood (Q-86-01, BBA-78); thêm “Shown to parents”, không thông báo khi sửa, tắt nhóm thông báo Routines; thêm Câu hỏi mở. | HaiNguyen |
+| 0.2 | 01/12/2026 | Business Analysis | Bổ sung thông tin hiển thị theo từng loại Routine (BR-004) theo BBA-78; tên trường theo tiếng Anh; thêm AC-016, AC-017. |  |
 
-**Mức sẵn sàng:** Đã đặc tả đủ User Story, FR, quy tắc, kiểm tra, dữ liệu, tiêu chí nghiệm thu. Đã đối chiếu BBA-78 và bảng câu hỏi Sprint 4; 2 câu hỏi mở ở mục 7.
+**Mức sẵn sàng:** Đã đặc tả đủ User Story, FR, quy tắc, kiểm tra, dữ liệu, tiêu chí nghiệm thu.
 
 ## 2. Mục đích và bối cảnh
 
-Tài liệu đặc tả màn hình Routines trên Parents App: phụ huynh xem dòng thời gian các hoạt động chăm sóc trong ngày của trẻ đang chọn (bữa ăn, bình sữa, giấc ngủ, thay tã / đi vệ sinh) do giáo viên ghi, lọc theo loại, xem ngày trước, và gửi một ghi chú từ gia đình (Note from home) cho giáo viên mỗi ngày.
-
-Routine được giáo viên ghi trên Teacher App (BBA-148). Parents App chỉ đọc routine; phụ huynh không sửa, không xoá. Note from home do phụ huynh viết trên Parents App và giáo viên đọc trên Teacher App.
+Tài liệu đặc tả màn hình Routines trên Parents App: phụ huynh xem Routine của trẻ đang chọn theo ngày, lọc theo loại Routine.
 
 ## 3. Phạm vi và ranh giới phase
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Dòng thời gian routine của trẻ đang chọn theo ngày; lọc theo loại routine; chỉ hiện loại routine đang bật “Shown to parents”; chọn ngày; lý do khi ngày không có routine; ảnh kèm routine; thông báo “Daily routines updated” mỗi ngày; viết, sửa Note from home trong ngày. | Ghi, sửa, xoá routine (Teacher App, BBA-148); cấu hình routine bắt buộc theo level và cài đặt “Shown to parents” (SMS, BBA-78); điểm danh, nhiệt độ (Attendance); chọn trẻ (BBA-145); bình luận hay thả cảm xúc trên routine; dịch tự động. |
+| Xem Routine của trẻ đang chọn theo ngày: thời gian, thông tin theo từng loại Routine, ghi chú và ảnh nếu có; lọc theo loại Routine; chọn ngày trong khoảng từ ngày bắt đầu học đến hôm nay. | Ghi, sửa, xóa Routine; quản lý danh mục và thiết lập Routine (BBA-78, BBA-148); xác định lý do ngày không có Routine; thông báo về Routine và cài đặt thông báo; điểm danh, nhiệt độ, check-out; chọn trẻ (BBA-145); bình luận, thả cảm xúc, dịch tự động; trao đổi dạng chat. |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
 | Tác nhân | Phạm vi | Quyền / Trách nhiệm |
 |---|---|---|
-| Phụ huynh (Guardian) | Trẻ được liên kết với tài khoản, đang được chọn. | Xem routine; viết, sửa Note from home của ngày hiện tại. |
-| Giáo viên (Teacher) | Trẻ thuộc lớp được phân công. | Ghi routine (BBA-148); đọc Note from home. |
-| System | Routine, Note from home, điểm danh và lịch Centre. | Cung cấp routine theo trẻ và ngày; xác định lý do ngày trống; gửi thông báo “Daily routines updated”; ghi lịch sử Note from home. |
+| Phụ huynh (Guardian) | Con của mình, đang được chọn. | Xem Routine. |
+| System | Routine đã ghi nhận. | Hiển thị Routine theo trẻ và ngày. |
 
 ## 5. Tổng quan tính năng và phân rã chức năng
 
-BBA-146 gồm hai User Story trên Parents App, đặc tả ở mục 6.
-
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
-| Daily life | Xem routine trong ngày | Dòng thời gian routine theo ngày, lọc theo loại, chọn ngày, lý do ngày trống, thông báo cuối ngày. | BBA-146: US-001 |
-| Daily life | Note from home | Phụ huynh viết, sửa một ghi chú mỗi ngày cho giáo viên. | BBA-146: US-002 |
+| Daily life | Xem Routine | Xem Routine của trẻ đang chọn theo ngày; lọc theo loại Routine; chọn ngày. | BBA-146: US-001 |
 
 ## 6. Yêu cầu chức năng theo User Story
 
-### 6.1 BBA-146: US-001 - Xem routine trong ngày
+### 6.1 BBA-146: US-001 - Xem Routine
 
 #### User Story
 
-Là phụ huynh, tôi muốn xem con ăn, uống, ngủ, thay tã thế nào trong ngày ở trường, để nắm được một ngày của con.
+Là phụ huynh, tôi muốn xem các Routine trong ngày của con ở trường, để nắm được một ngày của con.
 
 #### Functional Requirements (Yêu cầu chức năng)
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-001 | Hệ thống phải hiển thị các routine của trẻ đang chọn trong ngày đã chọn, sắp theo thời gian, mỗi routine một mục; chỉ gồm các loại routine đang bật “Shown to parents”. |
-| FR-002 | Hệ thống phải cho lọc theo loại routine và chọn ngày khác trong khoảng từ ngày bắt đầu học đến hôm nay. |
-| FR-003 | Hệ thống phải hiển thị lý do khi ngày đã chọn không có routine. |
-| FR-004 | Hệ thống phải gửi mỗi phụ huynh một thông báo “Daily routines updated” mỗi ngày, khi trẻ được check-out. |
+| FR-001 | Hệ thống phải hiển thị Routine của trẻ đang chọn theo ngày đã chọn. |
+| FR-002 | Hệ thống cho phụ huynh lọc theo loại Routine và chọn ngày khác trong khoảng từ ngày bắt đầu học đến hôm nay. |
 
 #### Functional Flow - Main (Luồng chính)
 
-1. Phụ huynh mở Routines từ Home, All features hoặc từ thông báo “Daily routines updated”.
-2. Hệ thống hiển thị routine của trẻ đang chọn cho ngày hôm nay (mở từ thông báo thì cho ngày của thông báo), sắp theo thời gian (FR-001).
-3. Phụ huynh chọn loại routine để lọc hoặc chọn ngày khác (FR-002). Hệ thống hiển thị routine khớp điều kiện.
-4. Phụ huynh chạm ảnh của một routine để xem toàn màn hình.
+1. Phụ huynh mở Routines. Hệ thống hiển thị Routine của trẻ đang chọn cho ngày hôm nay, theo thứ tự thời gian (FR-001; BR-002).
+2. Phụ huynh chọn ngày khác hoặc chọn loại Routine. Hệ thống hiển thị Routine khớp với điều kiện lọc (FR-002).
+3. Phụ huynh xem Time it happened, thông tin theo loại Routine, Note và Photograph; chạm ảnh để xem toàn màn hình (FR-001; BR-004).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. Ngày đã chọn không có routine: hiển thị lý do theo BR-005 (FR-003).
-2. Bộ lọc không có kết quả: hiển thị “No <loại routine> recorded on <ngày>.”
-3. Trẻ được check-out: hệ thống gửi thông báo “Daily routines updated” cho mỗi phụ huynh (FR-004; BR-006).
+1. Ngày đã chọn không có Routine: hiển thị trạng thái chưa có Routine, không nêu lý do (FR-001).
+2. Bộ lọc không có kết quả: hiển thị trạng thái không có kết quả (FR-002).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
-1. Không tải được dữ liệu: hiển thị lỗi theo hành vi chuẩn và nút Try again.
-2. Trẻ đang tạm nghỉ: hiển thị “Not attending at the moment”, không có routine.
+1. Trẻ không phải con của phụ huynh: không hiển thị Routine của trẻ đó (BR-001).
 
 #### Business Rules (Quy tắc nghiệp vụ)
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-001 | Routine chỉ đọc với phụ huynh: không có thao tác sửa, xoá, bình luận. Phụ huynh chỉ thấy routine của trẻ thuộc tài khoản. |
-| BR-002 | Phase 1 có 4 loại routine (Q-86-01, BBA-78): Meal – giờ, bữa (Breakfast / Morning snack / Lunch / Afternoon snack / Late snack), lượng ăn (All / Most / Some / None), món; Bottle – giờ, ml pha, ml uống; Nap – giờ bắt đầu, giờ kết thúc, thời lượng, chất lượng (Slept well / Disrupted sleep), “Sleeping” khi chưa có giờ kết thúc; Nappy / toilet – giờ, hình thức (Diaper / Potty / Accident), kết quả (Wet / BM / Dry). Mọi loại có ghi chú và ảnh khi giáo viên nhập. |
-| BR-003 | Bộ lọc: All, Meals, Bottles, Naps, Nappy & toilet. Chỉ hiện chip của loại đang bật “Shown to parents”. Mặc định All. |
-| BR-004 | Routine giáo viên đã xoá không hiển thị. Routine đã sửa hiển thị giá trị mới nhất; sửa một routine phụ huynh đã thấy không gửi thông báo mới (BBA-78 AS-03). Không hiển thị tên giáo viên ghi routine. |
-| BR-005 | Lý do ngày trống theo thứ tự ưu tiên: Closure, Public holiday, On leave, Absent; ngày hiện tại chưa có routine thì hiển thị “Nothing recorded yet”. |
-| BR-006 | Mỗi phụ huynh nhận đúng một thông báo “Daily routines updated” mỗi ngày cho mỗi trẻ, gửi khi bản ghi check-out của trẻ tới SMS; không gửi theo từng routine. Thông báo thuộc nhóm Routines; phụ huynh tắt nhóm Routines thì không nhận push, thông báo vẫn có trong Notifications (Q-86-09). |
-| BR-007 | Ngày, giờ hiển thị theo múi giờ của Centre, định dạng dd/MM/yyyy và 24 giờ. |
-| BR-013 | Loại routine bị HQ Admin tắt “Shown to parents” trên SMS (BBA-78 FR-007) không hiện trong Parents App: không có mục, không có chip lọc. Dữ liệu vẫn được ghi; bật lại thì phụ huynh thấy lại cả dữ liệu cũ (BBA-78 BR-004). |
+| BR-001 | Phụ huynh chỉ xem Routine của con mình. |
+| BR-002 | Routine hiển thị theo thứ tự thời gian. Bộ lọc mặc định All và chỉ gồm các loại Routine. |
+| BR-003 | Routine đã sửa hiển thị nội dung mới nhất. Routine đã xoá không hiển thị. Hiển thị tên nhân viên tạo, sửa khi ghi nhận Routine. |
+| BR-004 | Mỗi Routine hiển thị Time it happened, tên nhân viên tạo / sửa (BR-003), Note và Photograph nếu có, cùng thông tin theo loại Routine (theo BBA-78):<br>• Meals: Meal type (Breakfast / Morning snack / Lunch / Afternoon snack / Late snack); Amount eaten (All / Most / Some / None); What was served.<br>• Milk: Milk prepared (ml); Milk consumed (ml).<br>• Sleep: Sleep start time; Sleep end time; Sleep duration; Sleep quality (Slept well / Disrupted sleep). Sleep hiển thị Sleep start time / Sleep end time thay cho Time it happened.<br>• Toileting & nappy changes: Toileting / nappy changes (Diaper / Potty / Accident); Contents (Wet / BM / Dry).<br>• Mood: Mood (theo danh mục tại BBA-78).<br>Trường không có dữ liệu thì không hiển thị. |
+| BR-005 | Ngày, giờ hiển thị theo múi giờ của Centre, định dạng DD/MM/YYYY và 24 giờ. |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-001 | Phụ huynh chọn ngày sau hôm nay hoặc trước ngày bắt đầu học. | Không cho chọn; ngày ngoài khoảng bị mờ trên bộ chọn ngày. |
+| VAL-001 | Ngày được chọn trước ngày bắt đầu học của trẻ hoặc sau hôm nay. | Không cho chọn ngày đó. |
 
 #### UI Reference (Tham chiếu giao diện)
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| BBA-146: UI-US-001 - Routines (dòng thời gian) | https://bba-parents.lovable.app/routines |
+| BBA-146: UI-US-001 - Routines | https://bba-parents.lovable.app/routines |
 
 #### UI Components / Field Specification (Thành phần giao diện)
 
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Bộ chọn ngày | Chọn ngày | Có | Hôm nay | FR-002;VAL-001 | Đổi ngày; vuốt trái / phải để sang ngày trước / sau. |
-| Bộ lọc loại | Chip | Không | All | FR-002;BR-003;BR-013 | Lọc theo loại routine đang bật. |
-| Mục routine | Danh sách | — | Sắp theo giờ | FR-001;BR-002;BR-004;BR-013 | Biểu tượng loại, giờ, nội dung theo BR-002, ghi chú, ảnh. |
-| Ảnh routine | Ảnh / mở | — | Ảnh thu nhỏ | BR-002 | Chạm để xem toàn màn hình. |
-| Trạng thái trống | Thông điệp | — | Ẩn | FR-003;BR-005 | Lý do ngày trống hoặc “No … recorded on …”. |
-| Try again | Thao tác | — | Ẩn | — | Hiện khi lỗi tải; tải lại. |
+| Trẻ đang chọn | Hiển thị | — | Theo BBA-145 | FR-001;BR-001 | Tên trẻ đang xem Routine. |
+| Bộ chọn ngày | Chọn ngày | Có | Hôm nay | FR-002;VAL-001 | Chọn ngày trong khoảng cho phép. |
+| Bộ lọc loại Routine | Chọn | Không | All | FR-002;BR-002 | Chỉ gồm các loại Routine được hiển thị cho phụ huynh. |
+| Routine | Danh sách | — | Theo thứ tự thời gian | FR-001;BR-003;BR-004 | Loại, Time it happened, thông tin theo loại (BR-004), tên nhân viên tạo / sửa, Note, Photograph nếu có. |
+| Ảnh | Ảnh | — | Ảnh thu nhỏ | FR-001 | Chạm để xem toàn màn hình. |
+| Trạng thái trống | Thông điệp | — | Ẩn | FR-001;FR-002 | Hiện khi ngày hoặc bộ lọc không có Routine; không nêu lý do. |
+| Thử lại | Thao tác | — | Ẩn | FR-001 | Hiện khi không hiển thị được Routine. |
 
 #### Data and Audit (Dữ liệu và audit)
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-001 | Đọc routine theo trẻ và ngày từ dữ liệu Teacher App ghi (BBA-148), trừ routine đã xoá và loại routine đang tắt “Shown to parents” (BBA-78). Xem routine không tạo hay thay đổi dữ liệu. |
-| DATA-002 | Ghi nhận đã gửi thông báo “Daily routines updated” theo trẻ, phụ huynh, ngày để không gửi lần hai trong ngày. |
+| DATA-001 | Xem Routine không tạo hay thay đổi thông tin Routine đã ghi nhận. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
-| AC-001 | Giáo viên ghi Lunch “Most” lúc 11:45 và Nap 12:30–14:05 cho Emma hôm nay | Sarah mở Routines | hiện 2 mục theo giờ; Nap hiện thời lượng 1h 35m | FR-001;BR-002 |
-| AC-002 | Emma có Lunch và Nap hôm nay | Sarah chọn chip Naps | chỉ hiện mục Nap | FR-002;BR-003 |
-| AC-003 | Hôm nay Emma không có Bottle | Sarah chọn chip Bottles | hiện “No bottles recorded on <ngày hôm nay>.” | FR-002 |
-| AC-004 | 25/12/2026 là Public holiday | Sarah chọn ngày 25/12/2026 | hiện “Public holiday”, không có mục nào | FR-003;BR-005 |
-| AC-005 | Giáo viên đã xoá Bottle 10:00 của Emma | Sarah mở Routines | không có Bottle 10:00 | BR-004 |
-| AC-006 | Emma được check-out lúc 17:30 | bản ghi check-out tới SMS | mỗi phụ huynh của Emma nhận đúng một thông báo “Daily routines updated”; chạm vào mở Routines của Emma ngày đó | FR-004;BR-006 |
-| AC-007 | Sarah đang xem Routines | Sarah tìm thao tác sửa hoặc xoá một mục | không có thao tác sửa, xoá | BR-001 |
-| AC-008 | Hôm nay là 26/11/2026 | Sarah mở bộ chọn ngày | không chọn được ngày sau 26/11/2026 | VAL-001 |
-| AC-015 | HQ Admin tắt “Nappy & toilet” cho phụ huynh; giáo viên đã ghi Nappy 10:30 cho Emma | Sarah mở Routines | không có mục Nappy và không có chip Nappy & toilet | FR-001;BR-003;BR-013 |
-| AC-016 | Sarah đã thấy Lunch “Most” của Emma; giáo viên sửa thành “Some” | Sarah mở lại Routines | Lunch hiện “Some”; Sarah không nhận thông báo mới | BR-004 |
-| AC-017 | Sarah tắt nhóm thông báo Routines | Emma được check-out | Sarah không nhận push; thông báo “Daily routines updated” vẫn có trong Notifications | BR-006 |
+| AC-001 | Emma có hai Routine hôm nay lúc 11:45 và 12:30 | Sarah mở Routines | hiện Routine của Emma ngày hôm nay, mục 11:45 trước mục 12:30 | FR-001;BR-002 |
+| AC-002 | Emma có Routine thuộc nhiều loại hôm nay | Sarah chọn một loại Routine | chỉ hiện Routine thuộc loại đã chọn | FR-002;BR-002 |
+| AC-003 | Emma không có Routine thuộc loại đã chọn hôm nay | Sarah lọc theo loại đó | hiện trạng thái không có kết quả | FR-002 |
+| AC-004 | Emma không có Routine nào ngày 20/11/2026 | Sarah chọn ngày 20/11/2026 | hiện trạng thái chưa có Routine, không nêu lý do | FR-001;FR-002 |
+| AC-005 | Emma có Routine ngày hôm qua | Sarah chọn ngày hôm qua | hiện Routine của Emma ngày hôm qua | FR-002 |
+| AC-006 | Emma bắt đầu học ngày 03/11/2026; hôm nay là 30/11/2026 | Sarah mở bộ chọn ngày | không chọn được ngày trước 03/11/2026 hoặc sau 30/11/2026 | FR-002;VAL-001 |
+| AC-007 | Routine 10:00 của Emma đã bị xoá | Sarah mở Routines | không có Routine 10:00 | FR-001;BR-003 |
+| AC-008 | Routine 11:45 của Emma được sửa sau khi Sarah đã xem | Sarah mở lại Routines | Routine 11:45 hiện nội dung mới nhất | FR-001;BR-003 |
+| AC-009 | Một loại Routine không được hiển thị cho phụ huynh; Emma có Routine thuộc loại đó | Sarah mở Routines | không có Routine thuộc loại đó và bộ lọc không có loại đó | FR-001;FR-002;BR-002 |
+| AC-010 | Routine của Emma có ảnh | Sarah chạm vào ảnh | ảnh mở toàn màn hình | FR-001 |
+| AC-011 | Noah không phải con của Sarah | Sarah mở Routines của Noah | không hiện Routine của Noah | FR-001;BR-001 |
+| AC-012 | Centre của Emma ở Singapore; Routine ghi lúc 14:05 ngày 30/11/2026 giờ Centre | Sarah mở Routines | Routine hiện ngày 30/11/2026 và giờ 14:05 | FR-001;BR-005 |
+| AC-013 | Cô Lan ghi Meals cho Emma: Meal type Lunch, Amount eaten Most, What was served “Chicken rice”, lúc 11:45 | Sarah mở Routines | mục Meals hiện 11:45, Lunch, Most, “Chicken rice” và tên cô Lan | FR-001;BR-003;BR-004 |
+| AC-014 | Emma có Sleep: Sleep start time 12:30, Sleep end time 14:05, Sleep quality Slept well | Sarah mở Routines | mục Sleep hiện 12:30, 14:05, Sleep duration 1 giờ 35 phút và Slept well | FR-001;BR-004 |
+| AC-015 | Emma có Milk: Milk prepared 150 ml, Milk consumed 120 ml | Sarah mở Routines | mục Milk hiện Milk prepared 150 ml, Milk consumed 120 ml | FR-001;BR-004 |
+| AC-016 | Emma có Toileting & nappy changes: Diaper, Contents Wet, không có Note | Sarah mở Routines | mục Toileting & nappy changes hiện Diaper, Wet; không hiện Note | FR-001;BR-004 |
+| AC-017 | Emma có Mood được ghi lúc 09:00 | Sarah mở Routines | mục Mood hiện 09:00 và Mood đã ghi | FR-001;BR-004 |
 
 #### Dependencies (Phụ thuộc)
 
-Routine do Teacher App ghi (BBA-148); check-out (Attendance App, BBA-150); lịch Closure / Public holiday; nghỉ phép; chọn trẻ (BBA-145); cài đặt thông báo Parents App. Cài đặt “Shown to parents” (SMS, BBA-78).
+Trẻ đang chọn (BBA-145); Routine, thông tin theo loại Routine và các loại Routine được hiển thị cho phụ huynh (BBA-78, BBA-148); quan hệ phụ huynh – trẻ và ngày bắt đầu học (Children & Families).
 
-### 6.2 BBA-146: US-002 - Note from home
-
-#### User Story
-
-Là phụ huynh, tôi muốn gửi giáo viên một ghi chú về con trong ngày (ngủ, ăn, tâm trạng), để giáo viên chăm con phù hợp.
-
-#### Functional Requirements (Yêu cầu chức năng)
-
-| FR ID | Yêu cầu chức năng |
-|---|---|
-| FR-005 | Hệ thống phải cho phụ huynh viết một Note from home cho trẻ trong ngày hiện tại. |
-| FR-006 | Hệ thống phải cho phụ huynh sửa Note from home của ngày hiện tại và ghi lịch sử mỗi lần sửa. |
-
-#### Functional Flow - Main (Luồng chính)
-
-1. Phụ huynh mở Routines ngày hôm nay và chọn Add note.
-2. Phụ huynh nhập ghi chú và chọn Save (FR-005). Hệ thống kiểm tra (VAL-002, VAL-003), lưu ghi chú và hiển thị kèm tên người viết, giờ lưu.
-3. Giáo viên của lớp thấy ghi chú trên Teacher App (BBA-148).
-
-#### Functional Flow - Alternative (Luồng thay thế)
-
-1. Đã có Note from home hôm nay (của phụ huynh này hoặc phụ huynh còn lại): hiển thị ghi chú với thao tác Edit; phụ huynh sửa và Save (FR-006).
-2. Phụ huynh chọn Cancel: không lưu.
-3. Ngày đã chọn không phải hôm nay: hiển thị ghi chú (nếu có) ở dạng chỉ xem.
-
-#### Functional Flow - Exception (Luồng ngoại lệ)
-
-1. Không lưu được: báo lỗi theo hành vi chuẩn, giữ nội dung đang nhập.
-
-#### Business Rules (Quy tắc nghiệp vụ)
-
-| BR ID | Quy tắc |
-|---|---|
-| BR-008 | Mỗi trẻ có tối đa một Note from home mỗi ngày. Ghi chú thuộc về trẻ: mọi phụ huynh của trẻ thấy và sửa được ghi chú trong ngày. |
-| BR-009 | Chỉ viết, sửa ghi chú cho ngày hiện tại (theo múi giờ của Centre), đến 23:59. Ghi chú các ngày trước chỉ xem. |
-| BR-010 | Ghi chú dài 1–500 ký tự. |
-| BR-011 | Nhân viên không sửa, không xoá Note from home. |
-| BR-012 | Mỗi lần lưu ghi lịch sử: nội dung, người viết / sửa, thời điểm. Màn hình hiển thị người lưu gần nhất và thời điểm. |
-
-#### Validation Rules (Quy tắc kiểm tra)
-
-| VAL ID | Điều kiện | Phản hồi của hệ thống |
-|---|---|---|
-| VAL-002 | Ghi chú trống. | Nút Save không dùng được. |
-| VAL-003 | Ghi chú quá 500 ký tự. | Không cho nhập thêm; hiện bộ đếm “500/500”. |
-
-#### UI Reference (Tham chiếu giao diện)
-
-| Mã màn hình / Phiên bản | Tham chiếu / Link |
-|---|---|
-| BBA-146: UI-US-002 - Khối Note from home trên Routines | https://bba-parents.lovable.app/routines |
-
-#### UI Components / Field Specification (Thành phần giao diện)
-
-| Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
-|---|---|---|---|---|---|
-| Add note / Edit | Thao tác | — | Add note khi chưa có; Edit khi đã có; ẩn với ngày trước | FR-005;FR-006;BR-009 | Mở ô nhập ghi chú. |
-| Note | Ô nhập nhiều dòng | Có | Trống hoặc nội dung hiện có | VAL-002;VAL-003;BR-010 | Nhập ghi chú; bộ đếm ký tự. |
-| Người viết / thời điểm | Hiển thị | — | Theo lần lưu gần nhất | BR-012 | Ví dụ “Sarah · 07:45”. |
-| Save / Cancel | Thao tác | — | Save mờ khi trống | VAL-002 | Lưu hoặc huỷ. |
-
-#### Data and Audit (Dữ liệu và audit)
-
-| ID | Yêu cầu |
-|---|---|
-| DATA-003 | Lưu Note from home theo trẻ và ngày: nội dung, người viết, thời điểm; lịch sử mỗi lần sửa theo BR-012. |
-
-#### Acceptance Criteria (Tiêu chí nghiệm thu)
-
-| AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
-|---|---|---|---|---|
-| AC-009 | Emma chưa có ghi chú hôm nay | Sarah nhập “She slept late last night” và Save | ghi chú hiển thị với “Sarah · <giờ lưu>” | FR-005;BR-012 |
-| AC-010 | Sarah đã viết ghi chú hôm nay | David mở Routines của Emma | David thấy ghi chú của Sarah và thao tác Edit, không có Add note | BR-008 |
-| AC-011 | David sửa ghi chú lúc 08:10 | Sarah mở Routines | hiện nội dung mới với “David · 08:10”; lịch sử có cả hai lần lưu | FR-006;BR-012 |
-| AC-012 | Emma có ghi chú hôm qua | Sarah chọn ngày hôm qua | ghi chú chỉ xem, không có Add note hay Edit | BR-009 |
-| AC-013 | Sarah mở ô nhập và để trống | Sarah xem nút Save | Save không dùng được | VAL-002 |
-| AC-014 | Sarah đã nhập 500 ký tự | Sarah gõ thêm | không nhập thêm được; bộ đếm hiện 500/500 | VAL-003 |
-
-#### Dependencies (Phụ thuộc)
-
-US-001; Teacher App đọc Note from home (BBA-148).
-
-## 7. Câu hỏi mở
-
-| Mã câu hỏi | Quyết định cần có | Nguồn | Giả định đang dùng | Quyết định của BBA |
-|---|---|---|---|---|
-| OQ-01 | Routine thêm hoặc sửa sau khi trẻ check-out có gửi lại thông báo cho phụ huynh không? | Q-86-09; BBA-78 OQ-03 | Không gửi lại; phụ huynh thấy giá trị mới khi mở Routines (BR-004). |  |
-| OQ-02 | “Shown to parents” cấu hình theo level, Centre hay brand; ai được đổi? | Q-86-08; BBA-78 OQ-01 | HQ Admin cấu hình theo level (BBA-78 AS-01). |  |
-
-## 8. Phụ lục
+## 7. Phụ lục
 
 ### Phụ lục A. Thuật ngữ
 
 | Thuật ngữ | Định nghĩa trong FRD này |
 |---|---|
-| Routine | Một hoạt động chăm sóc giáo viên ghi cho một trẻ. Phase 1: Meal, Bottle, Nap, Nappy / toilet. |
-| Dòng thời gian | Danh sách routine của một ngày, sắp theo giờ. |
-| Note from home | Ghi chú phụ huynh gửi giáo viên trong ngày; mỗi trẻ một ghi chú mỗi ngày. |
-| Daily routines updated | Thông báo gửi phụ huynh một lần mỗi ngày khi trẻ được check-out. |
-| Shown to parents | Cài đặt trên SMS bật / tắt từng loại routine hiện cho phụ huynh (BBA-78). |
+| Routine | Một hoạt động chăm sóc được ghi nhận cho trẻ ở nghiệp vụ nguồn (BBA-78, BBA-148). Loại Routine theo nghiệp vụ nguồn. |
+| Loại Routine được hiển thị cho phụ huynh | Loại Routine được thiết lập cho phụ huynh xem tại nghiệp vụ nguồn (BBA-78). |
+| Trạng thái trống | Thông điệp khi ngày hoặc bộ lọc không có Routine; không nêu lý do. |
