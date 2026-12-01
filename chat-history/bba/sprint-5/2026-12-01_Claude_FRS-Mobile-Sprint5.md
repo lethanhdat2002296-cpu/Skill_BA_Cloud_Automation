@@ -1440,3 +1440,11 @@ Anh chốt 4 điểm này, em sửa bản nháp và gửi anh duyệt lại. Ch�
 - Tên trường: chuyển BR-004, flow, UI Components, AC sang tên trường tiếng Anh theo BBA-78 (Meal type, Amount eaten, What was served, Milk prepared / consumed, Sleep start / end time, Sleep duration, Sleep quality, Toileting / nappy changes, Contents, Mood, Time it happened, Note, Photograph). Thêm AC-016 (Toileting, trường trống không hiển thị) và AC-017 (Mood).
 - Milk chỉ mặc định cho Infant: chưa đưa vào tài liệu, giải thích lại để BA đọc rồi chốt.
 - Bản nháp chỉ gửi trong chat để duyệt; chưa đưa lên Drive / Doc.
+
+## Người dùng (01/12 09:17)
+
+> Update lên Drive đi
+
+## Claude (01/12 09:18)
+
+Đã tải bản nháp đã duyệt lên Drive (folder FRS Sprint 5) thành file mới `[FRS] BBA-146 Routines (Parents App) v0.1.docx` [đường dẫn Google Drive nội bộ đã lược bỏ]. Điểm 2 (Milk chỉ cho Infant / Visible to Parents theo level) chưa chốt nên chưa thêm câu vào BR-004.
