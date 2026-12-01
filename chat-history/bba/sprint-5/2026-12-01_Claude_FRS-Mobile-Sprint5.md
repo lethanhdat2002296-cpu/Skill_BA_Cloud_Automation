@@ -1526,3 +1526,14 @@ Nhận lỗi: không nâng phiên bản / ghi lịch sử thay đổi khi update
 
 - Drive: chuyển `[FRS] BBA-148-4.2.1.04_Routines_Bulk_Record_V0.1_VI.docx` vào thùng rác; tải lên `[FRS] BBA-148-4.2.1.04_Routines_Bulk_Record_V0.2_VI.docx`.
 - Git: cập nhật `outputs/bba-sms/sprint-5/FRS-BBA-148-routines-bulk-record.md` và README theo bản v0.2.
+
+## Người dùng (01/12)
+
+> Tạm thời skip qua tài liệu BBA-148. Quay lại BBA-145 xíu tại tao mới có thêm thông tin
+> 1. Phụ huynh phải được cấp quyền thì mới được xem thông tin của trẻ, Trẻ phải có liên kết với phụ huynh.
+> 2. "Con của phụ huynh là các trẻ được liên kết với guardian đang đăng nhập trong Children & Families trên SMS, kể cả khác Brand, Centre, quốc gia." Mô tả lại đoạn này dựa theo thông tin 1.
+> 3. BR-001 cũng cần mô tả lại luôn nha
+
+## Claude (01/12)
+
+Gửi đề xuất viết lại mục 2 và BR-001 theo 2 điều kiện (liên kết + được cấp quyền), liệt kê các chỗ đang ghi "không có phân quyền" mâu thuẫn với thông tin mới, và câu hỏi về cách cấp quyền. Chưa sửa file, chưa đưa lên Drive.
