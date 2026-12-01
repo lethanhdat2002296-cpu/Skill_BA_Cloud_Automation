@@ -37,6 +37,8 @@ projects/                                      Drive: thư mục do user tạo (
 - Đường dẫn ảnh trong tài liệu tính từ thư mục của tài liệu: `Document/SRS/SRS.md` → `../../Diagram/Wireframe/png/…`, `../../Diagram/Flow/…`.
 - Mọi script lấy đường dẫn từ `tools/ba_paths.py` — không tự ghép `projects/...`.
 - `<slug>`: chữ thường, không dấu, nối bằng `-`. Dự án mới: `python tools/project.py new <du-an>`.
+- Ngoài `projects/` còn: `GPT/<DỰ ÁN>/<ticket>/` (bàn giao tài liệu GPT soạn / review — dữ liệu tham khảo, không phải yêu cầu khách đã duyệt), `chat-history/<du-an>/<ticket>/` (lịch sử trao đổi), `.harness/` (worktree của branch `harness`, do `doc-review-harness` gắn — không commit vào branch tài liệu).
+- **Repo đang Public:** không commit secret (token Plane, key), link Google Docs nội bộ hay dữ liệu cá nhân thật.
 
 ## Mã định danh
 | Loại | Mẫu | Loại | Mẫu |
@@ -61,6 +63,7 @@ Số đánh 2 chữ số, tăng dần, **không tái sử dụng** mã đã xóa
 | "Viết test case", "file test cho QA" | — (cần SRS trước) | `write-testcase` — chỉ khi user yêu cầu |
 | "Viết FSD" (dự án có `project.json` `main_doc: fsd`, vd. BBA) | theo `templates/HUONG-DAN-FSD.md` của dự án — không chạy chuỗi SRS | |
 | Có file Word đầu ra mới (xuất bản, FSD xong, test case xong) / "đẩy X lên Drive", "lấy góp ý trên Drive" | `drive-sync` — **luôn Word (.docx)**, **mỗi lần hỏi user thư mục Drive đích** (thư mục do user tạo, dán link); không tự tạo / xoá / di chuyển trên Drive | |
+| "Review tài liệu BBA-xx trước khi gửi sếp", "chốt", "checkpoint", "sang sprint mới" | `doc-review-harness` (log + trạng thái review ở branch `harness`, gắn vào `.harness/`) | `doc-review-harness` |
 | "Dự án X đang tới đâu?" | `python tools/project.py status <du-an>` — không mở tài liệu | |
 
 ## Chế độ tự động

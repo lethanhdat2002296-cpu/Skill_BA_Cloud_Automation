@@ -14,5 +14,51 @@
       "Bash(git *)",
       "Bash(gh pr *)"
     ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/skills/doc-review-harness/scripts/harness.py\" hook 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/.claude/skills/doc-review-harness/scripts/harness.py\" hook",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/skills/doc-review-harness/scripts/harness.py\" hook 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/.claude/skills/doc-review-harness/scripts/harness.py\" hook",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/skills/doc-review-harness/scripts/harness.py\" hook 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/.claude/skills/doc-review-harness/scripts/harness.py\" hook",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/skills/doc-review-harness/scripts/harness.py\" hook 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/.claude/skills/doc-review-harness/scripts/harness.py\" hook",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
   }
 }
