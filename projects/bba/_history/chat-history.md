@@ -503,3 +503,9 @@
 **Hỏi:** Back bản đó về cho user xem.
 
 **Trả lời:** Xuất bản BBA-73 VI ngày 26/11 01:21 (commit 27b5673, khung BBA-79) ra file Word riêng để xem: US-002 "Ghi và sửa thông tin đưa / đón trên SMS", BR-008 "… kể cả dữ liệu App đã ghi. Không cần lý do hay duyệt, không giới hạn thời gian sửa." Bản hiện tại trong repo và trên Drive giữ nguyên (chưa khôi phục).
+
+## 01/12/2026 — BBA-73 bỏ quy trình duyệt
+
+**Hỏi:** 2 file user gửi: "BBA-73 có quy trình duyệt" (nội dung đúng) và "BBA-73 không có QT duyệt". Bỏ quy trình duyệt, dùng file "không duyệt" để rà nội dung.
+
+**Trả lời:** Đối chiếu: file "có duyệt" trùng bản hiện tại trong repo; file "không duyệt" là bản 26/11 (khung BBA-79: ghi / sửa, không lý do, không duyệt, còn Bus, BR tự suy). Giữ nội dung đúng của bản hiện tại, chỉ bỏ phần duyệt: bỏ tác nhân Approver, BR duyệt (BBA-52/53, chỉ ghi nhận khi duyệt), luồng Approve / Reject, AC chờ duyệt (Approve / Reject), BBA-52/53 ở phụ thuộc và phạm vi; Save lưu ngay, hiển thị và ghi lịch sử (giá trị thêm, lý do, người thêm, thời điểm). Vẫn giữ: chỉ thêm, không sửa / xóa, bắt buộc lý do (BBA-77), đủ 4 thông tin, cột nhiệt độ, Attendance. Đánh số lại (12 BR, 20 AC). Chỉ sửa bản VI, chưa sửa EN; chưa đẩy Drive / Git.
