@@ -1537,3 +1537,11 @@ Nhận lỗi: không nâng phiên bản / ghi lịch sử thay đổi khi update
 ## Claude (01/12)
 
 Gửi đề xuất viết lại mục 2 và BR-001 theo 2 điều kiện (liên kết + được cấp quyền), liệt kê các chỗ đang ghi "không có phân quyền" mâu thuẫn với thông tin mới, và câu hỏi về cách cấp quyền. Chưa sửa file, chưa đưa lên Drive.
+
+## Người dùng (01/12)
+
+> Ok duyệt, quyền cấp theo từng trẻ, dựng v0.3 đi tao xem thử
+
+## Claude (01/12)
+
+Dựng bản nháp BBA-145 v0.3 (chỉ tô vàng thay đổi của v0.3): mục 2, Ngoài phạm vi, Tác nhân, luồng ngoại lệ 2, BR-001 (2 điều kiện, quyền theo từng trẻ), AC-010 sửa, AC-011/012 mới, Dependencies (người cấp, màn hình, mặc định: chờ xác nhận), Phụ lục A. Gửi BA xem; chưa đưa lên Drive.
