@@ -509,3 +509,9 @@
 **Hỏi:** 2 file user gửi: "BBA-73 có quy trình duyệt" (nội dung đúng) và "BBA-73 không có QT duyệt". Bỏ quy trình duyệt, dùng file "không duyệt" để rà nội dung.
 
 **Trả lời:** Đối chiếu: file "có duyệt" trùng bản hiện tại trong repo; file "không duyệt" là bản 26/11 (khung BBA-79: ghi / sửa, không lý do, không duyệt, còn Bus, BR tự suy). Giữ nội dung đúng của bản hiện tại, chỉ bỏ phần duyệt: bỏ tác nhân Approver, BR duyệt (BBA-52/53, chỉ ghi nhận khi duyệt), luồng Approve / Reject, AC chờ duyệt (Approve / Reject), BBA-52/53 ở phụ thuộc và phạm vi; Save lưu ngay, hiển thị và ghi lịch sử (giá trị thêm, lý do, người thêm, thời điểm). Vẫn giữ: chỉ thêm, không sửa / xóa, bắt buộc lý do (BBA-77), đủ 4 thông tin, cột nhiệt độ, Attendance. Đánh số lại (12 BR, 20 AC). Chỉ sửa bản VI, chưa sửa EN; chưa đẩy Drive / Git.
+
+## 01/12/2026 — BBA-73: giữ toàn bộ nội dung file user gửi, đánh số lại
+
+**Hỏi:** (file FRS_BBA-73…V0.1_VI_1.docx) "Giữ toàn bộ nội dung, đánh thứ tự lại".
+
+**Trả lời:** Lấy đúng nội dung file user gửi (user tự bỏ phần duyệt: FR-006, bước Save, BR lịch sử, AC-012/013/014/018 cũ) vào repo, chỉ đánh số lại: AC-015..017 → AC-012..014, AC-019..022 → AC-015..018 (FR, BR, VAL, DATA vốn đã liên tục). So lại với file user: chỉ khác số AC. Báo user các chỗ còn sót trong nội dung (không tự sửa): DATA-003 trỏ BR-013 không còn tồn tại; còn "gửi yêu cầu" / "gửi yêu cầu đi duyệt" / BBA-52, BBA-53 ở vài chỗ; US-002 không còn FR/bước lưu và không còn BR lịch sử. Chưa đẩy Drive / Git.
