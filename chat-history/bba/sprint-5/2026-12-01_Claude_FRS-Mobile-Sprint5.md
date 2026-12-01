@@ -1584,3 +1584,14 @@ Hỏi Quill 2 lượt (cùng conversation). Kết quả: kho Quill không có t�
 
 - Đọc 6 comment của BA trên file BBA-148 V0.2 (Drive) và các chỗ BA sửa tay; đọc lại BBA-78 (VI), BBA-146 v0.2, Plane, SRS Teacher App; tra Let Quill (tìm thêm PRD Teacher Mobile App Module 3, BR-3.1–3.8; SRS Parents App có thông báo "Daily routines updated" mỗi ngày khi check-out).
 - Dựng bản nháp viết lại: chỉ giữ nội dung có nguồn, ghi nguồn trong từng quy tắc, thêm Phụ lục B nguồn tham chiếu; bỏ phần không có nguồn (Gone home, Still sleeping at check-out, Wake up/Sleeping, chọn lớp trước khi ghi ở All my classes, giới hạn ml/ký tự, lưu lại khi mất mạng, ảnh chỉ khi ghi 1 trẻ, giờ ghi không trước check-in); chuyển các điểm chưa rõ thành OQ-01..08. Gửi BA review; chưa đưa lên Drive.
+
+## Người dùng (01/12)
+
+> [Tệp đính kèm: BBA-148.docx] Phần BBA-148 tao đã review qua rồi. Giờ mày hãy update phần này lên trên Drive giúp tao nhé
+
+## Claude (01/12)
+
+- File BA gửi = bản nháp viết lại + chỉnh sửa của BA (bỏ mục Câu hỏi mở, bỏ các câu dẫn OQ ở FR-002, luồng chính US-001/US-002, BR-010, BR-011, BR-014, BR-016; Phụ lục thành mục 7).
+- Drive: chuyển V0.2 cũ vào thùng rác; tải nguyên văn file BA gửi lên `[FRS] BBA-148-4.2.1.04_Routines_Bulk_Record_V0.2_VI.docx`.
+- Git: cập nhật `FRS-BBA-148-routines-bulk-record.md` khớp từng dòng với file BA gửi; README.
+- Báo lại các tham chiếu OQ còn sót trong file (mục 3, 4, BR-009, UI Mood, BR-019, Phụ lục B) và "còn câu hỏi mở ở mục 7".
