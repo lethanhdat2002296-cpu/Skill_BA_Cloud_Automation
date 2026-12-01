@@ -8,3 +8,4 @@
   - GIỮ RIÊNG APP (khác có chủ ý): chỉ trẻ đã check-in/chưa check-out trong bulk (X9, khớp Plane "children present"); chỉ sửa/xoá trong ngày, ngày trước sửa trên SMS (X11); Sleep chưa có end = "Sleeping" + Wake up hàng loạt; ảnh chỉ khi ghi 1 trẻ (tránh ảnh nhóm vào album trẻ khác); thời gian từ lần ghi gần nhất; Retry không trùng.
   - KHÔNG LẤY lên app: lọc record source, xem lịch sử đầy đủ (app chỉ Logged by/Edited by), sửa ngày quá khứ, thiết lập routine theo level (US-004).
   - BỎ khỏi BBA-148: sửa giờ ngủ mặc định của lớp trên app (FR-007 phần 1, BR-010, DATA-003); Note from home (FR-010, BR-015, DATA-005, AC-016/017) — vì BBA-146 không có Note from home và Plane không yêu cầu → OQ tách task.
+- [2026-12-01] Kết thúc review ở R1; tổng hợp EDIT_BRIEF.md để skill khác viết FRS v0.2 — lý do: user chỉ định — nguồn: user
