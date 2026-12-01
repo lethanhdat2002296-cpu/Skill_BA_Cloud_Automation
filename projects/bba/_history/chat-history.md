@@ -515,3 +515,9 @@
 **Hỏi:** (file FRS_BBA-73…V0.1_VI_1.docx) "Giữ toàn bộ nội dung, đánh thứ tự lại".
 
 **Trả lời:** Lấy đúng nội dung file user gửi (user tự bỏ phần duyệt: FR-006, bước Save, BR lịch sử, AC-012/013/014/018 cũ) vào repo, chỉ đánh số lại: AC-015..017 → AC-012..014, AC-019..022 → AC-015..018 (FR, BR, VAL, DATA vốn đã liên tục). So lại với file user: chỉ khác số AC. Báo user các chỗ còn sót trong nội dung (không tự sửa): DATA-003 trỏ BR-013 không còn tồn tại; còn "gửi yêu cầu" / "gửi yêu cầu đi duyệt" / BBA-52, BBA-53 ở vài chỗ; US-002 không còn FR/bước lưu và không còn BR lịch sử. Chưa đẩy Drive / Git.
+
+## 01/12/2026 — Xuất Word BBA-73
+
+**Hỏi:** "ra bản word cho tao luôn đi"
+
+**Trả lời:** Xuất file Word BBA-73 tiếng Việt (nội dung theo file user gửi, đã đánh số lại) và gửi trực tiếp trong chat. Chưa đẩy Drive / Git.
