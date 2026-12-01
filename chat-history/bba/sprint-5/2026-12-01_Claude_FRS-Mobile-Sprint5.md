@@ -1499,3 +1499,13 @@ Nhận lỗi: không nâng phiên bản / ghi lịch sử thay đổi khi update
 - Cột "Ứng dụng phụ huynh" trên danh sách Gia đình: Đang dùng khi ít nhất một người giám hộ trong gia đình có tài khoản Parents App; ngược lại là "Chưa thiết lập". Đây là cờ tài khoản theo từng người, không theo từng trẻ.
 - Tài khoản được tạo ở Nhập học và rút học › Joining (New starter), bước "Parents App account": tự tạo khi đóng booking fee, gửi email kích hoạt (BR-JNL-002, BR-PAR-001).
 - Folder SRS: BR-PAR-002/003/004 khớp trực tiếp BBA-145; BR-PAR-005 / BR-CHF-018: guardian không phải cha mẹ mặc định không có tài khoản, chỉ tạo khi có yêu cầu và parent đồng ý. Không tài liệu nào có tùy chọn bật/tắt theo dõi theo từng quan hệ phụ huynh – trẻ.
+
+## Người dùng (01/12)
+
+> Ok duyệt, Update lên Drive. Nhớ là các thông tin bị thay đổi tô vàng lên giúp tao nhé
+
+## Claude (01/12)
+
+- BBA-145 v0.2 (01/12/2026) dựng trên nền bản V0.1 BA đã sửa trên Drive; mọi chỗ thay đổi tô vàng: phiên bản/ngày, lịch sử thay đổi, bối cảnh, phạm vi tác nhân, BR-001 mới, bảng VAL-001, UI Components (bỏ tham chiếu OQ-04), AC-010, Dependencies, Phụ lục A.
+- Drive: chuyển V0.1 vào thùng rác; tải lên `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.2_VI.docx`.
+- Git: cập nhật `outputs/bba-sms/sprint-5/FRS-BBA-145-child-switcher.md` và README theo bản v0.2.
