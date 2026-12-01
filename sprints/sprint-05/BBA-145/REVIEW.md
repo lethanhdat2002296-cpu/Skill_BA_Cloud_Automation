@@ -3,7 +3,7 @@
 Mức: Blocker (sai/thiếu scope) · Major (sai cấu trúc, mâu thuẫn) · Minor (văn phong, format)
 Trạng thái: ⏳ mở · ✅ đã sửa · ❌ bỏ qua (ghi lý do)
 
-## R1 — 2026-12-01
+## R1 — 2026-12-01 (NHÁP — user chưa dùng; scope chốt theo SCOPE.md)
 Tài liệu: `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.1_VI.docx` v0.1. Đối chiếu: Plane, bối cảnh phân quyền user cung cấp, BBA-146.
 
 | # | Mức | Vị trí | Vấn đề | Đề xuất | TT |

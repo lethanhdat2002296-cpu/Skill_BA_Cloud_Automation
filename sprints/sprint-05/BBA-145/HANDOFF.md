@@ -9,16 +9,15 @@ In (đề xuất): danh sách con thoả liên kết + quyền theo trẻ; child
 Out: cấp/thu hồi quyền, quan hệ phụ huynh–trẻ (SMS); đăng nhập; nội dung từng màn; gửi thông báo.
 
 ## Trạng thái
-R1 xong: 2 Blocker, 11 Major, 9 Minor — ⏳. Chờ user xác nhận scope + R1.
-Blocker: #1 mục 3 đẩy child card / ghi nhớ / deep link ra ngoài scope; #2 không có quy tắc ghi nhớ trẻ.
-Major chính: thiếu mục OQ (#3), quyền mặc định (#4), quyền theo chức năng (#5), AC case ly hôn (#6), mất quyền khi đang xem (#7), kiểm quyền server (#8), deep link (#9), trạng thái trẻ (#10), child card (#11), loại quan hệ (#12), "thông tin cơ bản" (#13).
+SCOPE.md xong (In I1–I7, Out O1–O6, cần chốt D1–D4). REVIEW.md R1 là nháp, user không dùng.
 
 ## Quyết định quan trọng
 - Quyền xem cấp theo từng cặp phụ huynh–trẻ, do nhà trường cấp trên SMS (user)
+- Cách review: ra In/Out scope từ Plane + FRS + SRS + info user (user)
 
 ## Việc tiếp theo
-1. User xác nhận scope + R1, trả lời OQ-A…F
-2. Tổng hợp EDIT_BRIEF nếu user giao skill khác viết (như BBA-148)
+1. User / PO chốt D1–D4
+2. Sửa FRS theo SCOPE.md khi user yêu cầu
 
 ## Log
 - log/ (hook tự xuất)
