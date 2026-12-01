@@ -1481,3 +1481,11 @@ Nhận lỗi: không nâng phiên bản / ghi lịch sử thay đổi khi update
 
 - Đồng bộ tab BBA-146 trên Google Doc Sprint 5 theo bản v0.2 (đã kiểm tra độ dài tab khớp nội dung mới, không còn nội dung cũ).
 - BBA-145: gửi đề xuất bổ sung rule danh sách trẻ (2 điều kiện), các mục bị ảnh hưởng và câu hỏi cần BA chốt. Chưa sửa file, chưa đưa lên Drive.
+
+## Người dùng (01/12)
+
+> BR-001: Tao chấp nhận thông tin đầu tiên. Tuy nhiên, các thông tin thứ 2 tao nghi mày đang bịa ra. Vì thế, [đường dẫn prototype nội bộ đã lược bỏ] dựa vào cái này để xem thử coi thử
+
+## Claude (01/12)
+
+Đối chiếu prototype SMS (Children & families → Families, hồ sơ trẻ → Guardians): không có tùy chọn "cho phép theo dõi trẻ qua app" ở cấp quan hệ phụ huynh – trẻ. Quan hệ chỉ gồm loại quan hệ và các cờ Primary contact / Emergency contact / Authorised to collect / Billing contact. Nút "In the app / By email" trên trang Family là kênh nhận thông báo (announcement) của từng người; người chưa có tài khoản app thì nhận qua email. Trạng thái tài khoản Parents App là ở cấp người. Điều kiện 2 trong đề xuất trước là suy diễn, không có nguồn; đề xuất hướng xử lý để BA chốt.
