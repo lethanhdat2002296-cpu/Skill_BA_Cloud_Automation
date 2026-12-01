@@ -1553,3 +1553,14 @@ Dựng bản nháp BBA-145 v0.3 (chỉ tô vàng thay đổi của v0.3): mục 
 ## Claude (01/12)
 
 Đồng bộ nguyên văn file BBA-145 BA sửa tay trên Drive (`…_V0.1_VI.docx`, sửa lúc 14:39 ngày 01/12) xuống `outputs/bba-sms/sprint-5/FRS-BBA-145-child-switcher.md`; chỉ đổi định dạng sang Markdown, không sửa nội dung. Báo lại các điểm lệch thấy trong file (header vẫn 0.1, tham chiếu OQ treo, Phụ lục A định nghĩa cũ, còn file V0.2 song song trên Drive).
+
+## Người dùng (01/12)
+
+> [Ảnh trang Connectors: Let Quill đã kết nối; DOTB MCP cần Reconnect] có rồi nè
+> [Token API Let Quill và lệnh `claude mcp add … --header "Authorization: Bearer <token>"` — giá trị token đã lược bỏ]
+
+## Claude (01/12)
+
+- Phiên này mở trước khi thêm connector nên không nạp tool Let Quill.
+- Không chạy `claude mcp add` kèm token (lưu token dạng thường trong container). Lưu token thành network secret cho host `letquill.com` (proxy tự chèn header); gọi thẳng MCP qua HTTP: initialize OK (server "DotB"), có 2 tool `ask`, `list_sources`; `list_sources` trả danh sách tài liệu.
+- Khuyến nghị thu hồi token đã dán vào chat và tạo token mới.
