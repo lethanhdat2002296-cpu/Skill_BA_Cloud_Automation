@@ -491,3 +491,9 @@
 **Hỏi:** Tài liệu doc BBA-73 (bản user gửi 30/11) còn xem lại được không.
 
 **Trả lời:** Còn: file gốc [FRS] BBA-73-3.2.1.01_Handover_Recording_v0.1.docx vẫn nằm trong thư mục upload của session (cùng mã băm với bản đã đối chiếu hôm 30/11). So lại với bản EN hiện tại trong repo: chỉ khác 3 chỗ sửa chính tả "attandance" → "attendance".
+
+## 01/12/2026 — BBA-73: chỗ nào user bảo bỏ qua duyệt
+
+**Hỏi:** Về tài liệu 73 có cái nào user kêu bỏ qua duyệt không.
+
+**Trả lời:** Theo lịch sử: (1) 23/11 user bảo chỉ mô tả thông tin ghi nhận khi đưa / đón → bỏ phần chờ duyệt người đón và OQ về người duyệt (duyệt người được phép đón thuộc Children & Families / Parents App, nằm ngoài phạm vi). (2) 25/11 theo khung BBA-79, US-002 ghi / sửa "không cần lý do / duyệt" — tự áp theo BBA-79, không phải user nói riêng; 26/11 user đổi lại: chỉ thêm, mọi lần thêm phải có lý do và qua duyệt. (3) 27/11 OQ-02 "đang chờ duyệt thì danh sách hiện gì" → user "không cần, bỏ qua, cứ nhập xong là được": chỉ bỏ câu hỏi, quy tắc duyệt vẫn giữ. "Update BBA-72… còn BBA-73 không cần" (26/11) là không đẩy Drive, không liên quan duyệt. Hiện tại: thêm trên SMS bắt buộc lý do + duyệt (BR-011, BR-012).
