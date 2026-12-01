@@ -473,3 +473,9 @@
 **Hỏi:** "Update BBA-67 lên drive nhé"
 
 **Trả lời:** Drive không có sửa mới sau 07:26. Upload → 1XtRibOOx2_60chXyEFArAgWkSAPrhfSu (thư mục 1vqr-4orV…); file cũ 12Yf51hs… vào thùng rác; cập nhật _drive.json; commit Git. Không cập nhật Plane.
+
+## 01/12/2026 — Tài liệu trên Plane đang đặt tên FRD (Sprint 4, 5)
+
+**Hỏi:** Check Plane sprint 4 và 5, task dành cho BA, phần đính kèm: tài liệu nào đang để tên FRD.
+
+**Trả lời:** Chỉ đọc Plane. 85 task [BA] (S4: 33, S5: 52): không task nào có file đính kèm; tài liệu gắn dạng Link. 5 link đặt tên [FRD]: S4 BBA-617 (BBA-79 Staff clock-in/out, hai.nguyen); S5 BBA-623 (BBA-82 Batch update schedules, hai.nguyen), BBA-629 (BBA-85 Payment item approve/reject, hai.nguyen), BBA-631 (BBA-86 Rebate & discount approve/reject, long.pham), BBA-633 (BBA-87 General settings calculation order, long.pham). Các link còn lại đều là [FRS] hoặc UX/UI. Không sửa gì trên Plane.
