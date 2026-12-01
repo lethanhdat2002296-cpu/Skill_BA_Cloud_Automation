@@ -497,3 +497,9 @@
 **Hỏi:** Về tài liệu 73 có cái nào user kêu bỏ qua duyệt không.
 
 **Trả lời:** Theo lịch sử: (1) 23/11 user bảo chỉ mô tả thông tin ghi nhận khi đưa / đón → bỏ phần chờ duyệt người đón và OQ về người duyệt (duyệt người được phép đón thuộc Children & Families / Parents App, nằm ngoài phạm vi). (2) 25/11 theo khung BBA-79, US-002 ghi / sửa "không cần lý do / duyệt" — tự áp theo BBA-79, không phải user nói riêng; 26/11 user đổi lại: chỉ thêm, mọi lần thêm phải có lý do và qua duyệt. (3) 27/11 OQ-02 "đang chờ duyệt thì danh sách hiện gì" → user "không cần, bỏ qua, cứ nhập xong là được": chỉ bỏ câu hỏi, quy tắc duyệt vẫn giữ. "Update BBA-72… còn BBA-73 không cần" (26/11) là không đẩy Drive, không liên quan duyệt. Hiện tại: thêm trên SMS bắt buộc lý do + duyệt (BR-011, BR-012).
+
+## 01/12/2026 — Lấy lại bản BBA-73 "không cần lý do / duyệt" để xem
+
+**Hỏi:** Back bản đó về cho user xem.
+
+**Trả lời:** Xuất bản BBA-73 VI ngày 26/11 01:21 (commit 27b5673, khung BBA-79) ra file Word riêng để xem: US-002 "Ghi và sửa thông tin đưa / đón trên SMS", BR-008 "… kể cả dữ liệu App đã ghi. Không cần lý do hay duyệt, không giới hạn thời gian sửa." Bản hiện tại trong repo và trên Drive giữ nguyên (chưa khôi phục).
