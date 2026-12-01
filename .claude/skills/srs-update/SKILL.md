@@ -66,6 +66,7 @@ Phân loại từng ý thay đổi và ghi bảng **"Kế hoạch cập nhật"*
 
 ## Bước 3 — Sửa đúng chỗ
 
+- **Bôi vàng** (CLAUDE.md › "Bôi vàng phần bổ sung và sửa"): trước khi sửa, xoá dấu bôi cũ trong từng file sắp đụng (`python tools/marks.py <du-an> "SRS/srs/<file>.md" --clear`); mọi phần thêm / sửa bọc `==…==`; phần xoá ghi vào dòng Lịch sử phiên bản.
 - Tìm vị trí: `grep -n "FR-09" projects/<du-an>/Document/SRS/srs/03-03-don-mua-hang.md`, rồi `Read` với `offset/limit` quanh đó. Không Read cả thư mục.
 - Sửa bằng `Edit` từng đoạn. Không `Write` lại file (trừ file phân hệ mới).
 - Mã không đổi, không đánh lại số. Mã mới = mã lớn nhất + 1 (xem index).
@@ -91,7 +92,7 @@ Một SCR đã có dòng chờ → gộp việc vào dòng đó, không thêm d�
 
 Trong `Document/SRS/srs/00-dau-trang.md`:
 - Tăng **patch**: 0.3 → 0.3.1 → 0.3.2 (bản phát hành 0.4 do `srs-publish` đặt).
-- Thêm dòng **Lịch sử phiên bản**: `| 0.3.1 | <YYYY-MM-DD> | <tóm tắt 1 câu> | _changes/<thoi-diem>.md | FR-09, FR-27, OQ-33; SCR-04 (chờ vẽ) |`.
+- Thêm dòng **Lịch sử phiên bản** (bôi vàng nội dung các ô, trừ ô phiên bản): `| 0.3.1 | <YYYY-MM-DD> | <tóm tắt 1 câu> | _changes/<thoi-diem>.md | FR-09, FR-27, OQ-33; SCR-04 (chờ vẽ) |`.
 - Ghi "Kế hoạch cập nhật" xong → đánh dấu change report đã xử lý: thêm dòng `> Đã cập nhật vào SRS v0.3.1` dưới mục "Quyết định".
 
 ## Bước 5 — Ghép, kiểm tra, push

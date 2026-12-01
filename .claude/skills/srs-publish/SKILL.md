@@ -44,6 +44,7 @@ python .claude/skills/write-srs/scripts/to_docx.py <du-an> --src URD.md   # và 
 python .claude/skills/write-srs/scripts/check_srs.py <du-an> --final
 python .claude/skills/write-testcase/scripts/check_tc.py <du-an> --write-matrix   # nếu có test-cases.md
 ```
+Word giữ bôi vàng các chỗ `==…==` của lần cập nhật gần nhất để user review; user bảo gửi bản sạch cho khách → xuất thêm `to_docx.py … --clean` (CLAUDE.md › "Bôi vàng phần bổ sung và sửa").
 Sửa mọi `ERROR` (trong `Document/SRS/srs/*.md`, rồi chạy lại). Thiếu công cụ (pandoc/Playwright/mmdc) → ghi báo cáo, không dừng.
 
 ## Bước 4 — Phiên bản phát hành

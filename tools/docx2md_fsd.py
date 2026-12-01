@@ -1,5 +1,6 @@
 """Dùng khi user sửa FRD trên Drive: python tools/docx2md_fsd.py <file.docx> <md gốc (để map ảnh)> <md ra>.
-Chuyển FRD Word (đã sửa trên Drive) về Markdown theo định dạng repo; ảnh map về đường dẫn gốc theo alt text."""
+Chuyển FRD Word (đã sửa trên Drive) về Markdown theo định dạng repo; ảnh map về đường dẫn gốc theo alt text.
+Chữ bôi vàng (highlight) trong Word → ==…== (quy ước bôi vàng phần bổ sung / sửa, CLAUDE.md)."""
 import re, sys, docx
 from docx.table import Table
 from docx.text.paragraph import Paragraph
@@ -36,10 +37,16 @@ def runs_md(p, br=" "):
         if r.bold and t.strip():
             lead = t[:len(t) - len(t.lstrip())]; trail = t[len(t.rstrip()):]
             t = f"{lead}**{t.strip()}**{trail}"
+        hl = r._r.find(qn("w:rPr") + "/" + qn("w:highlight"))
+        if hl is not None and hl.get(qn("w:val")) not in (None, "none") and t.strip():
+            lead = t[:len(t) - len(t.lstrip())]; trail = t[len(t.rstrip()):]
+            t = f"{lead}=={t.strip()}=={trail}"
         parts.append(t)
     s = "".join(parts).replace("\n", br).replace("\t", " ")
     s = re.sub(r" {2,}", " ", s)
     s = s.replace("****", "")
+    s = re.sub(r"==(\s*)==", r"\1", s)  # hai đoạn bôi liền nhau → một đoạn
+    s = re.sub(r" {2,}", " ", s)
     return s.strip()
 
 lines = []; prev_list = False; misses = []; last_alt = None; list_n = 0

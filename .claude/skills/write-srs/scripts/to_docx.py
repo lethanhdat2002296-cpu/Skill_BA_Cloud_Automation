@@ -4,6 +4,7 @@
 Cách dùng:
     python .claude/skills/write-srs/scripts/to_docx.py <du-an>
     python .claude/skills/write-srs/scripts/to_docx.py <du-an> --src URD.md     # tài liệu khác -> URD.docx (UC.md, backlog.md…)
+    python .claude/skills/write-srs/scripts/to_docx.py <du-an> --src … --clean  # bản sạch: bỏ bôi vàng ==…== (gửi khách)
 
 Việc làm:
   1. Render các khối ```mermaid trong SRS.md -> Diagram/Flow/srs-NN.png và thay bằng ảnh
@@ -14,6 +15,7 @@ Việc làm:
   4. Thêm Phụ lục "UI flows" với các sơ đồ Diagram/Flow/flows-NN.png (nếu có).
 Đường dẫn ảnh trong tài liệu tính từ thư mục của tài liệu (Document/SRS/ -> ../../Diagram/Wireframe/png/…, ../../Diagram/Flow/…).
   5. Gọi pandoc (dùng templates/reference.docx nếu có), rồi đếm ảnh nhúng trong docx.
+     Phần bổ sung / sửa bọc ==…== (CLAUDE.md › "Bôi vàng phần bổ sung và sửa") → highlight vàng trong Word; --clean bỏ bôi.
 Exit code 1 nếu thiếu pandoc, thiếu SRS.md, hoặc có ảnh tham chiếu không tồn tại.
 """
 from __future__ import annotations
@@ -120,6 +122,8 @@ def variants(project: Project, stem: str, base: Path) -> list[tuple[str, str]]:
 
 
 def main(argv: list[str]) -> int:
+    clean = "--clean" in argv
+    argv = [a for a in argv if a != "--clean"]
     src_name = "SRS.md"
     if "--src" in argv:
         i = argv.index("--src")
@@ -198,13 +202,17 @@ def main(argv: list[str]) -> int:
     tmp_dir.mkdir(parents=True, exist_ok=True)
     # tài liệu không dùng HTML thô: bỏ comment, và đọc "<số phiếu>", "<tên>"… như chữ thường (-raw_html)
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    from marks import strip_marks  # bôi vàng ==…== → highlight vàng; --clean thì bỏ
+    n_marks = strip_marks(text)[1]
+    if clean:
+        text = strip_marks(text)[0]
     tmp_md = tmp_dir / f"{Path(src_name).stem}.for-docx.md"
     tmp_md.write_text(text, encoding="utf-8")
     project.exports.mkdir(parents=True, exist_ok=True)
     out = project.export(f"{Path(src_name).stem}.docx")
     cmd = [
         pandoc, str(tmp_md),
-        "-f", "markdown+pipe_tables+lists_without_preceding_blankline-tex_math_dollars-raw_tex-raw_html-yaml_metadata_block",
+        "-f", "markdown+mark+pipe_tables+lists_without_preceding_blankline-tex_math_dollars-raw_tex-raw_html-yaml_metadata_block",
         "-t", "docx", "-o", str(out),
         f"--resource-path={base}",
     ]
@@ -235,7 +243,8 @@ def main(argv: list[str]) -> int:
     n_mermaid_left = len(re.findall(r"^```mermaid", text, re.M))
     print(f"to_docx: {out.relative_to(REPO)} · {len(media)} ảnh nhúng / {expected} ảnh tham chiếu"
           f" · reference.docx: {'có' if REFERENCE_DOCX.exists() else 'không'}"
-          + (f" · {n_mermaid_left} sơ đồ Mermaid chưa render (giữ dạng code)" if n_mermaid_left else ""))
+          + (f" · {n_mermaid_left} sơ đồ Mermaid chưa render (giữ dạng code)" if n_mermaid_left else "")
+          + (f" · {n_marks} chỗ bôi vàng" + (" (đã bỏ — --clean)" if clean else "") if n_marks else ""))
     if len(media) < expected:
         print("ERROR: số ảnh nhúng ít hơn số ảnh tham chiếu")
         return 1

@@ -68,6 +68,21 @@ Số đánh 2 chữ số, tăng dần, **không tái sử dụng** mã đã xóa
 - Các skill khác **không dừng hỏi**: thiếu thông tin → `AS-xx` + `OQ-xx` trong "Assumptions & Open Questions", làm tiếp.
 - `brainstorm` của repo này tự trả lời từ input (khác skill brainstorm phỏng vấn ở nơi khác) — luôn dùng bản của repo; chỉ viết ở bản 0.1.
 
+## Bôi vàng phần bổ sung và sửa (user chốt 01/12/2026)
+Mục đích: user review bản cập nhật nhanh, chỉ đọc chỗ vàng.
+- **Áp dụng** mỗi khi sửa một tài liệu đã có (SRS, FSD/FRD, URD, UC, backlog, test case, bản dịch): mọi phần **thêm mới hoặc sửa** bọc trong `==…==`. Tài liệu viết lần đầu không bôi.
+- **Bắt đầu mỗi lần cập nhật:** xoá dấu bôi của lần trước (`python tools/marks.py <du-an> "<file>" --clear` — coi như đã review), rồi mới sửa. Tài liệu luôn chỉ bôi thay đổi của phiên bản hiện tại.
+- **Cách bôi:**
+  - Sửa vài chữ trong câu → bôi cả câu / cụm có nghĩa chứa chỗ sửa, không bôi lẻ từng chữ.
+  - Đoạn, mục, dòng list mới → bôi từng đoạn / từng dòng (`==` không vượt qua xuống dòng).
+  - Dòng bảng mới hoặc ô sửa → bôi nội dung từng ô đổi; không bôi cột mã (`FR-001`, `AC-003`…).
+  - Heading: giữ nguyên ký hiệu `#` và mã ở đầu, chỉ bôi phần chữ (`#### FR-09 — ==Tên mới==`).
+  - Không bôi trong khối code / mermaid, đường dẫn ảnh, link.
+  - Dòng mới trong bảng Lịch sử phiên bản / Kiểm soát tài liệu cũng bôi.
+- **Phần xoá:** không giữ lại trong thân tài liệu; ghi vào dòng lịch sử phiên bản mới ("Bỏ: …").
+- **Word:** `to_docx.py` tự chuyển `==…==` thành highlight vàng (Google Docs giữ màu); bản sạch không bôi (gửi khách khi user yêu cầu): thêm `--clean`. Kéo bản user sửa trên Drive về (`tools/docx2md_fsd.py`): chữ highlight trong Word thành lại `==…==`.
+- **Kiểm tra trước khi báo xong:** `python tools/marks.py <du-an> "<file>"` liệt kê chỗ bôi; số chỗ bôi ghi trong báo cáo cho user.
+
 ## Tiết kiệm token
 - Hỏi trạng thái → `project.py status`; cần mã nào → `build_srs.py <du-an> --index` hoặc `grep -n "^#### FR-09"`, rồi `Read` có `offset/limit`. Không Read cả SRS/URD/UC khi chỉ cần một mục.
 - Sửa bằng `Edit` đúng đoạn; không viết lại cả file.
