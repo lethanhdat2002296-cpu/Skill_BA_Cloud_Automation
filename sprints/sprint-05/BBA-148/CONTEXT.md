@@ -30,3 +30,24 @@
 - Q2. Bottle, Mood, giờ ngủ mặc định của lớp + Wake up hàng loạt, ảnh, Note from home (US-003), offline Retry — vượt phạm vi mô tả Plane. Tính in-scope BBA-148 hay tách task khác? (Effort Dev 2 MD.)
 - Q3. Thứ tự luồng: Plane "select children → routine → details"; FRD "routine → details → children". Chấp nhận đổi?
 - Q4. Sub-task push notification / deep link và dependency GP-12, GP-13 chưa xuất hiện trong FRD — cần nêu hay ghi "không áp dụng"?
+
+## Tài liệu tham chiếu
+- BBA-78 — FRS 3.2.3.01 Daily Routines View & Edit (SMS web) v0.1, 19/11/2026 (user upload 2026-12-01). Bản text: `ref/BBA-78_Daily_Routines_Web_v0.1.md`. Cùng dữ liệu routine, khác kênh (web). Dùng để kiểm nhất quán.
+
+## Đối chiếu BBA-148 ↔ BBA-78 [đề xuất, chờ xác nhận]
+| # | Chủ đề | BBA-148 (app) | BBA-78 (web) | Đánh giá |
+|---|---|---|---|---|
+| X1 | Tên loại routine | Meal / Bottle / Nap / Nappy / toilet / Mood | Meals / Milk / Sleep / Toileting & nappy changes / Mood | Lệch thuật ngữ — cần glossary chung |
+| X2 | Tên field | Time, Meal items, Kind, Result | Time it happened, What was served, Toileting / nappy changes, Contents | Lệch — cùng 1 bản ghi |
+| X3 | Field bắt buộc | VAL-003: Meal type, Amount eaten, Kind, Result, Mood bắt buộc | Chỉ Milk consumed, Sleep start/end bắt buộc; còn lại No | Mâu thuẫn — ảnh hưởng định nghĩa "đủ routine bắt buộc" |
+| X4 | Routine bắt buộc mặc định | Infant & Playgroup: Lunch, Nap, Nappy / toilet | Mọi loại applicable đều bắt buộc cho Infant & Playgroup; bắt buộc theo **loại**, không theo meal type | Mâu thuẫn (Lunch là meal type) |
+| X5 | Loại áp dụng theo level | 5 loại luôn hiện | Applicable theo level; Bottle/Milk mặc định chỉ Infant | Thiếu ở 148 |
+| X6 | Giờ ngủ mặc định | Mọi GV của lớp sửa trên app (BR-010, FR-007) | Sleep period nhập khi tạo lớp trên SMS | Mâu thuẫn nguồn/quyền sửa |
+| X7 | Notification | Không nhắc | Gửi khi tạo mới, không gửi khi sửa (FR-007, BR-008) | Thiếu ở 148; bulk 10 trẻ = 10 thông báo? Plane có sub-task push |
+| X8 | Record source | Không lưu | DATA-002 lưu SMS / Teacher app / CD app; có filter | Thiếu ở 148 DATA-002 |
+| X9 | Danh sách trẻ khi ghi lớp | Chỉ trẻ đã check-in, chưa check-out; Time ≥ giờ check-in | Trẻ đang học, trừ tạm nghỉ; nhãn attendance; không ràng giờ check-in | Khác hợp lý theo kênh — cần ghi rõ là chủ ý |
+| X10 | Ảnh | Chỉ khi ghi 1 trẻ; vào album trẻ trên Parents App | Album riêng theo từng loại routine của trẻ; thêm/sửa/xoá theo quyền | Lệch mô hình album; 148 không có sửa/xoá ảnh |
+| X11 | Sửa/xoá ngày trước | Chỉ ngày hiện tại | Hôm nay + mọi ngày quá khứ | Khác theo kênh — chấp nhận được, nên ghi "sửa ngày trước dùng SMS (BBA-78)" |
+| X12 | Hiển thị cho phụ huynh | Mọi routine đã ghi | Theo cấu hình Visible to Parents theo level | 148 cần tham chiếu cấu hình |
+| X13 | Giới hạn | ml 0–500; Meal items 200; Note 500 ký tự | Không có | Cần thống nhất 2 tài liệu (API chung) |
+| X14 | Ngôn ngữ | Tiếng Việt | Tiếng Anh | Hỏi chuẩn dự án |
