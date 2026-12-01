@@ -1469,3 +1469,15 @@ Nhận lỗi: không nâng phiên bản / ghi lịch sử thay đổi khi update
 - Nâng BBA-146 lên v0.2 (01/12/2026), thêm dòng lịch sử thay đổi, footer v0.2.
 - Drive: chuyển bản V0.1 vào thùng rác; tải lên `[FRS] BBA-146-4.1.2.01_Routines_V0.2_VI.docx`.
 - Git: cập nhật `outputs/bba-sms/sprint-5/FRS-BBA-146-routines-parents-app.md` theo đúng bản v0.2 trên Drive; ghi quy trình cập nhật vào `outputs/bba-sms/sprint-5/README.md`.
+
+## Người dùng (01/12)
+
+> [Ảnh chụp comment của sếp trên BBA-145, BR-003: "Bổ sung rule quy định danh sách children hiển thị để chọn xem thông tin là những trẻ thoả mãn điều kiện gì? 1. children có mối quan hệ Parent/guardian với contact đang xét. 2. Children có mối quan hệ được cấu hình bật option cho theo dõi children qua app."]
+> Đồng bộ luôn tab BBA-146 trên Doc nhé
+> Sau đó, update tiếp đến tài liệu BBA-145
+> 1. Bổ sung thêm Rule như sếp tao bảo. Nhưng phải mô tả xem mày định thêm các thông tin gì nhé lên trên này để tao xem. Khi nào duyệt rồi thì mới update lên trên drive nhé
+
+## Claude (01/12)
+
+- Đồng bộ tab BBA-146 trên Google Doc Sprint 5 theo bản v0.2 (đã kiểm tra độ dài tab khớp nội dung mới, không còn nội dung cũ).
+- BBA-145: gửi đề xuất bổ sung rule danh sách trẻ (2 điều kiện), các mục bị ảnh hưởng và câu hỏi cần BA chốt. Chưa sửa file, chưa đưa lên Drive.
