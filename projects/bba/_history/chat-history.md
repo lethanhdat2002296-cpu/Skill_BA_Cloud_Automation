@@ -479,3 +479,9 @@
 **Hỏi:** Check Plane sprint 4 và 5, task dành cho BA, phần đính kèm: tài liệu nào đang để tên FRD.
 
 **Trả lời:** Chỉ đọc Plane. 85 task [BA] (S4: 33, S5: 52): không task nào có file đính kèm; tài liệu gắn dạng Link. 5 link đặt tên [FRD]: S4 BBA-617 (BBA-79 Staff clock-in/out, hai.nguyen); S5 BBA-623 (BBA-82 Batch update schedules, hai.nguyen), BBA-629 (BBA-85 Payment item approve/reject, hai.nguyen), BBA-631 (BBA-86 Rebate & discount approve/reject, long.pham), BBA-633 (BBA-87 General settings calculation order, long.pham). Các link còn lại đều là [FRS] hoặc UX/UI. Không sửa gì trên Plane.
+
+## 01/12/2026 — Log duyệt BBA-73
+
+**Hỏi:** Check log tài liệu BBA-73 xem có duyệt không.
+
+**Trả lời:** Git: không có log review cho BBA-73 (harness chỉ có Sprint 5: BBA-145, BBA-148). Plane (chỉ đọc): task BA BBA-605 — 14/11 dat.le comment "Chị review giúp em nha"; 23/11 hai.nguyen Backlog → In Review; 24/11 hai.nguyen In Review → In Progress (trả lại sửa); 26/11 dat.le → In Review; 30/11 dat.le → Done → Delivered (do dat.le tự chuyển). Không có comment hay thao tác duyệt nào của hai.nguyen sau 24/11. Task dev BBA-73: lap.nguyen chuyển In Progress ngày 01/12. Link trên BBA-605 trỏ Google Doc 1qq1uThr…, không phải file docx mới nhất trên Drive.
