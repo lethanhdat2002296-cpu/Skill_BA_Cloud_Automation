@@ -1604,3 +1604,18 @@ Hỏi Quill 2 lượt (cùng conversation). Kết quả: kho Quill không có t�
 
 - Bản nháp BBA-148 dọn 7 chỗ nhắc OQ (Mức sẵn sàng, mục 3, mục 4, BR-009, UI Mood, BR-019, dòng SRS Parents App ở Phụ lục B); bỏ tô vàng cũ, chỉ tô chỗ đổi chữ. Gửi BA duyệt, chưa đưa lên Drive.
 - Lấy từ Plane (BBA, DOTB) các task giao cho BA: 26 task chưa xong (Backlog/Todo/In Progress/In Review/Delivered), 2 task Done.
+
+## Người dùng (01/12)
+
+> BBA-53 và 67 bỏ qua. Giờ các task còn lại xem cái nào chưa có tài liệu thì lên tài liệu luôn. Riêng task BBA-146, BBA-148 và BBA-145 đã xong rồi.
+> 1. Ngoại trừ 3 task tôi nêu ở trên và các task bỏ qua. Các task còn lại nếu có tài liệu mà chưa review cũng sẽ check và làm lại. Let Quill đóng vai trò cung cấp thông tin để Claude bên này dựng lên tài liệu. Nhớ là bám sát nội dung không có bịa ra nhé.
+> 2. Sau đó, push hết lên trên Drive luôn nhé
+
+## Claude (01/12)
+
+- Nguồn: mô tả task trên Plane; SRS Attendance App, Teacher App, Parents App, Learning, Administration, Children & Families v0.1; bảng câu hỏi làm rõ Sprint 4 (Q-69, Q-70, Q-75, Q-76, Q-77, Q-81); Let Quill (PRD Attendance App, PRD Teacher Mobile App, PRD SMS 7.2, SRS Daily Operations, Parent App To-Be Workflows, workflow CD/DM, workflow tuyển sinh, workflow Finance, mẫu checklist Agape/Odyssey).
+- Viết lại theo nguồn (đã có v0.1/v0.2 trước): BBA-149, BBA-150, BBA-151 → V0.2; xoá V0.1 cũ trên Drive.
+- Tạo mới V0.1: BBA-49, BBA-114, BBA-115, BBA-116, BBA-117, HISUINTERN-544, 546, 567, 568, 570, 580, 581, 582.
+- Mỗi quy tắc ghi nguồn; Phụ lục B nguồn tham chiếu; chỗ nguồn lệch nhau hoặc chưa có câu trả lời ghi thành câu hỏi mở (BBA-49, 114, 115, 116, 117, 149, 151).
+- Đã đưa 16 file lên Drive (folder FRS Sprint 5) và đồng bộ `.md` + README trên git.
+- Không làm: BBA-53, BBA-67 (bỏ qua); BBA-145, 146, 148 (đã xong); BBA-51, 52, 72, 73, 74 (Delivered).
