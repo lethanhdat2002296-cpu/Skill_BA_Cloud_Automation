@@ -1489,3 +1489,13 @@ Nhận lỗi: không nâng phiên bản / ghi lịch sử thay đổi khi update
 ## Claude (01/12)
 
 Đối chiếu prototype SMS (Children & families → Families, hồ sơ trẻ → Guardians): không có tùy chọn "cho phép theo dõi trẻ qua app" ở cấp quan hệ phụ huynh – trẻ. Quan hệ chỉ gồm loại quan hệ và các cờ Primary contact / Emergency contact / Authorised to collect / Billing contact. Nút "In the app / By email" trên trang Family là kênh nhận thông báo (announcement) của từng người; người chưa có tài khoản app thì nhận qua email. Trạng thái tài khoản Parents App là ở cấp người. Điều kiện 2 trong đề xuất trước là suy diễn, không có nguồn; đề xuất hướng xử lý để BA chốt.
+
+## Người dùng (01/12)
+
+> [Ảnh chụp danh sách Gia đình, cột "Ứng dụng phụ huynh" = Đang dùng] Hướng ban đầu vẫn là hướng A. Tuy nhiên, cái tao cần ở đây là thông tin chính xác. Mày có thấy thông tin "Ứng dụng PH" đang Active. Thì mày xem thử cái này Active ở đâu ? Và các tài liệu trong Folder này có cung cấp thêm được gì cho mày không [đường dẫn Google Drive nội bộ đã lược bỏ]
+
+## Claude (01/12)
+
+- Cột "Ứng dụng phụ huynh" trên danh sách Gia đình: Đang dùng khi ít nhất một người giám hộ trong gia đình có tài khoản Parents App; ngược lại là "Chưa thiết lập". Đây là cờ tài khoản theo từng người, không theo từng trẻ.
+- Tài khoản được tạo ở Nhập học và rút học › Joining (New starter), bước "Parents App account": tự tạo khi đóng booking fee, gửi email kích hoạt (BR-JNL-002, BR-PAR-001).
+- Folder SRS: BR-PAR-002/003/004 khớp trực tiếp BBA-145; BR-PAR-005 / BR-CHF-018: guardian không phải cha mẹ mặc định không có tài khoản, chỉ tạo khi có yêu cầu và parent đồng ý. Không tài liệu nào có tùy chọn bật/tắt theo dõi theo từng quan hệ phụ huynh – trẻ.
