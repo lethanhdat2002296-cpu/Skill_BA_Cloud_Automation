@@ -1564,3 +1564,11 @@ Dựng bản nháp BBA-145 v0.3 (chỉ tô vàng thay đổi của v0.3): mục 
 - Phiên này mở trước khi thêm connector nên không nạp tool Let Quill.
 - Không chạy `claude mcp add` kèm token (lưu token dạng thường trong container). Lưu token thành network secret cho host `letquill.com` (proxy tự chèn header); gọi thẳng MCP qua HTTP: initialize OK (server "DotB"), có 2 tool `ask`, `list_sources`; `list_sources` trả danh sách tài liệu.
 - Khuyến nghị thu hồi token đã dán vào chat và tạo token mới.
+
+## Người dùng (01/12)
+
+> Hỏi Quill xem BBA-145 có thông tin cấp quyền không ?
+
+## Claude (01/12)
+
+Hỏi Quill 2 lượt (cùng conversation). Kết quả: kho Quill không có tài liệu BBA-145; không tài liệu nào quy định phụ huynh phải được cấp quyền mới xem thông tin trẻ (theo trẻ hay theo tài khoản, ai cấp, mặc định). Chỉ có thông tin gần: liên kết guardian – trẻ và gửi lời mời app (SRS Children & Families), School Admin có thao tác "Link a guardian" (FRD 3.1 Child Record Overview), ghi chú họp "Link siblings for family-based access", "right now they can see only sibling within the same centre". Quill gợi ý đây là khoảng trống yêu cầu.
