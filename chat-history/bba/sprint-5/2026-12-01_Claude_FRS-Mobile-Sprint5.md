@@ -1595,3 +1595,12 @@ Hỏi Quill 2 lượt (cùng conversation). Kết quả: kho Quill không có t�
 - Drive: chuyển V0.2 cũ vào thùng rác; tải nguyên văn file BA gửi lên `[FRS] BBA-148-4.2.1.04_Routines_Bulk_Record_V0.2_VI.docx`.
 - Git: cập nhật `FRS-BBA-148-routines-bulk-record.md` khớp từng dòng với file BA gửi; README.
 - Báo lại các tham chiếu OQ còn sót trong file (mục 3, 4, BR-009, UI Mood, BR-019, Phụ lục B) và "còn câu hỏi mở ở mục 7".
+
+## Người dùng (01/12)
+
+> dọn mấy chỗ OQ còn sót đi. Với sẵn check luôn các task tao cần làm list ra nhé
+
+## Claude (01/12)
+
+- Bản nháp BBA-148 dọn 7 chỗ nhắc OQ (Mức sẵn sàng, mục 3, mục 4, BR-009, UI Mood, BR-019, dòng SRS Parents App ở Phụ lục B); bỏ tô vàng cũ, chỉ tô chỗ đổi chữ. Gửi BA duyệt, chưa đưa lên Drive.
+- Lấy từ Plane (BBA, DOTB) các task giao cho BA: 26 task chưa xong (Backlog/Todo/In Progress/In Review/Delivered), 2 task Done.
