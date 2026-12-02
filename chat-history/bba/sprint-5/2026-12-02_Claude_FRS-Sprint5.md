@@ -97,3 +97,11 @@ Dựng bản nháp BBA-116 V0.3: 3 US (quản lý mẫu bố cục theo brand; s
 ## Claude (02/12)
 
 Dựng lại bản nháp BBA-116 V0.3 theo scope 5 mục: 5 US (quản lý layout; import và duyệt; quản lý Class; giáo viên tạo portfolio cho lớp với layout Đã publish; log của layout và Class). Layout chọn theo lớp (prototype, trao đổi KH), ghi rõ khác SRS BR-LRN-006. Còn 1 câu hỏi mở: định dạng file import từ Taidii. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (02/12)
+
+> Ok duyệt, update lên Drive
+
+## Claude (02/12)
+
+Theo quy trình: xoá V0.2 trên Drive, đưa `[FRS] BBA-116-3.4.4.04_Portfolio_Layouts_V0.3_VI.docx` lên, đồng bộ md và README trên git.
