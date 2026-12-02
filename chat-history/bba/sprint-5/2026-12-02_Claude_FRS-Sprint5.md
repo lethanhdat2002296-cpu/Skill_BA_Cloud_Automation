@@ -41,3 +41,13 @@ Dựng bản nháp BBA-114 V0.2 (02/12/2026) theo 6 mục scope BA đã review, 
 ## Claude (02/12)
 
 Sửa trực tiếp trên file BA gửi (giữ các chỉnh sửa tay của BA): viết lại FR-005 cho khớp luồng Import from Excel; viết lại BR-008 về phiên bản cho dễ hiểu; tô vàng 2 chỗ sửa, xoá 2 comment đã xử lý. Báo lại các tham chiếu OQ còn sót. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (02/12)
+
+> dọn luôn mấy chỗ OQ rồi update lên Drive
+
+## Claude (02/12)
+
+- Dọn 6 chỗ: bỏ "còn câu hỏi mở ở mục 7" ở Mức sẵn sàng; bỏ câu dẫn OQ-05 (Ngoài phạm vi), OQ-03 (BR-006), OQ-02 (BR-007), OQ-04 (BR-010); hoàn chỉnh câu BR-003 theo prototype (không thêm, sửa, xoá domain trên màn hình).
+- Drive: chuyển BBA-114 V0.1 vào thùng rác; tải lên `[FRS] BBA-114-3.4.4.01_Checklist_Templates_V0.2_VI.docx`.
+- Git: cập nhật `FRS-BBA-114-checklist-templates.md` (chuyển từ file trên Drive) và README.
