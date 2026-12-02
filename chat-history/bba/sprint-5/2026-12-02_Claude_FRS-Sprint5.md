@@ -33,3 +33,11 @@ Tiếp nối `2026-12-01_Claude_FRS-Mobile-Sprint5.md`. Cùng quy ước lược
 ## Claude (02/12)
 
 Dựng bản nháp BBA-114 V0.2 (02/12/2026) theo 6 mục scope BA đã review, 4 User Story (xem checklist và nơi sử dụng; sửa Draft và Import from Excel; Publish và phiên bản; Copy into next year), mỗi quy tắc ghi nguồn (Prototype, SRS Learning, SRS General, Plane), 5 câu hỏi mở. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (02/12)
+
+> [Tệp đính kèm: FRS_BBA-114…V0.2_VI_nhap_cho_duyet.docx] Tao có đọc và review qua rồi. Nội dung đại khái đã ổn, và tao cũng có comment vài thông tin trên đó. Đọc và chỉnh sửa thêm 2 chỗ đó nhé là được
+
+## Claude (02/12)
+
+Sửa trực tiếp trên file BA gửi (giữ các chỉnh sửa tay của BA): viết lại FR-005 cho khớp luồng Import from Excel; viết lại BR-008 về phiên bản cho dễ hiểu; tô vàng 2 chỗ sửa, xoá 2 comment đã xử lý. Báo lại các tham chiếu OQ còn sót. Gửi BA duyệt; chưa đưa lên Drive.
