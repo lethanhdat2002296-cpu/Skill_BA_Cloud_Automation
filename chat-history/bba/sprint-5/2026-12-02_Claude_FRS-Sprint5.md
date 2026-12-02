@@ -121,3 +121,11 @@ Dựng bản nháp BBA-116 V0.4: 3 US (quản lý, import và duyệt layout; á
 ## Claude (02/12)
 
 Thư mục có 5 portfolio PDF xuất từ Taidii (The Schoolhouse, Brighton, Small Wonder, Odyssey, Agape); mỗi brand có cấu trúc riêng. File có dữ liệu cá nhân của trẻ nên không trích nội dung vào tài liệu, chỉ ghi là nguồn "Mẫu Taidii". Viết lại US-002 thành phiếu áp dụng layout theo brand: tạo phiếu (brand, layout Đã publish của brand), danh sách phiếu, sửa, xoá; mỗi brand một phiếu (BR-LRN-006); phiếu đã dùng không xoá (BR-GEN-005). Log gồm layout và phiếu. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (02/12)
+
+> Ok duyệt, update lên Drive
+
+## Claude (02/12)
+
+Theo quy trình: xoá V0.3 trên Drive, đưa `[FRS] BBA-116-3.4.4.04_Portfolio_Layouts_V0.4_VI.docx` lên, đồng bộ md và README trên git.
