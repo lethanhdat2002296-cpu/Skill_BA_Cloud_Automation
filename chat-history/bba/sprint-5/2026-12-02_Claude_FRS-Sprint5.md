@@ -17,3 +17,11 @@ Tiếp nối `2026-12-01_Claude_FRS-Mobile-Sprint5.md`. Cùng quy ước lược
 ## Claude (02/12)
 
 Đối chiếu từng hạng mục với Plane BBA-114 (mô tả task), SRS Learning 2.1, BR-LRN-001..004, SRS General BR-GEN-005: phần lớn có nguồn; xoá, năm học, thứ tự domain, copy từ năm trước chỉ có nguồn một phần; SRS còn có ngôn ngữ, sub-domain, Draft/Published, phiên bản, import Excel, publish cho Centre mà bảng scope chưa có.
+
+## Người dùng (02/12)
+
+> [Bảng scope BBA-114 bản review lại: 1. Quản lý checklist theo Brand, Level, Language, Year; 2. Chỉnh sửa objective trên Draft, sub-domain qua import, quyền với Domain cần xác nhận; 3. Publish và quản lý phiên bản; 4. Import from Excel; 5. Copy into next year; 6. Where this is used.] Check xem thử nhé
+
+## Claude (02/12)
+
+Đối chiếu với prototype Learning setup › Checklist templates (mở bằng trình duyệt headless) và SRS Learning 2.1: cả 6 mục đều có trên prototype; liệt kê các điểm khác SRS (publish cho Centre được chọn vs "Whole brand"; import tạo template mới/ghi đè Draft vs thêm objective; năm học trên template) và các điểm cần chốt.
