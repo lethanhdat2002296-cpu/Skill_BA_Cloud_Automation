@@ -113,3 +113,11 @@ Theo quy trình: xoá V0.2 trên Drive, đưa `[FRS] BBA-116-3.4.4.04_Portfolio_
 ## Claude (02/12)
 
 Dựng bản nháp BBA-116 V0.4: 3 US (quản lý, import và duyệt layout; áp dụng layout cho brand và portfolio theo SRS BR-LRN-006, BR-LRN-029; log của layout và layout áp dụng của brand). Bỏ quản lý Class. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (02/12)
+
+> 1. Gửi thư mục template portfolio (Drive). 2. US-002 chưa hiểu ý. Khi áp dụng Portfolio cho 1 trẻ, người dùng phải tạo 1 phiếu lưu thông tin như Brand và Portfolio đã được publish theo Brand. Tạo xong sẽ quản lý thông tin Brand này.
+
+## Claude (02/12)
+
+Thư mục có 5 portfolio PDF xuất từ Taidii (The Schoolhouse, Brighton, Small Wonder, Odyssey, Agape); mỗi brand có cấu trúc riêng. File có dữ liệu cá nhân của trẻ nên không trích nội dung vào tài liệu, chỉ ghi là nguồn "Mẫu Taidii". Viết lại US-002 thành phiếu áp dụng layout theo brand: tạo phiếu (brand, layout Đã publish của brand), danh sách phiếu, sửa, xoá; mỗi brand một phiếu (BR-LRN-006); phiếu đã dùng không xoá (BR-GEN-005). Log gồm layout và phiếu. Gửi BA duyệt; chưa đưa lên Drive.
