@@ -72,3 +72,11 @@ Sửa trực tiếp trên file BA gửi (giữ các chỉnh sửa tay của BA):
 - Drive: chuyển BBA-116 V0.1 vào thùng rác; tải nguyên văn file BA gửi lên `[FRS] BBA-116-3.4.4.04_Portfolio_Layouts_V0.2_VI.docx`.
 - Git: cập nhật `FRS-BBA-116-portfolio-layouts.md` (chuyển từ file BA gửi) và README.
 - Báo lại các tham chiếu OQ còn sót (OQ-03, OQ-04 không còn trong bảng; "OQ-02, OQ-03" ở Ngoài phạm vi; "mục 7").
+
+## Người dùng (02/12)
+
+> [Ảnh màn "Bố cục hồ sơ học tập": Milestone book, Học kỳ journal, Bilingual double page] Quay lại Scope: Quản lý mẫu (HQ Curriculum, CRUD theo brand, điều kiện xoá mẫu đã dùng cần chốt); Sử dụng mẫu khi khởi tạo hồ sơ (Centre Director, BR-LRN-006 cùng bố cục cho cả brand); Lịch sử thay đổi mẫu. Phần bố cục có Thêm/Xoá/Sửa nhưng không biết khách hàng muốn chỉnh bố cục như thế nào → hỏi Let Quill.
+
+## Claude (02/12)
+
+Hỏi Let Quill 4 lượt. Kết quả: WF chương trình học "Portfolio — two routes" (layout chọn từ danh sách đã duyệt; khoá layout sau khi publish; giáo viên thêm ảnh trực tiếp; danh sách đóng hay tăng thêm); Open questions: "Should the Portfolio be fully dynamic, or keep some fixed sections? The final structure was not chosen." và "Is the approved portfolio layout list a closed set, or does it keep growing? It was described as growing"; SRS Learning 6.1 (trang: Cover, About me, domain, Chinese, Summary; Add/Remove/Reorder page); màn tạo portfolio (Template "Modern - Colorful"; Cover: Use Child Photo, Use Room Photo, Use Custom Image); ghi chú Taidii (dựng portfolio từng cái một, 6 tháng một lần). Không có tài liệu nào nêu khách hàng muốn chỉnh gì trong bố cục (logo, màu, font, số ảnh, vị trí rating) và chưa có câu trả lời của khách cho 2 câu hỏi mở.
