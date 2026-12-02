@@ -137,3 +137,11 @@ Theo quy trình: xoá V0.3 trên Drive, đưa `[FRS] BBA-116-3.4.4.04_Portfolio_
 ## Claude (02/12)
 
 Tải file BA đã sửa trên Drive; giữ nguyên các chỉnh sửa của BA (mã FRS, "xóa", bỏ bớt nguồn, BR-002/003/005, lịch sử chỉ còn 0.1, bỏ FR-006 cũ phần CD). Comment BA ở BR-007 ("phiếu đã dùng không xóa": có trong scope không, xóa thế nào, cần duyệt không): không có trong scope, nguồn là SRS GEN BR-GEN-005; đề xuất bỏ BR-007, xóa cấu hình chỉ bỏ khỏi danh sách và ghi log, không cần duyệt. Đổi "Phiếu áp dụng" thành "Cấu hình layout theo brand". US-002 chỉ còn tạo và quản lý thông tin; áp dụng cho trẻ chỉ còn BR-005, đưa vào ngoài phạm vi. Bỏ OQ-01. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (02/12)
+
+> (Gửi file BBA-116 V0.4 đã sửa: US-002 đổi tên thành "Cấu hình portfolio của trẻ theo brand") update lên drive nhé
+
+## Claude (02/12)
+
+Đưa nguyên file BA gửi lên Drive: xoá V0.4 cũ, đưa `[FRS] BBA-116-3.4.4.04_Portfolio_Layouts_V0.4_VI.docx` mới lên, đồng bộ md trên git.
