@@ -105,3 +105,11 @@ Dựng lại bản nháp BBA-116 V0.3 theo scope 5 mục: 5 US (quản lý layou
 ## Claude (02/12)
 
 Theo quy trình: xoá V0.2 trên Drive, đưa `[FRS] BBA-116-3.4.4.04_Portfolio_Layouts_V0.3_VI.docx` lên, đồng bộ md và README trên git.
+
+## Người dùng (02/12)
+
+> Giờ gộp lại US-001 và 002 lại. Gộp US-003 và 004 lại, trong US-003 và 4 thì theo như SRS có đề cập đến là brand nào chọn Portfolio nào thì cả lớp của brand đó dùng theo => mô tả theo SRS đã chốt dị luôn hen, chứ không còn class nữa
+
+## Claude (02/12)
+
+Dựng bản nháp BBA-116 V0.4: 3 US (quản lý, import và duyệt layout; áp dụng layout cho brand và portfolio theo SRS BR-LRN-006, BR-LRN-029; log của layout và layout áp dụng của brand). Bỏ quản lý Class. Gửi BA duyệt; chưa đưa lên Drive.
