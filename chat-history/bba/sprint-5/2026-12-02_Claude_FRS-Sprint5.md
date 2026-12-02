@@ -145,3 +145,11 @@ Tải file BA đã sửa trên Drive; giữ nguyên các chỉnh sửa của BA 
 ## Claude (02/12)
 
 Đưa nguyên file BA gửi lên Drive: xoá V0.4 cũ, đưa `[FRS] BBA-116-3.4.4.04_Portfolio_Layouts_V0.4_VI.docx` mới lên, đồng bộ md trên git.
+
+## Người dùng (02/12)
+
+> (Bảng scope Checklist Template 7 mục: xem và tra cứu; cấu hình nội dung và kỳ áp dụng; import Excel; chỉnh sửa bản nháp; publish; sao chép sang năm học mới; lịch sử phiên bản và nơi sử dụng.) Kiểm tra xem Checklist Template trên prototype hiện đã chốt được gì chưa, xuống Let Quill tìm hiểu.
+
+## Claude (02/12)
+
+Hỏi Let Quill 7 lượt và xem lại prototype (tab Checklist templates). Đã có trong SRS Learning 2.1: template theo brand, level, language (BR-LRN-003); Draft/Published, sửa bản đã publish tạo phiên bản mới, report đã bắt đầu giữ phiên bản cũ (BR-LRN-004); publish "Draft to Published; choose the receiving centres; every class of the level uses it at once"; import "Download sample, upload, row-by-row errors, then create a new template or overwrite a Draft"; View history "Template versions, who, when"; HQ Curriculum thiết lập (BR-LRN-001). Chưa có quyết định/câu trả lời của khách cho: kỳ áp dụng ở cấp nào; dòng lỗi bị bỏ qua hay chặn cả file; mục tiêu trùng; ai tạo/xóa cả template; sửa Domain/Sub-domain trên web; bước duyệt trước publish; copy sang năm mới; "Where this is used"; change log trước/sau.
