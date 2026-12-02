@@ -61,3 +61,14 @@ Sửa trực tiếp trên file BA gửi (giữ các chỉnh sửa tay của BA):
 - Prototype Portfolio layouts: danh sách layout đã duyệt theo brand (tên, mô tả, ngày duyệt); bảng lớp theo năm với ô chọn layout từng lớp; không có màn tạo/sửa layout.
 - Let Quill: WF chương trình học "choose from an approved list rather than designing from scratch"; PRD Parents App BR-7.1 (cover, báo cáo, nhận xét, ảnh); màn tạo portfolio có nút Change ở Template; không có nguồn về ai tạo/duyệt layout, lưới ảnh.
 - Dựng bản nháp BBA-116 V0.2 (2 US, 4 câu hỏi mở). Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (02/12)
+
+> [Tệp đính kèm: FRS_BBA-116…V0.2_VI_nhap_cho_duyet.docx] Tao đã update thông tin trong file Doc này. Update lên drive nhé
+
+## Claude (02/12)
+
+- File BA gửi = bản nháp V0.2 + chỉnh sửa của BA (bỏ đoạn 2 mục 2, bỏ OQ-01/03/04, BR-006, AC-006, Phụ lục B; BR-004 rút gọn "Chọn layout theo từng lớp").
+- Drive: chuyển BBA-116 V0.1 vào thùng rác; tải nguyên văn file BA gửi lên `[FRS] BBA-116-3.4.4.04_Portfolio_Layouts_V0.2_VI.docx`.
+- Git: cập nhật `FRS-BBA-116-portfolio-layouts.md` (chuyển từ file BA gửi) và README.
+- Báo lại các tham chiếu OQ còn sót (OQ-03, OQ-04 không còn trong bảng; "OQ-02, OQ-03" ở Ngoài phạm vi; "mục 7").
