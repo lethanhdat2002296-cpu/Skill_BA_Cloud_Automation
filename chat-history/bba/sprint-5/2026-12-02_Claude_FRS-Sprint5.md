@@ -25,3 +25,11 @@ Tiếp nối `2026-12-01_Claude_FRS-Mobile-Sprint5.md`. Cùng quy ước lược
 ## Claude (02/12)
 
 Đối chiếu với prototype Learning setup › Checklist templates (mở bằng trình duyệt headless) và SRS Learning 2.1: cả 6 mục đều có trên prototype; liệt kê các điểm khác SRS (publish cho Centre được chọn vs "Whole brand"; import tạo template mới/ghi đè Draft vs thêm objective; năm học trên template) và các điểm cần chốt.
+
+## Người dùng (02/12)
+
+> Ok dựng bản nháp BBA-114 lên tao xem thử
+
+## Claude (02/12)
+
+Dựng bản nháp BBA-114 V0.2 (02/12/2026) theo 6 mục scope BA đã review, 4 User Story (xem checklist và nơi sử dụng; sửa Draft và Import from Excel; Publish và phiên bản; Copy into next year), mỗi quy tắc ghi nguồn (Prototype, SRS Learning, SRS General, Plane), 5 câu hỏi mở. Gửi BA duyệt; chưa đưa lên Drive.
