@@ -153,3 +153,15 @@ Tải file BA đã sửa trên Drive; giữ nguyên các chỉnh sửa của BA 
 ## Claude (02/12)
 
 Hỏi Let Quill 7 lượt và xem lại prototype (tab Checklist templates). Đã có trong SRS Learning 2.1: template theo brand, level, language (BR-LRN-003); Draft/Published, sửa bản đã publish tạo phiên bản mới, report đã bắt đầu giữ phiên bản cũ (BR-LRN-004); publish "Draft to Published; choose the receiving centres; every class of the level uses it at once"; import "Download sample, upload, row-by-row errors, then create a new template or overwrite a Draft"; View history "Template versions, who, when"; HQ Curriculum thiết lập (BR-LRN-001). Chưa có quyết định/câu trả lời của khách cho: kỳ áp dụng ở cấp nào; dòng lỗi bị bỏ qua hay chặn cả file; mục tiêu trùng; ai tạo/xóa cả template; sửa Domain/Sub-domain trên web; bước duyệt trước publish; copy sang năm mới; "Where this is used"; change log trước/sau.
+
+## Người dùng (02/12)
+
+> Big update BBA-114 | BBA-115 | BBA-116. BBA-114 (Rating): danh sách; thêm, sửa, xoá theo Brand, Centre, Class (hỏi Let Quill, xem prototype), mọi thêm/sửa/xoá phải duyệt; lưu log. BBA-115 (Checklist template): danh sách; thêm mới bằng import theo mẫu, sửa, xoá (nếu có); import hay sửa phải publish mới dùng; lưu log. "BBA-146": quản lý template theo brand; import template theo brand (thiết kế mẫu template nháp, nội dung dạng biến như {student}); quản lý brand áp dụng template nào; chỉ tạo cho brand, áp dụng template đã xác nhận; lớp thuộc brand dùng template của brand.
+
+## Claude (02/12)
+
+Theo Plane: BBA-114 là Checklist templates, BBA-115 là Rating scales; khối "BBA-146" theo nội dung là BBA-116 Portfolio layouts. Làm theo nội dung, giữ số ticket trên Plane.
+
+Let Quill và SRS: thang chấm đặt theo brand (SRS LRN 2.1, BR-LRN-001); không nguồn nào nói Centre hay Class, chỉ có nguyên tắc kế thừa thiết lập country → brand → cluster → centre (SRS ADM BR-ADM-036); không nguồn nào yêu cầu duyệt thay đổi learning setup. Prototype Rating scales: 2–5 mức mỗi brand, tên mức, ký hiệu; What a parent sees theo brand. Checklist import: Domain, Sub-domain (tùy chọn), Objective; "row-by-row errors, then create a new template or overwrite a Draft". Portfolio: Build pages gồm Cover, About me (name, date of birth, class, height, weight), domain pages, Chinese page, Summary.
+
+Dựng 3 bản nháp: BBA-114 V0.3 (3 US: danh sách; import, copy, sửa, xoá Draft, publish; log và phiên bản), BBA-115 V0.2 (3 US: danh sách theo Brand, Centre, Class; thêm, sửa, xoá qua duyệt; log), BBA-116 V0.5 (từ V0.4 BA đã sửa; thêm biến dữ liệu trong template, Phụ lục C mẫu template và danh sách biến, cấu hình chỉ cho brand) và file PDF mẫu template portfolio nháp 6 trang. Gửi BA duyệt; chưa đưa lên Drive.
