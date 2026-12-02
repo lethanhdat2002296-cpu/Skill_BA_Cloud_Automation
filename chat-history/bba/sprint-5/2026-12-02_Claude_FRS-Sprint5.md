@@ -80,3 +80,11 @@ Sửa trực tiếp trên file BA gửi (giữ các chỉnh sửa tay của BA):
 ## Claude (02/12)
 
 Hỏi Let Quill 4 lượt. Kết quả: WF chương trình học "Portfolio — two routes" (layout chọn từ danh sách đã duyệt; khoá layout sau khi publish; giáo viên thêm ảnh trực tiếp; danh sách đóng hay tăng thêm); Open questions: "Should the Portfolio be fully dynamic, or keep some fixed sections? The final structure was not chosen." và "Is the approved portfolio layout list a closed set, or does it keep growing? It was described as growing"; SRS Learning 6.1 (trang: Cover, About me, domain, Chinese, Summary; Add/Remove/Reorder page); màn tạo portfolio (Template "Modern - Colorful"; Cover: Use Child Photo, Use Room Photo, Use Custom Image); ghi chú Taidii (dựng portfolio từng cái một, 6 tháng một lần). Không có tài liệu nào nêu khách hàng muốn chỉnh gì trong bố cục (logo, màu, font, số ảnh, vị trí rating) và chưa có câu trả lời của khách cho 2 câu hỏi mở.
+
+## Người dùng (02/12)
+
+> Ok dựng lại bản nháp BBA-116 theo scope mới. Nhưng không đề cập đến vấn đề chỉnh sửa thêm Portfolio Layout nha
+
+## Claude (02/12)
+
+Dựng bản nháp BBA-116 V0.3: 3 US (quản lý mẫu bố cục theo brand; sử dụng mẫu khi khởi tạo portfolio theo BR-LRN-006; lịch sử thay đổi mẫu), 3 câu hỏi mở (điều kiện xoá mẫu đã dùng; dữ liệu trước/sau; luồng duyệt). Không đề cập cấu hình nội dung bố cục (cover, section, lưới ảnh). Gửi BA duyệt; chưa đưa lên Drive.
