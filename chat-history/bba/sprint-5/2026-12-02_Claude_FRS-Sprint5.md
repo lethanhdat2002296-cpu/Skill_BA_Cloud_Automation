@@ -51,3 +51,13 @@ Sửa trực tiếp trên file BA gửi (giữ các chỉnh sửa tay của BA):
 - Dọn 6 chỗ: bỏ "còn câu hỏi mở ở mục 7" ở Mức sẵn sàng; bỏ câu dẫn OQ-05 (Ngoài phạm vi), OQ-03 (BR-006), OQ-02 (BR-007), OQ-04 (BR-010); hoàn chỉnh câu BR-003 theo prototype (không thêm, sửa, xoá domain trên màn hình).
 - Drive: chuyển BBA-114 V0.1 vào thùng rác; tải lên `[FRS] BBA-114-3.4.4.01_Checklist_Templates_V0.2_VI.docx`.
 - Git: cập nhật `FRS-BBA-114-checklist-templates.md` (chuyển từ file trên Drive) và README.
+
+## Người dùng (02/12)
+
+> Giờ làm tiếp BBA-116. [Bảng scope: cấu hình nội dung mẫu (cover, sections, photo grid; prototype chưa có màn tạo/sửa); quản lý mẫu theo brand (HQ Curriculum, SRS Learning); áp dụng layout cho lớp — điểm lệch BR-LRN-006 (cùng layout cho cả brand) với prototype (dropdown theo lớp).] Check thêm trên Let Quill xem có sót thông tin nào không.
+
+## Claude (02/12)
+
+- Prototype Portfolio layouts: danh sách layout đã duyệt theo brand (tên, mô tả, ngày duyệt); bảng lớp theo năm với ô chọn layout từng lớp; không có màn tạo/sửa layout.
+- Let Quill: WF chương trình học "choose from an approved list rather than designing from scratch"; PRD Parents App BR-7.1 (cover, báo cáo, nhận xét, ảnh); màn tạo portfolio có nút Change ở Template; không có nguồn về ai tạo/duyệt layout, lưới ảnh.
+- Dựng bản nháp BBA-116 V0.2 (2 US, 4 câu hỏi mở). Gửi BA duyệt; chưa đưa lên Drive.
