@@ -189,3 +189,11 @@ BA đã sửa trực tiếp file V0.2 trên Drive: thang chấm chỉ theo Brand
 ## Claude (03/12)
 
 So sánh với bản nháp: BA chỉ biên tập câu chữ (viết thành câu hoàn chỉnh, "Log" đổi thành "Lịch sử thao tác", US-003 đổi tên "Lịch sử thang chấm"), không đổi mã hay phạm vi. Theo quy trình: xoá BBA-115 V0.2 cũ trên Drive, đưa file của BA lên với tên `[FRS] BBA-115-3.4.4.03_Rating_Scales_V0.2_VI.docx`, đồng bộ md trên git. README giữ nguyên (vẫn 0.2).
+
+## Người dùng (03/12)
+
+> BBA-115 và BBA-116 đã ổn. Đi tiếp BBA-117: quản lý năm học của 1 Brand; trong năm học tạo nhiều kỳ (check Let Quill xem có ràng buộc số Term không); có Term bị khóa (xem hướng dẫn trong Prototype tab academic-year). Lọc theo Brand, bổ sung lọc niên khóa. Thêm, sửa năm học, không xóa; 1 brand chỉ 1 năm học. Trong năm học tạo kỳ; kỳ được thêm, xóa, sửa; các kỳ không trùng thời gian (Kỳ 1 01/01–01/03, Kỳ 2 01/02–01/04 là không được).
+
+## Claude (03/12)
+
+Nguồn: Plane BBA-117 là "3.4.4.05 Release calendar – CRUD", không có task riêng cho năm học; SRS LRN 2.1 (Manage academic year, Manage terms), BR-LRN-001, BR-LRN-002 (mặc định 4 kỳ). Let Quill: không có nguồn nào quy định số kỳ tối thiểu hoặc tối đa; wireframe BBA-70 (bản nháp) ghi một brand học 2 semester; không có nguồn về xóa năm học, trùng kỳ, khóa kỳ. Prototype: tạo năm học sinh sẵn 4 kỳ trống; kỳ bị khóa khi có báo cáo đã xuất bản hoặc hóa đơn gắn vào, chỉ đổi ngày qua 3 bước Yêu cầu, Ảnh hưởng, Xác nhận; hướng dẫn màn hình bước 3–10. Viết lại BBA-117 thành "Academic Year & Terms – CRUD" V0.2: US-001 danh sách (lọc Brand, niên khóa), US-002 thêm, sửa năm học (không xóa, mỗi Brand một năm học cho mỗi niên khóa), US-003 thêm, sửa, xóa học kỳ (không trùng thời gian, kỳ bị khóa). Lịch phát hành báo cáo để ngoài phạm vi. Gửi BA duyệt; chưa đưa lên Drive.
