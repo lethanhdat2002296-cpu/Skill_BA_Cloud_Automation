@@ -205,3 +205,11 @@ Nguồn: Plane BBA-117 là "3.4.4.05 Release calendar – CRUD", không có task
 ## Claude (03/12)
 
 Prototype tab Release calendar: chọn Brand; tần suất phát hành Monthly/Termly/Semesterly (lưu ngay); bảng kỳ lấy ngày từ Academic year & terms (chỉ xem); cột Parents (Released kèm người và ngày, hoặc Held đến ngày kết thúc kỳ); thao tác Release to parents và Hold. Hướng dẫn màn hình bước 23–25: Release phát hành mọi báo cáo đã hẹn ngày của Brand; Hold không thu hồi báo cáo đã phát hành; lịch sử phát hành (phạm vi, thời điểm phụ huynh xem, số báo cáo, người đặt). Let Quill: không có tài liệu riêng cho BBA-117; SRS LRN 1.1, BR-LRN-001, BR-LRN-005, BR-LRN-024; SRS Centre Director App P5 (publish now hoặc on the release date); portfolio không có phát hành theo lịch ở Phase 1 (SRS LRN 1.2); không có nguồn về Hold, lịch sử phát hành, thông báo, nhắc giáo viên, theo Centre. Báo lại BA, chờ chốt scope.
+
+## Người dùng (03/12)
+
+> Chỗ phát hành báo cáo (theo kỳ, theo tháng…): check Let Quill vai trò của phần Phát hành đó để làm gì.
+
+## Claude (03/12)
+
+Let Quill: tần suất phát hành (monthly, termly, by semester) do HQ Curriculum đặt theo Brand (BR-LRN-001, BR-LRN-005); tần suất quyết định cách chia kỳ báo cáo, mỗi kỳ báo cáo có ngày bắt đầu nhập, ngày kết thúc nhập, ngày phát hành; báo cáo đã duyệt phát hành ngay hoặc tự động vào ngày phát hành (BR-LRN-024; SRS Centre Director App P5); trẻ học đủ 3 tháng tính đến ngày bắt đầu nhập mới được làm báo cáo (BR-LRN-017); portfolio làm theo semester và gắn báo cáo cùng kỳ (BR-LRN-029, BR-LRN-030). Curriculum workflows: nhịp hiện tại 4 kỳ một năm, phát hành cuối kỳ; yêu cầu theo tháng hoặc semester được thêm trên lịch đó. Mẫu brand: Agape theo term, Odyssey theo semester; không có brand nào theo tháng. Không có nguồn về số báo cáo mỗi năm theo từng lựa chọn, ai yêu cầu và vì sao.
