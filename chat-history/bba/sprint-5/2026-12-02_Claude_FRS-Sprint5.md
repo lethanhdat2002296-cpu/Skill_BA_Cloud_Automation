@@ -245,3 +245,11 @@ Let Quill không trả về nguồn riêng cho Child switcher; Plane BBA-145 kh�
 ## Claude (03/12)
 
 File là SRS Parents App v0.1 (sửa lần cuối 29/10/2026), trùng 100% nội dung với bản đã dùng. Phần liên quan BBA-145: 1.1, 1.2 My children (Switch child), mục 2 Who uses it (Parent/guardian, Primary contact, Billing contact, Second guardian "has an own account and sees the same children"), P1 bước 2, BR-PAR-001 đến BR-PAR-005, BR-PAR-054, AC-PAR-001, 10.2 Profile (View parent profile: children). Không có quy tắc cấp quyền xem theo từng trẻ.
+
+## Người dùng (03/12)
+
+> Quay lại BBA-145: xoay quanh tiêu đề scope "Tap the child card to switch between children across centres/brands/countries; remembers the last-viewed child; every screen reloads for the selected child." Chuyển trẻ A sang B; chọn thì tải thông tin mới nhất; treo ứng dụng, mở ứng dụng khác rồi quay lại vẫn hiển thị thông tin đang xem. Sau đó: phải có điều kiện hiển thị danh sách trẻ nữa.
+
+## Claude (03/12)
+
+Viết lại BBA-145 V0.2 (bản nháp) theo 3 ý của tiêu đề: US-001 danh sách trẻ để chuyển và điều kiện hiển thị (BR-001 hai điều kiện), US-002 chuyển trẻ (tải thông tin mới nhất, không còn dữ liệu trẻ trước kể cả lúc đang tải, lỗi tải thì thử lại), US-003 ghi nhớ trẻ xem gần nhất (quay lại từ nền giữ trẻ và màn hình, làm mới; mở lại app hiện trẻ gần nhất; lần đầu hoặc trẻ không còn hợp lệ thì chọn trẻ đầu tiên). Hồ sơ con, lớp học để ở HISUINTERN-544; tự chuyển trẻ khi mở thông báo để ngoài phạm vi. Gửi BA duyệt; chưa đưa lên Drive.
