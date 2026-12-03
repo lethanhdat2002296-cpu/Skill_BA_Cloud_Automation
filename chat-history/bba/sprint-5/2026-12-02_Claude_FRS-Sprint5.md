@@ -253,3 +253,11 @@ File là SRS Parents App v0.1 (sửa lần cuối 29/10/2026), trùng 100% nội
 ## Claude (03/12)
 
 Viết lại BBA-145 V0.2 (bản nháp) theo 3 ý của tiêu đề: US-001 danh sách trẻ để chuyển và điều kiện hiển thị (BR-001 hai điều kiện), US-002 chuyển trẻ (tải thông tin mới nhất, không còn dữ liệu trẻ trước kể cả lúc đang tải, lỗi tải thì thử lại), US-003 ghi nhớ trẻ xem gần nhất (quay lại từ nền giữ trẻ và màn hình, làm mới; mở lại app hiện trẻ gần nhất; lần đầu hoặc trẻ không còn hợp lệ thì chọn trẻ đầu tiên). Hồ sơ con, lớp học để ở HISUINTERN-544; tự chuyển trẻ khi mở thông báo để ngoài phạm vi. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (03/12)
+
+> Hỏi lại câu "Một tài khoản thấy mọi trẻ đủ điều kiện, kể cả khác Centre, Brand, quốc gia. Thẻ trẻ gồm tên, Brand, Centre, lớp, quốc gia, trẻ đang xem có nhãn Viewing" là sao; các nội dung còn lại ổn. Sau giải thích: "Nếu vậy thì ghi rõ ra luôn".
+
+## Claude (03/12)
+
+Viết rõ trong BBA-145 V0.2: FR-001 mô tả thẻ trẻ (tên, Brand, Centre · lớp, quốc gia, có ví dụ) và nhãn Viewing chuyển theo trẻ đang xem; BR-002 mô tả một tài khoản đăng nhập một lần thấy đủ các con ở Centre, Brand, quốc gia khác nhau, có ví dụ Sarah với 3 con; cập nhật UI, thuật ngữ, AC-005. Chỉ tô vàng các chỗ sửa lần này. Gửi BA duyệt.
