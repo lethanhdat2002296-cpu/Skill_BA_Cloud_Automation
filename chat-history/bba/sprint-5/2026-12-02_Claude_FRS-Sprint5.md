@@ -269,3 +269,11 @@ Viết rõ trong BBA-145 V0.2: FR-001 mô tả thẻ trẻ (tên, Brand, Centre 
 ## Claude (03/12)
 
 So sánh với bản nháp v2: BA chỉ biên tập câu chữ (viết thành câu hoàn chỉnh, "Hệ thống" thành "Ứng dụng" ở các hành vi trên app, đổi tên US-001 "Xem danh sách trẻ", US-002 "Chuyển sang xem trẻ khác", "Người review" thành "Người rà soát"), không đổi mã hay phạm vi. Theo quy trình: xóa BBA-145 V0.1 trên Drive, đưa file của BA lên với tên `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.2_VI.docx`, đồng bộ md trên git.
+
+## Người dùng (03/12)
+
+> HISUINTERN-544: View linked children (BR-PAR-002), View child profile (ảnh, tên, brand, centre, lớp, nước), View classes (lớp chính + enrichment kèm giáo viên; không hiện trẻ khác, BR-PAR-003). Này giống mô tả thông tin đúng không?
+
+## Claude (03/12)
+
+Đúng: cả 3 là chức năng xem, chỉ đọc (BR-PAR-006 phụ huynh không sửa ghi danh, lớp, Centre). View linked children trùng BBA-145 US-001 (danh sách và thẻ trẻ). Prototype: /children là danh sách của BBA-145; /profile có phần đầu trẻ (tên, Brand · Centre · lớp, nút Switch) và hồ sơ phụ huynh; không có màn lớp học, lớp enrichment, giáo viên, ảnh trẻ, quốc gia riêng. Đề xuất 544 chỉ giữ hồ sơ con và lớp học, dẫn chiếu BBA-145 cho danh sách.
