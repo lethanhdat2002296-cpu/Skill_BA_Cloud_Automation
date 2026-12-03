@@ -181,3 +181,11 @@ Theo quy trình: xoá BBA-114 V0.2, BBA-115 V0.1, BBA-116 V0.4 trên Drive; đư
 ## Claude (03/12)
 
 BA đã sửa trực tiếp file V0.2 trên Drive: thang chấm chỉ theo Brand, bỏ bớt nguồn, lịch sử chỉ còn 0.1, bỏ BBA-49 khỏi BR-004, FR-004 còn dở. Giữ các chỉnh sửa đó, làm thống nhất "chỉ Brand" cho toàn tài liệu (bỏ Centre, Class ở luồng, UI, VAL, AC, dữ liệu), hoàn thiện FR thêm thang. Bỏ toàn bộ phần ẩn hiện objective chưa chấm cho phụ huynh khỏi US-001/002/003 (FR, BR, UI, AC, thuật ngữ, nguồn); chỉ ghi ở ngoài phạm vi. Đánh lại mã cho liên tục. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (03/12)
+
+> (Đổi giới hạn context của phiên sang 1M bằng `/autocompact 1000000`.) Gửi file BBA-115 V0.2 đã tự chỉnh sửa: "Tao có chỉnh sửa lại nội dung rồi nè. Update lên drive nhé"
+
+## Claude (03/12)
+
+So sánh với bản nháp: BA chỉ biên tập câu chữ (viết thành câu hoàn chỉnh, "Log" đổi thành "Lịch sử thao tác", US-003 đổi tên "Lịch sử thang chấm"), không đổi mã hay phạm vi. Theo quy trình: xoá BBA-115 V0.2 cũ trên Drive, đưa file của BA lên với tên `[FRS] BBA-115-3.4.4.03_Rating_Scales_V0.2_VI.docx`, đồng bộ md trên git. README giữ nguyên (vẫn 0.2).
