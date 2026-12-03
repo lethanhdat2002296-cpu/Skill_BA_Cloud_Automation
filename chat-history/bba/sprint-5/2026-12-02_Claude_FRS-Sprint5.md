@@ -213,3 +213,11 @@ Prototype tab Release calendar: chọn Brand; tần suất phát hành Monthly/T
 ## Claude (03/12)
 
 Let Quill: tần suất phát hành (monthly, termly, by semester) do HQ Curriculum đặt theo Brand (BR-LRN-001, BR-LRN-005); tần suất quyết định cách chia kỳ báo cáo, mỗi kỳ báo cáo có ngày bắt đầu nhập, ngày kết thúc nhập, ngày phát hành; báo cáo đã duyệt phát hành ngay hoặc tự động vào ngày phát hành (BR-LRN-024; SRS Centre Director App P5); trẻ học đủ 3 tháng tính đến ngày bắt đầu nhập mới được làm báo cáo (BR-LRN-017); portfolio làm theo semester và gắn báo cáo cùng kỳ (BR-LRN-029, BR-LRN-030). Curriculum workflows: nhịp hiện tại 4 kỳ một năm, phát hành cuối kỳ; yêu cầu theo tháng hoặc semester được thêm trên lịch đó. Mẫu brand: Agape theo term, Odyssey theo semester; không có brand nào theo tháng. Không có nguồn về số báo cáo mỗi năm theo từng lựa chọn, ai yêu cầu và vì sao.
+
+## Người dùng (03/12)
+
+> Hiểu là: chọn "Theo tháng" thì 1 kỳ 3 tháng là 3 báo cáo, 1 năm 12 báo cáo; chọn "Theo kỳ" thì 1 năm 4 kỳ là 4 báo cáo. Có đúng không?
+
+## Claude (03/12)
+
+Đúng về hướng: theo BR-LRN-005 mỗi đợt báo cáo có ngày nhập và ngày phát hành, nên số báo cáo mỗi trẻ mỗi năm bằng số đợt (theo kỳ 4, theo semester 2, theo tháng khoảng 12). Lưu ý: không nguồn nào ghi con số cụ thể; kỳ không phủ kín 12 tháng (prototype có nghỉ giữa kỳ, ví dụ tháng 6), nên số báo cáo theo tháng tùy lịch; trẻ chưa đủ 3 tháng thì chưa có báo cáo (BR-LRN-017). Cần khách xác nhận trước khi ghi vào FRS.
