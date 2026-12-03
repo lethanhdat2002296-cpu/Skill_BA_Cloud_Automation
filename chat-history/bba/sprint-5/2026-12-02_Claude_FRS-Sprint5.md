@@ -277,3 +277,11 @@ So sánh với bản nháp v2: BA chỉ biên tập câu chữ (viết thành c�
 ## Claude (03/12)
 
 Đúng: cả 3 là chức năng xem, chỉ đọc (BR-PAR-006 phụ huynh không sửa ghi danh, lớp, Centre). View linked children trùng BBA-145 US-001 (danh sách và thẻ trẻ). Prototype: /children là danh sách của BBA-145; /profile có phần đầu trẻ (tên, Brand · Centre · lớp, nút Switch) và hồ sơ phụ huynh; không có màn lớp học, lớp enrichment, giáo viên, ảnh trẻ, quốc gia riêng. Đề xuất 544 chỉ giữ hồ sơ con và lớp học, dẫn chiếu BBA-145 cho danh sách.
+
+## Người dùng (03/12)
+
+> HISUINTERN-544: 1. Danh sách con theo BBA-145. 2. Hồ sơ con (trẻ đang xem): ngoài thông tin cơ bản trên Plane còn thông tin theo prototype Parents App (avatar, lớp, trung tâm, tên, brand; Routine, Health… của trẻ; thông tin khác). 3. Lớp học là một tab khác: giáo viên đang dạy lớp và các lớp ngoại khóa của trẻ.
+
+## Claude (03/12)
+
+Prototype Parents App: Home có phần đầu trẻ (tên, Brand, Centre, quốc gia, lớp) và các ô tính năng của trẻ (Routines, Attendance, Announcements, Class Updates, Photo Gallery, Health, Fees & Payments, Survey & Consent; All features thêm Portfolio, Class List, Leave Request); Profile có phần đầu trẻ, dải dị ứng, bệnh lý, lối vào Health. Màn Class List (/class-list): lớp chính trước rồi lớp enrichment; mỗi lớp có tên lớp, loại (Main class, Paid enrichment), Study period, Lead teacher. Đề xuất cấu trúc 2 US gửi BA chốt.
