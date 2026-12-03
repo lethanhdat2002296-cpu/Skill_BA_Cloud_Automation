@@ -197,3 +197,11 @@ So sánh với bản nháp: BA chỉ biên tập câu chữ (viết thành câu 
 ## Claude (03/12)
 
 Nguồn: Plane BBA-117 là "3.4.4.05 Release calendar – CRUD", không có task riêng cho năm học; SRS LRN 2.1 (Manage academic year, Manage terms), BR-LRN-001, BR-LRN-002 (mặc định 4 kỳ). Let Quill: không có nguồn nào quy định số kỳ tối thiểu hoặc tối đa; wireframe BBA-70 (bản nháp) ghi một brand học 2 semester; không có nguồn về xóa năm học, trùng kỳ, khóa kỳ. Prototype: tạo năm học sinh sẵn 4 kỳ trống; kỳ bị khóa khi có báo cáo đã xuất bản hoặc hóa đơn gắn vào, chỉ đổi ngày qua 3 bước Yêu cầu, Ảnh hưởng, Xác nhận; hướng dẫn màn hình bước 3–10. Viết lại BBA-117 thành "Academic Year & Terms – CRUD" V0.2: US-001 danh sách (lọc Brand, niên khóa), US-002 thêm, sửa năm học (không xóa, mỗi Brand một năm học cho mỗi niên khóa), US-003 thêm, sửa, xóa học kỳ (không trùng thời gian, kỳ bị khóa). Lịch phát hành báo cáo để ngoài phạm vi. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (03/12)
+
+> Tao hiểu lầm rồi, có tab Release Calendar (prototype Learning › Setup › Release calendar). Xem thử có tài liệu nào liên quan trên Let Quill.
+
+## Claude (03/12)
+
+Prototype tab Release calendar: chọn Brand; tần suất phát hành Monthly/Termly/Semesterly (lưu ngay); bảng kỳ lấy ngày từ Academic year & terms (chỉ xem); cột Parents (Released kèm người và ngày, hoặc Held đến ngày kết thúc kỳ); thao tác Release to parents và Hold. Hướng dẫn màn hình bước 23–25: Release phát hành mọi báo cáo đã hẹn ngày của Brand; Hold không thu hồi báo cáo đã phát hành; lịch sử phát hành (phạm vi, thời điểm phụ huynh xem, số báo cáo, người đặt). Let Quill: không có tài liệu riêng cho BBA-117; SRS LRN 1.1, BR-LRN-001, BR-LRN-005, BR-LRN-024; SRS Centre Director App P5 (publish now hoặc on the release date); portfolio không có phát hành theo lịch ở Phase 1 (SRS LRN 1.2); không có nguồn về Hold, lịch sử phát hành, thông báo, nhắc giáo viên, theo Centre. Báo lại BA, chờ chốt scope.
