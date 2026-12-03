@@ -261,3 +261,11 @@ Viết lại BBA-145 V0.2 (bản nháp) theo 3 ý của tiêu đề: US-001 danh
 ## Claude (03/12)
 
 Viết rõ trong BBA-145 V0.2: FR-001 mô tả thẻ trẻ (tên, Brand, Centre · lớp, quốc gia, có ví dụ) và nhãn Viewing chuyển theo trẻ đang xem; BR-002 mô tả một tài khoản đăng nhập một lần thấy đủ các con ở Centre, Brand, quốc gia khác nhau, có ví dụ Sarah với 3 con; cập nhật UI, thuật ngữ, AC-005. Chỉ tô vàng các chỗ sửa lần này. Gửi BA duyệt.
+
+## Người dùng (03/12)
+
+> Gửi file BBA-145 V0.2 đã chỉnh: "update theo nội dung file này lên drive nhe".
+
+## Claude (03/12)
+
+So sánh với bản nháp v2: BA chỉ biên tập câu chữ (viết thành câu hoàn chỉnh, "Hệ thống" thành "Ứng dụng" ở các hành vi trên app, đổi tên US-001 "Xem danh sách trẻ", US-002 "Chuyển sang xem trẻ khác", "Người review" thành "Người rà soát"), không đổi mã hay phạm vi. Theo quy trình: xóa BBA-145 V0.1 trên Drive, đưa file của BA lên với tên `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.2_VI.docx`, đồng bộ md trên git.
