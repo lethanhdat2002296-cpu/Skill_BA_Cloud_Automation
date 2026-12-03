@@ -173,3 +173,11 @@ Dựng 3 bản nháp: BBA-114 V0.3 (3 US: danh sách; import, copy, sửa, xoá 
 ## Claude (02/12)
 
 Theo quy trình: xoá BBA-114 V0.2, BBA-115 V0.1, BBA-116 V0.4 trên Drive; đưa BBA-114 V0.3, BBA-115 V0.2, BBA-116 V0.5 và `Mau_template_portfolio_nhap_BBA-116.pdf` lên; đồng bộ md, README và PDF mẫu trên git.
+
+## Người dùng (03/12)
+
+> BBA-114 đã oki => Pass. BBA-115 cần sửa: 1. US-001 chỉ quản lý danh sách thang chấm của Brand, phần ẩn hiện cho phụ huynh không nằm trong US-001. 2. US-002 thêm, xóa, sửa đã ổn; phần giáo viên không chấm rồi ẩn hiện cho phụ huynh không nằm trong US-002, loại bỏ. 3. US-003 đã ổn; nội dung ẩn hiện cho phụ huynh không có trong này.
+
+## Claude (03/12)
+
+BA đã sửa trực tiếp file V0.2 trên Drive: thang chấm chỉ theo Brand, bỏ bớt nguồn, lịch sử chỉ còn 0.1, bỏ BBA-49 khỏi BR-004, FR-004 còn dở. Giữ các chỉnh sửa đó, làm thống nhất "chỉ Brand" cho toàn tài liệu (bỏ Centre, Class ở luồng, UI, VAL, AC, dữ liệu), hoàn thiện FR thêm thang. Bỏ toàn bộ phần ẩn hiện objective chưa chấm cho phụ huynh khỏi US-001/002/003 (FR, BR, UI, AC, thuật ngữ, nguồn); chỉ ghi ở ngoài phạm vi. Đánh lại mã cho liên tục. Gửi BA duyệt; chưa đưa lên Drive.
