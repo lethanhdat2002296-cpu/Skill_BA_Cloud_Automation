@@ -221,3 +221,11 @@ Let Quill: tần suất phát hành (monthly, termly, by semester) do HQ Curricu
 ## Claude (03/12)
 
 Đúng về hướng: theo BR-LRN-005 mỗi đợt báo cáo có ngày nhập và ngày phát hành, nên số báo cáo mỗi trẻ mỗi năm bằng số đợt (theo kỳ 4, theo semester 2, theo tháng khoảng 12). Lưu ý: không nguồn nào ghi con số cụ thể; kỳ không phủ kín 12 tháng (prototype có nghỉ giữa kỳ, ví dụ tháng 6), nên số báo cáo theo tháng tùy lịch; trẻ chưa đủ 3 tháng thì chưa có báo cáo (BR-LRN-017). Cần khách xác nhận trước khi ghi vào FRS.
+
+## Người dùng (03/12)
+
+> BBA-117 tạm bỏ qua. Review qua 1 lượt tài liệu BBA-145, DOTB-544, DOTB-567, DOTB-568, BBA-148, DOTB-570, BBA-146.
+
+## Claude (03/12)
+
+Đối chiếu Drive và git: BBA-145 (Drive sửa chính tả "thỏa") và BBA-146 (Drive: BR-004 bỏ "What was served", tách dòng, lịch sử chỉ còn 0.1) mới hơn git; đã đồng bộ md trên git theo Drive. Review chéo 7 tài liệu: OQ treo ở BBA-145 và BBA-148 (không còn mục câu hỏi mở); BBA-148 US-003 trùng HISUINTERN-570 US-001; BBA-146 AC-013 còn "What was served" sau khi BR-004 đã bỏ, BBA-148 BR-009 vẫn có; Sleep không còn ghi hiển thị giờ bắt đầu, kết thúc thay cho Time it happened; mã tài liệu còn FRD-, chính tả "xoá", "khoẻ", "thoả"; phụ lục nguồn có nguồn không dùng; module của HISUINTERN-570 lệch nhau. Gửi BA danh sách, chờ duyệt mới sửa.

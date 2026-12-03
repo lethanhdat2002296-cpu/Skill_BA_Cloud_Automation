@@ -9,7 +9,6 @@
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
 | 0.1 | 26/11/2026 | Business Analysis | Khởi tạo | HaiNguyen |
-| 0.2 | 01/12/2026 | Business Analysis | Bổ sung thông tin hiển thị theo từng loại Routine (BR-004) theo BBA-78; tên trường theo tiếng Anh; thêm AC-016, AC-017. |  |
 
 **Mức sẵn sàng:** Đã đặc tả đủ User Story, FR, quy tắc, kiểm tra, dữ liệu, tiêu chí nghiệm thu.
 
@@ -73,7 +72,7 @@ Là phụ huynh, tôi muốn xem các Routine trong ngày của con ở trườn
 | BR-001 | Phụ huynh chỉ xem Routine của con mình. |
 | BR-002 | Routine hiển thị theo thứ tự thời gian. Bộ lọc mặc định All và chỉ gồm các loại Routine. |
 | BR-003 | Routine đã sửa hiển thị nội dung mới nhất. Routine đã xoá không hiển thị. Hiển thị tên nhân viên tạo, sửa khi ghi nhận Routine. |
-| BR-004 | Mỗi Routine hiển thị Time it happened, tên nhân viên tạo / sửa (BR-003), Note và Photograph nếu có, cùng thông tin theo loại Routine (theo BBA-78):<br>• Meals: Meal type (Breakfast / Morning snack / Lunch / Afternoon snack / Late snack); Amount eaten (All / Most / Some / None); What was served.<br>• Milk: Milk prepared (ml); Milk consumed (ml).<br>• Sleep: Sleep start time; Sleep end time; Sleep duration; Sleep quality (Slept well / Disrupted sleep). Sleep hiển thị Sleep start time / Sleep end time thay cho Time it happened.<br>• Toileting & nappy changes: Toileting / nappy changes (Diaper / Potty / Accident); Contents (Wet / BM / Dry).<br>• Mood: Mood (theo danh mục tại BBA-78).<br>Trường không có dữ liệu thì không hiển thị. |
+| BR-004 | Mỗi Routine hiển thị Time it happened, tên nhân viên tạo / sửa (BR-003), Note và Photograph nếu có, cùng thông tin theo loại Routine (theo BBA-78):<br>• Meals: <br>+ Meal type (Breakfast / Morning snack / Lunch / Afternoon snack / Late snack); <br>+ Amount eaten (All / Most / Some / None);.<br>• Milk: <br>+ Milk prepared (ml); Milk consumed (ml).<br>• Sleep: <br>+ Sleep start time; Sleep end time; Sleep duration; Sleep quality (Slept well / Disrupted sleep).<br>• Toileting & nappy changes: <br>+ Toileting / nappy changes (Diaper / Potty / Accident); Contents (Wet / BM / Dry).<br>• Mood: Mood (theo danh mục tại BBA-78).<br>Trường không có dữ liệu thì không hiển thị. |
 | BR-005 | Ngày, giờ hiển thị theo múi giờ của Centre, định dạng DD/MM/YYYY và 24 giờ. |
 
 #### Validation Rules (Quy tắc kiểm tra)

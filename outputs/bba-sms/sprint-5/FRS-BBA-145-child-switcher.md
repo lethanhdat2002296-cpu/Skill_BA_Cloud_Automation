@@ -16,7 +16,7 @@
 
 Tài liệu đặc tả chức năng Child switcher trên Parents App: phụ huynh xem danh sách con của mình và chọn từng trẻ để xem thông tin cơ bản của trẻ, không nhầm lẫn giữa các trẻ.
 
-Để phụ huynh xem được thông tin của một trẻ cần thoả đồng thời 2 điều kiện: trẻ có liên kết với phụ huynh và được khai báo trên SMS, và phụ huynh được cấp quyền xem thông tin của trẻ đó. Quyền được cấp theo từng trẻ.
+Để phụ huynh xem được thông tin của một trẻ cần thỏa đồng thời 2 điều kiện: trẻ có liên kết với phụ huynh và được khai báo trên SMS, và phụ huynh được cấp quyền xem thông tin của trẻ đó. Quyền được cấp theo từng trẻ.
 
 ## 3. Phạm vi và ranh giới phase
 
