@@ -285,3 +285,11 @@ So sánh với bản nháp v2: BA chỉ biên tập câu chữ (viết thành c�
 ## Claude (03/12)
 
 Prototype Parents App: Home có phần đầu trẻ (tên, Brand, Centre, quốc gia, lớp) và các ô tính năng của trẻ (Routines, Attendance, Announcements, Class Updates, Photo Gallery, Health, Fees & Payments, Survey & Consent; All features thêm Portfolio, Class List, Leave Request); Profile có phần đầu trẻ, dải dị ứng, bệnh lý, lối vào Health. Màn Class List (/class-list): lớp chính trước rồi lớp enrichment; mỗi lớp có tên lớp, loại (Main class, Paid enrichment), Study period, Lead teacher. Đề xuất cấu trúc 2 US gửi BA chốt.
+
+## Người dùng (03/12)
+
+> Nhầm sang Home, sẽ mô tả lại scope HISUINTERN-544 theo Profile. Trước đó cần report sếp: PM xin gia hạn sprint; mục tiêu tài liệu Sprint 5 xong 61/65 item trước 8/12, 9/12 gửi 4 item còn lại, chốt 65 item trước 14/12; mỗi người xem lại số lượng, độ phức tạp, lên kế hoạch, nêu rủi ro và điều kiện hoàn thành. Chỉ lấy task của mình.
+
+## Claude (03/12)
+
+Lấy lại task trên Plane (BBA, DOTB) giao cho BA: 19 task FRS Sprint 5 (BBA-49, 114, 115, 116, 117, 145, 146, 148, 149, 150, 151; HISUINTERN-544, 546, 567, 568, 570, 580, 581, 582). Phân loại theo tình trạng thực tế: 4 đã chốt (114, 115, 116, 145); 7 có bản nháp cần chỉnh theo review; 6 có V0.1 chưa review (cụm Attendance App); 544 đang làm lại scope; 117 chờ khách xác nhận. Soạn báo cáo kế hoạch: 18 item trước 8/12, BBA-117 ngày 9/12; rủi ro và điều kiện. Ghi chú riêng: các task Sprint 4 còn mở trên Plane (BBA-53, BBA-67) không đưa vào báo cáo.
