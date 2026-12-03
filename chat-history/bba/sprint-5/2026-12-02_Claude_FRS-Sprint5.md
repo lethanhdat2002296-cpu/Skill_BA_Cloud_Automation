@@ -229,3 +229,11 @@ Let Quill: tần suất phát hành (monthly, termly, by semester) do HQ Curricu
 ## Claude (03/12)
 
 Đối chiếu Drive và git: BBA-145 (Drive sửa chính tả "thỏa") và BBA-146 (Drive: BR-004 bỏ "What was served", tách dòng, lịch sử chỉ còn 0.1) mới hơn git; đã đồng bộ md trên git theo Drive. Review chéo 7 tài liệu: OQ treo ở BBA-145 và BBA-148 (không còn mục câu hỏi mở); BBA-148 US-003 trùng HISUINTERN-570 US-001; BBA-146 AC-013 còn "What was served" sau khi BR-004 đã bỏ, BBA-148 BR-009 vẫn có; Sleep không còn ghi hiển thị giờ bắt đầu, kết thúc thay cho Time it happened; mã tài liệu còn FRD-, chính tả "xoá", "khoẻ", "thoả"; phụ lục nguồn có nguồn không dùng; module của HISUINTERN-570 lệch nhau. Gửi BA danh sách, chờ duyệt mới sửa.
+
+## Người dùng (03/12)
+
+> Đi từng cái. Chốt scope BBA-145. Hiểu hiện tại: phụ huynh xem được thông tin trẻ khi (1) trẻ trên SMS có quan hệ với phụ huynh, (2) phụ huynh được cấp quyền xem thông tin trẻ, kể cả danh sách bên ngoài. Hỏi Let Quill Child Switcher đang có yêu cầu gì.
+
+## Claude (03/12)
+
+Let Quill không trả về nguồn riêng cho Child switcher; Plane BBA-145 không có mô tả. Nguồn tìm được: SRS Parents App 1.1 (switching between children), 1.2 My children (View linked children, Switch child, View child profile, View classes), BR-PAR-002/003/004/005/007, AC-PAR-001; prototype /children (thẻ trẻ: tên, brand, Centre · lớp, quốc gia, nhãn Viewing; "Switching a child updates the whole app"). Ticket nội bộ HISUINTERN-544 ghi "Đổi con đã có ở BBA-145" và giữ View linked children, profile, classes. Điều kiện (2) cấp quyền theo từng trẻ không có nguồn; gần nhất là BR-PAR-005 (người giám hộ không phải cha mẹ chỉ có tài khoản khi có yêu cầu và cha mẹ đồng ý). Đề xuất scope gửi BA chốt.
