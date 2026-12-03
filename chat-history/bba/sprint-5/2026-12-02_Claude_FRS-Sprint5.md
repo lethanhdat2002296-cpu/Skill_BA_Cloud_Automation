@@ -293,3 +293,11 @@ Prototype Parents App: Home có phần đầu trẻ (tên, Brand, Centre, quốc
 ## Claude (03/12)
 
 Lấy lại task trên Plane (BBA, DOTB) giao cho BA: 19 task FRS Sprint 5 (BBA-49, 114, 115, 116, 117, 145, 146, 148, 149, 150, 151; HISUINTERN-544, 546, 567, 568, 570, 580, 581, 582). Phân loại theo tình trạng thực tế: 4 đã chốt (114, 115, 116, 145); 7 có bản nháp cần chỉnh theo review; 6 có V0.1 chưa review (cụm Attendance App); 544 đang làm lại scope; 117 chờ khách xác nhận. Soạn báo cáo kế hoạch: 18 item trước 8/12, BBA-117 ngày 9/12; rủi ro và điều kiện. Ghi chú riêng: các task Sprint 4 còn mở trên Plane (BBA-53, BBA-67) không đưa vào báo cáo.
+
+## Người dùng (03/12)
+
+> Sửa tình trạng: đã lên tài liệu chờ review BBA-114/115/116/145/146; đã duyệt BBA-146. Khó khăn: BBA-117 không có tài liệu tham khảo nên pending; các tài liệu còn lại đã soạn nhưng chưa review nên vẫn Todo.
+
+## Claude (03/12)
+
+Viết lại báo cáo theo tình trạng BA đưa: 1 đã duyệt (146), 4 chờ review (114, 115, 116, 145), 13 đã soạn chưa review (Todo), 1 pending (117). Kế hoạch: review 13 item từ 03/12 đến 08/12, gửi 18 item trước 08/12, 117 ngày 09/12 nếu có nguồn.
