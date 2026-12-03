@@ -237,3 +237,11 @@ Let Quill: tần suất phát hành (monthly, termly, by semester) do HQ Curricu
 ## Claude (03/12)
 
 Let Quill không trả về nguồn riêng cho Child switcher; Plane BBA-145 không có mô tả. Nguồn tìm được: SRS Parents App 1.1 (switching between children), 1.2 My children (View linked children, Switch child, View child profile, View classes), BR-PAR-002/003/004/005/007, AC-PAR-001; prototype /children (thẻ trẻ: tên, brand, Centre · lớp, quốc gia, nhãn Viewing; "Switching a child updates the whole app"). Ticket nội bộ HISUINTERN-544 ghi "Đổi con đã có ở BBA-145" và giữ View linked children, profile, classes. Điều kiện (2) cấp quyền theo từng trẻ không có nguồn; gần nhất là BR-PAR-005 (người giám hộ không phải cha mẹ chỉ có tài khoản khi có yêu cầu và cha mẹ đồng ý). Đề xuất scope gửi BA chốt.
+
+## Người dùng (03/12)
+
+> Đọc qua tài liệu SRS này (link Google Drive: BBA-SMS-SRS-Parents-App-v0.1.docx).
+
+## Claude (03/12)
+
+File là SRS Parents App v0.1 (sửa lần cuối 29/10/2026), trùng 100% nội dung với bản đã dùng. Phần liên quan BBA-145: 1.1, 1.2 My children (Switch child), mục 2 Who uses it (Parent/guardian, Primary contact, Billing contact, Second guardian "has an own account and sees the same children"), P1 bước 2, BR-PAR-001 đến BR-PAR-005, BR-PAR-054, AC-PAR-001, 10.2 Profile (View parent profile: children). Không có quy tắc cấp quyền xem theo từng trẻ.
