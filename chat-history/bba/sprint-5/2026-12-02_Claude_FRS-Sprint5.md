@@ -357,3 +357,11 @@ Bỏ BR-006 (duyệt người đón trên SMS Web) và AC-008 (AC chỉ kiểm t
 ## Claude (04/12)
 
 Trả lời 4 comment theo SRS LRN 2.1, BR-LRN-004 và hướng dẫn màn hình prototype. Kiểm tra prototype tab Checklist templates (Small Wonder · N2 · English · 2026, chọn Edit as a new draft): mỗi domain (Literacy, Numeracy, Motor Skills, Social-Emotional) chỉ có thao tác trên objective (↑, ↓, Edit goal, Delete goal, ô "Add a learning goal…" và Add) và nút Publish; không có thao tác thêm, sửa, xóa domain; không hiển thị sub-domain. Hướng dẫn màn hình bước 18 chỉ nói sửa, đổi thứ tự, xóa, thêm mục tiêu. Domain, sub-domain chỉ vào template qua file import (bước 16). SRS LRN 2.1 "Edit checklist template" lại ghi sửa được domain, sub-domain khi Draft: hai nguồn lệch nhau.
+
+## Người dùng (04/12)
+
+> Comment "Nếu muốn thêm centre cho template thì phải làm sao?": cho nguồn tham khảo trên SRS.
+
+## Claude (04/12)
+
+SRS Learning v0.1 không có chức năng thêm Centre cho template đã publish. Nguồn liên quan: P1 bước 4, 2.1 Publish template, 2.1 Edit checklist template, 2.1 View history, BR-LRN-004, AC-LRN-001; prototype hướng dẫn màn hình bước 21 (Xuất bản cho: toàn thương hiệu hoặc các trung tâm được chỉ định). Cách "Edit as a new draft rồi publish chọn thêm Centre" là suy ra từ các nguồn này, cần lead hoặc khách xác nhận.
