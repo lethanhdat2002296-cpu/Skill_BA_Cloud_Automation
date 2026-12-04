@@ -349,3 +349,11 @@ BA chỉnh câu chữ (viết thành câu hoàn chỉnh, "sức khoẻ" thành "
 ## Claude (04/12)
 
 Bỏ BR-006 (duyệt người đón trên SMS Web) và AC-008 (AC chỉ kiểm tra BR-006). BR-006 và AC-008 là mã cuối nên các mã còn lại không phải đánh lại. Xóa bản cũ trên Drive, đưa bản đã sửa lên với tên `[FRS] HISUINTERN-568_Allergy_List_Authorised_Pickup_V0.1_VI.docx`, đồng bộ md trên git.
+
+## Người dùng (04/12)
+
+> Gửi BBA-114 có comment của lead (4 comment: danh sách template hay object; sửa domain, sub-domain và ghi đè Draft nào; thêm Centre; khi nào lưu phiên bản). Sau đó: phần sửa domain lead dựa vào prototype tab Checklist templates, xin nguồn đúng tài liệu đó.
+
+## Claude (04/12)
+
+Trả lời 4 comment theo SRS LRN 2.1, BR-LRN-004 và hướng dẫn màn hình prototype. Kiểm tra prototype tab Checklist templates (Small Wonder · N2 · English · 2026, chọn Edit as a new draft): mỗi domain (Literacy, Numeracy, Motor Skills, Social-Emotional) chỉ có thao tác trên objective (↑, ↓, Edit goal, Delete goal, ô "Add a learning goal…" và Add) và nút Publish; không có thao tác thêm, sửa, xóa domain; không hiển thị sub-domain. Hướng dẫn màn hình bước 18 chỉ nói sửa, đổi thứ tự, xóa, thêm mục tiêu. Domain, sub-domain chỉ vào template qua file import (bước 16). SRS LRN 2.1 "Edit checklist template" lại ghi sửa được domain, sub-domain khi Draft: hai nguồn lệch nhau.
