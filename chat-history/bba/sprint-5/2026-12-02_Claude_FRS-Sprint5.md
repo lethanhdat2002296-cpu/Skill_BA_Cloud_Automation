@@ -373,3 +373,11 @@ SRS Learning v0.1 không có chức năng thêm Centre cho template đã publish
 ## Claude (04/12)
 
 Prototype tab Checklist templates: "Where this is used" (Small Wonder · N2 · v3) chỉ liệt kê 4 Centre, lớp đang dùng và số báo cáo theo phiên bản, không có thao tác thêm Centre; hộp thoại Publish có "Effective from" và "Publish to" (The whole brand hoặc Named centres). SRS và prototype đều không có thao tác thêm Centre cho bản đã publish. Đưa 2 phương án: (A) Edit as a new draft rồi publish chọn thêm Centre, tạo phiên bản mới, theo SRS và prototype; (B) thêm thao tác "Thêm Centre" trên bản đã publish, không tạo phiên bản mới, chưa có nguồn, cần khách xác nhận.
+
+## Người dùng (04/12)
+
+> 1 template dùng cho nhiều ngôn ngữ? Có khác gì nhau không hay chỉ translate? Trả lời và hỏi Let Quill.
+
+## Claude (04/12)
+
+Let Quill và SRS: mỗi template thuộc một Brand, một Level, một Language (BR-LRN-003); tiếng Trung là domain riêng với objective riêng, không phải bản dịch (SRS LRN 2.1 Create checklist template). Curriculum Workflows "English and Chinese are not translations of each other": hai bộ kỹ năng liên quan nhưng riêng biệt, mỗi ngôn ngữ (Anh, Trung, Mã Lai) có checklist và domain riêng; ánh xạ một-một làm sai năng lực trẻ. Mẫu Agape có bảng song ngữ Trung–Anh 15 mục, khác bảng Language and Literacy 29 mục. Lớp nhiều giáo viên thì mỗi người chấm domain ngôn ngữ của mình. Còn mở: quan hệ giữa checklist Anh và Trung cùng level (chờ 2 ví dụ thực tế), mẫu tiếng Mã Lai, brand nào dạy Mã Lai, brand nào gộp Anh–Trung.
