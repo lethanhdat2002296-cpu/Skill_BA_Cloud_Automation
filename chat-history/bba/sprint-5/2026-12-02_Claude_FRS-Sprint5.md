@@ -301,3 +301,11 @@ Lấy lại task trên Plane (BBA, DOTB) giao cho BA: 19 task FRS Sprint 5 (BBA-
 ## Claude (03/12)
 
 Viết lại báo cáo theo tình trạng BA đưa: 1 đã duyệt (146), 4 chờ review (114, 115, 116, 145), 13 đã soạn chưa review (Todo), 1 pending (117). Kế hoạch: review 13 item từ 03/12 đến 08/12, gửi 18 item trước 08/12, 117 ngày 09/12 nếu có nguồn.
+
+## Người dùng (04/12)
+
+> HISUINTERN-544 theo màn Profile: 1. Hồ sơ con (trẻ đang xem): họ tên, lớp, brand, Centre; thêm thông tin liên hệ phụ huynh, sức khỏe của trẻ, điểm danh kèm người đưa đón… 2. Lớp học là tab khác: giáo viên đang dạy lớp, lớp ngoại khóa. 3. Danh sách con theo BBA-145.
+
+## Claude (04/12)
+
+Màn Profile trên prototype gồm: phần đầu trẻ (dải dị ứng, bệnh lý, tên, Brand · Centre · lớp, nút Switch), lối vào Health, Parent profile, Family & contacts, Authorised pickup, Account settings, Communication preferences, Referral code, Marketing emails, App language, Withdrawal, Sign out. Đối chiếu Plane: hồ sơ phụ huynh, liên hệ gia đình, cài đặt thông báo thuộc HISUINTERN-564; sức khỏe thuộc HISUINTERN-548; điểm danh kèm người đưa, người đón thuộc HISUINTERN-546; thêm, gỡ người đón thuộc BBA-181, BBA-182; đăng nhập HISUINTERN-543; rút học HISUINTERN-561. HISUINTERN-544 ước lượng 1 MD. Đề xuất 544 giữ phần thông tin trẻ và lối vào các mục, tab Lớp học theo màn Class List; gửi BA chốt.
