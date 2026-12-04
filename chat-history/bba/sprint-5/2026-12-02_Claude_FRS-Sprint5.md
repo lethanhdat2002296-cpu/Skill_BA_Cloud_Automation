@@ -341,3 +341,11 @@ BA chỉnh: rút gọn mục đích, phạm vi; bỏ ví dụ và nguồn trong 
 ## Claude (04/12)
 
 BA chỉnh câu chữ (viết thành câu hoàn chỉnh, "sức khoẻ" thành "sức khỏe", "update" thành "bài đăng (Moment)", mã tài liệu FRS-, "Module" thành "Phân hệ"), không đổi mã hay phạm vi. Theo quy trình: xóa bản cũ trên Drive, đưa file của BA lên với tên `[FRS] HISUINTERN-567_Student_List_Child_Profile_V0.1_VI.docx`, đồng bộ md trên git.
+
+## Người dùng (04/12)
+
+> Gửi file HISUINTERN-568 V0.1 đã chỉnh: bỏ BR-006, đánh số lại, rồi update lên Drive.
+
+## Claude (04/12)
+
+Bỏ BR-006 (duyệt người đón trên SMS Web) và AC-008 (AC chỉ kiểm tra BR-006). BR-006 và AC-008 là mã cuối nên các mã còn lại không phải đánh lại. Xóa bản cũ trên Drive, đưa bản đã sửa lên với tên `[FRS] HISUINTERN-568_Allergy_List_Authorised_Pickup_V0.1_VI.docx`, đồng bộ md trên git.
