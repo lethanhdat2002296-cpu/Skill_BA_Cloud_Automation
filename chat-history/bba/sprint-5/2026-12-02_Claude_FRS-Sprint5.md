@@ -381,3 +381,11 @@ Prototype tab Checklist templates: "Where this is used" (Small Wonder · N2 · v
 ## Claude (04/12)
 
 Let Quill và SRS: mỗi template thuộc một Brand, một Level, một Language (BR-LRN-003); tiếng Trung là domain riêng với objective riêng, không phải bản dịch (SRS LRN 2.1 Create checklist template). Curriculum Workflows "English and Chinese are not translations of each other": hai bộ kỹ năng liên quan nhưng riêng biệt, mỗi ngôn ngữ (Anh, Trung, Mã Lai) có checklist và domain riêng; ánh xạ một-một làm sai năng lực trẻ. Mẫu Agape có bảng song ngữ Trung–Anh 15 mục, khác bảng Language and Literacy 29 mục. Lớp nhiều giáo viên thì mỗi người chấm domain ngôn ngữ của mình. Còn mở: quan hệ giữa checklist Anh và Trung cùng level (chờ 2 ví dụ thực tế), mẫu tiếng Mã Lai, brand nào dạy Mã Lai, brand nào gộp Anh–Trung.
+
+## Người dùng (04/12)
+
+> Scope BBA-114: còn thiếu quản lý objective của template và áp dụng template cho Centre khi đã publish, muốn bổ sung Centre. Chốt: giao diện cách A (tab trong màn template); publish chưa chọn Centre thì cảnh báo, buộc chọn; bỏ Centre thì báo cáo đang chấm giữ nguyên.
+
+## Claude (04/12)
+
+Viết lại BBA-114 V0.4 (bản nháp) dựa trên bản BA trên Drive, 5 US: US-001 danh sách checklist template (đổi tên theo comment); US-002 thêm, xóa, publish (publish chỉ có Effective from; chưa có Centre thì buộc chọn, VAL-003; mỗi template tối đa 1 Draft, BR-006); US-003 quản lý objective (theo prototype: sửa objective trên Draft, domain và sub-domain chỉ đổi qua import; Edit as a new draft; phiên bản tạo khi publish; objective chung cho mọi lớp của level); US-004 áp dụng template cho Centre (tab Centre áp dụng, thêm hoặc bỏ Centre bất cứ lúc nào, không tạo phiên bản, còn ít nhất 1 Centre; ghi rõ lệch SRS 2.1, AC-LRN-001); US-005 phiên bản và log (thêm log đổi Centre). 13 FR, 13 BR, 5 VAL, 4 DATA, 23 AC, 11 trang. Gửi BA duyệt.
