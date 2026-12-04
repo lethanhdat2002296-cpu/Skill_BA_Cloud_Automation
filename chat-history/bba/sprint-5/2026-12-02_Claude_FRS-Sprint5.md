@@ -317,3 +317,11 @@ Màn Profile trên prototype gồm: phần đầu trẻ (dải dị ứng, bện
 ## Claude (04/12)
 
 Viết lại HISUINTERN-544 V0.2 (bản nháp) đúng scope đã chốt: 4 FR, 3 BR, 2 DATA, 7 AC, 5 trang; ví dụ theo prototype (Emma, Nursery 2 · Kindness, Creative Movement). Ngoài phạm vi ghi ticket phụ trách từng phần (548, 564, BBA-181, BBA-182, 543, 561, 546). Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (04/12)
+
+> US-001 hiểu sai. Xem profile của trẻ gồm 4 khối: thông tin trẻ (họ tên, lớp, trường…); thông tin phụ huynh và người phụ trách; sức khỏe căn bản (bệnh gì, dị ứng gì); lớp học (lớp hiện tại, lớp năng khiếu). Gộp thành 1 US.
+
+## Claude (04/12)
+
+Viết lại HISUINTERN-544 V0.2 thành 1 US "Xem hồ sơ trẻ" với 4 khối (FR-001 đến FR-004) theo màn Profile và Class List: khối phụ huynh có họ tên, quan hệ, điện thoại, nhãn Billing contact; khối sức khỏe có dị ứng, bệnh lý và lối vào View in Health, phân biệt chưa khai báo (S4-Q Q-70-09); khối lớp học có lớp chính trước, lớp năng khiếu sau, ẩn khi trẻ tạm nghỉ. Người đón được ủy quyền để ngoài phạm vi (BBA-181, BBA-182). Gửi BA duyệt.
