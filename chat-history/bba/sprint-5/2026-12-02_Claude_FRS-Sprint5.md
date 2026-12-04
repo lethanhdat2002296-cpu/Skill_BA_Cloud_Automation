@@ -325,3 +325,11 @@ Viết lại HISUINTERN-544 V0.2 (bản nháp) đúng scope đã chốt: 4 FR, 3
 ## Claude (04/12)
 
 Viết lại HISUINTERN-544 V0.2 thành 1 US "Xem hồ sơ trẻ" với 4 khối (FR-001 đến FR-004) theo màn Profile và Class List: khối phụ huynh có họ tên, quan hệ, điện thoại, nhãn Billing contact; khối sức khỏe có dị ứng, bệnh lý và lối vào View in Health, phân biệt chưa khai báo (S4-Q Q-70-09); khối lớp học có lớp chính trước, lớp năng khiếu sau, ẩn khi trẻ tạm nghỉ. Người đón được ủy quyền để ngoài phạm vi (BBA-181, BBA-182). Gửi BA duyệt.
+
+## Người dùng (04/12)
+
+> Gửi file HISUINTERN-544 V0.2 đã chỉnh, update lên Drive theo file này.
+
+## Claude (04/12)
+
+BA chỉnh: rút gọn mục đích, phạm vi; bỏ ví dụ và nguồn trong FR-001 đến FR-004 (FR-002 bỏ nhãn Billing contact, FR-003 bỏ lối vào View in Health, FR-004 chỉ còn lớp chính, giáo viên phụ trách, lớp năng khiếu); bỏ BR-004 (tạm nghỉ) và AC-006. Theo quy trình: xóa HISUINTERN-544 V0.1 trên Drive, đưa file của BA lên với tên `[FRS] HISUINTERN-544_My_Children_V0.2_VI.docx`, đồng bộ md trên git.
