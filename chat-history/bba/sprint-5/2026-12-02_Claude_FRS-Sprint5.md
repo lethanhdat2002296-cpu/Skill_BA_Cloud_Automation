@@ -333,3 +333,11 @@ Viết lại HISUINTERN-544 V0.2 thành 1 US "Xem hồ sơ trẻ" với 4 khối
 ## Claude (04/12)
 
 BA chỉnh: rút gọn mục đích, phạm vi; bỏ ví dụ và nguồn trong FR-001 đến FR-004 (FR-002 bỏ nhãn Billing contact, FR-003 bỏ lối vào View in Health, FR-004 chỉ còn lớp chính, giáo viên phụ trách, lớp năng khiếu); bỏ BR-004 (tạm nghỉ) và AC-006. Theo quy trình: xóa HISUINTERN-544 V0.1 trên Drive, đưa file của BA lên với tên `[FRS] HISUINTERN-544_My_Children_V0.2_VI.docx`, đồng bộ md trên git.
+
+## Người dùng (04/12)
+
+> Gửi file HISUINTERN-567 V0.1 đã chỉnh, update lên Drive theo file này.
+
+## Claude (04/12)
+
+BA chỉnh câu chữ (viết thành câu hoàn chỉnh, "sức khoẻ" thành "sức khỏe", "update" thành "bài đăng (Moment)", mã tài liệu FRS-, "Module" thành "Phân hệ"), không đổi mã hay phạm vi. Theo quy trình: xóa bản cũ trên Drive, đưa file của BA lên với tên `[FRS] HISUINTERN-567_Student_List_Child_Profile_V0.1_VI.docx`, đồng bộ md trên git.
