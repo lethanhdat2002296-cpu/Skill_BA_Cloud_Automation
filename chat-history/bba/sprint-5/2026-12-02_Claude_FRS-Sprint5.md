@@ -309,3 +309,11 @@ Viết lại báo cáo theo tình trạng BA đưa: 1 đã duyệt (146), 4 ch�
 ## Claude (04/12)
 
 Màn Profile trên prototype gồm: phần đầu trẻ (dải dị ứng, bệnh lý, tên, Brand · Centre · lớp, nút Switch), lối vào Health, Parent profile, Family & contacts, Authorised pickup, Account settings, Communication preferences, Referral code, Marketing emails, App language, Withdrawal, Sign out. Đối chiếu Plane: hồ sơ phụ huynh, liên hệ gia đình, cài đặt thông báo thuộc HISUINTERN-564; sức khỏe thuộc HISUINTERN-548; điểm danh kèm người đưa, người đón thuộc HISUINTERN-546; thêm, gỡ người đón thuộc BBA-181, BBA-182; đăng nhập HISUINTERN-543; rút học HISUINTERN-561. HISUINTERN-544 ước lượng 1 MD. Đề xuất 544 giữ phần thông tin trẻ và lối vào các mục, tab Lớp học theo màn Class List; gửi BA chốt.
+
+## Người dùng (04/12)
+
+> Chốt scope HISUINTERN-544: danh sách con theo BBA-145; US-001 hồ sơ trẻ đang xem (màn Profile: họ tên, lớp, Brand, Centre; các phần khác chỉ là lối vào; chỉ xem, BR-PAR-006); US-002 tab Lớp học (màn Class List: lớp chính trước, lớp ngoại khóa sau; tên lớp, loại lớp, thời gian học, giáo viên phụ trách; BR-PAR-003, BR-PAR-007).
+
+## Claude (04/12)
+
+Viết lại HISUINTERN-544 V0.2 (bản nháp) đúng scope đã chốt: 4 FR, 3 BR, 2 DATA, 7 AC, 5 trang; ví dụ theo prototype (Emma, Nursery 2 · Kindness, Creative Movement). Ngoài phạm vi ghi ticket phụ trách từng phần (548, 564, BBA-181, BBA-182, 543, 561, 546). Gửi BA duyệt; chưa đưa lên Drive.
