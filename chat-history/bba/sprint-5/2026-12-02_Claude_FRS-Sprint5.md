@@ -397,3 +397,11 @@ Viết lại BBA-114 V0.4 (bản nháp) dựa trên bản BA trên Drive, 5 US: 
 ## Claude (04/12)
 
 Ngày hiệu lực chỉ có trên prototype (hộp thoại Publish "Effective from", hướng dẫn bước 20), SRS 2.1 không có. Xem prototype Progress reports: báo cáo theo lớp và kỳ, hạn nộp (Due 8 Dec 2026), trạng thái Not started, Part-way, Submitted, With the director, Approved, Scheduled, Published; SRS 5.1, BR-LRN-017 đến BR-LRN-027. Phân tích gửi BA: mô hình trạng thái Draft, Chờ hiệu lực, Đang áp dụng, Hết hiệu lực (mỗi loại tối đa 1, trừ Hết hiệu lực); quy tắc import, publish, hủy lịch, chuyển trạng thái theo ngày; case bỏ Centre gần kỳ báo cáo theo trạng thái báo cáo; một lớp dùng nhiều template theo ngôn ngữ, không quá 1 template mỗi ngôn ngữ; chốt phiên bản theo báo cáo hay theo kỳ; các trường hợp thêm.
+
+## Người dùng (05/12)
+
+> Chốt case ngày hiệu lực và áp dụng Centre: (1) publish lần đầu với ngày tương lai xem như tạo mới, không cảnh báo ở Progress reports; (2) ngày hiệu lực rơi giữa kỳ không cần quan tâm, nhưng phải thông báo trước khi publish nếu template đã có báo cáo trong kỳ (chưa có báo cáo: đổi được; đã có báo cáo nộp: thông báo người publish; đã set bản trước: hỏi thay thế); (3) copy năm sau vẫn phải duyệt, không có ngày mặc định; (4) bắt buộc có Centre nên không có case chưa có Centre khi đến ngày. Case 2: thêm Centre phải kiểm tra Centre thuộc Brand và Centre đã có template chưa; bỏ Centre trong kỳ báo cáo thì cảnh báo. Thêm rule: nếu Brand, Level, Language đã có template thì bản nháp tự chép Centre của template trước.
+
+## Claude (05/12)
+
+Viết lại BBA-114 V0.4 (bản nháp v2): mô hình 4 trạng thái Draft, Scheduled, Published, Expired (BR-008); Effective from bắt buộc, không mặc định, không trước hôm nay (BR-009, VAL-004); đến ngày hiệu lực tự chuyển trạng thái (BR-010); publish có kiểm tra thay thế bản Scheduled và cảnh báo khi đã có báo cáo nộp trong kỳ (FR-008); Draft tự chép Centre áp dụng (FR-006, BR-012); thêm Centre kiểm tra thuộc Brand và Centre đã có template cùng Level, Language, Year (FR-014, VAL-006, VAL-007); bỏ Centre trong kỳ nhập báo cáo thì cảnh báo xác nhận (FR-015, BR-017). 17 FR, 20 BR, 8 VAL, 4 DATA, 35 AC, 14 trang. Chưa chốt: hủy lịch bản Scheduled, phiên bản theo báo cáo hay theo kỳ (đang theo báo cáo, đúng SRS BR-LRN-004), Toàn Brand có tự áp dụng Centre mở sau.
