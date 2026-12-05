@@ -2,7 +2,7 @@
 
 Project: Busy Bees Asia SMS     Module: Parents App — Account & Home     Feature: BBA-145 Child switcher
 
-Document code: FRS-4.1.1.01_Child_Switcher     Sprint: 5     Version: 0.1     Status: DRAFT PENDING CONFIRMATION     Date: 03 Dec 2026
+Document code: FRS-4.1.1.01_Child_Switcher     Sprint: 5     Version: 0.2     Status: DRAFT PENDING CONFIRMATION     Date: 03 Dec 2026
 
 Author: Business Analysis     Reviewer: HaiNguyen     Approver: BBA
 
@@ -137,13 +137,13 @@ As a parent, I want to tap another child's card to switch to the latest informat
 
 | BR ID | Rule |
 |---|---|
-| BR-003 | From the moment the parent selects a new child, the information of the selected child is shown. |
+| BR-003 | From the moment the parent selects a new child, the screens no longer show the previous child's information, even while loading (SRS PAR BR-PAR-004). |
 
 #### Validation Rules
 
 | VAL ID | Condition | System response |
 |---|---|---|
-| VAL-001 | The parent opens the list of a child who does not meet BR-001. | The app hides the child's list and shows “This list is not available”. |
+| VAL-001 | The parent opens the information of a child who does not meet BR-001. | The app hides the child's information, shows “This information is not available.” and takes the parent back to the list of children. |
 
 #### UI Reference
 
@@ -184,7 +184,7 @@ As a parent, I want the app to remember the child I selected and keep the screen
 | FR ID | Functional requirement |
 |---|---|
 | FR-004 | The app remembers the last-viewed child and shows that child when the parent reopens the app. |
-| FR-005 | When the parent returns to the Parents App running in the background, the app keeps the same child and goes back to the home screen, and loads the latest information for that screen. |
+| FR-005 | When the parent returns to the Parents App running in the background, the app keeps the same child and the screen being viewed, and loads the latest information for that screen. |
 
 #### Functional Flow - Main
 

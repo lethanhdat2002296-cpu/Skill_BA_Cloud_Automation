@@ -51,7 +51,7 @@ Là phụ huynh có nhiều con học tại Busy Bees, tôi muốn xem danh sác
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-001 | Hệ thống hiển thị mỗi trẻ đủ điều kiện theo BR-001 trên một thẻ riêng. Phụ huynh chạm vào thẻ để xem thông tin của trẻ đó. Mỗi thẻ gồm tên trẻ, Brand, Centre, lớp và quốc gia.<br>Ví dụ: Emma Tan, Small Wonder Preschool, Centre Tampines, lớp Nursery 2, Singapore.<br>Nhãn Viewing hiển thị trên thẻ của trẻ đang xem và chuyển sang thẻ của trẻ vừa được chọn (SRS PAR 1.2, Prototype). |
+| FR-001 | Hệ thống hiển thị mỗi trẻ đủ điều kiện theo BR-001 trên một thẻ riêng. Phụ huynh chạm vào thẻ để xem thông tin của trẻ đó. |
 
 #### Functional Flow - Main (Luồng chính)
 
@@ -68,7 +68,7 @@ Là phụ huynh có nhiều con học tại Busy Bees, tôi muốn xem danh sác
 | BR ID | Quy tắc |
 |---|---|
 | BR-001 | Danh sách chỉ hiển thị trẻ đáp ứng cả hai điều kiện sau.<br>1. Trẻ đã liên kết với tài khoản phụ huynh trên SMS (SRS PAR BR-PAR-002).<br>2. Phụ huynh có quyền xem thông tin của trẻ. Quyền này được cấp riêng theo từng trẻ (Scope BA). |
-| BR-002 | Với một tài khoản, phụ huynh chỉ cần đăng nhập một lần để xem tất cả trẻ đủ điều kiện theo BR-001, kể cả khi các con học ở các Centre, Brand hoặc quốc gia khác nhau. Ví dụ, Sarah có Emma học tại Small Wonder Tampines (Singapore), Ethan học tại The Schoolhouse Bukit Timah (Singapore) và Sophia học tại Brighton Montessori Mont Kiara (Malaysia). Nếu cả ba đáp ứng BR-001, Sarah sẽ thấy cả ba trong cùng một danh sách. Hệ thống không hiển thị tên, ảnh hoặc thông tin của trẻ không phải con của phụ huynh (SRS PAR BR-PAR-002, BR-PAR-003). |
+| BR-002 | Với một tài khoản, phụ huynh chỉ cần đăng nhập một lần để xem tất cả trẻ đủ điều kiện theo BR-001, kể cả khi các con học ở các Centre, Brand hoặc quốc gia khác nhau. Hệ thống không hiển thị tên, ảnh hoặc thông tin của trẻ không phải con của phụ huynh (SRS PAR BR-PAR-002, BR-PAR-003). |
 
 #### UI Reference (Tham chiếu giao diện)
 
@@ -135,7 +135,7 @@ Là phụ huynh, tôi muốn chạm vào thẻ của trẻ khác để chuyển 
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-003 | Từ khi phụ huynh chọn trẻ mới, các màn hình ngừng hiển thị thông tin của trẻ trước, kể cả trong lúc tải (SRS PAR BR-PAR-004). |
+| BR-003 | Từ khi phụ huynh chọn trẻ mới, các màn hình không còn hiển thị thông tin của trẻ trước, kể cả trong lúc đang tải (SRS PAR BR-PAR-004). |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
@@ -181,8 +181,8 @@ Là phụ huynh, tôi muốn ứng dụng ghi nhớ trẻ đã chọn và giữ 
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-004 | Ứng dụng ghi nhớ trẻ xem gần nhất và hiển thị trẻ đó khi phụ huynh mở lại ứng dụng (Scope BBA-145). |
-| FR-005 | Khi phụ huynh quay lại Parents App đang chạy nền, ứng dụng giữ nguyên trẻ và màn hình đang xem, đồng thời tải thông tin mới nhất cho màn hình đó (Scope BA). |
+| FR-004 | Ứng dụng ghi nhớ trẻ xem gần nhất và hiển thị trẻ đó khi phụ huynh mở lại ứng dụng. |
+| FR-005 | Khi phụ huynh quay lại Parents App đang chạy nền, ứng dụng giữ nguyên trẻ và màn hình đang xem, đồng thời tải thông tin mới nhất cho màn hình đó. |
 
 #### Functional Flow - Main (Luồng chính)
 
@@ -240,12 +240,3 @@ US-001 và US-002.
 | Thẻ trẻ | Mỗi thẻ hiển thị tên trẻ, Brand, Centre, lớp và quốc gia. Phụ huynh chạm vào thẻ để xem thông tin của trẻ đó (Prototype). |
 | Trẻ đang xem | Trẻ được đánh dấu Viewing. Các màn hình hiển thị thông tin của trẻ này. |
 | Trẻ xem gần nhất | Trẻ được phụ huynh chọn lần cuối. Ứng dụng dùng lựa chọn này khi mở lại. |
-
-### Phụ lục B. Nguồn tham chiếu
-
-| Tên viết tắt | Tài liệu | Ghi chú |
-|---|---|---|
-| SRS PAR | BBA-SMS-SRS-Parents-App v0.1 (14/10/2026): 1.1, 1.2 My children (Switch child), BR-PAR-002, BR-PAR-003, BR-PAR-004, AC-PAR-001 | Nguồn chính. |
-| Scope BBA-145 | Mô tả scope BBA-145: “Tap the child card to switch between children across centres/brands/countries; remembers the last-viewed child; every screen reloads for the selected child.” | Phạm vi chức năng. |
-| Scope BA | Scope BBA-145 do BA chốt ngày 03/12/2026 | Điều kiện hiển thị trẻ trong danh sách, cách tải thông tin khi chuyển trẻ và cách giữ lựa chọn khi quay lại ứng dụng. |
-| Prototype | Parents App › My children: https://bba-parents.lovable.app/children (xem ngày 03/12/2026) | Thẻ trẻ, nhãn Viewing. |

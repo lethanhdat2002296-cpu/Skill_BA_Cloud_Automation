@@ -429,3 +429,11 @@ Dịch 2 tài liệu sang tiếng Anh bằng cách giữ nguyên file Word của
 ## Claude (05/12)
 
 Đưa 2 bản tiếng Anh lên Drive (chưa có bản EN cũ nên không xóa gì): `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.1_EN.docx` và `[FRS] BBA-146-4.1.2.01_Routines_V0.1_EN.docx`. Đồng bộ md `.EN.md` và README trên git. Không đụng bản VI trên Drive.
+
+## Người dùng (05/12)
+
+> Sửa các điểm lệch rồi cập nhật bản VI lên Drive.
+
+## Claude (05/12)
+
+BA đã tạo thư mục con trên Drive (Done cho bản VI đã hoàn thiện, EN cho bản tiếng Anh); đưa file mới vào đúng thư mục của file cũ. Sửa 4 điểm lệch của BBA-145 trên nền file VI "done" của BA: VAL-001 thống nhất với AC-009 (ẩn thông tin trẻ, báo "This information is not available.", đưa về danh sách trẻ); FR-005 giữ trẻ và màn hình đang xem (bỏ "quay lại màn hình home"); BR-003 viết rõ không còn thông tin của trẻ trước, kể cả lúc đang tải; bỏ khoảng trắng thừa ở FR-004, FR-005. Phiên bản 0.2 (đồng bộ tên file trên Drive), footer v0.2. Giữ nguyên các chỉnh sửa khác của BA (bỏ Phụ lục B, bỏ ví dụ ở FR-001, BR-002). Xóa bản VI V0.2 cũ và EN V0.1 trên Drive, đưa VI V0.2 và EN V0.2 lên; đồng bộ md và README. BBA-146 chưa sửa.
