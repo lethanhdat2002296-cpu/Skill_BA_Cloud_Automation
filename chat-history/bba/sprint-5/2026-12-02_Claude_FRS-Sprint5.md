@@ -405,3 +405,11 @@ Ngày hiệu lực chỉ có trên prototype (hộp thoại Publish "Effective f
 ## Claude (05/12)
 
 Viết lại BBA-114 V0.4 (bản nháp v2): mô hình 4 trạng thái Draft, Scheduled, Published, Expired (BR-008); Effective from bắt buộc, không mặc định, không trước hôm nay (BR-009, VAL-004); đến ngày hiệu lực tự chuyển trạng thái (BR-010); publish có kiểm tra thay thế bản Scheduled và cảnh báo khi đã có báo cáo nộp trong kỳ (FR-008); Draft tự chép Centre áp dụng (FR-006, BR-012); thêm Centre kiểm tra thuộc Brand và Centre đã có template cùng Level, Language, Year (FR-014, VAL-006, VAL-007); bỏ Centre trong kỳ nhập báo cáo thì cảnh báo xác nhận (FR-015, BR-017). 17 FR, 20 BR, 8 VAL, 4 DATA, 35 AC, 14 trang. Chưa chốt: hủy lịch bản Scheduled, phiên bản theo báo cáo hay theo kỳ (đang theo báo cáo, đúng SRS BR-LRN-004), Toàn Brand có tự áp dụng Centre mở sau.
+
+## Người dùng (05/12)
+
+> Ok duyệt, update lên Drive.
+
+## Claude (05/12)
+
+Theo quy trình: xóa BBA-114 V0.3 trên Drive, đưa BBA-114 V0.4 (bản nháp v2 đã duyệt) lên với tên `[FRS] BBA-114-3.4.4.01_Checklist_Templates_V0.4_VI.docx`, đồng bộ md trên git; cập nhật README sprint-5 cho BBA-114 (0.4), BBA-145 (0.2) và HISUINTERN-544 (0.2).
