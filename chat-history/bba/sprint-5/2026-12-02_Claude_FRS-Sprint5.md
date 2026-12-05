@@ -413,3 +413,11 @@ Viết lại BBA-114 V0.4 (bản nháp v2): mô hình 4 trạng thái Draft, Sch
 ## Claude (05/12)
 
 Theo quy trình: xóa BBA-114 V0.3 trên Drive, đưa BBA-114 V0.4 (bản nháp v2 đã duyệt) lên với tên `[FRS] BBA-114-3.4.4.01_Checklist_Templates_V0.4_VI.docx`, đồng bộ md trên git; cập nhật README sprint-5 cho BBA-114 (0.4), BBA-145 (0.2) và HISUINTERN-544 (0.2).
+
+## Người dùng (05/12)
+
+> Gửi BBA-145 V0.1 và BBA-146 V0.1 (bản VI đã hoàn thiện): duyệt sang bản tiếng Anh, dùng từ ngữ giáo dục và từ phổ thông dễ đọc.
+
+## Claude (05/12)
+
+Dịch 2 tài liệu sang tiếng Anh bằng cách giữ nguyên file Word của BA (định dạng, bảng, mã FR/BR/AC), thay chữ theo từng đoạn: 262 đoạn duy nhất, không còn chữ tiếng Việt. Từ vựng: child, parent, class, teacher, staff member, Centre, Brand; giữ tên tính năng và field tiếng Anh (Routines, Time it happened…). Ngày đổi sang dạng "03 Dec 2026". Ghi nhận bản VI "done" của BBA-145 khác bản đang có trên Drive (V0.2) và còn vài điểm cần BA xem lại (xem phản hồi). Bản EN gửi BA duyệt; chưa đưa lên Drive hay git.
