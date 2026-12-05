@@ -4,8 +4,8 @@ FRS cho các task BA Sprint 5 (Mobile, Learning setup, Platform, và ticket nộ
 
 | Task | Tính năng | Phiên bản | File |
 |---|---|---|---|
-| BBA-145 | Child Switcher | 0.2 (03/12/2026, BA đã duyệt) — đồng bộ với Drive `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.2_VI.docx` | [FRS-BBA-145-child-switcher.md](FRS-BBA-145-child-switcher.md) |
-| BBA-146 | Routines (Parents App) | 0.2 (01/12/2026) — đồng bộ với Drive `[FRS] BBA-146-4.1.2.01_Routines_V0.2_VI.docx` | [FRS-BBA-146-routines-parents-app.md](FRS-BBA-146-routines-parents-app.md) |
+| BBA-145 | Child Switcher | 0.2 (03/12/2026, BA đã duyệt) — đồng bộ với Drive `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.2_VI.docx` | [FRS-BBA-145-child-switcher.md](FRS-BBA-145-child-switcher.md) · Bản tiếng Anh (EN V0.1, 05/12/2026, đồng bộ với Drive `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.1_EN.docx`): [FRS-BBA-145-child-switcher.EN.md](FRS-BBA-145-child-switcher.EN.md) |
+| BBA-146 | Routines (Parents App) | 0.2 (01/12/2026) — đồng bộ với Drive `[FRS] BBA-146-4.1.2.01_Routines_V0.2_VI.docx` | [FRS-BBA-146-routines-parents-app.md](FRS-BBA-146-routines-parents-app.md) · Bản tiếng Anh (EN V0.1, 05/12/2026, đồng bộ với Drive `[FRS] BBA-146-4.1.2.01_Routines_V0.1_EN.docx`): [FRS-BBA-146-routines-parents-app.EN.md](FRS-BBA-146-routines-parents-app.EN.md) |
 | BBA-148 | Routines – Bulk Record | 0.2 (01/12/2026, bản viết lại theo nguồn, BA đã review) — đồng bộ với Drive `[FRS] BBA-148-4.2.1.04_Routines_Bulk_Record_V0.2_VI.docx` | [FRS-BBA-148-routines-bulk-record.md](FRS-BBA-148-routines-bulk-record.md) |
 | BBA-149 | Handover Photo Capture | 0.2 (01/12/2026, viết lại theo nguồn) — đồng bộ với Drive `[FRS] BBA-149-4.4.1.03_Handover_Photo_Capture_V0.2_VI.docx` | [FRS-BBA-149-handover-photo-capture.md](FRS-BBA-149-handover-photo-capture.md) |
 | BBA-150 | Authorised Pickup Verification | 0.2 (01/12/2026, viết lại theo nguồn) — đồng bộ với Drive `[FRS] BBA-150-4.4.1.04_Authorised_Pickup_Verification_V0.2_VI.docx` | [FRS-BBA-150-authorised-pickup-verification.md](FRS-BBA-150-authorised-pickup-verification.md) |

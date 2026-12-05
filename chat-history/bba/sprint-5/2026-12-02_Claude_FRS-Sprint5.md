@@ -421,3 +421,11 @@ Theo quy trình: xóa BBA-114 V0.3 trên Drive, đưa BBA-114 V0.4 (bản nháp 
 ## Claude (05/12)
 
 Dịch 2 tài liệu sang tiếng Anh bằng cách giữ nguyên file Word của BA (định dạng, bảng, mã FR/BR/AC), thay chữ theo từng đoạn: 262 đoạn duy nhất, không còn chữ tiếng Việt. Từ vựng: child, parent, class, teacher, staff member, Centre, Brand; giữ tên tính năng và field tiếng Anh (Routines, Time it happened…). Ngày đổi sang dạng "03 Dec 2026". Ghi nhận bản VI "done" của BBA-145 khác bản đang có trên Drive (V0.2) và còn vài điểm cần BA xem lại (xem phản hồi). Bản EN gửi BA duyệt; chưa đưa lên Drive hay git.
+
+## Người dùng (05/12)
+
+> Ok duyệt, update bản EN lên Drive.
+
+## Claude (05/12)
+
+Đưa 2 bản tiếng Anh lên Drive (chưa có bản EN cũ nên không xóa gì): `[FRS] BBA-145-4.1.1.01_Child_Switcher_V0.1_EN.docx` và `[FRS] BBA-146-4.1.2.01_Routines_V0.1_EN.docx`. Đồng bộ md `.EN.md` và README trên git. Không đụng bản VI trên Drive.
