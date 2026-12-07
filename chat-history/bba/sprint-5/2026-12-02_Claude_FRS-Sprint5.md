@@ -453,3 +453,11 @@ So file BA gửi với file trên Drive: nội dung chỉ khác ở từ ngữ; 
 ## Claude (07/12)
 
 Dựng lại BBA-149 từ toàn bộ chữ của BA vào đúng mẫu định dạng (như BBA-148). Chuẩn hóa: tiêu đề US và mã UI dạng "BBA-149: US-001 - tên"; "Mức sẵn sàng:" có dấu hai chấm; "Người rà soát"; phiên bản 0.2 cho khớp tên file trên Drive (file BA ghi 0.1). Giữ nguyên từ ngữ, tiêu đề tiếng Việt, mục 7 Câu hỏi mở (OQ-01). Kiểm tra mã liên tục, độ phủ AC, không còn tham chiếu treo. Xóa bản cũ trên Drive, đưa bản mới lên; đồng bộ md và README.
+
+## Người dùng (07/12)
+
+> BBA-149: loại bỏ các thông tin liên quan đến việc trẻ đi bus.
+
+## Claude (07/12)
+
+Bỏ luồng thay thế lọc theo xe buýt, BR-002 (bộ lọc xe buýt, tài xế, phụ xe, Q-75-10, BR-ATT-008) và AC-003 (xe buýt A có 7 trẻ). Đánh lại mã: BR-003..005 thành BR-002..004, AC-004..006 thành AC-003..005. Thêm vào ngoài phạm vi "Check-in, check-out trẻ đi xe buýt (HISUINTERN-583)" (tô vàng). Kiểm tra mã liên tục, không còn chữ xe buýt. Gửi BA duyệt; chưa đưa lên Drive.
