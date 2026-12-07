@@ -1,7 +1,7 @@
-# Functional Requirements Specification — Chụp ảnh bàn giao trẻ
+# Functional Requirements Specification — Handover Photo Capture
 
 **Dự án:** Busy Bees Asia SMS · **Module:** Attendance App (iPad tại cổng) — Kiosk · **Tính năng:** BBA-149 Handover photo capture  
-**Mã tài liệu:** FRS-4.4.1.03_Handover_Photo_Capture · **Sprint:** 5 · **Phiên bản:** 0.2 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 01/12/2026  
+**Mã tài liệu:** FRS-4.4.1.03_Handover_Photo_Capture · **Sprint:** 5 · **Phiên bản:** 0.1 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 01/12/2026  
 **Người soạn:** Business Analysis · **Người rà soát:** HaiNguyen · **Người duyệt:** BBA
 
 ## 1. Kiểm soát tài liệu
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | 0.1 | 26/11/2026 | Business Analysis | Khởi tạo |  |
 
-**Mức sẵn sàng:** Tài liệu đã có User Story, yêu cầu chức năng, quy tắc nghiệp vụ, kiểm tra dữ liệu và tiêu chí nghiệm thu. Chính sách lưu ảnh còn chờ BBA xác nhận ở mục 7.
+**Mức sẵn sàng:** Tài liệu đã có User Story, yêu cầu chức năng, quy tắc nghiệp vụ, kiểm tra dữ liệu và tiêu chí nghiệm thu.
 
 ## 2. Mục đích và bối cảnh
 
@@ -20,7 +20,7 @@ Mỗi lần nhận trẻ (check-in) hoặc trả trẻ (check-out) tại cổng,
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Chụp ảnh bắt buộc khi nhận hoặc trả trẻ. Nhân viên có thể đổi camera, xem lại ảnh và chụp lại trước khi lưu. Hệ thống lưu ảnh cùng bản ghi điểm danh và hiển thị ảnh bàn giao trên Parents App. | Chọn người đưa (HISUINTERN-581) và người đón (BBA-150, HISUINTERN-582). Đo nhiệt độ (BBA-151) và hủy bản ghi điểm danh (SRS ATT 2.5). Xem và xuất ảnh trên SMS Web. Nhận diện khuôn mặt nằm ngoài Phase 1 (SRS CHF 1.2). |
+| Chụp ảnh bắt buộc khi nhận hoặc trả trẻ. Nhân viên có thể đổi camera, xem lại ảnh và chụp lại trước khi lưu. Hệ thống lưu ảnh cùng bản ghi điểm danh và hiển thị ảnh bàn giao trên Parents App. | Chọn người đưa (HISUINTERN-581) và người đón (BBA-150, HISUINTERN-582). Đo nhiệt độ (BBA-151) và hủy bản ghi điểm danh (SRS ATT 2.5). Xem và xuất ảnh trên SMS Web. Nhận diện khuôn mặt nằm ngoài Phase 1 (SRS CHF 1.2). Check-in, check-out trẻ đi xe buýt (HISUINTERN-583). |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
@@ -49,7 +49,7 @@ Là nhân viên tại cổng, tôi muốn chụp ảnh trẻ cùng người đư
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-001 | Mỗi lần check-in hoặc check-out cần một ảnh bàn giao. Hệ thống chỉ lưu bản ghi khi đã có ảnh (SRS ATT 2.2, 2.3; BR-ATT-006). |
-| FR-002 | Hệ thống mở camera toàn màn hình để nhân viên chụp ảnh, chuyển giữa camera trước và sau, chụp lại và lưu ảnh (SRS ATT 2.2). |
+| FR-002 | Hệ thống mở camera để nhân viên chụp ảnh, chụp lại và lưu ảnh (SRS ATT 2.2). |
 | FR-003 | Hệ thống lưu ảnh bàn giao cùng bản ghi điểm danh tương ứng của trẻ (Plane BBA-149). |
 | FR-004 | Trên Parents App, phụ huynh có thể xem ảnh bàn giao của con mình ở lượt check-in và lượt check-out (S4-Q Q-81-02; SRS PAR 3.1). |
 
@@ -59,12 +59,11 @@ Là nhân viên tại cổng, tôi muốn chụp ảnh trẻ cùng người đư
 2. Nhân viên mở camera và chụp ảnh trẻ cùng người đưa hoặc người đón (FR-001; FR-002).
 3. Nhân viên xem ảnh vừa chụp rồi chọn dùng ảnh hoặc chụp lại (FR-002).
 4. Nhân viên lưu lượt check-in hoặc check-out. Hệ thống lưu ảnh cùng bản ghi điểm danh tương ứng (FR-003; BR-001).
-5. Phụ huynh xem ảnh bàn giao của con trên Parents App (FR-004; BR-004).
+5. Phụ huynh xem ảnh bàn giao của con trên Parents App (FR-004; BR-003).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. Với trẻ đi xe buýt, nhân viên lọc danh sách theo xe rồi check-in hoặc check-out lần lượt từng trẻ. Mỗi trẻ có một ảnh riêng chụp cùng phụ xe (BR-002).
-2. Nhân viên có thể chuyển giữa camera trước và camera sau trước khi chụp (FR-002).
+1. Nhân viên có thể chuyển giữa camera trước và camera sau trước khi chụp (FR-002).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
@@ -75,10 +74,9 @@ Là nhân viên tại cổng, tôi muốn chụp ảnh trẻ cùng người đư
 | BR ID | Quy tắc |
 |---|---|
 | BR-001 | Mỗi lượt check-in hoặc check-out lưu một ảnh bàn giao và thời điểm thực hiện lượt đó (SRS ATT BR-ATT-006; SRS OPS BR-OPS-005). |
-| BR-002 | Bộ lọc xe buýt hiển thị trẻ đi cùng xe. Nhân viên thực hiện check-in hoặc check-out riêng cho từng trẻ, với một bản ghi và một ảnh riêng. Khi xe đến, tài xế là người giao trẻ. Khi trẻ về, phụ xe của công ty xe buýt là người nhận trẻ. Giáo viên chụp ảnh từng trẻ cùng phụ xe khi xe đến và trước khi xe đi. Quy định check-in theo nhóm trong SRS ATT BR-ATT-008 khác với phản hồi Q-75-10 (S4-Q). Áp dụng phản hồi Q-75-10. |
-| BR-003 | Tên nhân viên thực hiện thao tác không được ghi trên ảnh hoặc trong bản ghi điểm danh (SRS ATT BR-ATT-004). |
-| BR-004 | Phụ huynh chỉ được xem ảnh bàn giao của con mình (S4-Q Q-81-02; SRS PAR BR-PAR-003). |
-| BR-005 | Khi bản ghi điểm danh đã được chuyển lên SMS, nhân viên không thể sửa hoặc xóa bản ghi hay ảnh đi kèm trên iPad. Nếu cần hủy bản ghi, nhân viên gửi yêu cầu hủy (SRS ATT BR-ATT-018, BR-ATT-019). |
+| BR-002 | Tên nhân viên thực hiện thao tác không được ghi trên ảnh hoặc trong bản ghi điểm danh (SRS ATT BR-ATT-004). |
+| BR-003 | Phụ huynh chỉ được xem ảnh bàn giao của con mình (S4-Q Q-81-02; SRS PAR BR-PAR-003). |
+| BR-004 | Khi bản ghi điểm danh đã được chuyển lên SMS, nhân viên không thể sửa hoặc xóa bản ghi hay ảnh đi kèm trên iPad. Nếu cần hủy bản ghi, nhân viên gửi yêu cầu hủy (SRS ATT BR-ATT-018, BR-ATT-019). |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
@@ -111,10 +109,9 @@ Là nhân viên tại cổng, tôi muốn chụp ảnh trẻ cùng người đư
 |---|---|---|---|---|
 | AC-001 | Emma chưa có bản ghi check-in. | Nhân viên chọn lưu check-in khi chưa chụp ảnh. | Hệ thống yêu cầu chụp ảnh trước khi lưu. | FR-001;VAL-001 |
 | AC-002 | Nhân viên đã chụp ảnh nhưng ảnh bị mờ. | Nhân viên chụp lại ảnh rồi lưu. | Bản ghi check-in lưu ảnh mới. | FR-002;BR-001 |
-| AC-003 | Xe buýt A có 7 trẻ. | Nhân viên lọc danh sách theo xe buýt A và thực hiện check-in. | Nhân viên lưu từng trẻ riêng. Mỗi trẻ có một bản ghi check-in và một ảnh bàn giao. | BR-002 |
-| AC-004 | Emma đã check-out lúc 17:30 và có ảnh bàn giao. | Mẹ Emma mở mục Attendance trên Parents App. | Mẹ Emma thấy ảnh bàn giao lúc check-out của Emma. Quyền xem ảnh giới hạn ở con mình. | FR-003;FR-004;BR-004;DATA-001 |
-| AC-005 | Bản ghi check-in của Emma đã được chuyển lên SMS. | Nhân viên muốn thay ảnh bàn giao trên iPad. | Ảnh đã lưu không thể sửa trên iPad. Nhân viên gửi yêu cầu hủy bản ghi. | BR-005 |
-| AC-006 | Nhân viên đã check-in Emma. | Nhân viên mở bản ghi điểm danh. | Bản ghi không hiển thị tên nhân viên đã thực hiện thao tác. | BR-003 |
+| AC-003 | Emma đã check-out lúc 17:30 và có ảnh bàn giao. | Mẹ Emma mở mục Attendance trên Parents App. | Mẹ Emma thấy ảnh bàn giao lúc check-out của Emma. Quyền xem ảnh giới hạn ở con mình. | FR-003;FR-004;BR-003;DATA-001 |
+| AC-004 | Bản ghi check-in của Emma đã được chuyển lên SMS. | Nhân viên muốn thay ảnh bàn giao trên iPad. | Ảnh đã lưu không thể sửa trên iPad. Nhân viên gửi yêu cầu hủy bản ghi. | BR-004 |
+| AC-005 | Nhân viên đã check-in Emma. | Nhân viên mở bản ghi điểm danh. | Bản ghi không hiển thị tên nhân viên đã thực hiện thao tác. | BR-002 |
 
 #### Dependencies (Phụ thuộc)
 

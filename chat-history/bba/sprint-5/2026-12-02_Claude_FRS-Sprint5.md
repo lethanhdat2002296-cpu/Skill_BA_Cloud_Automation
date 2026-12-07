@@ -461,3 +461,11 @@ Dựng lại BBA-149 từ toàn bộ chữ của BA vào đúng mẫu định d�
 ## Claude (07/12)
 
 Bỏ luồng thay thế lọc theo xe buýt, BR-002 (bộ lọc xe buýt, tài xế, phụ xe, Q-75-10, BR-ATT-008) và AC-003 (xe buýt A có 7 trẻ). Đánh lại mã: BR-003..005 thành BR-002..004, AC-004..006 thành AC-003..005. Thêm vào ngoài phạm vi "Check-in, check-out trẻ đi xe buýt (HISUINTERN-583)" (tô vàng). Kiểm tra mã liên tục, không còn chữ xe buýt. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (07/12)
+
+> Ok duyệt, update lên Drive.
+
+## Claude (07/12)
+
+Trước khi thay file: BA đã sửa file BBA-149 trên Drive lúc 03:18 (đổi tên thành V0.1; tiêu đề về "Handover Photo Capture"; phiên bản 0.1; bỏ câu "Chính sách lưu ảnh còn chờ BBA xác nhận ở mục 7"; FR-002 bỏ "toàn màn hình" và "chuyển giữa camera trước và sau"). Gộp các chỉnh sửa đó vào bản bỏ xe buýt (không tô vàng), xóa file cũ, đưa lên với tên `[FRS] BBA-149-4.4.1.03_Handover_Photo_Capture_V0.1_VI.docx`; đồng bộ md và README.
