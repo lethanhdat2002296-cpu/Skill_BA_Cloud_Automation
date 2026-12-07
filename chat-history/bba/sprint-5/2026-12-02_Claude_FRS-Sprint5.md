@@ -445,3 +445,11 @@ BA đã tạo thư mục con trên Drive (Done cho bản VI đã hoàn thiện, 
 ## Claude (07/12)
 
 So file BA gửi với file trên Drive: nội dung chỉ khác ở từ ngữ; file BA và file Drive đều bị lệch định dạng so với mẫu Sprint 4 (tiêu đề và đề mục mất đậm, đổi font do mở lại qua trình soạn thảo). Dựng lại tài liệu từ toàn bộ chữ của BA vào đúng mẫu: tiêu đề đậm, đề mục đậm màu xanh, bảng theo mẫu. Chuẩn hóa hình thức: "Mức sẵn sàng:" có dấu hai chấm, tiêu đề US và mã UI theo dạng "BBA-148: US-002 - tên" như BBA-145/146, "Người review" thành "Người rà soát" cho khớp BBA-145. Giữ nguyên từ ngữ, tiêu đề tiếng Việt và mọi nội dung BA đã sửa. Xóa bản cũ trên Drive, đưa bản mới lên; đồng bộ md và README. Còn mở: mã OQ-01, 02, 03, 04, 06 vẫn nhắc trong tài liệu nhưng không có mục câu hỏi mở.
+
+## Người dùng (07/12)
+
+> Gửi BBA-149 bản BA biên tập: update theo file này và check format tài liệu.
+
+## Claude (07/12)
+
+Dựng lại BBA-149 từ toàn bộ chữ của BA vào đúng mẫu định dạng (như BBA-148). Chuẩn hóa: tiêu đề US và mã UI dạng "BBA-149: US-001 - tên"; "Mức sẵn sàng:" có dấu hai chấm; "Người rà soát"; phiên bản 0.2 cho khớp tên file trên Drive (file BA ghi 0.1). Giữ nguyên từ ngữ, tiêu đề tiếng Việt, mục 7 Câu hỏi mở (OQ-01). Kiểm tra mã liên tục, độ phủ AC, không còn tham chiếu treo. Xóa bản cũ trên Drive, đưa bản mới lên; đồng bộ md và README.
