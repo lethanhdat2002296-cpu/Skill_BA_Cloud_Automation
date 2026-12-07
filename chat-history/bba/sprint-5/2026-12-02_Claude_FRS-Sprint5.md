@@ -501,3 +501,11 @@ File BBA-151 trên Drive không đổi kể từ bản dùng để sửa (06:56)
 ## Claude (07/12)
 
 BBA-151: FR-002 thành "yêu cầu nhiệt độ khi check-out"; VAL-001 áp dụng cho check-in và check-out; luồng ngoại lệ, bảng UI (bắt buộc khi check-in và check-out), phạm vi, tổng quan, nguồn Scope BA cập nhật theo; thêm AC-007 (lưu check-out khi chưa có nhiệt độ thì không lưu). Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (07/12)
+
+> Mô tả lần cuối BBA-151: (1) chỉ ghi nhận đo nhiệt độ của trẻ tại cổng cho 2 trường hợp check-in, check-out; (2) bỏ FR-004 (hiển thị các lần đo), Attendance App không quan tâm đo mấy lần; (3) FR-003 tham khảo FRS BBA-74 Temperature Readings v0.2 xem ngưỡng gì.
+
+## Claude (07/12)
+
+BBA-74 (Signed-off 02/12/2026) BR-002: ngưỡng sốt theo quốc gia, mặc định 37.5°C; số đo trên ngưỡng hiện đỏ, thông báo cho giáo viên và CD qua Teacher app, CD app, SMS, nội dung "{Child Name} – {Class Name} has a temperature above the fever threshold of {X}°C. Current temperature: {Y}°C."; BR-006: nhận 36.0–40.0°C bước 0.1. Viết lại BBA-151: bỏ FR-004, bước hiển thị trong ngày, AC thêm lần đo; BR-001 chỉ ghi nhận khi check-in, check-out; luồng chính gộp check-in, check-out; FR-003, BR-004 theo BBA-74 (trên ngưỡng, ghi chú khác SRS "bằng hoặc trên"); thêm BR-006, VAL-002, AC-007 (37.5 không sốt), AC-008 (41.0 không lưu) theo BBA-74 BR-006, bỏ mục Câu hỏi mở OQ-01; bỏ nguồn không dùng (SRS CHF, SRS PAR). Gửi BA duyệt.
