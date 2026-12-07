@@ -525,3 +525,7 @@ File BBA-151 trên Drive có lần lưu lúc 07:18 nhưng nội dung không đ�
 ## Claude (07/12)
 
 BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đúng mẫu định dạng; chuẩn hóa tiêu đề US và mã UI dạng "BBA-151: US-001 - tên", "Mức sẵn sàng:"; sửa lỗi gõ "Phiên bản: 0." thành 0.2; tiêu đề tài liệu giữ tên tiếng Anh "Gate Temperature Entry" như BBA-149, BBA-150 (file BA ghi "Ghi nhận nhiệt độ tại cổng"). Xóa bản cũ trên Drive, đưa bản mới lên; đồng bộ md và README.
+
+## 07/12/2026 — BBA-114: tái cấu trúc 4 US (nháp chờ duyệt)
+- User: gộp US-001 (danh sách) và US-002 (import/xóa); chỉ lọc, không tìm kiếm; xóa template Draft/Scheduled phải duyệt, duyệt sau ngày hiệu lực thì không có hiệu lực; US quản lý object (thêm/sửa/xóa Domain, Sub-domain, Objective; tối thiểu 1-1-1; copy năm sau kèm Centre, ở Draft; sắp xếp); US Centre (thêm/xóa; không xóa Centre đã có lớp chấm điểm khi Published; bỏ rule thêm Centre); US log.
+- Claude: dựng bản nháp dựa trên bản Drive user sửa ngày 07/12 08:38; 4 US, 18 FR, 21 BR, 8 VAL, 5 DATA, 34 AC; highlight phần thay đổi. Chưa đưa lên Drive.
