@@ -485,3 +485,11 @@ Dựng lại BBA-150 từ toàn bộ chữ của BA vào đúng mẫu định d�
 ## Claude (07/12)
 
 Lấy bản BBA-151 mới nhất trên Drive (BA sửa lúc 06:56), sửa: FR-002 thành nhập nhiệt độ khi check-out; BR-001 chỉ đo tại cổng khi check-in, check-out, không thêm lần đo khác (ghi khác SRS ATT BR-ATT-013); bỏ luồng đo thêm trong ngày, nhãn lần đo (On arrival, After nap…), thay bằng lượt đo (check-in hoặc check-out); sửa mục đích, phạm vi (đo thêm trong ngày đưa ra ngoài phạm vi), tác nhân, tổng quan, User Story, DATA-001, AC-005, thêm AC-006, thuật ngữ, nguồn Scope BA, phụ thuộc check-out. Chuẩn hóa định dạng như BBA-148..150. Gửi BA duyệt; chưa đưa lên Drive.
+
+## Người dùng (07/12)
+
+> Ok duyệt, update lên Drive.
+
+## Claude (07/12)
+
+File BBA-151 trên Drive không đổi kể từ bản dùng để sửa (06:56). Xóa bản cũ, đưa bản đã duyệt (không tô vàng) lên với tên `[FRS] BBA-151-4.4.1.05_Gate_Temperature_Entry_V0.2_VI.docx`; đồng bộ md và README.
