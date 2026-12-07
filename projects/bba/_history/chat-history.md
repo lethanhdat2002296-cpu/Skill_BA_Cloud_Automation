@@ -533,3 +533,9 @@
 **Hỏi:** Khách trả lời câu hỏi BBA-72: (1) chặn không cho tiếp tục khi lớp mới vượt sĩ số tối đa; (2) danh sách lớp cũ ghi trẻ nào đã chuyển và chuyển sang lớp nào; (3) hệ thống cho trẻ ở lại cùng level, trường quyết định việc lên lớp, không tự động / không bắt buộc lên lớp, áp dụng cả K2, Infant, Playgroup. File EN user gửi là bản mới nhất khách đã xem → sửa trên đó, dịch lại sang VI, update Drive.
 
 **Trả lời:** Lấy file EN user gửi làm gốc (có "Approved by: BA Manager", ô Behaviour của Class › History để trống). Sửa: BR-008 vượt sĩ số thì không tiếp tục được, thêm VAL-003 (thông báo, khoá Continue), luồng ngoại lệ 4, AC-009; BR-009 + UI + AC-011: lớp cũ đánh dấu trẻ đã chuyển kèm lớp mới; thêm BR-011 (trường quyết định, không tự động, trẻ ở lại được, cả K2 / Infant / Playgroup) và AC-015. Dịch toàn bộ sang VI. Drive (không có sửa mới từ 27/11): VI → 1x-sipu6ne-TxLVEbMvPc0dL0FfXAwf4w (thư mục 1vqr-4orV…), EN → 1y3P0ubkaU9lijwfE8yQ_vCxCzHOYqw_t (thư mục 1KqkgghH…); file cũ vào thùng rác; commit Git. Không cập nhật Plane.
+
+## 07/12/2026 — Change log BBA-72
+
+**Hỏi:** Cho phần change log thay đổi của BBA-72 để ghi ở đầu mục (Kiểm soát tài liệu).
+
+**Trả lời:** Đưa dòng change log (EN + VI) cho phiên bản 0.2, ngày 07/12/2026: vượt sĩ số thì chặn (BR-008, VAL-003, AC-009); lớp cũ đánh dấu trẻ đã chuyển kèm lớp mới (BR-009, AC-011); trường quyết định lên lớp, không tự động, trẻ ở lại được cả K2 / Infant / Playgroup (BR-011, AC-015). Chưa sửa file, chờ user tự ghi hoặc bảo cập nhật.
