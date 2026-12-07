@@ -505,14 +505,14 @@
       "note": "Cột Temperatures chỉ hiển thị (bỏ link Add reading) theo wireframe BBA-73 của user. File cũ 1eGQdzd65E_6kBQH5tH1YtCdtvZr_nA-x trong thùng rác."
     },
     "FSD/Sprint 4/BBA-72_Bulk_Class_Promotion_VI": {
-      "file_id": "1ixzxP1n2W6R8mB1cHS_fSsjNRJq9KTk1",
-      "url": "https://drive.google.com/file/d/1ixzxP1n2W6R8mB1cHS_fSsjNRJq9KTk1/view",
-      "folder_id": "1uZpPo7_llnNwvzQrLIbVcp8sYXk3jkwn",
+      "file_id": "1x-sipu6ne-TxLVEbMvPc0dL0FfXAwf4w",
+      "url": "https://drive.google.com/file/d/1x-sipu6ne-TxLVEbMvPc0dL0FfXAwf4w/view",
+      "folder_id": "1vqr-4orVQTgkA0oXESBlLpo5pVwl1PlV",
       "title": "[FRS] BBA-72-3.1.5.01_Bulk_Class_Promotion_V0.1_VI.docx",
       "version": "0.1",
-      "source_sha256": "0e8901c49a12968980d7d258d9fc9124659a866ec3383ca85d1deeb6e6158eeb",
-      "synced_at": "2026-11-27T09:29:52+00:00",
-      "note": "27/11/2026: gộp sửa của user trên Drive 26/11 08:11 và 27/11 09:21 (Bulk Class Promotion, bỏ Retry, bỏ OQ); đánh số lại AC; sửa lỗi gõ. Comment chị Hải đã được user resolve, không gắn lại. File cũ 1QB6mSpP… trong thùng rác. Không cập nhật Plane."
+      "source_sha256": "c49344a03942b020c4baf5228d4d02d69cf0501b643dff5a74df1659705dbfde",
+      "synced_at": "2026-12-07T04:53:34+00:00",
+      "note": "07/12/2026: theo bản EN khách đã xem (user gửi) + 3 trả lời của khách: vượt sĩ số thì chặn; lớp cũ đánh dấu trẻ đã chuyển và lớp mới; trường quyết định lên lớp, không tự động, trẻ có thể ở lại (cả K2, Infant, Playgroup). VI dịch lại từ EN. File cũ trong thùng rác. Không cập nhật Plane."
     },
     "FSD/Sprint 4/BBA-67_Child_Record_Tabs_VI": {
       "file_id": "1XtRibOOx2_60chXyEFArAgWkSAPrhfSu",
@@ -545,14 +545,14 @@
       "note": "30/11/2026: theo 2 file EN user gửi (BBA-73: cột Attendance, định nghĩa Still at the centre / In building; BBA-74: ngưỡng sốt theo quốc gia, mặc định 37.5 °C, thông báo cho giáo viên và CD; Sign-off by BBA); BBA-73 VI gộp sửa trên Drive 27/11 06:44. File cũ trong thùng rác. Không cập nhật Plane."
     },
     "FSD/Sprint 4/BBA-72_Bulk_Class_Promotion_EN": {
-      "file_id": "1DOiw_vxvi9s76a5HRfP94nm4d9YCI1En",
-      "url": "https://drive.google.com/file/d/1DOiw_vxvi9s76a5HRfP94nm4d9YCI1En/view",
+      "file_id": "1y3P0ubkaU9lijwfE8yQ_vCxCzHOYqw_t",
+      "url": "https://drive.google.com/file/d/1y3P0ubkaU9lijwfE8yQ_vCxCzHOYqw_t/view",
       "folder_id": "1KqkgghHymUu7T9_xco51AIjnoSufVg7_",
       "title": "[FRS] BBA-72-3.1.5.01_Bulk_Class_Promotion_V0.1_EN.docx",
       "version": "0.1",
-      "source_sha256": "816f1a94f8b9841889fc0c6fdb2e4dc2f839a6e40ec4468a57cd4badeaf3d2b5",
-      "synced_at": "2026-11-27T09:29:52+00:00",
-      "note": "27/11/2026: bản tiếng Anh dịch từ bản VI mới nhất. Không cập nhật Plane."
+      "source_sha256": "f9c9d299db1e729e2f4ca3e7d76c37bd8489f99044dc93d569c88bb70fb38b0e",
+      "synced_at": "2026-12-07T04:53:34+00:00",
+      "note": "07/12/2026: theo bản EN khách đã xem (user gửi) + 3 trả lời của khách: vượt sĩ số thì chặn; lớp cũ đánh dấu trẻ đã chuyển và lớp mới; trường quyết định lên lớp, không tự động, trẻ có thể ở lại (cả K2, Infant, Playgroup). VI dịch lại từ EN. File cũ trong thùng rác. Không cập nhật Plane."
     }
   },
   "folders_used": {
@@ -1521,6 +1521,30 @@
       "note": "30/11/2026: gộp sửa của user trên Drive 07:08 và 07:10 (bỏ mục Câu hỏi mở); mục 5 theo format Phân hệ / Chức năng / Mô tả / User Story; BR-003 viết lại; bỏ BR thứ tự Enrichment; BR các khối Finance mô tả một câu. Thư mục mới 1vqr-4orV… (user đã chuyển). File cũ 12E1Gmu1… trong thùng rác. Không cập nhật Plane.",
       "key": "FSD/Sprint 4/BBA-67_Child_Record_Tabs_VI",
       "replaced_at": "2026-11-30T07:41:45+00:00"
+    },
+    {
+      "file_id": "1ixzxP1n2W6R8mB1cHS_fSsjNRJq9KTk1",
+      "url": "https://drive.google.com/file/d/1ixzxP1n2W6R8mB1cHS_fSsjNRJq9KTk1/view",
+      "folder_id": "1uZpPo7_llnNwvzQrLIbVcp8sYXk3jkwn",
+      "title": "[FRS] BBA-72-3.1.5.01_Bulk_Class_Promotion_V0.1_VI.docx",
+      "version": "0.1",
+      "source_sha256": "0e8901c49a12968980d7d258d9fc9124659a866ec3383ca85d1deeb6e6158eeb",
+      "synced_at": "2026-11-27T09:29:52+00:00",
+      "note": "27/11/2026: gộp sửa của user trên Drive 26/11 08:11 và 27/11 09:21 (Bulk Class Promotion, bỏ Retry, bỏ OQ); đánh số lại AC; sửa lỗi gõ. Comment chị Hải đã được user resolve, không gắn lại. File cũ 1QB6mSpP… trong thùng rác. Không cập nhật Plane.",
+      "key": "FSD/Sprint 4/BBA-72_Bulk_Class_Promotion_VI",
+      "replaced_at": "2026-12-07T04:53:34+00:00"
+    },
+    {
+      "file_id": "1DOiw_vxvi9s76a5HRfP94nm4d9YCI1En",
+      "url": "https://drive.google.com/file/d/1DOiw_vxvi9s76a5HRfP94nm4d9YCI1En/view",
+      "folder_id": "1KqkgghHymUu7T9_xco51AIjnoSufVg7_",
+      "title": "[FRS] BBA-72-3.1.5.01_Bulk_Class_Promotion_V0.1_EN.docx",
+      "version": "0.1",
+      "source_sha256": "816f1a94f8b9841889fc0c6fdb2e4dc2f839a6e40ec4468a57cd4badeaf3d2b5",
+      "synced_at": "2026-11-27T09:29:52+00:00",
+      "note": "27/11/2026: bản tiếng Anh dịch từ bản VI mới nhất. Không cập nhật Plane.",
+      "key": "FSD/Sprint 4/BBA-72_Bulk_Class_Promotion_EN",
+      "replaced_at": "2026-12-07T04:53:34+00:00"
     }
   ]
 }
