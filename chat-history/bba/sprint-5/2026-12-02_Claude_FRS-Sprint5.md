@@ -477,3 +477,11 @@ Trước khi thay file: BA đã sửa file BBA-149 trên Drive lúc 03:18 (đổ
 ## Claude (07/12)
 
 Dựng lại BBA-150 từ toàn bộ chữ của BA vào đúng mẫu định dạng. Chuẩn hóa: mã tài liệu và thuật ngữ FRD thành FRS; tiêu đề US và mã UI dạng "BBA-150: US-001 - tên"; "Mức sẵn sàng:"; "Người rà soát"; tiêu đề tài liệu giữ tên tiếng Anh "Authorised Pickup Verification" (BA vừa đổi BBA-149 về tên tiếng Anh). Giữ nguyên từ ngữ và lịch sử 0.1, 0.2 BA đã sửa. Xóa bản cũ trên Drive, đưa bản mới lên; đồng bộ md và README.
+
+## Người dùng (07/12)
+
+> BBA-151 chỉ đo nhiệt độ khi check-in và check-out tại cổng; bỏ các thông tin cho phép thêm mới hay đo trong ngày (ví dụ FR-002 "thêm lần đo nhiệt độ bất kỳ lúc nào trong ngày").
+
+## Claude (07/12)
+
+Lấy bản BBA-151 mới nhất trên Drive (BA sửa lúc 06:56), sửa: FR-002 thành nhập nhiệt độ khi check-out; BR-001 chỉ đo tại cổng khi check-in, check-out, không thêm lần đo khác (ghi khác SRS ATT BR-ATT-013); bỏ luồng đo thêm trong ngày, nhãn lần đo (On arrival, After nap…), thay bằng lượt đo (check-in hoặc check-out); sửa mục đích, phạm vi (đo thêm trong ngày đưa ra ngoài phạm vi), tác nhân, tổng quan, User Story, DATA-001, AC-005, thêm AC-006, thuật ngữ, nguồn Scope BA, phụ thuộc check-out. Chuẩn hóa định dạng như BBA-148..150. Gửi BA duyệt; chưa đưa lên Drive.
