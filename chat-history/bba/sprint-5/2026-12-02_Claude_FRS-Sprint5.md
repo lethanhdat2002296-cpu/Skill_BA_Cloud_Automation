@@ -493,3 +493,11 @@ Lấy bản BBA-151 mới nhất trên Drive (BA sửa lúc 06:56), sửa: FR-00
 ## Claude (07/12)
 
 File BBA-151 trên Drive không đổi kể từ bản dùng để sửa (06:56). Xóa bản cũ, đưa bản đã duyệt (không tô vàng) lên với tên `[FRS] BBA-151-4.4.1.05_Gate_Temperature_Entry_V0.2_VI.docx`; đồng bộ md và README.
+
+## Người dùng (07/12)
+
+> Có, bắt buộc đo nhiệt độ khi check-out luôn.
+
+## Claude (07/12)
+
+BBA-151: FR-002 thành "yêu cầu nhiệt độ khi check-out"; VAL-001 áp dụng cho check-in và check-out; luồng ngoại lệ, bảng UI (bắt buộc khi check-in và check-out), phạm vi, tổng quan, nguồn Scope BA cập nhật theo; thêm AC-007 (lưu check-out khi chưa có nhiệt độ thì không lưu). Gửi BA duyệt; chưa đưa lên Drive.
