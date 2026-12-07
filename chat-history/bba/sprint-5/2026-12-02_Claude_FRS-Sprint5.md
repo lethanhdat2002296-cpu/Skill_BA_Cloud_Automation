@@ -530,3 +530,7 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: gộp US-001 (danh sách) và US-002 (import/xóa); chỉ lọc, không tìm kiếm; xóa template Draft/Scheduled phải duyệt, duyệt sau ngày hiệu lực thì không có hiệu lực; US quản lý object (thêm/sửa/xóa Domain, Sub-domain, Objective; tối thiểu 1-1-1; copy năm sau kèm Centre, ở Draft; sắp xếp); US Centre (thêm/xóa; không xóa Centre đã có lớp chấm điểm khi Published; bỏ rule thêm Centre); US log.
 - Claude: dựng bản nháp dựa trên bản Drive user sửa ngày 07/12 08:38; 4 US, 18 FR, 21 BR, 8 VAL, 5 DATA, 34 AC; highlight phần thay đổi. Chưa đưa lên Drive.
 - User: "Ok duyệt, update lên Drive." → Claude: kiểm tra Drive không có sửa mới sau 08:38; bỏ highlight; xóa bản V0.4 cũ, đưa bản mới lên cùng thư mục; đồng bộ md và README.
+
+## 07/12/2026 — BBA-114: sửa theo comment review (nháp chờ duyệt)
+- User sửa trực tiếp trên Drive (09:28): bỏ "số objective" ở FR-001, xóa FR-006 (cảnh báo trước publish), bỏ nguồn FR-005/FR-007, Sub-domain bắt buộc trong file mẫu, bỏ câu cuối BR-007. 9 comment: BR-007 không giới hạn Scheduled; viết rõ BR-009, BR-010; BR-011..013 trùng FR; gộp FR thêm/sửa/xóa với FR sắp xếp; nghiên cứu sửa Scheduled → về bản nháp, ghi đè nháp hiện có.
+- Claude: giữ các chỗ user sửa; gộp nội dung BR-011..013 vào FR rồi bỏ; gộp FR-010/011; viết lại BR-009/BR-010 kèm ví dụ; thêm FR chuyển Scheduled về Draft; đề xuất VAL chặn trùng ngày hiệu lực giữa các bản Scheduled; đánh số lại. Chưa đưa lên Drive.
