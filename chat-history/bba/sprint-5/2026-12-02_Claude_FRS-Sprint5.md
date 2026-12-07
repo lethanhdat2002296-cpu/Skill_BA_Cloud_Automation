@@ -437,3 +437,11 @@ Dịch 2 tài liệu sang tiếng Anh bằng cách giữ nguyên file Word của
 ## Claude (05/12)
 
 BA đã tạo thư mục con trên Drive (Done cho bản VI đã hoàn thiện, EN cho bản tiếng Anh); đưa file mới vào đúng thư mục của file cũ. Sửa 4 điểm lệch của BBA-145 trên nền file VI "done" của BA: VAL-001 thống nhất với AC-009 (ẩn thông tin trẻ, báo "This information is not available.", đưa về danh sách trẻ); FR-005 giữ trẻ và màn hình đang xem (bỏ "quay lại màn hình home"); BR-003 viết rõ không còn thông tin của trẻ trước, kể cả lúc đang tải; bỏ khoảng trắng thừa ở FR-004, FR-005. Phiên bản 0.2 (đồng bộ tên file trên Drive), footer v0.2. Giữ nguyên các chỉnh sửa khác của BA (bỏ Phụ lục B, bỏ ví dụ ở FR-001, BR-002). Xóa bản VI V0.2 cũ và EN V0.1 trên Drive, đưa VI V0.2 và EN V0.2 lên; đồng bộ md và README. BBA-146 chưa sửa.
+
+## Người dùng (07/12)
+
+> Gửi BBA-148 V0.2 đã điều chỉnh từ ngữ, update lên Drive theo tài liệu; xem lại format, thấy đang dùng format sai.
+
+## Claude (07/12)
+
+So file BA gửi với file trên Drive: nội dung chỉ khác ở từ ngữ; file BA và file Drive đều bị lệch định dạng so với mẫu Sprint 4 (tiêu đề và đề mục mất đậm, đổi font do mở lại qua trình soạn thảo). Dựng lại tài liệu từ toàn bộ chữ của BA vào đúng mẫu: tiêu đề đậm, đề mục đậm màu xanh, bảng theo mẫu. Chuẩn hóa hình thức: "Mức sẵn sàng:" có dấu hai chấm, tiêu đề US và mã UI theo dạng "BBA-148: US-002 - tên" như BBA-145/146, "Người review" thành "Người rà soát" cho khớp BBA-145. Giữ nguyên từ ngữ, tiêu đề tiếng Việt và mọi nội dung BA đã sửa. Xóa bản cũ trên Drive, đưa bản mới lên; đồng bộ md và README. Còn mở: mã OQ-01, 02, 03, 04, 06 vẫn nhắc trong tài liệu nhưng không có mục câu hỏi mở.
