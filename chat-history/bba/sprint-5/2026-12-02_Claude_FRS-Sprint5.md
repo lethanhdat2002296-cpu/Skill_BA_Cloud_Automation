@@ -469,3 +469,11 @@ Bỏ luồng thay thế lọc theo xe buýt, BR-002 (bộ lọc xe buýt, tài x
 ## Claude (07/12)
 
 Trước khi thay file: BA đã sửa file BBA-149 trên Drive lúc 03:18 (đổi tên thành V0.1; tiêu đề về "Handover Photo Capture"; phiên bản 0.1; bỏ câu "Chính sách lưu ảnh còn chờ BBA xác nhận ở mục 7"; FR-002 bỏ "toàn màn hình" và "chuyển giữa camera trước và sau"). Gộp các chỉnh sửa đó vào bản bỏ xe buýt (không tô vàng), xóa file cũ, đưa lên với tên `[FRS] BBA-149-4.4.1.03_Handover_Photo_Capture_V0.1_VI.docx`; đồng bộ md và README.
+
+## Người dùng (07/12)
+
+> Gửi BBA-150 V0.2 bản BA biên tập: update BBA-150.
+
+## Claude (07/12)
+
+Dựng lại BBA-150 từ toàn bộ chữ của BA vào đúng mẫu định dạng. Chuẩn hóa: mã tài liệu và thuật ngữ FRD thành FRS; tiêu đề US và mã UI dạng "BBA-150: US-001 - tên"; "Mức sẵn sàng:"; "Người rà soát"; tiêu đề tài liệu giữ tên tiếng Anh "Authorised Pickup Verification" (BA vừa đổi BBA-149 về tên tiếng Anh). Giữ nguyên từ ngữ và lịch sử 0.1, 0.2 BA đã sửa. Xóa bản cũ trên Drive, đưa bản mới lên; đồng bộ md và README.
