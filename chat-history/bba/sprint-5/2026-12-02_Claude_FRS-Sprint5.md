@@ -517,3 +517,11 @@ BBA-74 (Signed-off 02/12/2026) BR-002: ngưỡng sốt theo quốc gia, mặc đ
 ## Claude (07/12)
 
 File BBA-151 trên Drive có lần lưu lúc 07:18 nhưng nội dung không đổi so với bản đưa lên lúc 07:15. Xóa bản cũ, đưa bản chốt (không tô vàng) lên với tên `[FRS] BBA-151-4.4.1.05_Gate_Temperature_Entry_V0.2_VI.docx`; đồng bộ md và README.
+
+## Người dùng (07/12)
+
+> Gửi BBA-151 bản BA biên tập cho dễ đọc: update lại tài liệu.
+
+## Claude (07/12)
+
+BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đúng mẫu định dạng; chuẩn hóa tiêu đề US và mã UI dạng "BBA-151: US-001 - tên", "Mức sẵn sàng:"; sửa lỗi gõ "Phiên bản: 0." thành 0.2; tiêu đề tài liệu giữ tên tiếng Anh "Gate Temperature Entry" như BBA-149, BBA-150 (file BA ghi "Ghi nhận nhiệt độ tại cổng"). Xóa bản cũ trên Drive, đưa bản mới lên; đồng bộ md và README.
