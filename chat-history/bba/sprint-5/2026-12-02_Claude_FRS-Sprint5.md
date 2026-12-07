@@ -509,3 +509,11 @@ BBA-151: FR-002 thành "yêu cầu nhiệt độ khi check-out"; VAL-001 áp d�
 ## Claude (07/12)
 
 BBA-74 (Signed-off 02/12/2026) BR-002: ngưỡng sốt theo quốc gia, mặc định 37.5°C; số đo trên ngưỡng hiện đỏ, thông báo cho giáo viên và CD qua Teacher app, CD app, SMS, nội dung "{Child Name} – {Class Name} has a temperature above the fever threshold of {X}°C. Current temperature: {Y}°C."; BR-006: nhận 36.0–40.0°C bước 0.1. Viết lại BBA-151: bỏ FR-004, bước hiển thị trong ngày, AC thêm lần đo; BR-001 chỉ ghi nhận khi check-in, check-out; luồng chính gộp check-in, check-out; FR-003, BR-004 theo BBA-74 (trên ngưỡng, ghi chú khác SRS "bằng hoặc trên"); thêm BR-006, VAL-002, AC-007 (37.5 không sốt), AC-008 (41.0 không lưu) theo BBA-74 BR-006, bỏ mục Câu hỏi mở OQ-01; bỏ nguồn không dùng (SRS CHF, SRS PAR). Gửi BA duyệt.
+
+## Người dùng (07/12)
+
+> Update lên Drive.
+
+## Claude (07/12)
+
+File BBA-151 trên Drive có lần lưu lúc 07:18 nhưng nội dung không đổi so với bản đưa lên lúc 07:15. Xóa bản cũ, đưa bản chốt (không tô vàng) lên với tên `[FRS] BBA-151-4.4.1.05_Gate_Temperature_Entry_V0.2_VI.docx`; đồng bộ md và README.
