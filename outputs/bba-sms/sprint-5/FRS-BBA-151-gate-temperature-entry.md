@@ -14,27 +14,27 @@
 
 ## 2. Mục đích và bối cảnh
 
-Nhân viên tại cổng dùng Attendance App để ghi nhiệt độ khi trẻ đến (check-in) và khi trẻ về (check-out). Hệ thống đánh dấu và gửi thông báo nếu số đo vượt ngưỡng sốt đã cấu hình (Plane BBA-151).
+Nhân viên tại cổng dùng Attendance App để ghi nhiệt độ khi trẻ đến (check-in) và khi trẻ về (check-out). Hệ thống đánh dấu và gửi thông báo nếu số đo vượt ngưỡng sốt đã cấu hình.
 
 ## 3. Phạm vi chức năng
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Ghi nhiệt độ bắt buộc ở cả lượt check-in và check-out tại cổng. Nhân viên có thể chọn nhanh trên bộ chọn, nhập tay hoặc lấy số đo từ nhiệt kế Bluetooth. Hệ thống đánh dấu số đo vượt ngưỡng và gửi thông báo. | Ghi nhiệt độ nhân viên khi chấm công (SRS ATT 3.1). Cấu hình ngưỡng sốt trên SMS Web do HQ Admin thực hiện. Hiển thị nhiệt độ cho phụ huynh (HISUINTERN-546). Các bước check-in khác (HISUINTERN-581) và check-out khác (HISUINTERN-582). Số lần đo trong ngày, xem và quản lý các lần đo trên SMS Web (BBA-74). |
+| Ghi nhiệt độ bắt buộc ở cả lượt check-in và check-out tại cổng. Nhân viên có thể chọn nhanh trên bộ chọn, nhập tay hoặc lấy số đo từ nhiệt kế Bluetooth. Hệ thống đánh dấu số đo vượt ngưỡng và gửi thông báo. | Cấu hình ngưỡng sốt trên SMS Web do HQ Admin thực hiện. Hiển thị nhiệt độ cho phụ huynh. Ghi nhiệt độ các lần đo khác trong ngày (trước giờ ngủ, trước giờ đón), thuộc chức năng Temperature entry trên Teacher App và Temperature readings trên SMS Web. |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
 | Tác nhân | Phạm vi | Quyền / Trách nhiệm |
 |---|---|---|
 | Nhân viên tại cổng | Trẻ thuộc Centre gắn với iPad tại cổng. | Ghi nhiệt độ của trẻ khi check-in và check-out. |
-| Giáo viên lớp, Centre Director | Centre do mình phụ trách. | Nhận thông báo khi số đo của trẻ vượt ngưỡng sốt (BBA-74 BR-002; SRS ATT 6.1). |
-| HQ Admin | Theo quốc gia. | Thiết lập ngưỡng sốt cho từng quốc gia (SRS ATT mục 2; BR-ATT-015). |
+| Giáo viên lớp, Centre Director | Centre do mình phụ trách. | Nhận thông báo khi số đo của trẻ vượt ngưỡng sốt. |
+| HQ Admin | Theo quốc gia. | Thiết lập ngưỡng sốt cho từng quốc gia. |
 
 ## 5. Tổng quan tính năng và phân rã chức năng
 
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
-| Kiosk | Nhập nhiệt độ tại cổng | Bắt buộc ghi nhiệt độ khi check-in và check-out. Hệ thống cảnh báo khi số đo vượt ngưỡng. | BBA-151: US-001 |
+| Attendance App | Nhập nhiệt độ tại cổng | Bắt buộc ghi nhiệt độ khi check-in và check-out. Hệ thống cảnh báo khi số đo vượt ngưỡng. | BBA-151: US-001 |
 
 ## 6. Yêu cầu chức năng theo User Story
 
@@ -48,13 +48,13 @@ Là nhân viên tại cổng, tôi muốn ghi nhanh nhiệt độ của trẻ kh
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-001 | Hệ thống yêu cầu ghi nhiệt độ của trẻ để hoàn tất check-in (SRS ATT 2.2; BR-ATT-012). |
-| FR-002 | Hệ thống yêu cầu ghi nhiệt độ của trẻ để hoàn tất check-out tại cổng (Scope BA; HISUINTERN-582). |
-| FR-003 | Khi số đo vượt ngưỡng sốt, hệ thống hiển thị số đo màu đỏ và gửi thông báo cho giáo viên và Centre Director (BBA-74 BR-002). |
+| FR-001 | Hệ thống yêu cầu ghi nhiệt độ của trẻ để hoàn tất check-in. |
+| FR-002 | Hệ thống yêu cầu ghi nhiệt độ của trẻ để hoàn tất check-out tại cổng. |
+| FR-003 | Khi số đo vượt ngưỡng sốt, hệ thống hiển thị số đo màu đỏ và gửi thông báo cho giáo viên và Centre Director. |
 
 #### Functional Flow - Main (Luồng chính)
 
-1. Nhân viên mở check-in hoặc check-out cho trẻ (HISUINTERN-581, HISUINTERN-582). Hệ thống yêu cầu ghi nhiệt độ (FR-001; FR-002).
+1. Nhân viên mở check-in hoặc check-out cho trẻ. Hệ thống yêu cầu ghi nhiệt độ (FR-001; FR-002).
 2. Nhân viên chọn một giá trị trên bộ chọn, nhập tay hoặc dùng số đo từ nhiệt kế Bluetooth (BR-002; BR-003; VAL-002).
 3. Nhân viên chọn lưu. Nếu số đo vượt ngưỡng sốt, hệ thống hiển thị số đo màu đỏ và gửi thông báo (FR-003; BR-004).
 
@@ -67,19 +67,19 @@ Là nhân viên tại cổng, tôi muốn ghi nhanh nhiệt độ của trẻ kh
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-001 | Attendance App ghi nhiệt độ của trẻ ở cả hai lượt tại cổng. Mỗi lần đo lưu giờ đo, giá trị và lượt đo tương ứng (check-in hoặc check-out) (Scope BA). |
-| BR-002 | Bộ chọn mở ở mức 36.5°C và hiển thị sẵn các mức 36.3–36.7°C để chọn nhanh. Thang chọn có thể bắt đầu từ 36°C và phải chọn được các mức trong khoảng 39–40°C. Chọn “Enter manually” để nhập tay (S4-Q Q-76-05; SRS ATT BR-ATT-014). |
-| BR-003 | Nếu nhiệt kế Bluetooth đã ghép nối, hệ thống tự điền số đo. Nhân viên có thể sửa giá trị này trước khi lưu (SRS ATT BR-ATT-014; S4-Q Q-76-06). |
-| BR-004 | Ngưỡng sốt được thiết lập theo từng quốc gia, mặc định 37.5°C. Nếu số đo cao hơn ngưỡng, hệ thống hiển thị số đo màu đỏ và gửi thông báo cho giáo viên và Centre Director qua Teacher App và Centre Director App, đồng thời hiển thị thông báo trên SMS. Thông báo hiển thị “{{Child Name}} – {{Class Name}} has a temperature above the fever threshold of {{X}}°C. Current temperature: {{Y}}°C.” (BBA-74 BR-002). Điều kiện cảnh báo áp dụng theo BBA-74 đã chốt là số đo phải cao hơn ngưỡng. SRS ATT BR-ATT-015 ghi điều kiện “bằng hoặc trên”. |
-| BR-005 | Dùng màu đỏ cho các trường hợp cần người xử lý, chẳng hạn số đo nhiệt độ vượt ngưỡng (SRS ATT BR-ATT-016). |
-| BR-006 | Giá trị hợp lệ nằm trong khoảng 36.0–40.0°C, tính theo bước 0.1°C (BBA-74 BR-006). |
+| BR-001 | Attendance App ghi nhiệt độ của trẻ ở cả hai lượt tại cổng. Mỗi lần đo lưu giờ đo, giá trị và lượt đo tương ứng (check-in hoặc check-out). |
+| BR-002 | Bộ chọn mở ở mức 36.5°C và hiển thị sẵn các mức 36.3–36.7°C để chọn nhanh. Thang chọn có thể bắt đầu từ 36°C và phải chọn được các mức trong khoảng 39–40°C. Nhân viên có thể nhập trực tiếp giá trị thay vì chọn trên bộ chọn. |
+| BR-003 | Nếu nhiệt kế Bluetooth đã ghép nối, hệ thống tự điền số đo. Nhân viên có thể sửa giá trị này trước khi lưu. |
+| BR-004 | Ngưỡng sốt được thiết lập theo từng quốc gia, mặc định 37.5°C. Nếu số đo cao hơn ngưỡng, hệ thống hiển thị số đo màu đỏ và gửi thông báo cho giáo viên và Centre Director qua Teacher App và Centre Director App, đồng thời hiển thị thông báo trên SMS. Thông báo hiển thị “{{Child Name}} – {{Class Name}} has a temperature above the fever threshold of {{X}}°C. Current temperature: {{Y}}°C.” |
+| BR-005 | Dùng màu đỏ cho các trường hợp cần người xử lý, chẳng hạn số đo nhiệt độ vượt ngưỡng. |
+| BR-006 | Giá trị hợp lệ nằm trong khoảng 36.0–40.0°C, tính theo bước 0.1°C. |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-001 | Nhân viên chọn lưu check-in hoặc check-out khi chưa có số đo. | Hệ thống yêu cầu nhập nhiệt độ trước khi lưu (SRS ATT BR-ATT-012; Scope BA). |
-| VAL-002 | Giá trị nhập tay nằm ngoài khoảng 36.0–40.0°C hoặc không theo bước 0.1°C. | Hệ thống không lưu lượt điểm danh và hiển thị “Check the temperature: it must be between 36.0 and 40.0 °C, in steps of 0.1.” (BBA-74 BR-006). |
+| VAL-001 | Nhân viên chọn lưu check-in hoặc check-out khi chưa có số đo. | Hệ thống yêu cầu nhập nhiệt độ trước khi lưu. |
+| VAL-002 | Giá trị nhập tay nằm ngoài khoảng 36.0–40.0°C hoặc không theo bước 0.1°C. | Hệ thống không lưu lượt điểm danh và hiển thị “Check the temperature: it must be between 36.0 and 40.0 °C, in steps of 0.1.” |
 
 #### UI Reference (Tham chiếu giao diện)
 
@@ -100,7 +100,7 @@ Là nhân viên tại cổng, tôi muốn ghi nhanh nhiệt độ của trẻ kh
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-001 | Mỗi lần đo lưu thông tin trẻ, ngày đo, giờ đo, giá trị và lượt đo tương ứng (check-in hoặc check-out) (SRS ATT BR-ATT-013; Plane BBA-151). |
+| DATA-001 | Mỗi lần đo lưu thông tin trẻ, ngày đo, giờ đo, giá trị và lượt đo tương ứng (check-in hoặc check-out). |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
@@ -115,28 +115,12 @@ Là nhân viên tại cổng, tôi muốn ghi nhanh nhiệt độ của trẻ kh
 | AC-007 | Ngưỡng sốt đã cấu hình là 37.5°C. | Nhân viên nhập số đo 37.5°C cho Emma. | Số đo giữ màu thông thường và hệ thống không gửi thông báo. | BR-004 |
 | AC-008 | Nhân viên chọn nhập nhiệt độ bằng tay. | Nhân viên nhập 41.0°C rồi chọn lưu. | Hệ thống không lưu lượt điểm danh và hiển thị “Check the temperature: it must be between 36.0 and 40.0 °C, in steps of 0.1.” | BR-006;VAL-002 |
 
-#### Dependencies (Phụ thuộc)
-
-Luồng check-in (HISUINTERN-581) và check-out (HISUINTERN-582). Cấu hình ngưỡng sốt theo quốc gia trên SMS Web. Thông báo cho giáo viên và Centre Director (BBA-74). Hiển thị nhiệt độ cho phụ huynh (HISUINTERN-546).
-
 ## 7. Phụ lục
 
 ### Phụ lục A. Thuật ngữ
 
 | Thuật ngữ | Định nghĩa trong FRS này |
 |---|---|
-| Ngưỡng sốt | Mức nhiệt độ dùng để xác định khi nào hệ thống cảnh báo sốt. Chỉ số đo cao hơn mức này mới kích hoạt cảnh báo. Ngưỡng được thiết lập theo từng quốc gia, mặc định 37.5°C (BBA-74 BR-002). |
-| Lượt đo | Lượt điểm danh gắn với số đo tại cổng, gồm check-in khi trẻ đến và check-out khi trẻ về (Scope BA). |
+| Ngưỡng sốt | Mức nhiệt độ dùng để xác định khi nào hệ thống cảnh báo sốt. Chỉ số đo cao hơn mức này mới kích hoạt cảnh báo. Ngưỡng được thiết lập theo từng quốc gia, mặc định 37.5°C. |
+| Lượt đo | Lượt điểm danh gắn với số đo tại cổng, gồm check-in khi trẻ đến và check-out khi trẻ về. |
 
-### Phụ lục B. Nguồn tham chiếu
-
-| Tên viết tắt | Tài liệu | Ghi chú |
-|---|---|---|
-| SRS ATT | BBA-SMS-SRS-Attendance-App v0.1 (14/10/2026): P1, P2, 2.1–2.5, BR-ATT-001 đến BR-ATT-051, 6.1 | Nguồn chính của Attendance App. |
-| BBA-74 | FRS BBA-74-3.2.1.02 Temperature Readings v0.2 (Signed-off, 02/12/2026): BR-002, BR-006 | Quy định về ngưỡng sốt, thông báo và khoảng nhiệt độ hợp lệ. |
-| SRS OPS | SRS Phase 1 Daily Operations: BR-OPS-001 đến BR-OPS-012 (tra qua Let Quill) | Quy tắc nhận trẻ, trả trẻ và ghi nhiệt độ dùng chung với SMS Web. |
-| S4-Q | Bảng tổng hợp câu hỏi làm rõ và phản hồi SMS Sprint 4 (BBA_SMS_S4_Tổng hợp câu hỏi phản hồi.xlsx) | Ưu tiên áp dụng phản hồi của BBA khi nội dung khác với SRS. |
-| PRD ATT | Busy Bees Asia — Attendance App, Product Requirements Document (tra qua Let Quill) | “who is here, and who is not”; iPad của Centre tại cổng. |
-| Scope BA | Scope BBA-151 do BA chốt ngày 07/12/2026 | Phạm vi gồm ghi nhiệt độ tại cổng khi check-in và check-out. Cả hai lượt đều bắt buộc ghi số đo. |
-| Plane | Mô tả task trên Plane (BBA WBS P1) | Phạm vi task. |
-| Prototype | https://bba-attendance-visitor.lovable.app/ | Giao diện Attendance App. |
