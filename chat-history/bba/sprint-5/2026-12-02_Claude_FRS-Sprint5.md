@@ -548,3 +548,7 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: Edit as a new draft cũng chép Centre; Copy to next year = tạo template năm sau; Edit as a new draft = tạo bản sao template Published để sửa thay vì import mới.
 - Claude: FR-011, BR-010, luồng thay thế, UI, AC-024 cập nhật (bản sao gồm cả Centre áp dụng). Chưa đưa lên Drive.
 - User: "Ok duyệt, update lên Drive" → Claude: kiểm tra Drive không có sửa mới sau 07/12 09:28; bỏ highlight; xóa bản V0.4 cũ, đưa bản mới lên cùng thư mục; đồng bộ md và README.
+
+## 08/12/2026 — BBA-115: sửa theo 4 comment của sếp (nháp chờ duyệt)
+- Comment: danh sách hiển thị dạng bảng?; "dạng sao hoặc dạng mức" chưa rõ; giới hạn 2–5 mức?; yêu cầu duyệt ở đâu?
+- Claude: tra prototype Rating scales (mỗi mức có Label, Printed symbol, How many symbols; để trống ký hiệu thì bản in hiện chữ; "Two to five levels per brand"; Edit scale → Save scale, không có bước duyệt; màn My approvals chưa có loại Rating scale). Sửa FR-001 + UI sang dạng bảng; FR-003 mô tả ký hiệu/chữ và số lượng ký hiệu; FR-005 + luồng + UI: duyệt ở màn My approvals, loại Rating scale; DATA-001 thêm số lượng ký hiệu; bỏ trích dẫn nguồn và Phụ lục B. Giữ giới hạn 2–5. Chưa đưa lên Drive.
