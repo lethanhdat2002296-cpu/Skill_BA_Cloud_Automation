@@ -547,3 +547,4 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - Claude: FR-011 giữ Edit as a new draft trên Published (chép domain, sub-domain, objective, thứ tự; Version mới; kiểm tra trùng BR-007); BR-007, BR-010, luồng, UI, log cập nhật; thêm AC-024/AC-025, đánh số lại AC. Chưa đưa lên Drive.
 - User: Edit as a new draft cũng chép Centre; Copy to next year = tạo template năm sau; Edit as a new draft = tạo bản sao template Published để sửa thay vì import mới.
 - Claude: FR-011, BR-010, luồng thay thế, UI, AC-024 cập nhật (bản sao gồm cả Centre áp dụng). Chưa đưa lên Drive.
+- User: "Ok duyệt, update lên Drive" → Claude: kiểm tra Drive không có sửa mới sau 07/12 09:28; bỏ highlight; xóa bản V0.4 cũ, đưa bản mới lên cùng thư mục; đồng bộ md và README.
