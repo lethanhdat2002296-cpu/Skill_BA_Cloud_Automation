@@ -562,3 +562,5 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User (kèm ảnh màn Rating scales): "Còn thêm xóa sửa của Brand đâu ??" → Claude giải thích đã bỏ theo câu trả lời số 2, nhận câu số 4 lệch với câu số 2, đề xuất đưa lại; user: "Ok làm theo hướng đó đi".
 - Claude: US-001 Quản lý Brand: thêm, sửa tên, xóa Brand (tên bắt buộc, không trùng; xóa hỏi xác nhận; Brand đã có Centre, lớp hoặc báo cáo không xóa được); lịch sử ghi thao tác Brand; đánh số lại FR/BR/VAL/DATA/AC. 7 FR, 6 BR, 4 VAL, 3 DATA, 15 AC. Chưa đưa lên Drive.
 - User: "Ok duyệt, update lên Drive" → Claude: Drive không có sửa mới; bỏ highlight; xóa bản cũ, đưa bản mới lên cùng thư mục; đồng bộ md và README.
+- User hỏi có nên tách thang chấm theo năm → Claude đề xuất; user: không cần, chỉ hỏi. User nhắc quy tắc tô vàng các phần đã cập nhật.
+- Claude: dựng lại BBA-115 bản đã duyệt, tô vàng mọi chỗ khác bản sếp review (so sánh tự động theo dòng và ô bảng, sau khi bỏ trích dẫn nguồn ở bản gốc). Chưa thay trên Drive, chờ user chọn.
