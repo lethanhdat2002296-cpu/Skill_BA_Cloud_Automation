@@ -14,7 +14,7 @@
 
 ## 2. Mục đích và bối cảnh
 
-Trên SMS, HQ Admin và HQ Curriculum quản lý thang chấm theo Brand. Màn Rating scales liệt kê các Brand; HQ thêm, sửa, xóa Brand trên màn này. Bấm vào một Brand thì mở màn chi tiết của Brand đó, nơi HQ thêm hoặc sửa thang chấm của Brand. Mỗi Brand có một thang chấm. Thay đổi có hiệu lực ngay, không qua bước duyệt. Hệ thống ghi lại lịch sử thao tác.
+HQ Admin và HQ Curriculum quản lý danh sách Brand trên màn Rating scales. Chọn một Brand để mở màn chi tiết, nơi HQ xem, thêm hoặc sửa thang chấm của Brand đó. Mỗi Brand có tối đa một thang chấm dùng chung cho các lớp thuộc Brand. Thay đổi có hiệu lực ngay khi lưu thành công, không qua bước duyệt. Hệ thống ghi lại lịch sử thao tác.
 
 ## 3. Phạm vi và ranh giới phase
 
@@ -26,15 +26,15 @@ Trên SMS, HQ Admin và HQ Curriculum quản lý thang chấm theo Brand. Màn R
 
 | Tác nhân | Phạm vi | Quyền / Trách nhiệm |
 |---|---|---|
-| HQ Admin, HQ Curriculum | Trong phạm vi Brand được phân quyền. | Thêm, sửa, xóa Brand; thêm, sửa thang chấm của Brand. |
+| HQ Admin, HQ Curriculum | Trong phạm vi Brand được phân quyền. | Thêm, đổi tên hoặc xóa Brand. Thêm hoặc sửa thang chấm trong chi tiết Brand. |
 | Centre Director, giáo viên | Trong phạm vi Centre hoặc lớp phụ trách. | Sử dụng thang chấm khi chấm báo cáo. Quyền chỉnh sửa thuộc HQ Admin và HQ Curriculum. |
 
 ## 5. Tổng quan tính năng và phân rã chức năng
 
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
-| Learning setup | Quản lý Brand | Danh sách Brand; thêm, sửa, xóa Brand; cho biết Brand đã có thang chấm chưa; mở chi tiết Brand. | BBA-115: US-001 |
-| Learning setup | Thang chấm của Brand | Trong chi tiết Brand: thêm thang chấm khi Brand chưa có, sửa thang chấm. | BBA-115: US-002 |
+| Learning setup | Quản lý Brand | Xem danh sách Brand và biết Brand nào đã có thang chấm. Thêm, đổi tên, xóa hoặc chọn Brand để mở chi tiết. | BBA-115: US-001 |
+| Learning setup | Thang chấm của Brand | Tạo thang chấm nếu Brand chưa có. Nếu đã có, sửa thang hiện tại. | BBA-115: US-002 |
 | Learning setup | Lịch sử thao tác | Thao tác, người thực hiện, thời điểm. | BBA-115: US-003 |
 
 ## 6. Yêu cầu chức năng theo User Story
@@ -43,25 +43,25 @@ Trên SMS, HQ Admin và HQ Curriculum quản lý thang chấm theo Brand. Màn R
 
 #### User Story
 
-Là HQ Curriculum, tôi muốn quản lý danh sách Brand và biết Brand nào đã có thang chấm, để mở chi tiết Brand và thiết lập thang chấm.
+Là HQ Curriculum, tôi muốn quản lý danh sách Brand và biết Brand nào chưa có thang chấm, để mở đúng Brand cần thiết lập.
 
 #### Functional Requirements (Yêu cầu chức năng)
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-001 | Hệ thống hiển thị danh sách Brand. Mỗi dòng có tên Brand và tên thang chấm của Brand, hoặc “Chưa có thang chấm”. |
-| FR-002 | HQ thêm Brand, sửa tên Brand hoặc xóa Brand trên màn này. |
+| FR-002 | HQ thêm, đổi tên hoặc xóa Brand ngay trên danh sách. |
 | FR-003 | Khi HQ chọn một Brand, hệ thống mở màn chi tiết của Brand đó (US-002). |
 
 #### Functional Flow - Main (Luồng chính)
 
 1. HQ Curriculum mở Learning › Setup › Rating scales; hệ thống hiển thị danh sách Brand (FR-001; BR-001).
-2. HQ Curriculum thêm Brand mới, sửa tên hoặc xóa một Brand (FR-002; BR-003; VAL-001; VAL-002).
+2. HQ Curriculum thêm, đổi tên hoặc chọn xóa Brand trên danh sách (FR-002; BR-003; VAL-001; VAL-002).
 3. HQ Curriculum chọn một Brand để mở màn chi tiết (FR-003).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. Khi xóa Brand, hệ thống hỏi xác nhận; HQ hủy thì Brand giữ nguyên (FR-002).
+1. Khi HQ chọn Xóa, hệ thống yêu cầu xác nhận. Nếu HQ chọn Hủy, Brand vẫn nằm trong danh sách (FR-002).
 2. Brand mới thêm hiển thị “Chưa có thang chấm”; HQ không bắt buộc tạo thang ngay (BR-002).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
@@ -74,7 +74,7 @@ Là HQ Curriculum, tôi muốn quản lý danh sách Brand và biết Brand nào
 | BR ID | Quy tắc |
 |---|---|
 | BR-001 | HQ Admin và HQ Curriculum có quyền thiết lập Brand và thang chấm. Centre Director và giáo viên chỉ sử dụng thang chấm khi chấm báo cáo. |
-| BR-002 | Mỗi Brand có tối đa một thang chấm. Các lớp thuộc Brand sử dụng thang chấm của Brand đó; thang chấm không tách theo Centre, Level hay lớp. Brand mới chưa có thang chấm thì không bắt buộc tạo ngay. |
+| BR-002 | Mỗi Brand có tối đa một thang chấm. Các lớp thuộc Brand dùng chung thang đó ở mọi Centre và Level; thang chấm không tách theo lớp. Brand mới chưa có thang chấm thì không bắt buộc tạo ngay. |
 | BR-003 | Brand đã có Centre, lớp hoặc báo cáo đã chấm thì không xóa được. Xóa Brand luôn hỏi xác nhận. |
 
 #### Validation Rules (Quy tắc kiểm tra)
@@ -119,7 +119,7 @@ Là HQ Curriculum, tôi muốn quản lý danh sách Brand và biết Brand nào
 
 #### Dependencies (Phụ thuộc)
 
-Centre, lớp và báo cáo của Brand (để kiểm tra khi xóa); US-002.
+Centre, lớp và báo cáo đã chấm của Brand (để kiểm tra khi xóa); US-002.
 
 ### 6.2 BBA-115: US-002 - Thang chấm của Brand
 
@@ -138,17 +138,17 @@ Là HQ Curriculum, tôi muốn thêm hoặc sửa thang chấm trong màn chi ti
 #### Functional Flow - Main (Luồng chính)
 
 1. HQ Curriculum mở chi tiết Brand chưa có thang và chọn Thêm thang chấm (FR-004; FR-005).
-2. HQ Curriculum nhập tên thang, thêm và sắp xếp các mức rồi chọn Lưu (FR-005; BR-004; VAL-003).
+2. HQ Curriculum nhập tên thang, chọn Thêm mức cho từng mức muốn dùng và sắp xếp theo thứ tự hiển thị; nhập tên từng mức và ký hiệu in nếu cần, rồi chọn Lưu (FR-005; BR-004; VAL-003).
 3. Hệ thống lưu thang chấm; thang có hiệu lực ngay (FR-006).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. Brand đã có thang: HQ Curriculum chọn Sửa, thay đổi rồi Lưu; thay đổi có hiệu lực ngay (FR-006).
+1. Brand đã có thang: HQ Curriculum chọn Sửa, đổi tên thang, sửa thông tin từng mức, thêm hoặc bỏ mức, sắp xếp lại rồi Lưu; thay đổi có hiệu lực ngay (FR-006).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
 1. Thiếu tên thang, chưa có mức nào hoặc thiếu tên mức: không lưu (VAL-003).
-2. Brand đã có thang: không thêm thang thứ hai (BR-002; VAL-004).
+2. Brand đã có thang: hệ thống chặn tạo thang thứ hai và hướng dẫn HQ sửa thang hiện có (BR-002; VAL-004).
 
 #### Business Rules (Quy tắc nghiệp vụ)
 
@@ -215,7 +215,7 @@ Là HQ Curriculum, tôi muốn xem lịch sử thao tác để biết ai đã th
 
 #### Functional Flow - Main (Luồng chính)
 
-1. HQ Curriculum mở lịch sử trên màn Rating scales hoặc trong chi tiết Brand (FR-007).
+1. HQ Curriculum mở lịch sử trên màn Rating scales để xem lịch sử chung, hoặc trong chi tiết Brand để xem lịch sử của Brand đó (FR-007).
 2. Hệ thống hiển thị các thao tác theo thứ tự mới nhất trước (FR-007; BR-006).
 
 #### Business Rules (Quy tắc nghiệp vụ)
@@ -258,5 +258,6 @@ US-001; US-002.
 
 | Thuật ngữ | Định nghĩa trong FRS này |
 |---|---|
-| Thang chấm (rating scale) | Tập hợp các mức dùng để chấm mục tiêu (objective) theo Brand. |
-| Chi tiết Brand | Màn mở ra khi chọn một Brand trên màn Rating scales, nơi thêm hoặc sửa thang chấm của Brand đó. |
+| Thang chấm (rating scale) | Cả bộ mức dùng để chấm mục tiêu (objective) của một Brand. Mỗi Brand có tối đa một thang chấm. |
+| Mức chấm | Một lựa chọn trong thang chấm, ví dụ Beginning, Developing hoặc Proficient. |
+| Chi tiết Brand | Màn mở ra khi chọn một Brand trên màn Rating scales, nơi xem, thêm hoặc sửa thang chấm của Brand đó. |
