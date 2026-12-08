@@ -561,3 +561,4 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: "Ok duyệt, update lên Drive" → Claude: Drive không có sửa mới sau 03/12; bỏ highlight; xóa bản V0.2 cũ, đưa bản mới lên cùng thư mục (lần gọi đầu bị gián đoạn do worker khởi động lại, đã kiểm tra rồi đưa lại); đồng bộ md và README.
 - User (kèm ảnh màn Rating scales): "Còn thêm xóa sửa của Brand đâu ??" → Claude giải thích đã bỏ theo câu trả lời số 2, nhận câu số 4 lệch với câu số 2, đề xuất đưa lại; user: "Ok làm theo hướng đó đi".
 - Claude: US-001 Quản lý Brand: thêm, sửa tên, xóa Brand (tên bắt buộc, không trùng; xóa hỏi xác nhận; Brand đã có Centre, lớp hoặc báo cáo không xóa được); lịch sử ghi thao tác Brand; đánh số lại FR/BR/VAL/DATA/AC. 7 FR, 6 BR, 4 VAL, 3 DATA, 15 AC. Chưa đưa lên Drive.
+- User: "Ok duyệt, update lên Drive" → Claude: Drive không có sửa mới; bỏ highlight; xóa bản cũ, đưa bản mới lên cùng thư mục; đồng bộ md và README.
