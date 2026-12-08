@@ -545,3 +545,5 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - Claude: viết lại spec (18 FR, 21 BR, 9 VAL, 4 DATA, 34 AC); bỏ nguồn tham chiếu và Phụ lục B theo quy ước mới; Version cấp khi tạo Draft (max+1, không dùng lại); mockup màn tạo template thủ công đăng dạng artifact riêng tư. Chưa đưa lên Drive.
 - User trả lời 4 câu: không ghi đè nữa; vẫn hỏi xác nhận khi chuyển Scheduled về Draft; giữ Edit as a new draft (copy nội dung template thành bản nháp mới, có kiểm tra trùng); BR-010 cũ không cần thêm.
 - Claude: FR-011 giữ Edit as a new draft trên Published (chép domain, sub-domain, objective, thứ tự; Version mới; kiểm tra trùng BR-007); BR-007, BR-010, luồng, UI, log cập nhật; thêm AC-024/AC-025, đánh số lại AC. Chưa đưa lên Drive.
+- User: Edit as a new draft cũng chép Centre; Copy to next year = tạo template năm sau; Edit as a new draft = tạo bản sao template Published để sửa thay vì import mới.
+- Claude: FR-011, BR-010, luồng thay thế, UI, AC-024 cập nhật (bản sao gồm cả Centre áp dụng). Chưa đưa lên Drive.
