@@ -1,7 +1,7 @@
 # Functional Requirements Specification — Rating Scales – CRUD
 
 **Dự án:** Busy Bees Asia SMS · **Module:** SMS — Learning › Learning setup · **Tính năng:** BBA-115 Rating scales – CRUD (+ show unrated to parents per brand)  
-**Mã tài liệu:** FRS-3.4.4.03_Rating_Scales · **Sprint:** 5 · **Phiên bản:** 0.2 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 08/12/2026  
+**Mã tài liệu:** FRS-3.4.4.03_Rating_Scales · **Sprint:** 5 · **Phiên bản:** 0.1 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 08/12/2026  
 **Người soạn:** Business Analysis · **Người review:** HaiNguyen · **Người duyệt:** BBA
 
 ## 1. Kiểm soát tài liệu

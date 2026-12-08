@@ -564,3 +564,5 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: "Ok duyệt, update lên Drive" → Claude: Drive không có sửa mới; bỏ highlight; xóa bản cũ, đưa bản mới lên cùng thư mục; đồng bộ md và README.
 - User hỏi có nên tách thang chấm theo năm → Claude đề xuất; user: không cần, chỉ hỏi. User nhắc quy tắc tô vàng các phần đã cập nhật.
 - Claude: dựng lại BBA-115 bản đã duyệt, tô vàng mọi chỗ khác bản sếp review (so sánh tự động theo dòng và ô bảng, sau khi bỏ trích dẫn nguồn ở bản gốc). Chưa thay trên Drive, chờ user chọn.
+- User: "Thay bản tô vàng lên Drive, làm luôn cho 114, 148–151".
+- Claude: tô vàng tự động mọi chỗ khác bản reviewer review (114: bản có comment của BA; 115, 148–151: bản sếp review), không tính phần bỏ trích dẫn nguồn. Kiểm tra Drive: BBA-115 (09:08, đổi phiên bản về 0.1) và BBA-148 (04:13, BR-009 thêm dấu "+" từng loại, bỏ câu Mood chờ OQ-04) có sửa sau lần đưa lên; đã gộp vào. Xóa 6 bản cũ, đưa 6 bản tô vàng lên cùng thư mục, giữ tên file; đồng bộ md (115, 148) và README.
