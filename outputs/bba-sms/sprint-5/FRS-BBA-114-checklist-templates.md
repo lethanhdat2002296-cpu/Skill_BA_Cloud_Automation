@@ -1,7 +1,7 @@
 # Functional Requirements Specification — Checklist Templates – CRUD
 
 **Dự án:** Busy Bees Asia SMS · **Module:** SMS — Learning › Learning setup · **Tính năng:** BBA-114 Checklist templates – CRUD  
-**Mã tài liệu:** FRS-3.4.4.01_Checklist_Templates · **Sprint:** 5 · **Phiên bản:** 0.4 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 08/12/2026  
+**Mã tài liệu:** FRS-3.4.4.01_Checklist_Templates · **Sprint:** 5 · **Phiên bản:** 0.4 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 09/12/2026  
 **Người soạn:** Business Analysis · **Người review:** HaiNguyen · **Người duyệt:** BBA
 
 ## 1. Kiểm soát tài liệu
@@ -33,53 +33,45 @@ Tài liệu đặc tả việc quản lý checklist template trên SMS: HQ Admin
 
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
-| Learning setup | Danh sách, thêm mới, publish và xóa template | Lọc danh sách; thêm mới bằng import hoặc tạo thủ công; publish với ngày hiệu lực; xóa Draft hoặc Scheduled. | BBA-114: US-001 |
-| Learning setup | Quản lý domain, sub-domain, objective | Thêm, sửa, xóa domain, sub-domain, objective; điều chỉnh thứ tự; copy sang năm sau; sửa template Scheduled. | BBA-114: US-002 |
+| Learning setup | Danh sách, publish và xóa template | Lọc danh sách Version; publish với ngày hiệu lực; xóa Version Draft hoặc Scheduled. | BBA-114: US-001 |
+| Learning setup | Tạo và soạn nội dung template | Tạo Version Draft bằng import, nhập thủ công, Copy to next year, Edit as a new draft hoặc sửa Version Scheduled; thêm, sửa, xóa, sắp xếp domain, sub-domain, objective. | BBA-114: US-002 |
 | Learning setup | Quản lý Centre áp dụng của template | Xem, thêm, xóa Centre áp dụng; không xóa Centre đã có lớp chấm điểm. | BBA-114: US-003 |
 | Learning setup | Version và log | Version; thao tác, người thực hiện, thời điểm. | BBA-114: US-004 |
 
 ## 6. Yêu cầu chức năng theo User Story
 
-### 6.1 BBA-114: US-001 - Danh sách, thêm mới, publish và xóa template
+### 6.1 BBA-114: US-001 - Danh sách, publish và xóa template
 
 #### User Story
 
-Là HQ Curriculum, tôi muốn xem danh sách checklist template, thêm template bằng file import hoặc tạo thủ công, publish và xóa template không còn dùng, để chỉ template đã publish và đến ngày hiệu lực mới được dùng để báo cáo.
+Là HQ Curriculum, tôi muốn xem danh sách các Version của checklist template, publish Version đã soạn xong và xóa Version không còn dùng, để chỉ Version đã publish và đến ngày hiệu lực mới được dùng để báo cáo.
 
 #### Functional Requirements (Yêu cầu chức năng)
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-001 | Hệ thống phải hiển thị danh sách template: Brand, Level, Language, Year, Version, trạng thái (Draft, Scheduled, Published, Expired). |
+| FR-001 | Hệ thống phải hiển thị danh sách Version của các template. Mỗi dòng là một Version: Brand, Level, Language, Year, Version, trạng thái (Draft, Scheduled, Published, Expired). |
 | FR-002 | Hệ thống phải cho lọc theo Brand, Level, Language, Year, trạng thái. |
-| FR-003 | HQ tải file mẫu, chọn Brand, Level, Language, Year rồi import file để tạo template ở trạng thái Draft. |
-| FR-004 | HQ tạo template thủ công: chọn Brand, Level, Language, Year, nhập domain, sub-domain, objective ngay trên màn tạo rồi lưu thành template ở trạng thái Draft. |
-| FR-005 | Trước khi tạo Draft, hệ thống kiểm tra trùng theo BR-007. Nếu trùng, hệ thống cảnh báo và không tạo. |
-| FR-006 | HQ publish Draft với ngày hiệu lực. Ngày hiệu lực là hôm nay thì template chuyển sang Published; ngày ở tương lai thì chuyển sang Scheduled. |
-| FR-007 | HQ xóa template Draft hoặc Scheduled sau khi xác nhận. Xóa không cần duyệt. |
+| FR-003 | HQ publish một Version ở trạng thái Draft với ngày hiệu lực. Ngày hiệu lực là hôm nay thì Version chuyển sang Published; ngày ở tương lai thì chuyển sang Scheduled. |
+| FR-004 | HQ xóa một Version ở trạng thái Draft hoặc Scheduled sau khi xác nhận. Xóa không cần duyệt. |
 
 #### Functional Flow - Main (Luồng chính)
 
 1. HQ Curriculum mở Learning › Setup › Checklist templates và lọc danh sách (FR-001; FR-002; BR-001; BR-002).
-2. HQ Curriculum chọn import file theo file mẫu (FR-003; BR-003; VAL-001) hoặc tạo thủ công (FR-004; BR-013; VAL-006).
-3. Hệ thống kiểm tra trùng (FR-005; BR-007; VAL-005), cấp Version (BR-011) và tạo template ở trạng thái Draft chưa có Centre áp dụng (BR-004; BR-010).
-4. HQ Curriculum chỉnh domain, sub-domain, objective trên Draft nếu cần (US-002) và chọn Centre áp dụng (US-003).
-5. HQ Curriculum chọn Publish và nhập ngày hiệu lực (FR-006; BR-008; VAL-002; VAL-003; VAL-004).
-6. Hệ thống chuyển template sang Published hoặc Scheduled theo ngày hiệu lực (FR-006; BR-006; BR-009).
+2. HQ Curriculum chọn một Version ở trạng thái Draft đã soạn nội dung (US-002) và đã có Centre áp dụng (US-003), chọn Publish và nhập ngày hiệu lực (FR-003; BR-005; VAL-001; VAL-002; VAL-003).
+3. Hệ thống chuyển Version sang Published hoặc Scheduled theo ngày hiệu lực (FR-003; BR-004; BR-006).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. Publish khi đang có bản Scheduled khác: Draft trở thành một bản Scheduled nữa với ngày hiệu lực riêng (BR-006; BR-009).
-2. Xóa template: HQ chọn Xóa trên template Draft hoặc Scheduled và xác nhận; template không còn trong danh sách (FR-007; BR-012).
+1. Publish khi template đang có Version Scheduled khác: Version vừa publish trở thành một Version Scheduled nữa với ngày hiệu lực riêng (BR-004; BR-006).
+2. Xóa: HQ chọn Xóa trên Version ở trạng thái Draft hoặc Scheduled và xác nhận; Version đó không còn trong danh sách (FR-004; BR-007).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
-1. File có dòng thiếu Domain, Sub-domain hoặc Objective, hoặc sai cột so với file mẫu: báo lỗi theo từng dòng, không tạo template (VAL-001).
-2. Template đã có Draft: không tạo thêm Draft (VAL-005).
-3. Publish mà chưa có Centre áp dụng: không hoàn tất publish (VAL-002).
-4. Thiếu ngày hiệu lực hoặc ngày hiệu lực trước hôm nay: không publish (VAL-003).
-5. Ngày hiệu lực trùng ngày hiệu lực của một bản Scheduled khác: không publish (VAL-004).
-6. Template Published hoặc Expired: không có thao tác xóa (BR-012).
+1. Publish mà chưa có Centre áp dụng: không hoàn tất publish (VAL-001).
+2. Thiếu ngày hiệu lực hoặc ngày hiệu lực trước hôm nay: không publish (VAL-002).
+3. Ngày hiệu lực trùng ngày hiệu lực của một bản Scheduled khác: không publish (VAL-003).
+4. Version Published hoặc Expired: không có thao tác xóa (BR-007).
 
 #### Business Rules (Quy tắc nghiệp vụ)
 
@@ -87,32 +79,25 @@ Là HQ Curriculum, tôi muốn xem danh sách checklist template, thêm template
 |---|---|
 | BR-001 | Checklist template do HQ Admin, HQ Curriculum thiết lập theo brand; Centre và giáo viên không sửa được. |
 | BR-002 | Mỗi template thuộc một Brand, một Level, một Language, một Year. Tiếng Trung, tiếng Mã Lai là template riêng với domain và objective riêng, không phải bản dịch tiếng Anh. |
-| BR-003 | File import phải theo file mẫu: mỗi dòng một objective, gồm Domain, Sub-domain, Objective. |
-| BR-004 | Template mới import, mới tạo thủ công, mới copy hoặc đang sửa ở trạng thái Draft; Draft chưa được dùng để lên báo cáo. |
-| BR-005 | Chỉ template Published được dùng để báo cáo; template Published áp dụng cho mọi lớp của level ở các Centre áp dụng (US-003). Template Draft và Scheduled không được dùng. |
-| BR-006 | Mỗi template (Brand, Level, Language, Year) có tối đa một Draft, không giới hạn số bản Scheduled và đúng một bản Published đang áp dụng. Bản Expired chỉ để tra cứu, không sửa, không xóa. |
-| BR-007 | Mỗi bản của template được xác định bằng Brand, Level, Language, Year, Version và trạng thái. Hệ thống không cho tạo Draft (import, tạo thủ công, Edit as a new draft, chuyển Scheduled về Draft) khi cùng Brand, Level, Language, Year đã có một bản ở trạng thái Draft. |
-| BR-008 | Ngày hiệu lực do HQ nhập khi publish, không có giá trị ngày mặc định, kể cả template copy từ năm trước, và không được trước hôm nay. |
-| BR-009 | Vào ngày hiệu lực, bản Scheduled có ngày hiệu lực đó chuyển sang Published, bản Published trước đó chuyển sang Expired. |
-| BR-010 | Copy to next year và Edit as a new draft chép cả danh sách Centre áp dụng sang Draft mới. Draft tạo bằng import hoặc tạo thủ công chưa có Centre áp dụng; HQ chọn Centre trước khi publish. |
-| BR-011 | Version là số thứ tự phiên bản của template (v1, v2, v3…) trong cùng Brand, Level, Language, Year. Hệ thống cấp Version khi tạo Draft, bằng Version lớn nhất đã cấp cộng 1. Version giữ nguyên khi publish, khi chuyển Scheduled về Draft và khi Scheduled chuyển sang Published. Version đã cấp không dùng lại, kể cả khi bản đó bị xóa. Template mới tạo bằng Copy to next year bắt đầu từ v1 của Year mới. |
-| BR-012 | Chỉ xóa được template Draft hoặc Scheduled. Template Published và Expired không xóa được. |
+| BR-003 | Chỉ Version Published được dùng để báo cáo; Version Published áp dụng cho mọi lớp của level ở các Centre áp dụng (US-003). Version Draft và Scheduled không được dùng. |
+| BR-004 | Mỗi template (Brand, Level, Language, Year) có tối đa một Version Draft, không giới hạn số Version Scheduled và đúng một Version Published đang áp dụng. Version Expired chỉ để tra cứu, không sửa, không xóa. |
+| BR-005 | Ngày hiệu lực do HQ nhập khi publish, không có giá trị ngày mặc định, kể cả template copy từ năm trước, và không được trước hôm nay. |
+| BR-006 | Vào ngày hiệu lực, Version Scheduled có ngày hiệu lực đó chuyển sang Published, Version Published trước đó chuyển sang Expired. |
+| BR-007 | Chỉ xóa được Version ở trạng thái Draft hoặc Scheduled. Version Published và Expired không xóa được. |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-001 | Dòng thiếu Domain, Sub-domain hoặc Objective, hoặc file sai cột so với file mẫu. | Báo lỗi theo từng dòng, không tạo template. |
-| VAL-002 | Publish template chưa có Centre áp dụng nào. | Cảnh báo “Chọn ít nhất một Centre áp dụng”; không hoàn tất publish cho đến khi chọn Centre. |
-| VAL-003 | Publish thiếu ngày hiệu lực, hoặc ngày hiệu lực trước hôm nay. | Không publish; báo “Chọn ngày hiệu lực từ hôm nay trở đi”. |
-| VAL-004 | Publish với ngày hiệu lực trùng ngày hiệu lực của một bản Scheduled khác của cùng template. | Không publish; báo “Ngày hiệu lực đã có bản chờ hiệu lực khác”. |
-| VAL-005 | Tạo Draft khi cùng Brand, Level, Language, Year đã có bản Draft. | Không tạo; báo “Template đã có bản nháp {Version}. Sửa hoặc xóa bản nháp đó trước.” |
+| VAL-001 | Publish template chưa có Centre áp dụng nào. | Cảnh báo “Chọn ít nhất một Centre áp dụng”; không hoàn tất publish cho đến khi chọn Centre. |
+| VAL-002 | Publish thiếu ngày hiệu lực, hoặc ngày hiệu lực trước hôm nay. | Không publish; báo “Chọn ngày hiệu lực từ hôm nay trở đi”. |
+| VAL-003 | Publish với ngày hiệu lực trùng ngày hiệu lực của một bản Scheduled khác của cùng template. | Không publish; báo “Ngày hiệu lực đã có bản chờ hiệu lực khác”. |
 
 #### UI Reference (Tham chiếu giao diện)
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| BBA-114: UI-US-001 - Danh sách, thêm mới, publish và xóa template | https://bba-sms-crm.lovable.app/learning/setup?tab=checklists |
+| BBA-114: UI-US-001 - Danh sách, publish và xóa template | https://bba-sms-crm.lovable.app/learning/setup?tab=checklists |
 
 #### UI Components / Field Specification (Thành phần giao diện)
 
@@ -120,10 +105,8 @@ Là HQ Curriculum, tôi muốn xem danh sách checklist template, thêm template
 |---|---|---|---|---|---|
 | Brand / Level / Language / Year / Trạng thái | Bộ lọc | Không | — | FR-002;BR-002 | Language: English, Chinese, Malay. |
 | Trạng thái, Version | Hiển thị | — | — | FR-001 | Ví dụ Published · v3. |
-| Import from Excel | Hộp thoại | — | — | FR-003;FR-005;BR-003;VAL-001;VAL-005 | Download sample file; tải file; The file sets the order outright. |
-| Tạo template | Màn hình | Brand, Level, Language, Year: Có | — | FR-004;FR-005;BR-013;VAL-005;VAL-006 | Chọn Brand, Level, Language, Year; thêm domain, sub-domain, objective; Lưu nháp. |
-| Publish this checklist | Hộp thoại | Effective from: Có | Effective from để trống; chỉ ở Draft | FR-006;BR-008;VAL-002;VAL-003;VAL-004 | Chọn ngày hiệu lực. |
-| Xóa template | Thao tác | — | Chỉ ở Draft hoặc Scheduled | FR-007;BR-012 | Hỏi xác nhận rồi xóa. |
+| Publish this checklist | Hộp thoại | Effective from: Có | Effective from để trống; chỉ ở Draft | FR-003;BR-005;VAL-001;VAL-002;VAL-003 | Chọn ngày hiệu lực. |
+| Xóa Version | Thao tác | — | Chỉ ở Draft hoặc Scheduled | FR-004;BR-007 | Hỏi xác nhận rồi xóa. |
 
 #### Data and Audit (Dữ liệu và audit)
 
@@ -139,72 +122,79 @@ Là HQ Curriculum, tôi muốn xem danh sách checklist template, thêm template
 | AC-001 | Small Wonder · N2 · English · 2026 có v3 Published | HQ lọc đúng bộ lọc đó | hiện Published · v3 | FR-001;FR-002;DATA-001 |
 | AC-002 | N2 có template English, Chinese, Malay | HQ đổi Language sang Chinese | hiện template tiếng Trung riêng | FR-002;BR-002 |
 | AC-003 | Centre Director mở Checklist templates | CD tìm thao tác tạo, import, sửa, xóa, publish | không có thao tác này | BR-001 |
-| AC-004 | N2 · English · 2027 chưa có bản nào | HQ import file 15 dòng cho Small Wonder · N2 · English · 2027 | có template Draft v1 với 15 objective theo domain | FR-003;BR-003;BR-004;BR-011 |
-| AC-005 | File có dòng 5 thiếu Sub-domain | HQ import | báo lỗi dòng 5, không tạo template | VAL-001 |
-| AC-006 | N2 · Chinese · 2027 chưa có bản nào | HQ tạo thủ công với domain Literacy, sub-domain Reading, objective “Reads simple words” rồi Lưu nháp | có template Draft v1 với 1 domain, 1 sub-domain, 1 objective | FR-004;BR-004;BR-011;BR-013 |
-| AC-007 | N2 · English · 2027 đang có Draft v2 | HQ import file mới cho N2 · English · 2027 | không tạo; báo template đã có bản nháp v2 | FR-005;BR-007;VAL-005 |
-| AC-008 | Draft 2027 vừa import | giáo viên làm báo cáo | báo cáo không dùng Draft | BR-004;BR-005 |
-| AC-009 | N2 · English · 2026 v3 Published áp dụng cho Tampines; HQ import Draft v4 | HQ mở Publish của v4 | Draft v4 chưa có Centre áp dụng; HQ phải chọn Centre trước khi publish | BR-010;VAL-002 |
-| AC-010 | Draft N2 · English · 2027 v1 có Centre áp dụng; chưa có bản N2 · English nào đang áp dụng | HQ publish với ngày hiệu lực 04/01/2027 | template ở trạng thái Scheduled, chưa lớp nào dùng; đến 04/01/2027 chuyển sang Published | FR-006;BR-005;BR-006;BR-009 |
-| AC-011 | Draft N2 · English · 2027 | HQ publish mà để trống ngày hiệu lực, hoặc chọn ngày hôm qua | không publish; báo chọn ngày hiệu lực từ hôm nay trở đi | BR-008;VAL-003 |
-| AC-012 | v3 Published; v4 Scheduled ngày 01/03/2027; HQ có Draft v5 | HQ publish Draft với ngày hiệu lực 01/06/2027 | v5 Scheduled ngày 01/06/2027; v4 vẫn Scheduled ngày 01/03/2027 | FR-006;BR-006 |
-| AC-013 | v4 Scheduled ngày 01/03/2027, v5 Scheduled ngày 01/06/2027 | đến 00:00 ngày 01/03/2027 rồi 00:00 ngày 01/06/2027 giờ Centre | v4 chuyển sang Published, v3 chuyển sang Expired; đến 01/06/2027 v5 chuyển sang Published, v4 chuyển sang Expired | BR-009;BR-011 |
-| AC-014 | v4 Scheduled ngày 01/03/2027 | HQ publish Draft với ngày hiệu lực 01/03/2027 | không publish; báo ngày hiệu lực đã có bản chờ hiệu lực khác | VAL-004 |
-| AC-015 | N2 · English · 2027 có Draft v5 | HQ chọn Xóa và xác nhận, sau đó import file mới | v5 không còn trong danh sách; bản nháp mới là v6 | FR-007;BR-011;BR-012 |
-| AC-016 | v3 Published; v4 Scheduled ngày 01/03/2027 | ngày 20/02/2027 HQ xóa v4 và xác nhận | v4 không còn trong danh sách; v3 tiếp tục là Published sau ngày 01/03/2027 | FR-007;BR-012 |
-| AC-017 | Template Published hoặc Expired | HQ tìm thao tác xóa | không có thao tác xóa | BR-012 |
+| AC-004 | N2 · English · 2026 v3 Published áp dụng cho Tampines; HQ import Draft v4 | HQ mở Publish của v4 | Draft v4 chưa có Centre áp dụng; HQ phải chọn Centre trước khi publish | BR-011;VAL-001 |
+| AC-005 | Draft N2 · English · 2027 v1 có Centre áp dụng; chưa có bản N2 · English nào đang áp dụng | HQ publish với ngày hiệu lực 04/01/2027 | template ở trạng thái Scheduled, chưa lớp nào dùng; đến 04/01/2027 chuyển sang Published | FR-003;BR-003;BR-004;BR-006 |
+| AC-006 | Draft N2 · English · 2027 | HQ publish mà để trống ngày hiệu lực, hoặc chọn ngày hôm qua | không publish; báo chọn ngày hiệu lực từ hôm nay trở đi | BR-005;VAL-002 |
+| AC-007 | v3 Published; v4 Scheduled ngày 01/03/2027; HQ có Draft v5 | HQ publish Draft với ngày hiệu lực 01/06/2027 | v5 Scheduled ngày 01/06/2027; v4 vẫn Scheduled ngày 01/03/2027 | FR-003;BR-004 |
+| AC-008 | v4 Scheduled ngày 01/03/2027, v5 Scheduled ngày 01/06/2027 | đến 00:00 ngày 01/03/2027 rồi 00:00 ngày 01/06/2027 giờ Centre | v4 chuyển sang Published, v3 chuyển sang Expired; đến 01/06/2027 v5 chuyển sang Published, v4 chuyển sang Expired | BR-006;BR-012 |
+| AC-009 | v4 Scheduled ngày 01/03/2027 | HQ publish Draft với ngày hiệu lực 01/03/2027 | không publish; báo ngày hiệu lực đã có bản chờ hiệu lực khác | VAL-003 |
+| AC-010 | N2 · English · 2027 có Draft v5 | HQ chọn Xóa và xác nhận, sau đó import file mới | v5 không còn trong danh sách; bản nháp mới là v6 | FR-004;BR-012;BR-007 |
+| AC-011 | v3 Published; v4 Scheduled ngày 01/03/2027 | ngày 20/02/2027 HQ xóa v4 và xác nhận | v4 không còn trong danh sách; v3 tiếp tục là Published sau ngày 01/03/2027 | FR-004;BR-007 |
+| AC-012 | Template Published hoặc Expired | HQ tìm thao tác xóa | không có thao tác xóa | BR-007 |
 
 #### Dependencies (Phụ thuộc)
 
-Năm học (Learning setup › Academic year & terms); báo cáo tiến bộ; US-003.
+Năm học (Learning setup › Academic year & terms); báo cáo tiến bộ; US-003. US-002.
 
-### 6.2 BBA-114: US-002 - Quản lý domain, sub-domain, objective
+### 6.2 BBA-114: US-002 - Tạo và soạn nội dung template
 
 #### User Story
 
-Là HQ Curriculum, tôi muốn thêm, sửa, xóa domain, sub-domain, objective của từng template, điều chỉnh thứ tự và copy template sang năm sau, để mọi lớp của level dùng đúng bộ objective khi chấm.
+Là HQ Curriculum, tôi muốn tạo Version mới của template bằng import, nhập thủ công, Copy to next year hoặc Edit as a new draft, rồi thêm, sửa, xóa và sắp xếp domain, sub-domain, objective, để mọi lớp của level dùng đúng bộ objective khi chấm.
 
 #### Functional Requirements (Yêu cầu chức năng)
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-008 | Hệ thống phải hiển thị objective của template. |
+| FR-005 | HQ tải file mẫu, chọn Brand, Level, Language, Year rồi import file để tạo Version mới ở trạng thái Draft. |
+| FR-006 | HQ tạo thủ công: trên màn Tạo template, chọn Brand, Level, Language, Year, nhập domain, sub-domain, objective rồi lưu thành Version mới ở trạng thái Draft. |
+| FR-007 | Trước khi tạo Version Draft bằng bất kỳ cách nào, hệ thống kiểm tra trùng theo BR-010. Nếu trùng, hệ thống cảnh báo và không tạo. |
+| FR-008 | Hệ thống phải hiển thị nội dung (domain, sub-domain, objective) của Version đang mở. |
 | FR-009 | Trên Draft, hệ thống cho thêm, sửa, xóa domain, sub-domain, objective và điều chỉnh thứ tự objective trong domain, sub-domain. |
 | FR-010 | Hệ thống cho copy template sang năm học kế tiếp: chép toàn bộ domain, sub-domain, objective, thứ tự và Centre áp dụng của template đó sang một template mới của năm kế tiếp, ở trạng thái Draft. |
-| FR-011 | Template Published không sửa trực tiếp. Trên template Published có hai chức năng: Edit as a new draft: tạo bản sao của template đó (domain, sub-domain, objective, thứ tự và Centre áp dụng) thành một Draft mới cùng Brand, Level, Language, Year để HQ sửa thay vì import file mới; có kiểm tra trùng theo BR-007. Copy to next year: tạo template cho năm sau (FR-010). |
-| FR-012 | HQ sửa được template Scheduled. Khi HQ bắt đầu sửa, hệ thống hỏi xác nhận rồi chuyển template về Draft theo BR-016. |
+| FR-011 | Version Published không sửa trực tiếp. Edit as a new draft tạo bản sao của Version Published đó (domain, sub-domain, objective, thứ tự và Centre áp dụng) thành Version Draft mới cùng Brand, Level, Language, Year để HQ sửa thay vì import file mới; có kiểm tra trùng theo BR-010. |
+| FR-012 | HQ sửa được Version Scheduled. Khi HQ bắt đầu sửa, hệ thống hỏi xác nhận rồi chuyển Version đó về Draft theo BR-016. |
 
 #### Functional Flow - Main (Luồng chính)
 
-1. HQ Curriculum mở template, màn Objectives (FR-008).
-2. HQ thêm, sửa hoặc xóa domain, sub-domain, objective và điều chỉnh thứ tự trên Draft (FR-009; BR-013; VAL-006).
-3. HQ publish Draft (FR-006).
+1. HQ Curriculum chọn Tạo template, rồi import file theo file mẫu (FR-005; BR-008; VAL-004) hoặc nhập thủ công trên màn Tạo template (FR-006).
+2. Hệ thống kiểm tra trùng (FR-007; BR-010; VAL-005), cấp Version (BR-012) và tạo Version ở trạng thái Draft chưa có Centre áp dụng (BR-009; BR-011).
+3. HQ Curriculum mở màn Objectives của Version Draft, thêm, sửa, xóa domain, sub-domain, objective và điều chỉnh thứ tự (FR-008; FR-009; BR-013; VAL-006).
+4. HQ Curriculum chọn Centre áp dụng (US-003) rồi publish (US-001).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. Copy sang năm sau: HQ chọn Copy to next year trên template nguồn; hệ thống tạo Draft của năm kế tiếp với đủ domain, sub-domain, objective, thứ tự và Centre áp dụng (FR-010; BR-010; VAL-007).
-2. Template Scheduled: HQ chọn sửa và xác nhận; template chuyển về Draft, giữ Version và Centre áp dụng, bỏ ngày hiệu lực (FR-012; BR-016; VAL-005).
-3. Template Published: HQ chọn Edit as a new draft; hệ thống kiểm tra trùng, cấp Version mới và tạo Draft là bản sao của template, kể cả Centre áp dụng (FR-011; BR-007; BR-010; BR-011; VAL-005).
+1. Copy sang năm sau: HQ chọn Copy to next year trên template nguồn; hệ thống tạo Draft của năm kế tiếp với đủ domain, sub-domain, objective, thứ tự và Centre áp dụng (FR-010; BR-011; VAL-007).
+2. Version Scheduled: HQ chọn sửa và xác nhận; Version chuyển về Draft, giữ số Version và Centre áp dụng, bỏ ngày hiệu lực (FR-012; BR-016; VAL-005).
+3. Version Published: HQ chọn Edit as a new draft; hệ thống kiểm tra trùng, cấp Version mới và tạo Version Draft là bản sao, kể cả Centre áp dụng (FR-011; BR-010; BR-011; BR-012; VAL-005).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
-1. Thao tác làm template không còn domain, sub-domain hoặc objective nào: không lưu (VAL-006).
-2. Năm đích đã có template cùng brand, level, ngôn ngữ: không tạo bản copy (VAL-007).
-3. Sửa template Scheduled hoặc chọn Edit as a new draft khi đã có Draft: không thực hiện (VAL-005).
+1. File có dòng thiếu Domain, Sub-domain hoặc Objective, hoặc sai cột so với file mẫu: báo lỗi theo từng dòng, không tạo template (VAL-004).
+2. Template đã có Version Draft: không tạo thêm Version Draft, kể cả bằng Edit as a new draft hoặc sửa Version Scheduled (VAL-005).
+3. Thao tác làm template không còn domain, sub-domain hoặc objective nào: không lưu (VAL-006).
+4. Năm đích đã có template cùng brand, level, ngôn ngữ: không tạo bản copy (VAL-007).
 
 #### Business Rules (Quy tắc nghiệp vụ)
 
 | BR ID | Quy tắc |
 |---|---|
+| BR-008 | File import phải theo file mẫu: mỗi dòng một objective, gồm Domain, Sub-domain, Objective. |
+| BR-009 | Version mới import, mới tạo thủ công, mới copy, mới tạo bằng Edit as a new draft hoặc đang sửa ở trạng thái Draft; Version Draft chưa được dùng để lên báo cáo. |
+| BR-010 | Mỗi Version được xác định bằng Brand, Level, Language, Year, số Version và trạng thái. Hệ thống không cho tạo Version Draft (import, tạo thủ công, Edit as a new draft, chuyển Scheduled về Draft) khi cùng Brand, Level, Language, Year đã có một Version ở trạng thái Draft. |
+| BR-011 | Copy to next year và Edit as a new draft chép cả danh sách Centre áp dụng sang Draft mới. Draft tạo bằng import hoặc tạo thủ công chưa có Centre áp dụng; HQ chọn Centre trước khi publish. |
+| BR-012 | Số Version là số thứ tự (v1, v2, v3…) trong cùng Brand, Level, Language, Year. Hệ thống cấp số Version khi tạo Version Draft, bằng số lớn nhất đã cấp cộng 1. Số Version giữ nguyên khi publish, khi chuyển Scheduled về Draft và khi Scheduled chuyển sang Published. Số đã cấp không dùng lại, kể cả khi Version đó bị xóa. Template mới tạo bằng Copy to next year bắt đầu từ v1 của Year mới. |
 | BR-013 | Nội dung của mỗi template trên hệ thống (không phải file import) phải có ít nhất một domain, một sub-domain và một objective, dù template được tạo bằng import, tạo thủ công, copy hay sửa trên Draft. |
-| BR-014 | Báo cáo đã bắt đầu chấm giữ Version của template tại thời điểm bắt đầu chấm. Cách cấp Version theo BR-011. |
+| BR-014 | Báo cáo đã bắt đầu chấm giữ Version tại thời điểm bắt đầu chấm. Cách cấp số Version theo BR-012. |
 | BR-015 | Mọi lớp của level ở các Centre áp dụng dùng chung một bộ objective của template; objective không khác nhau theo từng lớp. |
-| BR-016 | Khi template Scheduled chuyển về Draft: ngày hiệu lực bị xóa; Version và danh sách Centre áp dụng giữ nguyên. Chỉ chuyển được khi cùng Brand, Level, Language, Year chưa có bản Draft khác (BR-007). |
+| BR-016 | Khi Version Scheduled chuyển về Draft: ngày hiệu lực bị xóa; số Version và danh sách Centre áp dụng giữ nguyên. Chỉ chuyển được khi cùng Brand, Level, Language, Year chưa có Version Draft khác (BR-010). |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
+| VAL-004 | Dòng thiếu Domain, Sub-domain hoặc Objective, hoặc file sai cột so với file mẫu. | Báo lỗi theo từng dòng, không tạo template. |
+| VAL-005 | Tạo Version Draft khi cùng Brand, Level, Language, Year đã có Version Draft. | Không tạo; báo “Template đã có bản nháp {Version}. Sửa hoặc xóa bản nháp đó trước.” |
 | VAL-006 | Lưu hoặc publish template không còn domain, sub-domain hoặc objective nào. | Không lưu; báo “Template cần ít nhất một domain, một sub-domain và một objective” (BR-013). |
 | VAL-007 | Năm đích đã có template cùng brand, level, ngôn ngữ. | Không tạo bản copy, báo năm đích đã có template. |
 
@@ -212,36 +202,43 @@ Là HQ Curriculum, tôi muốn thêm, sửa, xóa domain, sub-domain, objective 
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| BBA-114: UI-US-002 - Quản lý domain, sub-domain, objective | https://bba-sms-crm.lovable.app/learning/setup?tab=checklists |
+| BBA-114: UI-US-002 - Tạo và soạn nội dung template | https://bba-sms-crm.lovable.app/learning/setup?tab=checklists |
 
 #### UI Components / Field Specification (Thành phần giao diện)
 
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
+| Import from Excel | Hộp thoại | — | — | FR-005;FR-007;BR-008;VAL-004;VAL-005 | Download sample file; tải file; The file sets the order outright. |
+| Tạo template | Màn hình | Brand, Level, Language, Year: Có | — | FR-006;FR-007;BR-013;VAL-005;VAL-006 | Chọn Brand, Level, Language, Year; thêm domain, sub-domain, objective; Lưu nháp. |
 | Objectives | Danh sách | — | Theo domain | FR-008 | Domain, sub-domain, số objective; objective có số thứ tự. |
 | Thêm / Sửa / Xóa domain, sub-domain, objective; ↑ / ↓ | Thao tác | — | Ở Draft; ở Scheduled thì chuyển về Draft trước | FR-009;FR-012;BR-013;VAL-006 | Thêm, sửa, xóa từng domain, sub-domain, objective; điều chỉnh thứ tự objective. |
-| Edit as a new draft | Thao tác | — | Chỉ ở Published | FR-011;BR-007;VAL-005 | Tạo bản sao thành Draft mới, Version mới, giữ Centre áp dụng. |
+| Edit as a new draft | Thao tác | — | Chỉ ở Published | FR-011;BR-010;VAL-005 | Tạo bản sao thành Draft mới, Version mới, giữ Centre áp dụng. |
 | Copy to next year | Thao tác | — | — | FR-010;VAL-007 | Tạo Draft năm kế tiếp, chép cả Centre áp dụng. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
+| AC-013 | N2 · English · 2027 chưa có bản nào | HQ import file 15 dòng cho Small Wonder · N2 · English · 2027 | có template Draft v1 với 15 objective theo domain | FR-005;BR-008;BR-009;BR-012 |
+| AC-014 | File có dòng 5 thiếu Sub-domain | HQ import | báo lỗi dòng 5, không tạo template | VAL-004 |
+| AC-015 | N2 · Chinese · 2027 chưa có bản nào | HQ tạo thủ công với domain Literacy, sub-domain Reading, objective “Reads simple words” rồi Lưu nháp | có template Draft v1 với 1 domain, 1 sub-domain, 1 objective | FR-006;BR-009;BR-012;BR-013 |
+| AC-016 | N2 · English · 2027 đang có Draft v2 | HQ import file mới cho N2 · English · 2027 | không tạo; báo template đã có bản nháp v2 | FR-007;BR-010;VAL-005 |
+| AC-017 | Draft 2027 vừa import | giáo viên làm báo cáo | báo cáo không dùng Draft | BR-009;BR-003 |
 | AC-018 | Small Wonder · N2 · English · 2026 v3 có 4 domain, 15 objective | HQ mở màn Objectives | hiện Literacy 5, Numeracy 4, Motor Skills 3, Social-Emotional 3, objective có số thứ tự | FR-008 |
 | AC-019 | Draft N2 · English · 2027 | HQ đổi tên domain Literacy thành Language & Literacy, thêm sub-domain Reading và objective “Reads simple words” | Draft lưu domain mới tên, sub-domain Reading và objective mới | FR-009 |
 | AC-020 | Draft N2 · English · 2027 | HQ thêm objective “Counts to 30” vào Numeracy và chuyển nó lên đầu | Numeracy có 5 objective, “Counts to 30” ở vị trí 1 | FR-009 |
 | AC-021 | Draft chỉ còn 1 domain, 1 sub-domain, 1 objective | HQ xóa objective cuối cùng và lưu | không lưu; báo template cần ít nhất một domain, một sub-domain và một objective | BR-013;VAL-006 |
-| AC-022 | Small Wonder · N2 · English · 2026 có 15 objective, áp dụng cho Tampines và Bukit Timah; 2027 chưa có template | HQ chọn Copy to next year | có template 2027 · Draft v1 · 15 objective cùng thứ tự, Centre áp dụng Tampines và Bukit Timah | FR-010;BR-010;BR-011 |
+| AC-022 | Small Wonder · N2 · English · 2026 có 15 objective, áp dụng cho Tampines và Bukit Timah; 2027 chưa có template | HQ chọn Copy to next year | có template 2027 · Draft v1 · 15 objective cùng thứ tự, Centre áp dụng Tampines và Bukit Timah | FR-010;BR-011;BR-012 |
 | AC-023 | 2027 đã có template N2 · English | HQ chọn Copy to next year từ 2026 | không tạo bản copy, báo năm đích đã có template | VAL-007 |
-| AC-024 | N2 · English · 2026 v3 Published, 15 objective, áp dụng cho Tampines; chưa có Draft | HQ chọn Edit as a new draft trên v3 | có Draft v4 với 15 objective cùng thứ tự, Centre áp dụng Tampines; v3 vẫn Published và không sửa trực tiếp được | FR-011;BR-010;BR-011 |
-| AC-025 | N2 · English · 2026 v3 Published; đang có Draft v4 | HQ chọn Edit as a new draft trên v3 | không tạo; báo template đã có bản nháp v4 | FR-011;BR-007;VAL-005 |
+| AC-024 | N2 · English · 2026 v3 Published, 15 objective, áp dụng cho Tampines; chưa có Draft | HQ chọn Edit as a new draft trên v3 | có Draft v4 với 15 objective cùng thứ tự, Centre áp dụng Tampines; v3 vẫn Published và không sửa trực tiếp được | FR-011;BR-011;BR-012 |
+| AC-025 | N2 · English · 2026 v3 Published; đang có Draft v4 | HQ chọn Edit as a new draft trên v3 | không tạo; báo template đã có bản nháp v4 | FR-011;BR-010;VAL-005 |
 | AC-026 | v4 Scheduled ngày 01/03/2027, áp dụng cho Tampines; chưa có Draft | HQ sửa objective của v4 và xác nhận chuyển về Draft | v4 ở trạng thái Draft, ngày hiệu lực trống, Version vẫn là v4, Centre áp dụng vẫn là Tampines | FR-012;BR-016 |
-| AC-027 | v4 Scheduled; đang có Draft v5 | HQ chọn sửa v4 | không chuyển; báo template đã có bản nháp v5; v4 giữ Scheduled | BR-007;BR-016;VAL-005 |
+| AC-027 | v4 Scheduled; đang có Draft v5 | HQ chọn sửa v4 | không chuyển; báo template đã có bản nháp v5; v4 giữ Scheduled | BR-010;BR-016;VAL-005 |
 | AC-028 | v3 Published; lớp Sunbeams đã bắt đầu chấm 1 báo cáo theo v3 | v4 chuyển sang Published | báo cáo của Sunbeams vẫn theo v3; mọi lớp của level dùng chung bộ objective theo từng Version | BR-014;BR-015 |
 
 #### Dependencies (Phụ thuộc)
 
-US-001.
+US-001; US-003.
 
 ### 6.3 BBA-114: US-003 - Quản lý Centre áp dụng của template
 
@@ -384,9 +381,9 @@ US-001; US-003.
 
 | Thuật ngữ | Định nghĩa trong FRS này |
 |---|---|
-| Checklist template | Bộ domain, sub-domain, objective của một Brand, Level, Language, Year. |
+| Checklist template | Bộ checklist của một Brand, Level, Language, Year. Một template có nhiều Version. |
 | Draft / Scheduled / Published / Expired | Draft: đang chuẩn bị, chưa được dùng. Scheduled: đã publish, chờ đến ngày hiệu lực, chưa được dùng. Published: đang áp dụng. Expired: đã bị bản mới thay, chỉ để tra cứu. |
-| Version | Số thứ tự phiên bản của template (v1, v2, v3…) trong cùng Brand, Level, Language, Year; cấp khi tạo Draft (BR-011). |
+| Version | Một bản của template, có số Version (v1, v2, v3…) và trạng thái riêng; mỗi dòng trong danh sách Checklist templates là một Version. Số Version cấp khi tạo Version Draft (BR-012). |
 | File mẫu | File import có các cột Domain, Sub-domain, Objective; mỗi dòng một objective. |
 | Centre áp dụng | Các Centre có lớp của level dùng template; khai báo riêng, không tạo Version. |
 | Lớp chấm điểm | Lớp đã có ít nhất một báo cáo bắt đầu chấm theo template. |
