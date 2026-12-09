@@ -579,3 +579,8 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 ## 09/12/2026 — Tài liệu nội bộ DOTB: duyệt bản rút gọn, sửa 544 theo review, đưa lên Drive
 - User: "oki" bản rút gọn; gửi lại 544, 567, 568 "đợi review", yêu cầu sửa rồi cập nhật Drive.
 - Claude: 567, 568 giống hệt bản Drive, không có comment. 544 có comment reviewer: "người phụ trách" → "người giám hộ"; hồ sơ không có lớp ngoại khoá; tách Hồ sơ (định danh, dị ứng, lớp chính, Centre, Brand, Country, phụ huynh/người giám hộ, người đưa đón; thêm người đưa đón; không sửa thông tin cá nhân, phụ huynh) và Danh sách lớp (lớp chính, ngoại khoá + tên lớp, loại lớp, Study period, Lead teacher theo prototype Class List). Thêm BR-006 cho trẻ tạm nghỉ (trước đây nhắc BR-004 không tồn tại). Xóa 8 bản cũ, đưa 8 bản rút gọn (giữ tô vàng) lên cùng thư mục; đồng bộ md và README.
+
+## 09/12/2026 — BBA-114: chia lại US-001 / US-002 (nháp chờ duyệt)
+- User hỏi US-001 và US-002 có bị hiểu lầm không (không dẫn dắt). Claude nêu: "template" mang 2 nghĩa (cả bộ vs một Version); các cách tạo Draft rải ở 2 US, quy tắc tạo Draft nằm ở US-001; tạo thủ công lặp với sửa nội dung; VAL-007 và BR-007 dùng phạm vi chặn khác nhau.
+- User: màn tạo thủ công = màn sửa nội dung, đề xuất chuyển import/thêm/xóa/sửa sang US-002. Claude đề xuất chuyển mọi cách tạo Draft + quy tắc đi kèm sang US-002, US-001 chỉ còn danh sách, publish, xóa; thống nhất "template" = cả bộ, "Version" = một bản. User đồng ý.
+- Claude: US-001 Danh sách, publish và xóa template (FR-001–004, BR-001–007, VAL-001–003, AC-001–012); US-002 Tạo và soạn nội dung template (FR-005–012, BR-008–016, VAL-004–007, AC-013–028); US-003, US-004 giữ nguyên mã. Đánh số lại theo bảng ánh xạ; tô vàng chỗ đổi chữ và cột Linked Rule đổi mã. Chưa đưa lên Drive.
