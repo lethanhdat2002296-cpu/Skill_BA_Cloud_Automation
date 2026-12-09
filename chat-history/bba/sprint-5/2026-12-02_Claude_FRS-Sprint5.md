@@ -612,3 +612,9 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: US-001 thêm Centre (không chọn = Tất cả Centre của Brand, chống trùng Brand–Centre); US-002 thêm "Display text instead of Level name"; US-003 tách thành tab Parent report settings (thêm/sửa/xóa theo Brand–Centre, công tắc bật = hiện "Chưa đánh giá", tắt = ẩn). Nhắc: tài liệu chỉ mô tả FR sơ bộ, tập trung nghiệp vụ, không bê UI.
 - Claude: viết bản nháp (FR-001–011, BR-001–008, VAL-001–004, AC-001–020). Lưu ý lệch với HTML: nút Delete thang (BR-004 không cho xóa cả thang, giữ BR); HTML chỉ có ô "Taught but not achieved" (tài liệu giữ 2 ô); tab cấu hình nằm trong chi tiết thang.
 - User duyệt → thay file trên Drive (giữ tô vàng so với bản đã review), đồng bộ git.
+
+## BBA-115 — làm gọn BR và viết lại US-003 (09/12/2026)
+- User: BR-002 và BR-003 cũ chia nhỏ cho dễ đọc → BR-002 phạm vi, BR-003 chống trùng, BR-004 sử dụng; BR-005 mức chấm, BR-006 chữ hiển thị, BR-007 ký hiệu in.
+- User: US-003 FR chỉ mô tả chức năng, BR mô tả nghiệp vụ; bỏ danh sách cấu hình, bỏ chống trùng cấu hình, bỏ BR "mặc định" bịa. Lựa chọn Bỏ qua là ngoại lệ của thang (màn chấm: "Bỏ qua · Chưa dạy", dòng "Phụ huynh thấy: …").
+- Chốt US-003: FR-008 thêm/sửa/xóa lựa chọn Bỏ qua và chữ hiển thị; FR-009 bật/tắt "Chưa đánh giá"; FR-010 ghi log. BR-010 không cấu hình thì màn chấm chỉ có các mức; BR-011 có lựa chọn Bỏ qua thì báo cáo lấy chữ đã khai báo, không khai báo thì lấy tên gốc; BR-012 Chưa đánh giá bật hiện/tắt ẩn, mặc định tắt.
+- Drive có chỉnh sửa của user (rút gọn FR-001/003/005/006/007, BR-001, BR-009, User Story US-002/US-003, tiêu đề US-003 "Cấu hình hiển thị tiêu đề báo cáo phụ huynh") → đã gộp vào bản mới, thay file trên Drive (giữ tô vàng), đồng bộ git.
