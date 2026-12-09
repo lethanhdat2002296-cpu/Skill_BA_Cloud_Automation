@@ -14,13 +14,13 @@
 
 ## 2. Mục đích và bối cảnh
 
-HQ Admin và HQ Curriculum quản lý danh sách thang chấm theo Brand trên màn Rating scales. Khi thêm mới, HQ chọn Brand và nhập thông tin thang chấm gồm tên thang và các mức. Chọn một thang để mở màn chi tiết, nơi HQ sửa tên thang, thêm, sửa, xóa các mức, xem lịch sử và cấu hình hiển thị mục tiêu chưa chấm cho phụ huynh. Mỗi Brand có tối đa một thang chấm dùng chung cho các lớp thuộc Brand. Cấu hình có hiệu lực khi lưu thành công, không qua bước duyệt, và hệ thống ghi lại lịch sử thao tác.
+HQ Admin và HQ Curriculum quản lý danh sách thang chấm theo Brand trên màn Rating scales. Khi thêm mới, HQ chọn Brand và nhập thông tin thang chấm gồm tên thang và các mức. Chọn một thang để mở màn chi tiết, nơi HQ sửa tên thang, thêm, sửa, xóa các mức, xem lịch sử và cấu hình nội dung phụ huynh thấy trên báo cáo. Mỗi Brand có tối đa một thang chấm dùng chung cho các lớp thuộc Brand. Cấu hình có hiệu lực khi lưu thành công, không qua bước duyệt, và hệ thống ghi lại lịch sử thao tác.
 
 ## 3. Phạm vi triển khai
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Danh sách thang chấm theo Brand và bộ lọc. Thêm thang chấm cho Brand. Chi tiết thang chấm: sửa tên thang; thêm, sửa, xóa, sắp xếp mức chấm; xem lịch sử. Cấu hình hiển thị mục tiêu chưa chấm cho phụ huynh. Mỗi mức chấm có tên, thứ tự hiển thị và có thể có ký hiệu in kèm số lần lặp. | Thêm, sửa, xóa Brand (quản lý ở Administration › Organisation). Chấm mục tiêu, tạo báo cáo PDF cho phụ huynh, Checklist Template, Portfolio Layout và luồng duyệt khi thêm hoặc sửa thang chấm. |
+| Danh sách thang chấm theo Brand và bộ lọc. Thêm thang chấm cho Brand. Chi tiết thang chấm: sửa tên thang; thêm, sửa, xóa, sắp xếp mức chấm; xem lịch sử. Cấu hình nội dung phụ huynh thấy trên báo cáo. Mỗi mức chấm có tên, thứ tự hiển thị và có thể có ký hiệu in kèm số lần lặp. | Thêm, sửa, xóa Brand (quản lý ở Administration › Organisation). Chấm mục tiêu, tạo báo cáo PDF cho phụ huynh, Checklist Template, Portfolio Layout và luồng duyệt khi thêm hoặc sửa thang chấm. |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
@@ -34,8 +34,7 @@ HQ Admin và HQ Curriculum quản lý danh sách thang chấm theo Brand trên m
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
 | Learning setup | Danh sách thang chấm theo Brand | Xem, lọc danh sách thang chấm theo Brand; thêm thang chấm; mở chi tiết. | BBA-115: US-001 |
-| Learning setup | Chi tiết thang chấm và lịch sử thao tác | Sửa tên thang; thêm, sửa, xóa, sắp xếp mức chấm; xem lịch sử. | BBA-115: US-002 |
-| Learning setup | Hiển thị mục tiêu chưa chấm cho phụ huynh | Câu giải thích cho hai lý do bỏ qua; công tắc hiện hoặc ẩn mục tiêu chưa chấm theo Brand. | BBA-115: US-003 |
+| Learning setup | Chi tiết thang chấm, nội dung phụ huynh thấy và lịch sử thao tác | Sửa tên thang; thêm, sửa, xóa, sắp xếp mức chấm; chữ in cho hai lý do bỏ qua và công tắc hiện mục tiêu chưa đánh giá; xem lịch sử. | BBA-115: US-002 |
 
 ## 6. Yêu cầu chức năng theo User Story
 
@@ -127,11 +126,11 @@ Thang chấm là cả bộ mức đánh giá của một Brand. Mức chấm là
 
 Brand trên SMS (Administration › Organisation); US-002.
 
-### 6.2 BBA-115: US-002 - Chi tiết thang chấm và lịch sử thao tác
+### 6.2 BBA-115: US-002 - Chi tiết thang chấm, nội dung phụ huynh thấy và lịch sử thao tác
 
 #### User Story
 
-Là HQ Curriculum, tôi muốn sửa thang chấm của một Brand, thêm, sửa, xóa các mức tùy ý và biết ai đã thay đổi vào lúc nào.
+Là HQ Curriculum, tôi muốn sửa thang chấm của một Brand, thêm, sửa, xóa các mức tùy ý, đặt nội dung phụ huynh thấy trên báo cáo và biết ai đã thay đổi vào lúc nào.
 
 #### Functional Requirements (Yêu cầu chức năng)
 
@@ -140,6 +139,9 @@ Là HQ Curriculum, tôi muốn sửa thang chấm của một Brand, thêm, sử
 | FR-005 | Chi tiết thang chấm hiển thị Brand, tên thang và các mức (thứ tự, tên mức, ký hiệu in, số lần lặp). |
 | FR-006 | HQ sửa tên thang; thêm, sửa, xóa mức và sắp xếp lại thứ tự. Thay đổi có hiệu lực ngay khi lưu, không qua bước duyệt. |
 | FR-007 | Hệ thống ghi lịch sử khi HQ thêm thang chấm, sửa thang chấm hoặc các mức và khi HQ sửa cấu hình hiển thị cho phụ huynh. Mỗi dòng hiển thị thao tác, người thực hiện và thời điểm. |
+| FR-008 | Trong chi tiết thang chấm, mục “Nội dung phụ huynh thấy” có hai ô nhập: “Chưa dạy” và “Đã dạy nhưng chưa đạt”. Mỗi ô là chữ in lên báo cáo cho mục tiêu giáo viên bỏ qua với lý do tương ứng. Hai ô không bắt buộc. |
+| FR-009 | Mục “Nội dung phụ huynh thấy” có công tắc “Hiện ‘Chưa đánh giá’ cho phụ huynh với mục tiêu chưa được đánh giá”. HQ bật hoặc tắt; thay đổi có hiệu lực ngay khi lưu. |
+| FR-010 | Trên báo cáo gửi phụ huynh: mục tiêu bị bỏ qua in chữ đã nhập cho lý do tương ứng, để trống thì in tên lý do. Mục tiêu chưa đánh giá: công tắc bật thì hiện với nhãn “Chưa đánh giá”; công tắc tắt thì không hiện. |
 
 #### Functional Flow - Main (Luồng chính)
 
@@ -150,6 +152,7 @@ Là HQ Curriculum, tôi muốn sửa thang chấm của một Brand, thêm, sử
 #### Functional Flow - Alternative (Luồng thay thế)
 
 1. Xem lịch sử: HQ mở Lịch sử thao tác từ màn Rating scales để xem lịch sử chung, hoặc từ chi tiết thang chấm để xem lịch sử của thang đó. Hệ thống xếp thao tác mới nhất lên đầu (FR-007; BR-005).
+2. Nội dung phụ huynh thấy: trong chi tiết thang chấm, HQ nhập hoặc để trống hai ô Chưa dạy, Đã dạy nhưng chưa đạt, bật hoặc tắt công tắc “Chưa đánh giá” rồi Lưu cùng thang chấm; hệ thống lưu, ghi lịch sử và báo cáo gửi phụ huynh hiển thị theo cấu hình của Brand (FR-008; FR-009; FR-010; BR-006; BR-007; BR-008; DATA-003).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
@@ -161,6 +164,9 @@ Là HQ Curriculum, tôi muốn sửa thang chấm của một Brand, thêm, sử
 |---|---|
 | BR-004 | HQ thêm, sửa, xóa mức tùy ý, miễn thang còn ít nhất một mức (BR-003). Màn chi tiết không có thao tác xóa cả thang. |
 | BR-005 | Mỗi thao tác thêm thang, sửa thang, sửa mức hoặc sửa cấu hình hiển thị cho phụ huynh đều được ghi kèm người thực hiện và thời điểm. |
+| BR-006 | Cấu hình nội dung phụ huynh thấy đặt một lần cho cả Brand, không theo thang chấm hay từng mức chấm. |
+| BR-007 | Mục tiêu đã chấm một mức và mục tiêu bị bỏ qua luôn hiện trên báo cáo gửi phụ huynh. Công tắc chỉ áp dụng cho mục tiêu chưa đánh giá, tức giáo viên chưa chấm mức và chưa bỏ qua. |
+| BR-008 | Hai ô Chưa dạy, Đã dạy nhưng chưa đạt mặc định để trống; để trống thì báo cáo in đúng tên lý do (“Chưa dạy”, “Đã dạy nhưng chưa đạt”). Công tắc mặc định tắt. |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
@@ -174,6 +180,7 @@ Là HQ Curriculum, tôi muốn sửa thang chấm của một Brand, thêm, sử
 |---|---|
 | BBA-115: UI-US-002 - Chi tiết thang chấm | https://bba-sms-crm.lovable.app/learning/setup?tab=scales |
 | BBA-115: UI-US-002 - Lịch sử thao tác | https://bba-sms-crm.lovable.app/learning/setup?tab=scales |
+| BBA-115: UI-US-002 - Chi tiết thang chấm: nội dung phụ huynh thấy | https://bba-sms-crm.lovable.app/learning/setup?tab=scales |
 
 #### UI Components / Field Specification (Thành phần giao diện)
 
@@ -184,12 +191,17 @@ Là HQ Curriculum, tôi muốn sửa thang chấm của một Brand, thêm, sử
 | Các mức chấm | Nhập và sắp xếp | Tên: Có | Các mức hiện tại | FR-006;BR-004;VAL-003 | Thêm mức, sửa, xóa từng mức, đổi thứ tự. |
 | Lưu | Thao tác | — | — | FR-006 | Thang chấm có hiệu lực ngay sau khi lưu thành công. |
 | Lịch sử thao tác | Danh sách | — | Mới nhất trước | FR-007;BR-005 | Thao tác, người thực hiện, thời điểm. |
+| Chưa dạy | Nhập | Không | Trống | FR-008;FR-010;BR-008 | Chữ in lên báo cáo cho mục tiêu bỏ qua với lý do Chưa dạy; trống thì in “Chưa dạy”. |
+| Đã dạy nhưng chưa đạt | Nhập | Không | Trống | FR-008;FR-010;BR-008 | Chữ in lên báo cáo cho mục tiêu bỏ qua với lý do Đã dạy nhưng chưa đạt; trống thì in “Đã dạy nhưng chưa đạt”. |
+| Hiện “Chưa đánh giá” cho phụ huynh với mục tiêu chưa được đánh giá | Công tắc | — | Tắt | FR-009;FR-010;BR-006;BR-007 | Bật thì mục tiêu chưa đánh giá hiện với nhãn “Chưa đánh giá”; tắt thì không hiện. |
+| Lưu | Thao tác | — | — | FR-008;FR-009 | Có hiệu lực ngay. |
 
 #### Data and Audit (Dữ liệu và audit)
 
 | ID | Yêu cầu |
 |---|---|
 | DATA-002 | Lịch sử lưu thang chấm, thao tác, người thực hiện và thời điểm. |
+| DATA-003 | Hệ thống lưu cấu hình nội dung phụ huynh thấy theo Brand: chữ cho hai lý do bỏ qua, trạng thái công tắc, người sửa, thời điểm sửa. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
@@ -200,86 +212,16 @@ Là HQ Curriculum, tôi muốn sửa thang chấm của một Brand, thêm, sử
 | AC-011 | Thang chỉ còn 1 mức | HQ xóa mức đó và Lưu | Hệ thống chặn lưu và báo thang cần ít nhất một mức | BR-003;VAL-003 |
 | AC-012 | Small Wonder đã có thang chấm | HQ chọn Sửa trên dòng Small Wonder | Mở chi tiết thang của Small Wonder; không có thao tác xóa cả thang; Brand chỉ hiển thị, không đổi được | FR-004;FR-005;BR-004 |
 | AC-013 | Priya thêm thang lúc 10:00 và Minh sửa thang lúc 11:00 ngày 02/12/2026 | HQ mở lịch sử trên màn Rating scales. | Lịch sử lần lượt hiển thị Sửa thang (Minh, 11:00) và Thêm thang (Priya, 10:00). | FR-007;BR-005;DATA-002 |
+| AC-014 | Small Wonder chưa đổi cấu hình | HQ mở chi tiết thang chấm của Small Wonder | Hai ô Chưa dạy, Đã dạy nhưng chưa đạt để trống; công tắc tắt | FR-008;FR-009;BR-008 |
+| AC-015 | — | HQ nhập “Sẽ dạy vào kỳ sau” vào ô Chưa dạy và Lưu; giáo viên bỏ qua một mục tiêu của Ethan với lý do Chưa dạy | Báo cáo của Ethan in “Sẽ dạy vào kỳ sau” ở mục tiêu đó; lịch sử ghi người sửa và thời điểm | FR-008;FR-010;FR-007;DATA-003 |
+| AC-016 | Ô Đã dạy nhưng chưa đạt để trống | Giáo viên bỏ qua một mục tiêu của Ethan với lý do Đã dạy nhưng chưa đạt | Báo cáo in “Đã dạy nhưng chưa đạt” ở mục tiêu đó | FR-010;BR-008 |
+| AC-017 | Công tắc của Small Wonder bật; báo cáo của Ethan có 5 mục tiêu: 2 mục đã chấm, 2 mục bỏ qua, 1 mục chưa đánh giá | Phụ huynh của Ethan mở báo cáo | Báo cáo có đủ 5 mục; mục chưa đánh giá hiện nhãn “Chưa đánh giá” | FR-009;FR-010;BR-007 |
+| AC-018 | Như AC-017 nhưng công tắc tắt | Phụ huynh của Ethan mở báo cáo | Báo cáo có 4 mục: 2 mục đã chấm và 2 mục bỏ qua; mục chưa đánh giá không hiện | FR-010;BR-007 |
+| AC-019 | Small Wonder bật công tắc; Agape tắt công tắc | Giáo viên hai Brand cùng để một mục tiêu chưa đánh giá | Phụ huynh Small Wonder thấy mục đó với “Chưa đánh giá”; phụ huynh Agape không thấy | BR-006 |
 
 #### Dependencies (Phụ thuộc)
 
-US-001; báo cáo tiến bộ sử dụng cách hiển thị của từng mức đã cấu hình.
-
-### 6.3 BBA-115: US-003 - Hiển thị mục tiêu chưa chấm cho phụ huynh
-
-#### User Story
-
-Là HQ Curriculum, tôi muốn đặt câu giải thích cho các mục tiêu giáo viên bỏ qua và chọn có cho phụ huynh thấy các mục tiêu này hay không, để phụ huynh hiểu vì sao một mục tiêu chưa có mức chấm.
-
-#### Functional Requirements (Yêu cầu chức năng)
-
-| FR ID | Yêu cầu chức năng |
-|---|---|
-| FR-008 | Trong chi tiết thang chấm của Brand, mục “Hiển thị cho phụ huynh” có hai câu giải thích: một câu cho lý do Chưa dạy (Not taught yet), một câu cho lý do Đã dạy nhưng chưa đạt (Taught but not achieved). HQ sửa và lưu hai câu này. |
-| FR-009 | Mục “Hiển thị cho phụ huynh” có công tắc “Hiện mục tiêu chưa chấm cho phụ huynh” (Show goals with no rating yet to parents as “Not rated”). HQ bật hoặc tắt; thay đổi có hiệu lực ngay khi lưu. |
-| FR-010 | Công tắc bật: mục tiêu giáo viên bỏ qua hiện trên báo cáo gửi phụ huynh với nhãn “Not rated” kèm câu giải thích theo lý do giáo viên chọn. Công tắc tắt: mục tiêu bị bỏ qua không hiện trên báo cáo gửi phụ huynh. |
-
-#### Functional Flow - Main (Luồng chính)
-
-1. HQ Curriculum mở chi tiết thang chấm, mục Hiển thị cho phụ huynh (FR-008; FR-009; BR-006).
-2. HQ Curriculum sửa hai câu giải thích nếu cần, bật hoặc tắt công tắc rồi chọn Lưu (FR-008; FR-009; VAL-004).
-3. Hệ thống lưu cấu hình và ghi lịch sử (FR-007; DATA-003).
-4. Khi giáo viên bỏ qua một mục tiêu và chọn lý do, báo cáo gửi phụ huynh hiển thị theo cấu hình của Brand (FR-010; BR-007).
-
-#### Functional Flow - Exception (Luồng ngoại lệ)
-
-1. Câu giải thích để trống: không lưu (VAL-004).
-
-#### Business Rules (Quy tắc nghiệp vụ)
-
-| BR ID | Quy tắc |
-|---|---|
-| BR-006 | Cấu hình hiển thị cho phụ huynh đặt một lần cho cả Brand, không theo thang chấm hay từng mức chấm. |
-| BR-007 | Cấu hình chỉ áp dụng cho mục tiêu giáo viên bỏ qua kèm lý do. Mục tiêu đã chấm một mức luôn hiện cho phụ huynh, công tắc không ẩn được. |
-| BR-008 | Mặc định công tắc tắt. Câu giải thích mặc định là “Coming up later” cho lý do Chưa dạy và “Still working on it” cho lý do Đã dạy nhưng chưa đạt. Hai câu mặc định được đánh dấu “Chờ BBA xác nhận” cho đến khi Busy Bees xác nhận. |
-
-#### Validation Rules (Quy tắc kiểm tra)
-
-| VAL ID | Điều kiện | Phản hồi của hệ thống |
-|---|---|---|
-| VAL-004 | Lưu khi một trong hai câu giải thích để trống. | Không lưu; báo “Nhập câu giải thích cho phụ huynh”. |
-
-#### UI Reference (Tham chiếu giao diện)
-
-| Mã màn hình / Phiên bản | Tham chiếu / Link |
-|---|---|
-| BBA-115: UI-US-003 - Chi tiết thang chấm: hiển thị cho phụ huynh | https://bba-sms-crm.lovable.app/learning/setup?tab=scales |
-
-#### UI Components / Field Specification (Thành phần giao diện)
-
-| Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
-|---|---|---|---|---|---|
-| Câu giải thích: Chưa dạy | Nhập | Có | “Coming up later” | FR-008;BR-008;VAL-004 | Câu phụ huynh đọc khi giáo viên bỏ qua mục tiêu với lý do Chưa dạy. |
-| Câu giải thích: Đã dạy nhưng chưa đạt | Nhập | Có | “Still working on it” | FR-008;BR-008;VAL-004 | Câu phụ huynh đọc khi giáo viên bỏ qua mục tiêu với lý do Đã dạy nhưng chưa đạt. |
-| Nhãn Chờ BBA xác nhận | Nhãn | — | Hiện cạnh câu mặc định | BR-008 | Cho biết câu mặc định chưa được Busy Bees xác nhận. |
-| Hiện mục tiêu chưa chấm cho phụ huynh | Công tắc | — | Tắt | FR-009;FR-010;BR-006;BR-007 | Bật thì mục tiêu bị bỏ qua hiện với nhãn “Not rated”; tắt thì ẩn. |
-| Lưu | Thao tác | — | — | FR-008;FR-009 | Có hiệu lực ngay. |
-
-#### Data and Audit (Dữ liệu và audit)
-
-| ID | Yêu cầu |
-|---|---|
-| DATA-003 | Hệ thống lưu cấu hình hiển thị cho phụ huynh theo Brand: hai câu giải thích, trạng thái công tắc, người sửa, thời điểm sửa. |
-
-#### Acceptance Criteria (Tiêu chí nghiệm thu)
-
-| AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
-|---|---|---|---|---|
-| AC-014 | Small Wonder chưa đổi cấu hình hiển thị cho phụ huynh | HQ mở chi tiết thang chấm của Small Wonder | Mục Hiển thị cho phụ huynh có “Coming up later”, “Still working on it” kèm nhãn Chờ BBA xác nhận; công tắc tắt | FR-008;FR-009;BR-008 |
-| AC-015 | — | HQ đổi câu Chưa dạy thành “We will cover this next term” và Lưu | Câu mới được lưu; lịch sử ghi người sửa và thời điểm | FR-008;FR-007;DATA-003 |
-| AC-016 | Công tắc của Small Wonder bật; báo cáo của Mia có 10 mục tiêu: 8 mục đã chấm, 2 mục bỏ qua với lý do Chưa dạy | Phụ huynh của Mia mở báo cáo | Báo cáo có 10 mục; 2 mục bỏ qua hiện “Not rated” kèm “Coming up later” | FR-010;BR-007 |
-| AC-017 | Như AC-016 nhưng công tắc tắt | Phụ huynh của Mia mở báo cáo | Báo cáo chỉ có 8 mục đã chấm; 2 mục bỏ qua không hiện | FR-010;BR-007 |
-| AC-018 | — | HQ xóa trống câu Đã dạy nhưng chưa đạt và Lưu | Không lưu; báo nhập câu giải thích cho phụ huynh | VAL-004 |
-| AC-019 | Small Wonder bật công tắc; Agape tắt công tắc | Giáo viên hai Brand cùng bỏ qua một mục tiêu | Phụ huynh Small Wonder thấy mục đó với “Not rated”; phụ huynh Agape không thấy | BR-006 |
-
-#### Dependencies (Phụ thuộc)
-
-US-002 (chi tiết thang chấm); chấm báo cáo tiến bộ (giáo viên bỏ qua mục tiêu kèm lý do); báo cáo gửi phụ huynh.
+US-001; chấm báo cáo tiến bộ (giáo viên chấm mức, bỏ qua kèm lý do hoặc chưa đánh giá); báo cáo gửi phụ huynh.
 
 ## 7. Phụ lục
 
@@ -290,7 +232,8 @@ US-002 (chi tiết thang chấm); chấm báo cáo tiến bộ (giáo viên bỏ
 | Thang chấm (rating scale) | Danh sách các mức dùng để chấm mục tiêu (objective). Mỗi Brand thiết lập tối đa một thang chấm. |
 | Chi tiết thang chấm | Màn hình mở khi HQ chọn Sửa trên một dòng của danh sách Rating scales. Tại đây HQ sửa thang chấm, xem lịch sử và cấu hình hiển thị cho phụ huynh. |
 | Mức chấm | Một lựa chọn trong thang chấm, ví dụ Beginning, Developing hoặc Proficient. |
-| Mục tiêu chưa chấm | Mục tiêu giáo viên bỏ qua khi chấm báo cáo và chọn lý do Chưa dạy hoặc Đã dạy nhưng chưa đạt. |
+| Mục tiêu bị bỏ qua | Mục tiêu giáo viên không chấm mức mà chọn lý do Chưa dạy hoặc Đã dạy nhưng chưa đạt. |
+| Mục tiêu chưa đánh giá | Mục tiêu giáo viên chưa chấm mức và chưa bỏ qua. |
 
 ### Phụ lục B. Điểm cần xác nhận
 
