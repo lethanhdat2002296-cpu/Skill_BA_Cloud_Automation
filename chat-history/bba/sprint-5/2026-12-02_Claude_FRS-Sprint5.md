@@ -607,3 +607,8 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User hỏi gộp US-003 vào US-002 được không và giao diện có đổi được không; Claude đề xuất gộp (cùng màn, cùng Lưu, cùng lịch sử) và liệt kê chỗ màn GPT lệch US-003 mới; user: làm cả 3.
 - Claude: (1) BBA-115 nháp gộp US-003 vào US-002 "Chi tiết thang chấm, nội dung phụ huynh thấy và lịch sử thao tác", mã giữ nguyên; (2) cập nhật mockup artifact: danh sách thang chấm theo Brand + lọc + thêm thang; chi tiết thang (Brand, mức, What parents see với 2 ô không bắt buộc, công tắc Not rated, Save chung, lịch sử, xem trước có mục bỏ qua và chưa đánh giá); (3) prompt cho GPT. Chưa đưa lên Drive.
 - User: "Ok duyệt, update lên Drive" → Claude: bản Drive không đổi; xóa bản cũ, đưa bản BBA-115 (2 US, tô vàng tích lũy) lên cùng thư mục; đồng bộ md và README.
+
+## BBA-115 — thêm Centre, Display text, tab Parent report settings (09/12/2026)
+- User: US-001 thêm Centre (không chọn = Tất cả Centre của Brand, chống trùng Brand–Centre); US-002 thêm "Display text instead of Level name"; US-003 tách thành tab Parent report settings (thêm/sửa/xóa theo Brand–Centre, công tắc bật = hiện "Chưa đánh giá", tắt = ẩn). Nhắc: tài liệu chỉ mô tả FR sơ bộ, tập trung nghiệp vụ, không bê UI.
+- Claude: viết bản nháp (FR-001–011, BR-001–008, VAL-001–004, AC-001–020). Lưu ý lệch với HTML: nút Delete thang (BR-004 không cho xóa cả thang, giữ BR); HTML chỉ có ô "Taught but not achieved" (tài liệu giữ 2 ô); tab cấu hình nằm trong chi tiết thang.
+- User duyệt → thay file trên Drive (giữ tô vàng so với bản đã review), đồng bộ git.
