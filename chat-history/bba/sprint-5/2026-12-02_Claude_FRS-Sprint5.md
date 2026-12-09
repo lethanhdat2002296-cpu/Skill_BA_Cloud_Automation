@@ -591,3 +591,4 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 ## 09/12/2026 — BBA-115: cập nhật theo bản biên tập (bản gọn, nháp chờ duyệt)
 - User gửi lại bản GPT biên tập (giống hệt bản 08/12), yêu cầu cập nhật theo nội dung này cho gọn.
 - Claude: lấy nội dung bản biên tập (FR, luồng, BR, VAL, UI, AC gọn hơn), giữ khung mẫu FRS (tên mục, Given/When/Then, đầu trang); sửa BR-004 "FRS không đặt số mức tối đa" thành quy tắc "không giới hạn số mức tối đa"; giữ US-004 (hiển thị mục tiêu chưa chấm cho phụ huynh) đã viết theo yêu cầu, đưa phần này vào phạm vi; lịch sử ghi thêm sửa cấu hình hiển thị; Phụ lục B giữ 2 điểm cần xác nhận còn mở. Tô vàng tích lũy so với bản sếp review. Chưa đưa lên Drive.
+- User xác nhận US-004 đã bàn hôm 08/12; "Ok duyệt, update lên Drive" → Claude: bản Drive sửa lúc 07:10 chỉ đổi tên thành V0.1, nội dung không đổi; xóa bản cũ, đưa bản gọn (tô vàng tích lũy, 232 ô) lên với tên V0.1; đồng bộ md và README.
