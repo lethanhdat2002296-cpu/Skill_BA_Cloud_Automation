@@ -34,9 +34,8 @@ HQ Admin và HQ Curriculum quản lý danh sách Brand trên màn Rating scales.
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
 | Learning setup | Quản lý Brand | Xem danh sách Brand và biết Brand nào đã có thang chấm. Thêm, đổi tên, xóa hoặc chọn Brand để mở chi tiết. | BBA-115: US-001 |
-| Learning setup | Thang chấm của Brand | Tạo thang chấm nếu Brand chưa có. Nếu đã có, chỉnh sửa thang hiện tại. | BBA-115: US-002 |
-| Learning setup | Lịch sử thao tác | Thao tác, người thực hiện, thời điểm. | BBA-115: US-003 |
-| Learning setup | Hiển thị mục tiêu chưa chấm cho phụ huynh | Câu giải thích cho hai lý do bỏ qua; công tắc hiện hoặc ẩn mục tiêu chưa chấm theo Brand. | BBA-115: US-004 |
+| Learning setup | Thang chấm của Brand và lịch sử thao tác | Tạo thang chấm nếu Brand chưa có. Nếu đã có, chỉnh sửa thang hiện tại. Xem lịch sử: thao tác, người thực hiện, thời điểm. | BBA-115: US-002 |
+| Learning setup | Hiển thị mục tiêu chưa chấm cho phụ huynh | Câu giải thích cho hai lý do bỏ qua; công tắc hiện hoặc ẩn mục tiêu chưa chấm theo Brand. | BBA-115: US-003 |
 
 ## 6. Yêu cầu chức năng theo User Story
 
@@ -122,11 +121,11 @@ Là HQ Curriculum, tôi muốn quản lý danh sách Brand và biết Brand nào
 
 Đối chiếu Centre, lớp và báo cáo đã chấm của Brand khi xử lý yêu cầu xóa. Màn chi tiết Brand được mô tả ở US-002.
 
-### 6.2 BBA-115: US-002 - Thiết lập thang chấm của Brand
+### 6.2 BBA-115: US-002 - Thiết lập thang chấm và lịch sử thao tác
 
 #### User Story
 
-Là HQ Curriculum, tôi muốn quản lý thang chấm trong chi tiết Brand để các lớp thuộc Brand dùng chung một thang đánh giá.
+Là HQ Curriculum, tôi muốn quản lý thang chấm trong chi tiết Brand để các lớp thuộc Brand dùng chung một thang đánh giá, và biết ai đã thay đổi Brand, thang chấm hoặc cấu hình hiển thị cho phụ huynh vào lúc nào.
 
 Thang chấm là cả bộ mức đánh giá của một Brand. Mức chấm là một lựa chọn trong bộ đó, chẳng hạn Beginning, Developing hoặc Proficient.
 
@@ -137,6 +136,7 @@ Thang chấm là cả bộ mức đánh giá của một Brand. Mức chấm là
 | FR-004 | HQ quản lý thang chấm ngay trong chi tiết Brand. |
 | FR-005 | HQ thêm và lưu thang chấm cho Brand. |
 | FR-006 | HQ sửa thang chấm, bao gồm thêm, sửa hoặc xóa mức chấm. |
+| FR-007 | Hệ thống ghi lịch sử khi HQ thêm, đổi tên hoặc xóa Brand, khi HQ thêm hoặc sửa thang chấm và khi HQ sửa cấu hình hiển thị cho phụ huynh. Mỗi dòng hiển thị thao tác, người thực hiện và thời điểm. |
 
 #### Functional Flow - Main (Luồng chính)
 
@@ -147,6 +147,7 @@ Thang chấm là cả bộ mức đánh giá của một Brand. Mức chấm là
 #### Functional Flow - Alternative (Luồng thay thế)
 
 1. HQ chọn Sửa trong chi tiết Brand. HQ có thể đổi tên thang, sửa thông tin từng mức, thêm hoặc bỏ mức và sắp xếp lại. Sau khi lưu thành công, cấu hình cập nhật có hiệu lực ngay (FR-006, BR-005).
+2. Xem lịch sử: hQ mở Lịch sử thao tác từ màn Rating scales để xem lịch sử chung hoặc mở từ chi tiết Brand để xem lịch sử của Brand đó (FR-007). Hệ thống xếp các thao tác mới nhất lên đầu (FR-007, BR-006).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
@@ -159,6 +160,7 @@ Thang chấm là cả bộ mức đánh giá của một Brand. Mức chấm là
 |---|---|
 | BR-004 | Thang chấm phải có ít nhất một mức; không giới hạn số mức tối đa. Tên mức là bắt buộc. Nếu bỏ trống ký hiệu in, bản in dùng tên mức. |
 | BR-005 | HQ có thể xóa từng mức trong thang hiện tại. Màn chi tiết Brand không có thao tác xóa cả thang. Thang chấm có hiệu lực ngay khi lưu thành công và không qua phê duyệt. |
+| BR-006 | Mỗi thao tác thêm, đổi tên, xóa Brand, thêm, sửa thang chấm hoặc sửa cấu hình hiển thị cho phụ huynh đều được ghi kèm người thực hiện và thời điểm. |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
@@ -172,6 +174,7 @@ Thang chấm là cả bộ mức đánh giá của một Brand. Mức chấm là
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-115: UI-US-002 - Chi tiết Brand: thang chấm | https://bba-sms-crm.lovable.app/learning/setup?tab=scales |
+| BBA-115: UI-US-002 - Lịch sử thao tác | https://bba-sms-crm.lovable.app/learning/setup?tab=scales |
 
 #### UI Components / Field Specification (Thành phần giao diện)
 
@@ -182,12 +185,14 @@ Thang chấm là cả bộ mức đánh giá của một Brand. Mức chấm là
 | Tên thang | Nhập | Có | — | FR-005;VAL-003 | Ví dụ 3-point developmental scale. |
 | Các mức chấm | Nhập và sắp xếp | Tên: Có | Số lần lặp ký hiệu mặc định là 1 | FR-005;FR-006;BR-004;VAL-003 | HQ thêm, bỏ hoặc đổi thứ tự các mức. Nhập tên cho từng mức. Ký hiệu in là tùy chọn. Bản in dùng tên mức nếu ô ký hiệu trống. |
 | Lưu | Thao tác | — | — | BR-005 | Thang chấm có hiệu lực ngay sau khi lưu thành công. |
+| Lịch sử thao tác | Danh sách | — | Mới nhất trước | FR-007;BR-006 | Thao tác, người thực hiện, thời điểm. |
 
 #### Data and Audit (Dữ liệu và audit)
 
 | ID | Yêu cầu |
 |---|---|
 | DATA-002 | Lưu Brand áp dụng và tên thang. Với mỗi mức, lưu thứ tự hiển thị, tên mức, ký hiệu in và số lần lặp ký hiệu. |
+| DATA-003 | Lịch sử lưu Brand hoặc thang chấm, thao tác, người thực hiện và thời điểm. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
@@ -199,63 +204,13 @@ Thang chấm là cả bộ mức đánh giá của một Brand. Mức chấm là
 | AC-012 | Agape có thang dùng mức Proficient | HQ đổi tên mức 3 thành Achieved, thêm mức 4 Exceeding và Lưu | Thang hiển thị bốn mức, gồm Achieved và Exceeding. Thay đổi có hiệu lực ngay sau khi lưu. | FR-006;BR-004;BR-005 |
 | AC-013 | — | HQ để trống tên mức 2 và Lưu | Hệ thống chặn lưu và báo tên mức là trường bắt buộc. | VAL-003 |
 | AC-014 | Small Wonder đã có thang chấm | HQ mở chi tiết Small Wonder | Thao tác duy nhất với thang đang có là Sửa. | BR-002;BR-005;VAL-004 |
+| AC-015 | Priya thêm Brand Little Explorers lúc 09:00, thêm thang lúc 10:00 và Minh sửa thang lúc 11:00 ngày 02/12/2026 | HQ mở lịch sử trên màn Rating scales. | Lịch sử lần lượt hiển thị Sửa thang (Minh, 11:00), Thêm thang (Priya, 10:00) và Thêm Brand (Priya, 09:00). | FR-007;BR-006;DATA-003 |
 
 #### Dependencies (Phụ thuộc)
 
 Mở chi tiết Brand từ US-001. Báo cáo tiến bộ sử dụng cách hiển thị của từng mức đã cấu hình.
 
-### 6.3 BBA-115: US-003 - Xem lịch sử thao tác
-
-#### User Story
-
-Là HQ Curriculum, tôi muốn biết ai đã thay đổi Brand hoặc thang chấm và thay đổi vào lúc nào.
-
-#### Functional Requirements (Yêu cầu chức năng)
-
-| FR ID | Yêu cầu chức năng |
-|---|---|
-| FR-007 | Hệ thống ghi lịch sử khi HQ thêm, đổi tên hoặc xóa Brand, khi HQ thêm hoặc sửa thang chấm và khi HQ sửa cấu hình hiển thị cho phụ huynh. Mỗi dòng hiển thị thao tác, người thực hiện và thời điểm. |
-
-#### Functional Flow - Main (Luồng chính)
-
-1. HQ mở Lịch sử thao tác từ màn Rating scales để xem lịch sử chung hoặc mở từ chi tiết Brand để xem lịch sử của Brand đó (FR-007).
-2. Hệ thống xếp các thao tác mới nhất lên đầu (FR-007, BR-006).
-
-#### Business Rules (Quy tắc nghiệp vụ)
-
-| BR ID | Quy tắc |
-|---|---|
-| BR-006 | Mỗi thao tác thêm, đổi tên, xóa Brand, thêm, sửa thang chấm hoặc sửa cấu hình hiển thị cho phụ huynh đều được ghi kèm người thực hiện và thời điểm. |
-
-#### UI Reference (Tham chiếu giao diện)
-
-| Mã màn hình / Phiên bản | Tham chiếu / Link |
-|---|---|
-| BBA-115: UI-US-003 - Lịch sử thang chấm | https://bba-sms-crm.lovable.app/learning/setup?tab=scales |
-
-#### UI Components / Field Specification (Thành phần giao diện)
-
-| Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
-|---|---|---|---|---|---|
-| Lịch sử thao tác | Danh sách | — | Mới nhất trước | FR-007;BR-006 | Thao tác, người thực hiện, thời điểm. |
-
-#### Data and Audit (Dữ liệu và audit)
-
-| ID | Yêu cầu |
-|---|---|
-| DATA-003 | Lịch sử lưu Brand hoặc thang chấm, thao tác, người thực hiện và thời điểm. |
-
-#### Acceptance Criteria (Tiêu chí nghiệm thu)
-
-| AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
-|---|---|---|---|---|
-| AC-015 | Priya thêm Brand Little Explorers lúc 09:00, thêm thang lúc 10:00 và Minh sửa thang lúc 11:00 ngày 02/12/2026 | HQ mở lịch sử trên màn Rating scales. | Lịch sử lần lượt hiển thị Sửa thang (Minh, 11:00), Thêm thang (Priya, 10:00) và Thêm Brand (Priya, 09:00). | FR-007;BR-006;DATA-003 |
-
-#### Dependencies (Phụ thuộc)
-
-US-001; US-002.
-
-### 6.4 BBA-115: US-004 - Hiển thị mục tiêu chưa chấm cho phụ huynh
+### 6.3 BBA-115: US-003 - Hiển thị mục tiêu chưa chấm cho phụ huynh
 
 #### User Story
 
@@ -298,7 +253,7 @@ Là HQ Curriculum, tôi muốn đặt câu giải thích cho các mục tiêu gi
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| BBA-115: UI-US-004 - Chi tiết Brand: hiển thị cho phụ huynh | https://bba-sms-crm.lovable.app/learning/setup?tab=scales |
+| BBA-115: UI-US-003 - Chi tiết Brand: hiển thị cho phụ huynh | https://bba-sms-crm.lovable.app/learning/setup?tab=scales |
 
 #### UI Components / Field Specification (Thành phần giao diện)
 

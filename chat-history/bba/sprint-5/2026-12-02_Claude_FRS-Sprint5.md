@@ -594,3 +594,4 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User xác nhận US-004 đã bàn hôm 08/12; "Ok duyệt, update lên Drive" → Claude: bản Drive sửa lúc 07:10 chỉ đổi tên thành V0.1, nội dung không đổi; xóa bản cũ, đưa bản gọn (tô vàng tích lũy, 232 ô) lên với tên V0.1; đồng bộ md và README.
 - User: gộp US-002 và US-003 (chỉnh sửa đi cùng log) trong BBA-115.
 - Claude: gộp Lịch sử thao tác vào US-002 "Thiết lập thang chấm và lịch sử thao tác" (FR-007, BR-006, DATA-003, AC-015, giao diện Lịch sử thao tác, luồng thay thế Xem lịch sử); US-004 đổi thành US-003. Mã FR/BR/VAL/DATA/AC giữ nguyên. Chưa đưa lên Drive.
+- User: "Ok duyệt, update lên Drive" → Claude: bản Drive sửa lúc 07:23 nhưng nội dung không đổi, không comment; xóa bản cũ, đưa bản đã gộp US-002/US-003 (giữ tô vàng) lên với tên V0.1; đồng bộ md và README.
