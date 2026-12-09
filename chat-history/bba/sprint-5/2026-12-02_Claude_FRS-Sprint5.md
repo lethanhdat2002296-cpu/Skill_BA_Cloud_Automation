@@ -618,3 +618,8 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: US-003 FR chỉ mô tả chức năng, BR mô tả nghiệp vụ; bỏ danh sách cấu hình, bỏ chống trùng cấu hình, bỏ BR "mặc định" bịa. Lựa chọn Bỏ qua là ngoại lệ của thang (màn chấm: "Bỏ qua · Chưa dạy", dòng "Phụ huynh thấy: …").
 - Chốt US-003: FR-008 thêm/sửa/xóa lựa chọn Bỏ qua và chữ hiển thị; FR-009 bật/tắt "Chưa đánh giá"; FR-010 ghi log. BR-010 không cấu hình thì màn chấm chỉ có các mức; BR-011 có lựa chọn Bỏ qua thì báo cáo lấy chữ đã khai báo, không khai báo thì lấy tên gốc; BR-012 Chưa đánh giá bật hiện/tắt ẩn, mặc định tắt.
 - Drive có chỉnh sửa của user (rút gọn FR-001/003/005/006/007, BR-001, BR-009, User Story US-002/US-003, tiêu đề US-003 "Cấu hình hiển thị tiêu đề báo cáo phụ huynh") → đã gộp vào bản mới, thay file trên Drive (giữ tô vàng), đồng bộ git.
+
+## BBA-115 — US-003 tiêu chí Bỏ qua do khách tự nhập (09/12/2026)
+- User: "Chưa dạy", "Đã dạy nhưng chưa đạt" chỉ là ví dụ; Centre có thể có nhiều tiêu chí bỏ qua khác, khách tự nhập chứ không chọn.
+- Sửa: FR-008 thêm/sửa/xóa tiêu chí Bỏ qua + chữ hiển thị; BR-010 không khai báo thì màn chấm chỉ có các mức; BR-011 HQ tự nhập tên tiêu chí (bắt buộc, không giới hạn số lượng), mỗi tiêu chí thành lựa chọn "Bỏ qua · <tên>", báo cáo lấy chữ hiển thị, trống thì lấy tên tiêu chí. UI: Skip reason, Display text on parent report. AC-015–017 cập nhật.
+- User duyệt → Drive không có chỉnh sửa mới, thay file (giữ tô vàng), đồng bộ git.
