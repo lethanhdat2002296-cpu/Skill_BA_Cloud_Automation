@@ -587,3 +587,7 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: "Ok duyệt, update lên Drive" → Claude: bản Drive đổi thời điểm sửa (03:03) nhưng nội dung giống hệt, không comment; dựng bản tô vàng tích lũy so với bản BA review (196 ô); xóa bản cũ, đưa bản mới lên cùng thư mục; đồng bộ md và README.
 - User: xin file mẫu import BBA-114 có sẵn dữ liệu, nhiều trường hợp (1 domain nhiều sub, nhiều objective).
 - Claude: prototype ghi định dạng "Domain, Sub-domain (optional), Objective — one row each", nút tải file mẫu không tải được; tạo outputs/bba-sms/sprint-5/mau/BBA-114_Checklist_Import_Mau.xlsx: sheet Template trống; Mau_day_du (5 domain, 11 sub-domain, 18 objective, đủ 5 trường hợp cấu trúc); Mau_toi_thieu_1-1-1; Mau_tieng_Trung; Loi_thieu_du_lieu; Loi_sai_cot; Huong_dan (quy tắc, kết quả mong đợi theo mã FR/BR/VAL). Sub-domain bắt buộc theo BR-008.
+
+## 09/12/2026 — BBA-115: cập nhật theo bản biên tập (bản gọn, nháp chờ duyệt)
+- User gửi lại bản GPT biên tập (giống hệt bản 08/12), yêu cầu cập nhật theo nội dung này cho gọn.
+- Claude: lấy nội dung bản biên tập (FR, luồng, BR, VAL, UI, AC gọn hơn), giữ khung mẫu FRS (tên mục, Given/When/Then, đầu trang); sửa BR-004 "FRS không đặt số mức tối đa" thành quy tắc "không giới hạn số mức tối đa"; giữ US-004 (hiển thị mục tiêu chưa chấm cho phụ huynh) đã viết theo yêu cầu, đưa phần này vào phạm vi; lịch sử ghi thêm sửa cấu hình hiển thị; Phụ lục B giữ 2 điểm cần xác nhận còn mở. Tô vàng tích lũy so với bản sếp review. Chưa đưa lên Drive.
