@@ -629,3 +629,9 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: câu hiển thị cho các mức đã có ở US-002 (Display text); "Chưa đánh giá" chỉ bật/tắt như HTML → FR-009/BR-012 giữ nguyên.
 - Sửa: FR-008 skip option chọn từ danh sách; BR-011 không nhập tay, mỗi skip option thêm một lần, trống chữ hiển thị thì lấy tên; UI Skip option = dropdown; AC-016/017; Phụ lục B #2 (ai quản lý danh sách skip option); mục 3, 5 cập nhật; thêm câu điều kiện đầu luồng US-002 (đã chọn thang ở US-001) và US-003 (đang ở chi tiết thang).
 - User duyệt → Drive không có chỉnh sửa mới, thay file (giữ tô vàng), đồng bộ git.
+
+## BBA-115 — skip option lấy từ mức đã đánh dấu ở US-002 (10/12/2026)
+- User: thêm ô tích ngay trong bảng mức của thang (US-002) để chọn mức nào được dùng làm skip option ở US-003.
+- Chốt cách 2: chữ phụ huynh thấy dùng Display text của mức (US-002); US-003 bỏ ô Display text, chỉ chọn skip option từ các mức đã đánh dấu và bật/tắt "Chưa đánh giá".
+- Sửa: FR-006, BR-010 mới (US-002), cột Skip option, AC-015 mới; US-003 FR-008, BR-011–013 (đổi số), AC-016–020 (đổi số); mục 3, 5, DATA-001; Phụ lục B #2 đổi thành câu hỏi bỏ đánh dấu/xóa mức skip đã dùng.
+- User duyệt → Drive không có chỉnh sửa mới, thay file (giữ tô vàng), đồng bộ git.

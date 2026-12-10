@@ -20,7 +20,7 @@ HQ Admin và HQ Curriculum quản lý danh sách thang chấm theo Brand và Cen
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Danh sách thang chấm theo Brand, Centre và bộ lọc. Thêm thang chấm cho Brand và Centre. Chi tiết thang chấm: sửa tên thang; thêm, sửa, xóa, sắp xếp mức chấm; chữ hiển thị trên báo cáo phụ huynh của từng mức; xem lịch sử. Cấu hình skip option, chữ phụ huynh thấy cho từng skip option và hiển thị mục tiêu chưa đánh giá. Mỗi mức chấm có tên, thứ tự hiển thị và có thể có ký hiệu in kèm số lần lặp. | Thêm, sửa, xóa Brand và Centre (quản lý ở Administration › Organisation). Chấm mục tiêu, tạo báo cáo PDF cho phụ huynh, Checklist Template, Portfolio Layout và luồng duyệt khi thêm hoặc sửa thang chấm. |
+| Danh sách thang chấm theo Brand, Centre và bộ lọc. Thêm thang chấm cho Brand và Centre. Chi tiết thang chấm: sửa tên thang; thêm, sửa, xóa, sắp xếp mức chấm; chữ hiển thị trên báo cáo phụ huynh của từng mức; đánh dấu mức dùng làm skip option; xem lịch sử. Chọn skip option từ các mức đã đánh dấu và cấu hình hiển thị mục tiêu chưa đánh giá. Mỗi mức chấm có tên, thứ tự hiển thị và có thể có ký hiệu in kèm số lần lặp. | Thêm, sửa, xóa Brand và Centre (quản lý ở Administration › Organisation). Chấm mục tiêu, tạo báo cáo PDF cho phụ huynh, Checklist Template, Portfolio Layout và luồng duyệt khi thêm hoặc sửa thang chấm. |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
@@ -34,8 +34,8 @@ HQ Admin và HQ Curriculum quản lý danh sách thang chấm theo Brand và Cen
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
 | Learning setup | Danh sách thang chấm theo Brand và Centre | Xem, lọc danh sách thang chấm theo Brand, Centre, tên thang; thêm thang chấm; mở chi tiết. | BBA-115: US-001 |
-| Learning setup | Chi tiết thang chấm và lịch sử thao tác | Sửa tên thang; thêm, sửa, xóa, sắp xếp mức chấm; chữ hiển thị trên báo cáo của từng mức; xem lịch sử. | BBA-115: US-002 |
-| Learning setup | Cấu hình báo cáo phụ huynh | Chọn skip option từ danh sách, đặt chữ phụ huynh thấy cho từng skip option và bật/tắt hiển thị “Chưa đánh giá”. | BBA-115: US-003 |
+| Learning setup | Chi tiết thang chấm và lịch sử thao tác | Sửa tên thang; thêm, sửa, xóa, sắp xếp mức chấm; chữ hiển thị trên báo cáo của từng mức; đánh dấu mức dùng làm skip option; xem lịch sử. | BBA-115: US-002 |
+| Learning setup | Cấu hình báo cáo phụ huynh | Chọn skip option từ các mức đã đánh dấu của thang và bật/tắt hiển thị “Chưa đánh giá”. | BBA-115: US-003 |
 
 ## 6. Yêu cầu chức năng theo User Story
 
@@ -106,13 +106,13 @@ Là HQ Curriculum, tôi muốn xem và lọc danh sách thang chấm theo Brand 
 | Brand | Chọn | Có | — | FR-003;BR-002;BR-004;VAL-001 | Brand trong phạm vi được phân quyền. |
 | Centre | Chọn | Không | Trống = Tất cả Centre của Brand | FR-003;BR-002;BR-003;VAL-002 | Chỉ liệt kê Centre thuộc Brand đã chọn. |
 | Tên thang | Nhập | Có | — | FR-003;VAL-001 | Ví dụ 3-point developmental scale. |
-| Các mức chấm | Nhập và sắp xếp | Tên: Có | Số lần lặp ký hiệu mặc định là 1 | FR-003;BR-005;BR-006;BR-007;VAL-001 | Mỗi mức gồm Level name, Display text instead of Level name, Printed symbol, Repeat. HQ thêm, bỏ hoặc đổi thứ tự các mức. |
+| Các mức chấm | Nhập và sắp xếp | Tên: Có | Số lần lặp ký hiệu mặc định là 1 | FR-003;BR-005;BR-006;BR-007;VAL-001 | Mỗi mức gồm Level name, Display text instead of Level name, Printed symbol, Repeat, Skip option. HQ thêm, bỏ hoặc đổi thứ tự các mức. |
 
 #### Data and Audit (Dữ liệu và audit)
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-001 | Lưu thang chấm: Brand, Centre áp dụng (hoặc Tất cả), tên thang, người tạo, thời điểm tạo. Với mỗi mức, lưu thứ tự hiển thị, tên mức, chữ hiển thị trên báo cáo, ký hiệu in và số lần lặp ký hiệu. |
+| DATA-001 | Lưu thang chấm: Brand, Centre áp dụng (hoặc Tất cả), tên thang, người tạo, thời điểm tạo. Với mỗi mức, lưu thứ tự hiển thị, tên mức, chữ hiển thị trên báo cáo, ký hiệu in, số lần lặp ký hiệu và đánh dấu skip option. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
@@ -142,7 +142,7 @@ Là HQ Curriculum, tôi muốn sửa thang chấm, thêm, sửa, xóa các mức
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-005 | Chi tiết thang chấm hiển thị Brand, Centre, tên thang và các mức. |
-| FR-006 | HQ sửa tên thang; thêm, sửa, xóa mức. Thay đổi có hiệu lực ngay khi lưu, không qua bước duyệt. |
+| FR-006 | HQ sửa tên thang; thêm, sửa, xóa mức; đánh dấu mức dùng làm skip option. Thay đổi có hiệu lực ngay khi lưu, không qua bước duyệt. |
 | FR-007 | Hệ thống ghi lịch sử thao tác khi HQ thêm, xóa, sửa. Mỗi dòng hiển thị thao tác, người thực hiện và thời điểm. |
 
 #### Functional Flow - Main (Luồng chính)
@@ -167,6 +167,7 @@ Là HQ Curriculum, tôi muốn sửa thang chấm, thêm, sửa, xóa các mức
 |---|---|
 | BR-008 | HQ thêm, sửa, xóa mức tùy ý, miễn thang còn ít nhất một mức (BR-005). Màn chi tiết không có thao tác xóa cả thang. |
 | BR-009 | Mỗi thao tác thêm thang, sửa thang, sửa mức đều được ghi kèm người thực hiện và thời điểm. |
+| BR-010 | Skip option: mức được đánh dấu Skip option thì có trong danh sách chọn skip option ở US-003. Mức không đánh dấu chỉ dùng như mức chấm thông thường. Mặc định không đánh dấu. |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
@@ -189,6 +190,7 @@ Là HQ Curriculum, tôi muốn sửa thang chấm, thêm, sửa, xóa các mức
 | Tên thang | Nhập | Có | Tên hiện tại | FR-006;VAL-003 | Sửa được. |
 | Các mức chấm | Nhập và sắp xếp | Tên: Có | Các mức hiện tại | FR-006;BR-008;VAL-003 | Thêm mức, sửa, xóa từng mức, đổi thứ tự. |
 | Display text instead of Level name | Nhập | Không | Bằng tên mức | FR-006;BR-006 | Chữ hiển thị của mức trên báo cáo phụ huynh; để trống thì dùng tên mức. |
+| Skip option | Ô tích | Không | Không tích | FR-006;BR-010 | Tích thì mức có trong danh sách chọn skip option ở US-003. |
 | Lưu | Thao tác | — | — | FR-006 | Thang chấm có hiệu lực ngay sau khi lưu thành công. |
 | Lịch sử thao tác | Danh sách | — | Mới nhất trước | FR-007;BR-009 | Thao tác, người thực hiện, thời điểm. |
 
@@ -208,6 +210,7 @@ Là HQ Curriculum, tôi muốn sửa thang chấm, thêm, sửa, xóa các mức
 | AC-012 | Small Wonder đã có thang chấm | HQ chọn Sửa trên dòng Small Wonder | Mở chi tiết thang của Small Wonder; không có thao tác xóa cả thang; Brand chỉ hiển thị, không đổi được | FR-004;FR-005;BR-008 |
 | AC-013 | Mức Developing của Small Wonder chưa có chữ hiển thị | HQ nhập “Đang phát triển” vào Display text của mức Developing và Lưu | Báo cáo phụ huynh in “Đang phát triển” cho mục tiêu chấm Developing; xóa trống thì báo cáo in lại “Developing” | FR-006;BR-006 |
 | AC-014 | Priya thêm thang lúc 10:00 và Minh sửa thang lúc 11:00 ngày 02/12/2026 | HQ mở lịch sử trên màn Rating scales. | Lịch sử lần lượt hiển thị Sửa thang (Minh, 11:00) và Thêm thang (Priya, 10:00). | FR-007;BR-009;DATA-002 |
+| AC-015 | Thang Small Wonder · Tampines có các mức Beginning, Developing, Proficient | HQ thêm mức “Chưa dạy”, tích Skip option và Lưu | Mức “Chưa dạy” có trong danh sách chọn skip option ở US-003; Beginning, Developing, Proficient không có | FR-006;BR-010 |
 
 #### Dependencies (Phụ thuộc)
 
@@ -223,7 +226,7 @@ Là HQ Curriculum, tôi muốn thêm, sửa, xóa cấu hình tiêu đề báo c
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-008 | Hệ thống cho phép thêm, sửa, xóa skip option (chọn từ danh sách) và chữ hiển thị trên báo cáo phụ huynh của từng skip option. |
+| FR-008 | Hệ thống cho phép thêm, xóa skip option của thang, chọn từ các mức đã đánh dấu Skip option (US-002). |
 | FR-009 | Hệ thống cho phép bật hoặc tắt hiển thị trạng thái “Chưa đánh giá” trên báo cáo phụ huynh. |
 | FR-010 | Mọi thao tác thêm, sửa, xóa cấu hình đều được ghi log. |
 
@@ -232,22 +235,22 @@ Là HQ Curriculum, tôi muốn thêm, sửa, xóa cấu hình tiêu đề báo c
 Điều kiện: HQ đang ở chi tiết của một thang chấm (US-002). Cấu hình chỉ áp dụng cho thang đó.
 
 1. HQ mở cấu hình báo cáo phụ huynh của thang chấm (FR-008).
-2. HQ thêm skip option: chọn skip option từ danh sách, nhập hoặc để trống chữ hiển thị trên báo cáo; bật hoặc tắt “Chưa đánh giá” rồi Lưu (FR-008; FR-009; BR-010; BR-011; BR-012).
+2. HQ thêm skip option: chọn từ các mức đã đánh dấu Skip option; bật hoặc tắt “Chưa đánh giá” rồi Lưu (FR-008; FR-009; BR-011; BR-012; BR-013).
 3. Hệ thống lưu, áp dụng ngay và ghi log (FR-010; DATA-003).
-4. Khi giáo viên chấm, mỗi skip option đã thêm là một lựa chọn “Bỏ qua · <tên skip option>”; chọn thì ô chấm hiện dòng “Phụ huynh thấy: …” và báo cáo gửi phụ huynh in chữ theo BR-011.
+4. Khi giáo viên chấm, mỗi skip option là một lựa chọn “Bỏ qua · <tên mức>”; chọn thì ô chấm hiện dòng “Phụ huynh thấy: …” và báo cáo gửi phụ huynh in chữ theo BR-012.
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. HQ sửa chữ hiển thị của một skip option rồi Lưu; màn chấm và báo cáo dùng nội dung mới (FR-008; FR-010; BR-011).
-2. HQ xóa một skip option khỏi thang rồi Lưu; màn chấm không còn lựa chọn đó (FR-008; FR-010; BR-010).
+1. Muốn đổi chữ phụ huynh thấy, HQ sửa Display text của mức ở US-002; màn chấm và báo cáo dùng chữ mới (FR-006; BR-012).
+2. HQ xóa một skip option khỏi thang rồi Lưu; màn chấm không còn lựa chọn đó (FR-008; FR-010; BR-011).
 
 #### Business Rules (Quy tắc nghiệp vụ)
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-010 | Không khai báo skip option: màn chấm chỉ có các mức của thang. Báo cáo phụ huynh không bị ảnh hưởng. |
-| BR-011 | Có khai báo skip option: skip option chọn từ danh sách có sẵn (hiện có “Chưa dạy”), không nhập tay; mỗi skip option chỉ thêm một lần vào thang. Muốn có skip option mới thì bổ sung vào danh sách trước. Mỗi skip option hiện trên màn chấm thành một lựa chọn “Bỏ qua · <tên skip option>”. Báo cáo phụ huynh lấy chữ hiển thị đã khai báo; không khai báo thì lấy đúng tên skip option. |
-| BR-012 | Mục tiêu chưa đánh giá (giáo viên chưa chọn mức và chưa chọn Bỏ qua): bật thì báo cáo hiện mục tiêu đó với nhãn “Chưa đánh giá”; tắt thì ẩn. Mặc định tắt. |
+| BR-011 | Không khai báo skip option: màn chấm chỉ có các mức của thang. Báo cáo phụ huynh không bị ảnh hưởng. |
+| BR-012 | Có khai báo skip option: danh sách chọn chỉ có các mức đã đánh dấu Skip option của thang; mỗi mức chỉ thêm một lần. Mỗi skip option hiện trên màn chấm thành một lựa chọn “Bỏ qua · <tên mức>”. Báo cáo phụ huynh dùng Display text của mức (US-002); trống thì dùng tên mức. |
+| BR-013 | Mục tiêu chưa đánh giá (giáo viên chưa chọn mức và chưa chọn Bỏ qua): bật thì báo cáo hiện mục tiêu đó với nhãn “Chưa đánh giá”; tắt thì ẩn. Mặc định tắt. |
 
 #### UI Reference (Tham chiếu giao diện)
 
@@ -259,25 +262,24 @@ Là HQ Curriculum, tôi muốn thêm, sửa, xóa cấu hình tiêu đề báo c
 
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Skip option | Chọn | Có | — | FR-008;BR-011 | Chọn từ danh sách skip option; skip option đã thêm vào thang không hiện lại. |
-| Display text on parent report | Nhập | Không | Trống = tên skip option | FR-008;BR-011 | Chữ phụ huynh thấy cho skip option. |
-| Show “Not rated” to parents for objectives with no rating yet | Công tắc | — | Tắt | FR-009;BR-012 | Bật thì hiện “Chưa đánh giá”; tắt thì ẩn. |
+| Skip option | Chọn | Có | — | FR-008;BR-012 | Chỉ liệt kê các mức đã đánh dấu Skip option; mức đã thêm không hiện lại. |
+| Show “Not rated” to parents for objectives with no rating yet | Công tắc | — | Tắt | FR-009;BR-013 | Bật thì hiện “Chưa đánh giá”; tắt thì ẩn. |
 
 #### Data and Audit (Dữ liệu và audit)
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-003 | Lưu cấu hình báo cáo phụ huynh của thang: các skip option đã thêm (skip option, chữ hiển thị), trạng thái “Chưa đánh giá”, người sửa, thời điểm sửa. |
+| DATA-003 | Lưu cấu hình báo cáo phụ huynh của thang: các skip option đã thêm, trạng thái “Chưa đánh giá”, người sửa, thời điểm sửa. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
-| AC-015 | Thang Small Wonder · Tampines chưa khai báo skip option | Giáo viên mở ô chấm một mục tiêu của Ethan | Ô chấm chỉ có Bắt đầu, Đang phát triển, Thành thạo; không có lựa chọn Bỏ qua | BR-010 |
-| AC-016 | Như AC-015 | HQ chọn skip option “Chưa dạy” từ danh sách, để trống chữ hiển thị, Lưu; giáo viên chọn Bỏ qua · Chưa dạy cho mục tiêu của Ethan | Ô chấm có thêm Bỏ qua · Chưa dạy; báo cáo của Ethan in “Chưa dạy”; dropdown Skip option không còn “Chưa dạy”; log ghi người sửa và thời điểm | FR-008;FR-010;BR-011;DATA-003 |
-| AC-017 | Như AC-016 | HQ nhập “Sẽ học sau” vào chữ hiển thị của skip option “Chưa dạy” và Lưu | Ô chấm hiện “Phụ huynh thấy: “Sẽ học sau””; báo cáo của Ethan in “Sẽ học sau” | FR-008;BR-011 |
-| AC-018 | Bật “Chưa đánh giá”; Noah có 1 mục tiêu chưa đánh giá | Phụ huynh của Noah mở báo cáo | Mục tiêu đó hiện với nhãn “Chưa đánh giá” | FR-009;BR-012 |
-| AC-019 | Như AC-018 nhưng tắt | Phụ huynh của Noah mở báo cáo | Mục tiêu chưa đánh giá không hiện | FR-009;BR-012 |
+| AC-016 | Thang Small Wonder · Tampines chưa khai báo skip option | Giáo viên mở ô chấm một mục tiêu của Ethan | Ô chấm chỉ có Bắt đầu, Đang phát triển, Thành thạo; không có lựa chọn Bỏ qua | BR-011 |
+| AC-017 | Như AC-016; mức “Chưa dạy” đã đánh dấu Skip option (AC-015) | HQ chọn skip option “Chưa dạy”, Lưu; giáo viên chọn Bỏ qua · Chưa dạy cho mục tiêu của Ethan | Ô chấm có thêm Bỏ qua · Chưa dạy; báo cáo của Ethan in “Chưa dạy”; danh sách chọn không còn “Chưa dạy”; log ghi người sửa và thời điểm | FR-008;FR-010;BR-012;DATA-003 |
+| AC-018 | Như AC-017 | HQ nhập “Sẽ học sau” vào Display text của mức “Chưa dạy” ở US-002 và Lưu | Ô chấm hiện “Phụ huynh thấy: “Sẽ học sau””; báo cáo của Ethan in “Sẽ học sau” | FR-006;BR-012 |
+| AC-019 | Bật “Chưa đánh giá”; Noah có 1 mục tiêu chưa đánh giá | Phụ huynh của Noah mở báo cáo | Mục tiêu đó hiện với nhãn “Chưa đánh giá” | FR-009;BR-013 |
+| AC-020 | Như AC-019 nhưng tắt | Phụ huynh của Noah mở báo cáo | Mục tiêu chưa đánh giá không hiện | FR-009;BR-013 |
 
 #### Dependencies (Phụ thuộc)
 
@@ -301,4 +303,4 @@ US-001; US-002; màn chấm (Bảng đánh giá); báo cáo gửi phụ huynh.
 | # | Nội dung |
 |---|---|
 | 1 | HQ được xóa mức tùy ý và thay đổi áp dụng ngay. Tài liệu chưa mô tả cách hiển thị trên báo cáo đã chấm nếu mức từng được dùng bị đổi tên hoặc bị xóa. |
-| 2 | Danh sách skip option là dữ liệu có sẵn, hiện có “Chưa dạy”. Cần xác nhận ai quản lý danh sách (bên triển khai nhập sẵn hay khách tự thêm) và có cho bỏ skip option đã được dùng khi chấm hay không. |
+| 2 | Mức đã đánh dấu Skip option và đã được dùng khi chấm: cần xác nhận có cho bỏ đánh dấu hoặc xóa mức đó không, và báo cáo cũ hiển thị thế nào. |
