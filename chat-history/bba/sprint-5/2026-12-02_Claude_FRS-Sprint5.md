@@ -623,3 +623,9 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: "Chưa dạy", "Đã dạy nhưng chưa đạt" chỉ là ví dụ; Centre có thể có nhiều tiêu chí bỏ qua khác, khách tự nhập chứ không chọn.
 - Sửa: FR-008 thêm/sửa/xóa tiêu chí Bỏ qua + chữ hiển thị; BR-010 không khai báo thì màn chấm chỉ có các mức; BR-011 HQ tự nhập tên tiêu chí (bắt buộc, không giới hạn số lượng), mỗi tiêu chí thành lựa chọn "Bỏ qua · <tên>", báo cáo lấy chữ hiển thị, trống thì lấy tên tiêu chí. UI: Skip reason, Display text on parent report. AC-015–017 cập nhật.
 - User duyệt → Drive không có chỉnh sửa mới, thay file (giữ tô vàng), đồng bộ git.
+
+## BBA-115 — US-003 skip option chọn từ danh sách (10/12/2026)
+- Sếp (Mỹ): skip option phải là giá trị chọn từ danh sách để có căn cứ cấu hình; chấm: đã dạy → chọn mức (kể cả "Chưa đạt" nếu thang có), chưa dạy → chọn Chưa dạy, không chọn gì → chưa đánh giá. Muốn thêm skip option thì thêm vào danh sách.
+- User: câu hiển thị cho các mức đã có ở US-002 (Display text); "Chưa đánh giá" chỉ bật/tắt như HTML → FR-009/BR-012 giữ nguyên.
+- Sửa: FR-008 skip option chọn từ danh sách; BR-011 không nhập tay, mỗi skip option thêm một lần, trống chữ hiển thị thì lấy tên; UI Skip option = dropdown; AC-016/017; Phụ lục B #2 (ai quản lý danh sách skip option); mục 3, 5 cập nhật; thêm câu điều kiện đầu luồng US-002 (đã chọn thang ở US-001) và US-003 (đang ở chi tiết thang).
+- User duyệt → Drive không có chỉnh sửa mới, thay file (giữ tô vàng), đồng bộ git.
