@@ -7,10 +7,10 @@
 - Mã: 0 US · 0 UC · 0 FR · 0 NFR · 0 SCR · 0 AS · 0 OQ
 - OQ mở (0): không
 - Màn chờ vẽ lại: không
-- Drive: https://drive.google.com/drive/folders/199Zxc2yR_lxpasyaNkvo3db7vqKIIEyW · 8 file đã đẩy
+- Drive: https://drive.google.com/drive/folders/199Zxc2yR_lxpasyaNkvo3db7vqKIIEyW · 56 file đã đẩy
 - Sprint hiện tại: 4
-- File: Document/FSD/Sprint 3/BBA-40-2.1.1.00_Inactive_Lead_v0.2.md (317 dòng), Document/FSD/Sprint 3/BBA-41-2.1.1.01_Centre_Sharing_v0.1.md (292 dòng), Document/FSD/Sprint 3/BBA-42-2.1.1.02_Duplicate_Detection_v0.2.md (424 dòng), Document/FSD/Sprint 3/BBA-43-2.1.2.01_Enquiry_Detail_Page_v0.1.md (532 dòng), Document/FSD/Sprint 3/BBA-44-2.1.2.03_View_Timeline_v0.1.md (310 dòng), Document/FSD/Sprint 4/Lead_and_Contact_Management.md (745 dòng), Document/FSD/Sprint 4/_pham-vi-sprint-4.md (47 dòng), Document/FSD/tom-tat-fsd.md (244 dòng)
-- Commit cuối: 2026-11-09 chore: dọn dẹp sau khi đổi cấu trúc — docstring đường dẫn cũ, _drive.json theo schema mới, thư mục rỗng
+- File: Document/FSD/Sprint 3/BBA-40-2.1.1.00_Inactive_Lead_v0.2.md (317 dòng), Document/FSD/Sprint 3/BBA-41-2.1.1.01_Centre_Sharing_v0.1.md (292 dòng), Document/FSD/Sprint 3/BBA-42-2.1.1.02_Duplicate_Detection_v0.2.md (424 dòng), Document/FSD/Sprint 3/BBA-43-2.1.2.01_Enquiry_Detail_Page_v0.1.md (532 dòng), Document/FSD/Sprint 3/BBA-44-2.1.2.03_View_Timeline_v0.1.md (310 dòng), Document/FSD/Sprint 4/2.3_Enquiry_Actions_VI.md (835 dòng), Document/FSD/Sprint 4/2.8_Approval_Delegation.md (183 dòng), Document/FSD/Sprint 4/2.8_Approval_Delegation_VI.md (183 dòng), Document/FSD/Sprint 4/2.8_Approval_Flows_Configuration.md (194 dòng), Document/FSD/Sprint 4/2.8_Approval_Flows_Configuration_VI.md (194 dòng), Document/FSD/Sprint 4/2.8_CRM_Administration_VI.md (201 dòng), Document/FSD/Sprint 4/2.8_Change_Request_Second_Approval.md (176 dòng), Document/FSD/Sprint 4/2.8_Change_Request_Second_Approval_VI.md (178 dòng), Document/FSD/Sprint 4/2.8_Impact_Preview_Before_Change.md (164 dòng), Document/FSD/Sprint 4/2.8_Impact_Preview_Before_Change_VI.md (164 dòng), Document/FSD/Sprint 4/3.1_Child_Record_Overview_VI.md (484 dòng), Document/FSD/Sprint 4/3.1_Child_Record_Read_Tabs_VI.md (614 dòng), Document/FSD/Sprint 4/3.1_Children_and_Families_VI.md (956 dòng), Document/FSD/Sprint 4/3.1_Medical_Alert_Banner_VI.md (513 dòng), Document/FSD/Sprint 4/3.2_Daily_Operations_VI.md (1227 dòng), Document/FSD/Sprint 4/3.6_Finance_VI.md (1831 dòng), Document/FSD/Sprint 4/BBA-67_US-001_Tab_Enrolment_Draft_VI.md (160 dòng), Document/FSD/Sprint 4/BBA-67_US-002_Tab_Enrichment_Draft_VI.md (166 dòng), Document/FSD/Sprint 4/BBA-67_US-003_Tab_Attendance_Draft_VI.md (194 dòng), Document/FSD/Sprint 4/BBA-67_US-004_Tab_Finance_Draft_VI.md (215 dòng), Document/FSD/Sprint 4/BBA-69_Allergies_List_VI.md (220 dòng), Document/FSD/Sprint 4/BBA-70_Growth_Termly_Height_Weight_VI.md (255 dòng), Document/FSD/Sprint 4/BBA-71_Consent_Status_Per_Child_VI.md (258 dòng), Document/FSD/Sprint 4/BBA-72_Bulk_Class_Promotion_VI.md (189 dòng), Document/FSD/Sprint 4/BBA-73_Handover_Recording_VI.md (176 dòng), Document/FSD/Sprint 4/BBA-74_Temperature_Readings_VI.md (179 dòng), Document/FSD/Sprint 4/BBA-75_Late_Flag_Internal_VI.md (164 dòng), Document/FSD/Sprint 4/BBA-76_Centre_Brand_Overview_Today_VI.md (165 dòng), Document/FSD/Sprint 4/BBA-77_Attendance_Correction_VI.md (176 dòng), Document/FSD/Sprint 4/BBA-78_Daily_Routines_Web_VI.md (183 dòng), Document/FSD/Sprint 4/BBA-79_Staff_Clock_In_Out_VI.md (179 dòng), Document/FSD/Sprint 4/BBA-80_Payment_Schedule_Per_Child_VI.md (186 dòng), Document/FSD/Sprint 4/BBA-81_Apply_Payment_Schedule_Template_VI.md (165 dòng), Document/FSD/Sprint 4/BBA-82_Batch_Update_Schedules_VI.md (164 dòng), Document/FSD/Sprint 4/BBA-83_Billing_Company_Assignment_VI.md (168 dòng), Document/FSD/Sprint 4/BBA-84_Payment_Item_Create_Edit_VI.md (177 dòng), Document/FSD/Sprint 4/BBA-85_Payment_Item_Approval_VI.md (161 dòng), Document/FSD/Sprint 4/BBA-86_Discount_Approval_Notification_VI.md (171 dòng), Document/FSD/Sprint 4/BBA-87_Calculation_Order_Settings_VI.md (166 dòng), Document/FSD/Sprint 4/BBA-88_Invoice_Generation_Due_Days_VI.md (165 dòng), Document/FSD/Sprint 4/BBA-89_GIRO_Accounts_List_VI.md (165 dòng), Document/FSD/Sprint 4/BBA-90_GIRO_Mandate_Setup_VI.md (170 dòng), Document/FSD/Sprint 4/BBA-91_GIRO_Mandate_Status_Tracking_VI.md (167 dòng), Document/FSD/Sprint 4/BBA-92_Resend_Mandate_Request_VI.md (156 dòng), Document/FSD/Sprint 4/BBA-93_Recreate_Mandate_VI.md (161 dòng), Document/FSD/Sprint 4/BBA-94_Import_GIRO_Mandates_VI.md (169 dòng), Document/FSD/Sprint 4/BBA-95_Subsidy_Per_Child_List_VI.md (180 dòng), Document/FSD/Sprint 4/BBA-96_Subsidy_Download_Template_VI.md (155 dòng), Document/FSD/Sprint 4/BBA-97_Subsidy_Upload_Bulk_Import_VI.md (178 dòng), Document/FSD/Sprint 4/_brainstorm-sprint-4.md (402 dòng), Document/FSD/Sprint 6/BBA-187-5.4.1.01_Finance_Report_Engine_v0.1.md (417 dòng), Document/FSD/tom-tat-fsd.md (244 dòng)
+- Commit cuối: 2026-12-01 chore: rule bôi vàng phần bổ sung / sửa khi cập nhật tài liệu
 
 ## Bản đồ file
 
@@ -35,7 +35,55 @@
 - FSD/Sprint 3/BBA-42-2.1.1.02_Duplicate_Detection: https://drive.google.com/file/d/11OwW2c3gZH2g9zExpxzpUSbMaFhR_vOh/view
 - FSD/Sprint 3/BBA-43-2.1.2.01_Enquiry_Detail_Page: https://drive.google.com/file/d/1n8vPgwrVW_1YHG7N6SF1lWEC7AOaG4Eh/view
 - FSD/Sprint 3/BBA-44-2.1.2.03_View_Timeline: https://drive.google.com/file/d/1Qzk8QUM_RwDR0tnZ30Gd26jpbCZH58_Q/view
-- FSD/Sprint 4/Lead_and_Contact_Management: https://drive.google.com/file/d/1l-D4fj5uPfdFjuVdCAvhBUsVsTFLAKkZ/view
+- FSD/Sprint 4/2.3_Enquiry_Actions_VI: https://drive.google.com/file/d/1HbIb1V3loJ1sMTGpK5qXI6pjkUykmBD5/view
+- FSD/Sprint 4/2.8_Approval_Delegation: https://drive.google.com/file/d/12GGYhBzZ9ZKHcWWyIWTfxrVYVNGMMcUw/view
+- FSD/Sprint 4/2.8_Approval_Delegation_VI: https://drive.google.com/file/d/1k4Qh7c_ViSHWLKIOcu86ExsIeSbDh4fQ/view
+- FSD/Sprint 4/2.8_Approval_Flows_Configuration: https://drive.google.com/file/d/1UgmLG7Nea3MAZqTmCsqQ5r-giE0lj5c7/view
+- FSD/Sprint 4/2.8_Approval_Flows_Configuration_VI: https://drive.google.com/file/d/1XTiGVd2lemweY0HJfWn_hRo3AzinKtDi/view
+- FSD/Sprint 4/2.8_CRM_Administration_VI: https://drive.google.com/file/d/1NjcVbRxjUQumUJQhhrz_qCt7gvoDlpxf/view
+- FSD/Sprint 4/2.8_Change_Request_Second_Approval: https://drive.google.com/file/d/1OwPQgKux_XT1uqAokcOnpar59OT6Rags/view
+- FSD/Sprint 4/2.8_Change_Request_Second_Approval_VI: https://drive.google.com/file/d/1YJKyjHgmYGRta-4PkV96PsaIYdO9p9Je/view
+- FSD/Sprint 4/2.8_Impact_Preview_Before_Change: https://drive.google.com/file/d/1_sOe8LTo7pXDDgqH-5AbFa18VhaQ3U3f/view
+- FSD/Sprint 4/2.8_Impact_Preview_Before_Change_VI: https://drive.google.com/file/d/1lDQMVIroJtouGM2wzOkBx9E5BIfCPxja/view
+- FSD/Sprint 4/3.1_Child_Record_Overview_VI: https://drive.google.com/file/d/11Lv9lKomObKdAZF27d5dC7_PU2NBhk8S/view
+- FSD/Sprint 4/3.1_Child_Record_Read_Tabs_VI: https://drive.google.com/file/d/1XvEUZcjlpROwLZgYzfipwhXT4EpcNQID/view
+- FSD/Sprint 4/3.1_Children_and_Families_VI: https://drive.google.com/file/d/13ZIQPMneXIZOL_Ax75lDn0j_XuT0PcsM/view
+- FSD/Sprint 4/3.1_Medical_Alert_Banner_VI: https://drive.google.com/file/d/1w3Q0W9J08l2T_Sr3Z_Xp9ck2oKP41rme/view
+- FSD/Sprint 4/3.2_Daily_Operations_VI: https://drive.google.com/file/d/10X3PWnEHYAkrEj4tktCiHo-zSSN8Yb--/view
+- FSD/Sprint 4/3.6_Finance_VI: https://drive.google.com/file/d/1L3RvZDxc-0eQMeNC-lJ5A7ZapdNq6ASs/view
+- FSD/Sprint 4/BBA-67_US-001_Tab_Enrolment_Draft_VI: https://drive.google.com/file/d/1M0DUOevBicwKn1izLUSrKMjFWeemqbYn/view
+- FSD/Sprint 4/BBA-67_US-002_Tab_Enrichment_Draft_VI: https://drive.google.com/file/d/1Ro40tizbpllzokPW3lNe1wNTxm0VUvMu/view
+- FSD/Sprint 4/BBA-67_US-003_Tab_Attendance_Draft_VI: https://drive.google.com/file/d/18oK9uiiQckvojin3OafGL5aPFYMDO1DC/view
+- FSD/Sprint 4/BBA-69_Allergies_List_VI: https://drive.google.com/file/d/1N7O0j6u1vAVesSvPTuJ29QW3DfiHpcrv/view
+- FSD/Sprint 4/BBA-70_Growth_Termly_Height_Weight_VI: https://drive.google.com/file/d/1ztmuemedHDDErQeR9TYKJaiTdh-be50n/view
+- FSD/Sprint 4/BBA-71_Consent_Status_Per_Child_VI: https://drive.google.com/file/d/1uQ4Ms_sLnGN38X1hqbyGf_N7QrD8N8oO/view
+- FSD/Sprint 4/BBA-72_Bulk_Class_Promotion_VI: https://drive.google.com/file/d/17L1eN6hulZ-KuMm8EnuHbxSZFp9MMYBZ/view
+- FSD/Sprint 4/BBA-73_Handover_Recording_VI: https://drive.google.com/file/d/1Ppoja8N0scPHbVUTVlOtMF6R5l1sUGr0/view
+- FSD/Sprint 4/BBA-74_Temperature_Readings_VI: https://drive.google.com/file/d/1gLnxk0z14T8-1QOHb6Uid0WBAeD2zpy0/view
+- FSD/Sprint 4/BBA-75_Late_Flag_Internal_VI: https://drive.google.com/file/d/15_DitKliX6XuS-t9KairbiOPDr8Fnmfh/view
+- FSD/Sprint 4/BBA-76_Centre_Brand_Overview_Today_VI: https://drive.google.com/file/d/1pxDNuG0Ftcp4_UC5iP8OvYs8-tU-KkVw/view
+- FSD/Sprint 4/BBA-77_Attendance_Correction_VI: https://drive.google.com/file/d/1cIagNgb41yCEMMCEhh8C8kNZv5g0WVUl/view
+- FSD/Sprint 4/BBA-78_Daily_Routines_Web_VI: https://drive.google.com/file/d/1eaWFc-IjCtbyxxmLlk9fcYynEoPStURi/view
+- FSD/Sprint 4/BBA-79_Staff_Clock_In_Out_VI: https://drive.google.com/file/d/1cGxj6sFG4inqDGAgS6JDeyPJyAYgX5Qr/view
+- FSD/Sprint 4/BBA-80_Payment_Schedule_Per_Child_VI: https://drive.google.com/file/d/1To5PEfcnUiFfTKjm_SU6EoyaS25WaQYa/view
+- FSD/Sprint 4/BBA-81_Apply_Payment_Schedule_Template_VI: https://drive.google.com/file/d/145pBOD54Sy6S1jCBXLlP6T1xz9tiWHKH/view
+- FSD/Sprint 4/BBA-82_Batch_Update_Schedules_VI: https://drive.google.com/file/d/199Z3YRbWJ_tUAECWnrd1SEUDWOrLxZ7g/view
+- FSD/Sprint 4/BBA-83_Billing_Company_Assignment_VI: https://drive.google.com/file/d/1gU9UfyAuIPPTs3yAZps6cN-qyUWQYJ0w/view
+- FSD/Sprint 4/BBA-84_Payment_Item_Create_Edit_VI: https://drive.google.com/file/d/1nyqi6zQOw3xWvKZAA80CnWWkpTM7q2-L/view
+- FSD/Sprint 4/BBA-85_Payment_Item_Approval_VI: https://drive.google.com/file/d/1jrrTzgRDk3FPTn3f1H4GSAcyRChsYnLd/view
+- FSD/Sprint 4/BBA-86_Discount_Approval_Notification_VI: https://drive.google.com/file/d/1QeGcamMUCHYC_cbWnJXtP0cqDC5qYDFl/view
+- FSD/Sprint 4/BBA-87_Calculation_Order_Settings_VI: https://drive.google.com/file/d/1eCTwOg9R4N4s0eXTDiwB9Jv4rEOtMWgI/view
+- FSD/Sprint 4/BBA-88_Invoice_Generation_Due_Days_VI: https://drive.google.com/file/d/1t9XBhzaYrZ-YxPaqxoNTxxSiJOx-oY8T/view
+- FSD/Sprint 4/BBA-89_GIRO_Accounts_List_VI: https://drive.google.com/file/d/1o1J7McuwEZ-In3Zctdy2_OZES1wVmO1J/view
+- FSD/Sprint 4/BBA-90_GIRO_Mandate_Setup_VI: https://drive.google.com/file/d/1_z05GXFc5vq7ZSWAsFSgQhfnTgjSSFE6/view
+- FSD/Sprint 4/BBA-91_GIRO_Mandate_Status_Tracking_VI: https://drive.google.com/file/d/1XwkiIy17iEa0EknOYCa-Va_1-MKWWpxk/view
+- FSD/Sprint 4/BBA-92_Resend_Mandate_Request_VI: https://drive.google.com/file/d/1Gq31SEwU045eu23H0IzuD-IJdWW5hIai/view
+- FSD/Sprint 4/BBA-93_Recreate_Mandate_VI: https://drive.google.com/file/d/1DxIrMEaofTXYjHE0uQGJf-FSRX55rwtU/view
+- FSD/Sprint 4/BBA-94_Import_GIRO_Mandates_VI: https://drive.google.com/file/d/1wAQ189u9M6UAk16DmY9494ukdPciHPom/view
+- FSD/Sprint 4/BBA-95_Subsidy_Per_Child_List_VI: https://drive.google.com/file/d/1H435VGYo1sGrS2mSGSxpy4uLjnsOUw1r/view
+- FSD/Sprint 4/BBA-96_Subsidy_Download_Template_VI: https://drive.google.com/file/d/1Ovz-QOYb0D448M9MOr7zxXCNwHKT3Q0V/view
+- FSD/Sprint 4/BBA-97_Subsidy_Upload_Bulk_Import_VI: https://drive.google.com/file/d/1Yb1wN1j0vKZqSPJKO1feLgo2AlBKulyN/view
+- FSD/Sprint 6/BBA-187-5.4.1.01_Finance_Report_Engine: https://drive.google.com/file/d/1mhPbI5Oi2VRJhubWkAm7nNU3L8vJChSb/view?usp=drivesdk
 - FSD/tom-tat-fsd: https://docs.google.com/document/d/1BesAEcrVQ2FFqq6j8q0Hb6lIvOhWKV5dCKNpBlOQHYI/edit
 - SRS/workflow: https://docs.google.com/document/d/1C-DEUoYnRXPDS5g2PtQrMKVxHBXUxhJ5JaBgyJPOTKk/edit
 
