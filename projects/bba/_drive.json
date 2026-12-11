@@ -507,6 +507,42 @@
       "version": "",
       "source_sha256": "326394c9c4440f07a6d5acc4392f2e121c65c9c3c6cea894f076aa48c897d1b4",
       "synced_at": "2026-12-11 12:51"
+    },
+    "FSD/Sprint 6/BBA-156_BBA-157_Calendar_Views_Events_and_Filters": {
+      "file_id": "1feDxfWpLo6Rz6bf9Z6kn7w_teXwLoTyM",
+      "url": "https://drive.google.com/file/d/1feDxfWpLo6Rz6bf9Z6kn7w_teXwLoTyM/view?usp=drivesdk",
+      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
+      "title": "[FRD] 1. Kiểm soát tài liệu - Sprint 6.docx",
+      "version": "",
+      "source_sha256": "abe84b67ecb06887dee9958fa6d5e819b8651b41d354d29334a9352043263d63",
+      "synced_at": "2026-12-11 13:01"
+    },
+    "FSD/Sprint 6/BBA-180-3.8.4.01_Communication_Settings": {
+      "file_id": "1aXg9v_jNrCJsZnrv7wfDV8Tw-3LLqFd5",
+      "url": "https://drive.google.com/file/d/1aXg9v_jNrCJsZnrv7wfDV8Tw-3LLqFd5/view?usp=drivesdk",
+      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
+      "title": "[FRD] 1. Kiểm soát tài liệu - Sprint 6.docx",
+      "version": "",
+      "source_sha256": "3285e84c372ec4b34c0eae81a6c28adb0813589b857c82e2851258565e2a4455",
+      "synced_at": "2026-12-11 13:01"
+    },
+    "FSD/Sprint 6/BBA-181_BBA-169_BBA-182_Authorised_Pickup_Request_Approval_and_Revoke": {
+      "file_id": "1kO3EUpzBzuvdDCqetO5FtYAu5pzMek2n",
+      "url": "https://drive.google.com/file/d/1kO3EUpzBzuvdDCqetO5FtYAu5pzMek2n/view?usp=drivesdk",
+      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
+      "title": "[FRD] 1. Kiểm soát tài liệu - Sprint 6.docx",
+      "version": "",
+      "source_sha256": "9060acc0b7d42ae2c01757ddf01fd8ea26f69b194522923688e778754eadd18f",
+      "synced_at": "2026-12-11 13:01"
+    },
+    "FSD/Sprint 6/BBA-67-3.1.1.02_Child_Record_Tabs": {
+      "file_id": "1XX5qceiwc8bqqims0jWNSuUpG1eARXPB",
+      "url": "https://drive.google.com/file/d/1XX5qceiwc8bqqims0jWNSuUpG1eARXPB/view?usp=drivesdk",
+      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
+      "title": "[FRD] 1. Kiểm soát tài liệu - Sprint 6.docx",
+      "version": "",
+      "source_sha256": "11e58bb529b120381f9f7cdfbcb7fa58d6a7e9a8c8b07aef0d28cf481637b2b0",
+      "synced_at": "2026-12-11 13:01"
     }
   },
   "folders_used": {
@@ -544,7 +580,7 @@
       "kinds": [
         "FSD"
       ],
-      "last_used": "2026-12-11 12:51"
+      "last_used": "2026-12-11 13:01"
     }
   },
   "history": [
