@@ -647,3 +647,9 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User sửa thẳng trên Drive: FR-001 bỏ "Thao tác"; gộp FR-003..005 thành "thêm, xóa, view"; FR-006 rút gọn; sau đó xóa Phụ lục B và Phụ lục C.
 - Claude: viết lại theo comment (9 FR, 9 BR, 6 VAL, 20 AC); định nghĩa "lớp đang sử dụng template" = lớp đã có portfolio làm theo template; Template guide bản nháp 0.2 (PDF hoặc Word, chỉ tham khảo). Khi đưa lên, gộp việc user xóa Phụ lục B, C; dẫn chiếu Phụ lục C đổi sang file Template_guide_BBA-116.pdf.
 - User duyệt → thay FRS (giữ tô vàng so với bản V0.5) và Template guide trên Drive, đồng bộ git.
+
+## BBA-116 — thử dựng template từ portfolio mẫu Taidii (11/12/2026)
+- Phân tích portfolio mẫu Small Wonder và Learning Vision: file Taidii (PyFPDF) mỗi trang là 1 ảnh JPEG 800×1128 px (~96 dpi), không có lớp chữ hay font; mỗi Brand có bộ loại trang riêng (Small Wonder: Cover, About Me, Work Sample, Progress Report theo domain; Learning Vision: 9 loại trang, Work Sample có 3 bố cục).
+- Dựng thử template theo hướng nền + khung: nền làm sạch từ trang mẫu (đã xoá dữ liệu trẻ), đo khung, cắt icon mức chấm; xuất bản demo dữ liệu giả và bản đồ khung; soạn prompt cho GPT dựng màn Portfolio Editor trên prototype. Toàn bộ chỉ nằm trong thư mục làm việc, không đưa lên git hay Drive.
+- Còn để ngỏ: cập nhật BR-003 (file thiết kế tham chiếu, dev cấu hình theo từng Brand) và Template guide (danh mục loại trang thay cho 7 trang cố định); quy tắc chọn bố cục Work Sample; xin file nền gốc và font của khách.
+- User: tạm chốt BBA-116.
