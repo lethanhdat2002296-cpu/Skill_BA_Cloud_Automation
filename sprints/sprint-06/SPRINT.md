@@ -5,6 +5,7 @@
 
 | Task | Tiêu đề | Branch | Trạng thái | Cập nhật |
 |---|---|---|---|---|
+| BBA-181 | FRS-S6-05 · 4.1.4.01 Authorised pickup – create/approve/revoke (181+169+182, BA 3) |  | Đang review | 2026-12-11 |
 | BBA-67 | FRS-S6-12 · 3.1.1.02 Child record tabs (BA 3) |  | Đang review | 2026-12-11 |
 
 ## Chuyển từ sprint-05 (chưa chốt — folder vẫn ở sprint-05/)
