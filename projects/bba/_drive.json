@@ -499,50 +499,50 @@
       "source_sha256": "d957217a3ee373e6f004e59d9220c945129476b65aed9227f8ef5432827bd849",
       "synced_at": "2026-11-11 07:40"
     },
-    "FSD/Sprint 6/BBA-187-5.4.1.01_Finance_Report_Engine": {
-      "file_id": "1mhPbI5Oi2VRJhubWkAm7nNU3L8vJChSb",
-      "url": "https://drive.google.com/file/d/1mhPbI5Oi2VRJhubWkAm7nNU3L8vJChSb/view?usp=drivesdk",
-      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
-      "title": "[FRD] 1. Kiểm soát tài liệu - Sprint 6.docx",
-      "version": "",
-      "source_sha256": "326394c9c4440f07a6d5acc4392f2e121c65c9c3c6cea894f076aa48c897d1b4",
-      "synced_at": "2026-12-11 12:51"
-    },
-    "FSD/Sprint 6/BBA-156_BBA-157_Calendar_Views_Events_and_Filters": {
-      "file_id": "1feDxfWpLo6Rz6bf9Z6kn7w_teXwLoTyM",
-      "url": "https://drive.google.com/file/d/1feDxfWpLo6Rz6bf9Z6kn7w_teXwLoTyM/view?usp=drivesdk",
-      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
-      "title": "[FRD] 1. Kiểm soát tài liệu - Sprint 6.docx",
-      "version": "",
-      "source_sha256": "abe84b67ecb06887dee9958fa6d5e819b8651b41d354d29334a9352043263d63",
-      "synced_at": "2026-12-11 13:01"
-    },
-    "FSD/Sprint 6/BBA-180-3.8.4.01_Communication_Settings": {
-      "file_id": "1aXg9v_jNrCJsZnrv7wfDV8Tw-3LLqFd5",
-      "url": "https://drive.google.com/file/d/1aXg9v_jNrCJsZnrv7wfDV8Tw-3LLqFd5/view?usp=drivesdk",
-      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
-      "title": "[FRD] 1. Kiểm soát tài liệu - Sprint 6.docx",
-      "version": "",
-      "source_sha256": "3285e84c372ec4b34c0eae81a6c28adb0813589b857c82e2851258565e2a4455",
-      "synced_at": "2026-12-11 13:01"
-    },
-    "FSD/Sprint 6/BBA-181_BBA-169_BBA-182_Authorised_Pickup_Request_Approval_and_Revoke": {
+    "FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182": {
       "file_id": "1kO3EUpzBzuvdDCqetO5FtYAu5pzMek2n",
       "url": "https://drive.google.com/file/d/1kO3EUpzBzuvdDCqetO5FtYAu5pzMek2n/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
-      "title": "[FRD] 1. Kiểm soát tài liệu - Sprint 6.docx",
+      "title": "[FRS-S6-05] Ủy quyền đón trẻ - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
       "source_sha256": "9060acc0b7d42ae2c01757ddf01fd8ea26f69b194522923688e778754eadd18f",
       "synced_at": "2026-12-11 13:01"
     },
-    "FSD/Sprint 6/BBA-67-3.1.1.02_Child_Record_Tabs": {
+    "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157": {
+      "file_id": "1feDxfWpLo6Rz6bf9Z6kn7w_teXwLoTyM",
+      "url": "https://drive.google.com/file/d/1feDxfWpLo6Rz6bf9Z6kn7w_teXwLoTyM/view?usp=drivesdk",
+      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
+      "title": "[FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx",
+      "version": "",
+      "source_sha256": "abe84b67ecb06887dee9958fa6d5e819b8651b41d354d29334a9352043263d63",
+      "synced_at": "2026-12-11 13:01"
+    },
+    "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
+      "file_id": "1aXg9v_jNrCJsZnrv7wfDV8Tw-3LLqFd5",
+      "url": "https://drive.google.com/file/d/1aXg9v_jNrCJsZnrv7wfDV8Tw-3LLqFd5/view?usp=drivesdk",
+      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
+      "title": "[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện - BBA-180_v0.1.docx",
+      "version": "",
+      "source_sha256": "3285e84c372ec4b34c0eae81a6c28adb0813589b857c82e2851258565e2a4455",
+      "synced_at": "2026-12-11 13:01"
+    },
+    "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
       "file_id": "1XX5qceiwc8bqqims0jWNSuUpG1eARXPB",
       "url": "https://drive.google.com/file/d/1XX5qceiwc8bqqims0jWNSuUpG1eARXPB/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
-      "title": "[FRD] 1. Kiểm soát tài liệu - Sprint 6.docx",
+      "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
       "source_sha256": "11e58bb529b120381f9f7cdfbcb7fa58d6a7e9a8c8b07aef0d28cf481637b2b0",
       "synced_at": "2026-12-11 13:01"
+    },
+    "FSD/Sprint 6/FRS-S6-15_Bao_Cao_Tai_Chinh_Cot_Loai_Phi_Dong_Va_Logic_Moi_BBA-187": {
+      "file_id": "1mhPbI5Oi2VRJhubWkAm7nNU3L8vJChSb",
+      "url": "https://drive.google.com/file/d/1mhPbI5Oi2VRJhubWkAm7nNU3L8vJChSb/view?usp=drivesdk",
+      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
+      "title": "[FRS-S6-15] Báo cáo tài chính với cột loại phí động và tuỳ chọn logic mới - BBA-187_v0.1.docx",
+      "version": "",
+      "source_sha256": "326394c9c4440f07a6d5acc4392f2e121c65c9c3c6cea894f076aa48c897d1b4",
+      "synced_at": "2026-12-11 12:51"
     }
   },
   "folders_used": {
