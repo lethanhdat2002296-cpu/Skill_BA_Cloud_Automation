@@ -3,8 +3,8 @@
 - Cập nhật: 2026-12-11
 - Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ a91b05f
 - Plane: [BBA-67](https://plane.bba.dotb.vn/bba/browse/BBA-67/)
-- Git: projects/bba/Document/FSD/Sprint 6/BBA-67-3.1.1.02_Child_Record_Tabs_v0.1.md
-- Drive: [FRS] BBA-67-3.1.1.02_Child_Record_Tabs_v0.1.docx trong thư mục Sprint 6 (id trong _drive.json)
+- Git: projects/bba/Document/FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67_v0.1.md
+- Drive: [FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx trong thư mục Sprint 6 (id trong _drive.json)
 
 ## Trạng thái
 FRS v0.1 tiếng Việt xong, đã đẩy Drive, chờ user review. 5 US · 40 FR · 34 BR · 6 VAL · 5 DATA · 53 AC (5 ảnh wireframe); check_fsd PASS.

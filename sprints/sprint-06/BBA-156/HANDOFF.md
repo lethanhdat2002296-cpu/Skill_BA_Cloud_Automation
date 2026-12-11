@@ -3,8 +3,8 @@
 - Cập nhật: 2026-12-11
 - Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ a91b05f
 - Plane: [BBA-156](https://plane.bba.dotb.vn/bba/browse/BBA-156/)
-- Git: projects/bba/Document/FSD/Sprint 6/BBA-156_BBA-157_Calendar_Views_Events_and_Filters_v0.1.md
-- Drive: [FRS] BBA-156_BBA-157_Calendar_Views_Events_and_Filters_v0.1.docx trong thư mục Sprint 6 (id trong _drive.json)
+- Git: projects/bba/Document/FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157_v0.1.md
+- Drive: [FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx trong thư mục Sprint 6 (id trong _drive.json)
 
 ## Trạng thái
 FRS v0.1 tiếng Việt xong, đã đẩy Drive, chờ user review. 4 US · 14 FR · 13 BR · 4 VAL · 4 DATA · 22 AC; check_fsd PASS.

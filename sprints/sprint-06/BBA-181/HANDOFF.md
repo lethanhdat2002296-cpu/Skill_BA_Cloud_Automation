@@ -3,8 +3,8 @@
 - Cập nhật: 2026-12-11
 - Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ a91b05f
 - Plane: [BBA-181](https://plane.bba.dotb.vn/bba/browse/BBA-181/)
-- Git: projects/bba/Document/FSD/Sprint 6/BBA-181_BBA-169_BBA-182_Authorised_Pickup_Request_Approval_and_Revoke_v0.1.md
-- Drive: [FRS] BBA-181_BBA-169_BBA-182_Authorised_Pickup_Request_Approval_and_Revoke_v0.1.docx trong thư mục Sprint 6 (id trong _drive.json)
+- Git: projects/bba/Document/FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182_v0.1.md
+- Drive: [FRS-S6-05] Ủy quyền đón trẻ - BBA-181_BBA-169_BBA-182_v0.1.docx trong thư mục Sprint 6 (id trong _drive.json)
 
 ## Trạng thái
 FRS v0.1 tiếng Việt xong, đã đẩy Drive, chờ user review. 5 US · 14 FR · 11 BR · 2 VAL · 5 DATA · 21 AC; check_fsd PASS.
