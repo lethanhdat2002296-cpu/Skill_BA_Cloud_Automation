@@ -653,3 +653,6 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - Dựng thử template theo hướng nền + khung: nền làm sạch từ trang mẫu (đã xoá dữ liệu trẻ), đo khung, cắt icon mức chấm; xuất bản demo dữ liệu giả và bản đồ khung; soạn prompt cho GPT dựng màn Portfolio Editor trên prototype. Toàn bộ chỉ nằm trong thư mục làm việc, không đưa lên git hay Drive.
 - Còn để ngỏ: cập nhật BR-003 (file thiết kế tham chiếu, dev cấu hình theo từng Brand) và Template guide (danh mục loại trang thay cho 7 trang cố định); quy tắc chọn bố cục Work Sample; xin file nền gốc và font của khách.
 - User: tạm chốt BBA-116.
+
+## BBA-117 — FR-007 bỏ nhóm theo học kỳ (11/12/2026)
+- User: FR-007 không có nhóm. Claude (trên bản Drive mới nhất, user đã tự xóa Phụ lục B lúc 08:57): FR-007 Monthly = mỗi tháng một dòng; bỏ "Monthly nhóm dòng theo học kỳ" ở UI component; AC-011 sửa theo. User duyệt → thay file trên Drive (tô vàng chỗ sửa), đồng bộ git.

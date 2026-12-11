@@ -2,7 +2,7 @@
 
 **Dự án:** Busy Bees Asia SMS · **Module:** SMS — Learning › Learning setup · **Tính năng:** BBA-117 Release calendar – CRUD  
 **Mã tài liệu:** FRS-3.4.4.05_Release_Calendar · **Sprint:** 5 · **Phiên bản:** 0.1 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 09/12/2026  
-**Người soạn:** Business Analysis · **Người review:** HaiNguyen · **Người duyệt:** BBA
+**Người soạn:** Business Analysis · **Người rà soát:** HaiNguyen · **Người duyệt:** BBA
 
 ## 1. Kiểm soát tài liệu
 
@@ -145,7 +145,7 @@ Là HQ Curriculum, tôi muốn xem các kỳ công bố của một lịch và b
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-006 | Khi HQ mở một lịch, hệ thống hiển thị bảng các kỳ công bố sinh theo Loại lịch, gồm Kỳ, Bắt đầu, Kết thúc, Phụ huynh (trạng thái) và Thao tác. |
-| FR-007 | Termly: mỗi học kỳ một dòng. Monthly: các dòng nhóm theo học kỳ, mỗi học kỳ có các dòng báo cáo tháng (ví dụ Học kỳ 1: Báo cáo tháng 1, tháng 2, tháng 3). Semesterly: mỗi nửa năm học một dòng, gồm hai học kỳ liên tiếp. |
+| FR-007 | Termly: mỗi học kỳ một dòng. Monthly: mỗi tháng một dòng (ví dụ Báo cáo tháng 1, Báo cáo tháng 2, Báo cáo tháng 3). Semesterly: mỗi nửa năm học một dòng, gồm hai học kỳ liên tiếp. |
 | FR-008 | Với từng kỳ, HQ bật (Release to parents) hoặc tắt (Hold) hiển thị cho phụ huynh. Kỳ đã bật hiển thị trạng thái Released kèm người bật và ngày bật. |
 | FR-009 | Bảng có liên kết “Change these in Academic year & terms” để mở màn Năm học và học kỳ. |
 
@@ -182,7 +182,7 @@ Là HQ Curriculum, tôi muốn xem các kỳ công bố của một lịch và b
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Thông tin lịch | Hiển thị | — | — | FR-006 | Brand, Centre, Năm học, Loại lịch. |
-| Bảng kỳ công bố | Bảng | — | Theo thứ tự thời gian | FR-006;FR-007;BR-005 | Cột Kỳ (Term / Báo cáo tháng / Nửa năm), Bắt đầu, Kết thúc, Phụ huynh, Thao tác. Monthly nhóm dòng theo học kỳ. |
+| Bảng kỳ công bố | Bảng | — | Theo thứ tự thời gian | FR-006;FR-007;BR-005 | Cột Kỳ (Term / Báo cáo tháng / Nửa năm), Bắt đầu, Kết thúc, Phụ huynh, Thao tác. |
 | Phụ huynh | Nhãn | — | Held | FR-008;BR-006;BR-007 | Released kèm người bật và ngày bật; Held kèm ngày kết thúc kỳ. |
 | Release to parents / Hold | Thao tác | — | Theo trạng thái | FR-008;BR-006 | Held thì hiện Release to parents; Released thì hiện Hold. |
 | Change these in Academic year & terms | Liên kết | — | — | FR-009;BR-005 | Mở màn Năm học và học kỳ. |
@@ -198,7 +198,7 @@ Là HQ Curriculum, tôi muốn xem các kỳ công bố của một lịch và b
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
 | AC-010 | Năm học 2026 của Small Wonder có 4 học kỳ; lịch Tampines loại Termly | HQ mở chi tiết lịch | Bảng có Term 1 (02/01–13/03), Term 2 (23/03–29/05), Term 3 (29/06–04/09), Term 4 (14/09–18/12) | FR-006;FR-007;BR-005 |
-| AC-011 | Lịch Odyssey Orchard 2026 loại Monthly; Học kỳ 1 từ 01/01 đến 01/03 | HQ mở chi tiết lịch | Học kỳ 1 có các dòng Báo cáo tháng 1, tháng 2, tháng 3, mỗi dòng có trạng thái và thao tác riêng | FR-007 |
+| AC-011 | Lịch Odyssey Orchard 2026 loại Monthly | HQ mở chi tiết lịch | Bảng có mỗi tháng một dòng: Báo cáo tháng 1, Báo cáo tháng 2, Báo cáo tháng 3…; mỗi dòng có trạng thái và thao tác riêng | FR-007 |
 | AC-012 | Lịch Brighton Montessori 2026 loại Semesterly; năm học có 4 học kỳ | HQ mở chi tiết lịch | Bảng có 2 dòng: Nửa năm 1 (Học kỳ 1–2), Nửa năm 2 (Học kỳ 3–4) | FR-007;BR-003 |
 | AC-013 | Term 3 của Small Wonder Tampines đang Held; báo cáo của Mia trong Term 3 đã được công bố | Phụ huynh của Mia mở báo cáo | Phụ huynh không thấy báo cáo Term 3 | BR-006;BR-007 |
 | AC-014 | Như AC-013 | Priya chọn Release to parents trên Term 3 ngày 10/09/2026 | Term 3 hiển thị Released · Priya Nair · 10 Sep 2026; phụ huynh của Mia thấy báo cáo Term 3 | FR-008;BR-006;DATA-002 |
@@ -270,11 +270,3 @@ US-001; US-002.
 | Loại lịch | Tần suất công bố: Monthly (Hằng tháng), Termly (Theo học kỳ), Semesterly (Theo nửa năm). |
 | Kỳ công bố | Một khoảng thời gian trong lịch mà báo cáo của nó được bật hoặc tắt hiển thị cho phụ huynh: một tháng, một học kỳ hoặc một nửa năm học. |
 | Held / Released | Held: phụ huynh không thấy báo cáo của kỳ. Released: phụ huynh thấy báo cáo đã công bố của kỳ. |
-
-### Phụ lục B. Điểm cần xác nhận
-
-| # | Nội dung |
-|---|---|
-| 1 | Semesterly: tài liệu hiểu là mỗi nửa năm học (hai học kỳ liên tiếp) một kỳ công bố. Prototype tiếng Việt ghi “Mỗi học kỳ”, dễ nhầm với Termly. |
-| 2 | Monthly: tháng nằm ở ranh giới hai học kỳ (ví dụ tháng 3 khi học kỳ 1 kết thúc 13/03 và học kỳ 2 bắt đầu 23/03) thuộc học kỳ nào. |
-| 3 | “Đã có báo cáo” trong BR-004 được hiểu là đã có ít nhất một báo cáo bắt đầu chấm (khác Not started) trong kỳ công bố đang diễn ra. |
