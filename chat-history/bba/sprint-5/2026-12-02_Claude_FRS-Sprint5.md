@@ -635,3 +635,9 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - Chốt cách 2: chữ phụ huynh thấy dùng Display text của mức (US-002); US-003 bỏ ô Display text, chỉ chọn skip option từ các mức đã đánh dấu và bật/tắt "Chưa đánh giá".
 - Sửa: FR-006, BR-010 mới (US-002), cột Skip option, AC-015 mới; US-003 FR-008, BR-011–013 (đổi số), AC-016–020 (đổi số); mục 3, 5, DATA-001; Phụ lục B #2 đổi thành câu hỏi bỏ đánh dấu/xóa mức skip đã dùng.
 - User duyệt → Drive không có chỉnh sửa mới, thay file (giữ tô vàng), đồng bộ git.
+
+## BBA-116 — Layout Template theo Brand, gán lớp, Template guide (11/12/2026)
+- Review bản Drive (BA sửa 03/12, mới hơn git): còn trích nguồn, lỗi dấu chấm/khoảng trắng, BR-003 cụt câu, thiếu xóa/sửa layout, mâu thuẫn mục 3–4.
+- User mô tả lại: (1) danh sách Layout Template theo Brand, thêm (Brand, tên, file; 1 file/template; không giới hạn số template), xóa, lọc Brand; import ban đầu do dev; (2) chi tiết: sửa tên và file, có log; (3) tab gán lớp: chỉ lớp thuộc Brand và chưa dùng template khác cùng Brand, tối thiểu 1 lớp, có log; (4) suy nghĩ mẫu template: kích thước ảnh, thêm/xóa trang như màn Portfolios.
+- Claude: xem prototype Portfolios (trang cố định Cover, About Me, Work Sample 2 trang lặp lại, Summary, Checklist, Back cover); đề xuất template = 1 PDF 7 trang nền theo thứ tự cố định + khung vị trí cố định (Template guide), ảnh tự cắt theo khung. Viết lại FRS 0.6: 3 US, 11 FR, 9 BR, 4 VAL, 15 AC; bỏ duyệt/publish, cấu hình theo Brand, biến dữ liệu, nguồn tham chiếu; Phụ lục B 4 câu (lớp chưa gán template, đổi template khi đã có portfolio, gán theo năm học, xác nhận bỏ duyệt). Soạn Template_guide_BBA-116.pdf (nháp, toạ độ là đề xuất chờ dev xác nhận).
+- User duyệt → Drive không đổi từ 03/12; xóa bản V0.5, đưa bản V0.6 (giữ tô vàng) và Template guide lên cùng thư mục; đồng bộ git.
