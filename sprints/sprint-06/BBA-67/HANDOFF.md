@@ -5,11 +5,11 @@
 - Plane: [BBA-67](https://plane.bba.dotb.vn/bba/browse/BBA-67/) · Kế hoạch: 12 giờ BA · BA 20/12 → 21/12 · bàn giao **24/12 (trễ 2 ngày so mốc 22/12)** · UI/UX UX 1 6 giờ (24/12)
 
 ## Trạng thái
-Chưa bắt đầu. Đã có PLANE.md + CONTEXT.md (yêu cầu, item cũ cần rà soát, phụ thuộc).
+Chưa viết FRS. Đã có PLANE.md, CONTEXT.md, RESEARCH.md (nguồn + dàn ý US + OQ, 11/12).
 
 ## Việc tiếp theo
-1. Rà soát item cũ trong CONTEXT.md › "Item cũ cần rà soát trước khi viết"
-2. Chốt scope In/Out rồi viết FRS bản VI theo `projects/bba/templates/HUONG-DAN-FSD.md`
+1. User chốt dàn ý US + OQ trong RESEARCH.md
+2. Viết FRS theo khung mẫu S5 (BBA-80_81_82), đẩy Drive Sprint 6
 
 ## Log
 - log/ (hook tự xuất)

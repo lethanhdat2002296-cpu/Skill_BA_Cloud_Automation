@@ -43,3 +43,10 @@ Bàn giao: 187 → 18/12 · 156 → 20/12 · 180, 181 → 22/12 · 67 → 24/12 
 - BBA-557 ([BA] BBA-53) nằm trong cycle S6, In Progress, gán dat.le — không có trong tab S6.
 - Task S5 của dat.le chưa xong: BBA-737 (150), 739 (151), 735 (149), 733 (148, harness đã Chốt), 671 (116) In Progress; 667/669/673 In Review.
 - BBA-67: ngày Plane 23/11–04/12 (cũ từ S4).
+
+## Tài liệu Sprint 6 (11/12)
+- Đích: thư mục Drive "Sprint 6" do user tạo (link trong chat; đang trống, có quyền thêm file).
+- Khung: theo FRS S5 `[FRS] BBA-80_BBA-81_BBA-82_…_v0.1` — một FRS gộp nhiều item, mỗi US ghi item sở hữu.
+- Tên file: `[FRS] BBA-187-5.4.1.01_Finance_Report_Engine_v0.1` · `[FRS] BBA-156_BBA-157_Visit_Calendar_Views_and_Filters_v0.1` · `[FRS] BBA-180-3.8.4.01_Communication_Settings_v0.1` · `[FRS] BBA-181_BBA-169_BBA-182_Authorised_Pickup_Request_Approval_and_Revoke_v0.1` · `[FRS] BBA-67-3.1.1.02_Child_Record_Tabs_v0.1`.
+- Nghiên cứu từng task: `<TASK>/RESEARCH.md` (Plane + BBA input, tab S6, SRS, FRS S4/S5, Let Quill, OQ).
+- BBA input S6 chưa trả lời: BBA-544 (pickup), BBA-545 (photo sharing), BBA-546 (void — BA 1/2).
