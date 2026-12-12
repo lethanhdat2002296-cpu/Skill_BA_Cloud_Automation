@@ -2,13 +2,13 @@
 
 **Dự án:** Busy Bees Asia SMS · **Module:** SMS — Learning › Learning setup · **Tính năng:** BBA-114 Checklist templates – CRUD  
 **Mã tài liệu:** FRS-3.4.4.01_Checklist_Templates · **Sprint:** 5 · **Phiên bản:** 0.4 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 09/12/2026  
-**Người soạn:** Business Analysis · **Người review:** HaiNguyen · **Người duyệt:** BBA
+**Người soạn:** Business Analysis · **Người rà soát:** HaiNguyen · **Người duyệt:** BBA
 
 ## 1. Kiểm soát tài liệu
 
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
-| 0.1 | 01/12/2026 | Business Analysis | Khởi tạo |  |
+| 0.1 | 09/12/2026 | Business Analysis | Khởi tạo |  |
 
 **Mức sẵn sàng:** Bản nháp đã có User Story, yêu cầu chức năng, quy tắc nghiệp vụ, quy tắc kiểm tra, yêu cầu dữ liệu và tiêu chí nghiệm thu.
 
@@ -33,7 +33,7 @@ Tài liệu đặc tả việc quản lý checklist template trên SMS: HQ Admin
 
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
-| Learning setup | Danh sách, publish và xóa template | Lọc danh sách Version; publish với ngày hiệu lực; xóa Version Draft hoặc Scheduled. | BBA-114: US-001 |
+| Learning setup | Danh sách template, xóa template | Lọc danh sách Template; Trạng thái template; xóa Version Draft hoặc Scheduled. | BBA-114: US-001 |
 | Learning setup | Tạo và soạn nội dung template | Tạo Version Draft bằng import, nhập thủ công, Copy to next year, Edit as a new draft hoặc sửa Version Scheduled; thêm, sửa, xóa, sắp xếp domain, sub-domain, objective. | BBA-114: US-002 |
 | Learning setup | Quản lý Centre áp dụng của template | Xem, thêm, xóa Centre áp dụng; không xóa Centre đã có lớp chấm điểm. | BBA-114: US-003 |
 | Learning setup | Version và log | Version; thao tác, người thực hiện, thời điểm. | BBA-114: US-004 |

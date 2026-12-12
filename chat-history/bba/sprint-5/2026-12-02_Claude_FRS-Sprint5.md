@@ -656,3 +656,8 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 
 ## BBA-117 — FR-007 bỏ nhóm theo học kỳ (11/12/2026)
 - User: FR-007 không có nhóm. Claude (trên bản Drive mới nhất, user đã tự xóa Phụ lục B lúc 08:57): FR-007 Monthly = mỗi tháng một dòng; bỏ "Monthly nhóm dòng theo học kỳ" ở UI component; AC-011 sửa theo. User duyệt → thay file trên Drive (tô vàng chỗ sửa), đồng bộ git.
+
+## BBA-114, BBA-117 — bản tiếng Anh (12/12/2026)
+- User: dịch BBA-114 và BBA-117 sang tiếng Anh, từ ngữ dễ đọc, đúng ngữ cảnh giáo dục.
+- Claude: dịch trên file Word mới nhất (BBA-114 V0.4 trên Drive, có chỉnh sửa của BA ngày 09/12 chưa có trên git; BBA-117 V0.1 bản 11/12), thay chữ theo từng đoạn, giữ định dạng và mã; không còn chữ tiếng Việt; bỏ tô vàng. Từ vựng: Academic year, term, half of the school year, rating, progress report, Release calendar, release period, Release type, Release to parents / Hold, assigned Centres, effective date, sample file.
+- User duyệt → đưa 2 file EN lên thư mục EN trên Drive (chưa có bản cũ); đồng bộ git: thêm .EN.md, cập nhật md VI của BBA-114 theo Drive, README.
