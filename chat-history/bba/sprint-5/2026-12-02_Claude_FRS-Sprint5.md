@@ -668,3 +668,7 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - BBA-116 V0.7 theo hướng BA chốt với PM: layout bên triển khai dựng sẵn theo mẫu từng Brand; HQ đặt tên, bật/tắt (không tắt khi đang gán); HQ Curriculum duyệt 1 bước (chờ PM xác nhận), từ chối cần lý do; gán Brand/Centre/lớp, cấp nhỏ ưu tiên; đổi layout chỉ áp dụng portfolio tạo sau; kỳ portfolio theo lịch công bố BBA-117. Gộp chỉnh sửa BR-003 của BA trên Drive.
 - Demo tương tác (artifact riêng tư) cho bảng mức và gán layout.
 - User duyệt → thay 2 file trên Drive (BBA-116 đổi tên V0.7, giữ tô vàng so với bản reviewer review), đồng bộ git. Template guide V0.6 trên Drive giữ nguyên, chờ user quyết.
+
+## BBA-151 — sửa theo comment của sếp trên prototypemobi (13/12/2026)
+- Comment (prototypemobi.vercel.app, mục US · FR · BR · VAL): bộ chọn nhiệt độ mặc định 36.5, nhân viên chọn mức khác hoặc tự nhập, không hiển thị sẵn nhiều mức; khung mức 36.0–40.0 (không phải 36.3). Hai comment thử ở BBA-148 ("â", "đá") không có nội dung, bỏ qua.
+- Claude: sửa BR-002, mục 3, UI component Nhiệt độ, AC-002; BR-006/VAL-002 vốn đã 36.0–40.0. User duyệt → thay file trên Drive (giữ tô vàng), đồng bộ git. Chưa đổi trạng thái comment trên prototype.

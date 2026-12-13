@@ -20,7 +20,7 @@ Nhân viên tại cổng dùng Attendance App để ghi nhiệt độ khi trẻ 
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Ghi nhiệt độ bắt buộc ở cả lượt check-in và check-out tại cổng. Nhân viên có thể chọn nhanh trên bộ chọn, nhập tay hoặc lấy số đo từ nhiệt kế Bluetooth. Hệ thống đánh dấu số đo vượt ngưỡng và gửi thông báo. | Cấu hình ngưỡng sốt trên SMS Web do HQ Admin thực hiện. Hiển thị nhiệt độ cho phụ huynh. Ghi nhiệt độ các lần đo khác trong ngày (trước giờ ngủ, trước giờ đón), thuộc chức năng Temperature entry trên Teacher App và Temperature readings trên SMS Web. |
+| Ghi nhiệt độ bắt buộc ở cả lượt check-in và check-out tại cổng. Nhân viên chọn một mức trên bộ chọn (mặc định 36.5°C), nhập tay hoặc lấy số đo từ nhiệt kế Bluetooth. Hệ thống đánh dấu số đo vượt ngưỡng và gửi thông báo. | Cấu hình ngưỡng sốt trên SMS Web do HQ Admin thực hiện. Hiển thị nhiệt độ cho phụ huynh. Ghi nhiệt độ các lần đo khác trong ngày (trước giờ ngủ, trước giờ đón), thuộc chức năng Temperature entry trên Teacher App và Temperature readings trên SMS Web. |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
@@ -68,7 +68,7 @@ Là nhân viên tại cổng, tôi muốn ghi nhanh nhiệt độ của trẻ kh
 | BR ID | Quy tắc |
 |---|---|
 | BR-001 | Attendance App ghi nhiệt độ của trẻ ở cả hai lượt tại cổng. Mỗi lần đo lưu giờ đo, giá trị và lượt đo tương ứng (check-in hoặc check-out). |
-| BR-002 | Bộ chọn mở ở mức 36.5°C và hiển thị sẵn các mức 36.3–36.7°C để chọn nhanh. Thang chọn có thể bắt đầu từ 36°C và phải chọn được các mức trong khoảng 39–40°C. Nhân viên có thể nhập trực tiếp giá trị thay vì chọn trên bộ chọn. |
+| BR-002 | Bộ chọn mặc định ở mức 36.5°C. Nhân viên chọn một mức khác trong khoảng 36.0–40.0°C hoặc nhập trực tiếp một giá trị. Bộ chọn không hiển thị sẵn danh sách mức chọn nhanh. |
 | BR-003 | Nếu nhiệt kế Bluetooth đã ghép nối, hệ thống tự điền số đo. Nhân viên có thể sửa giá trị này trước khi lưu. |
 | BR-004 | Ngưỡng sốt được thiết lập theo từng quốc gia, mặc định 37.5°C. Nếu số đo cao hơn ngưỡng, hệ thống hiển thị số đo màu đỏ và gửi thông báo cho giáo viên và Centre Director qua Teacher App và Centre Director App, đồng thời hiển thị thông báo trên SMS. Thông báo hiển thị “{{Child Name}} – {{Class Name}} has a temperature above the fever threshold of {{X}}°C. Current temperature: {{Y}}°C.” |
 | BR-005 | Dùng màu đỏ cho các trường hợp cần người xử lý, chẳng hạn số đo nhiệt độ vượt ngưỡng. |
@@ -91,7 +91,7 @@ Là nhân viên tại cổng, tôi muốn ghi nhanh nhiệt độ của trẻ kh
 
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Nhiệt độ | Bộ chọn số | Có khi check-in và check-out | Mặc định 36.5°C. Chọn nhanh 36.3–36.7°C. | BR-002;BR-006;VAL-001;VAL-002 | Chọn một giá trị hoặc chọn Enter manually để nhập tay. Khoảng hợp lệ là 36.0–40.0°C, theo bước 0.1°C. |
+| Nhiệt độ | Bộ chọn số | Có khi check-in và check-out | Mặc định 36.5°C. | BR-002;BR-006;VAL-001;VAL-002 | Chọn một mức trong khoảng 36.0–40.0°C hoặc chọn Enter manually để nhập tay. Khoảng hợp lệ là 36.0–40.0°C, theo bước 0.1°C. |
 | Enter manually | Thao tác | — | — | BR-002 | Cho phép nhập số đo bằng tay. |
 | Lượt đo | Hiển thị | — | Theo thao tác | BR-001 | Hệ thống tự ghi lượt đo theo thao tác đang thực hiện, gồm check-in hoặc check-out. |
 | Nhãn cảnh báo sốt | Nhãn | — | Ẩn | BR-004;BR-005 | Hiển thị màu đỏ khi số đo vượt ngưỡng. |
@@ -107,7 +107,7 @@ Là nhân viên tại cổng, tôi muốn ghi nhanh nhiệt độ của trẻ kh
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
 | AC-001 | Nhân viên đang check-in cho Emma. | Nhân viên chọn lưu khi chưa nhập nhiệt độ. | Hệ thống yêu cầu nhập nhiệt độ trước khi lưu. | FR-001;VAL-001 |
-| AC-002 | Nhân viên mở phần nhập nhiệt độ. | Nhân viên xem các lựa chọn trên bộ chọn. | Bộ chọn mặc định ở 36.5°C, có các mức chọn nhanh 36.3–36.7°C và nút Enter manually. | BR-002 |
+| AC-002 | Nhân viên mở phần nhập nhiệt độ. | Nhân viên xem các lựa chọn trên bộ chọn. | Bộ chọn mặc định ở 36.5°C, chọn được mọi mức từ 36.0 đến 40.0°C theo bước 0.1°C và có nút Enter manually; không có danh sách mức chọn nhanh. | BR-002 |
 | AC-003 | Nhiệt kế Bluetooth tự điền 36.9°C. | Nhân viên sửa số đo thành 37.0°C rồi lưu. | Hệ thống lưu giá trị 37.0°C. | BR-003 |
 | AC-004 | Ngưỡng sốt của Singapore là 37.5°C. | Nhân viên nhập 37.8°C cho Emma, lớp Nursery 2. | Hệ thống hiển thị số đo màu đỏ. Giáo viên và Centre Director nhận thông báo “Emma – Nursery 2 has a temperature above the fever threshold of 37.5°C. Current temperature: 37.8°C.” | FR-003;BR-004;BR-005 |
 | AC-005 | Emma đã check-in lúc 08:10 với số đo 36.6°C. | Lúc 17:30, nhân viên check-out cho Emma và nhập 36.8°C. | Hệ thống lưu hai lần đo riêng. Check-in lúc 08:10 ghi 36.6°C. Check-out lúc 17:30 ghi 36.8°C. | FR-002;BR-001;DATA-001 |
