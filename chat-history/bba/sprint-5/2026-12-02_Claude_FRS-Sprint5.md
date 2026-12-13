@@ -661,3 +661,10 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: dịch BBA-114 và BBA-117 sang tiếng Anh, từ ngữ dễ đọc, đúng ngữ cảnh giáo dục.
 - Claude: dịch trên file Word mới nhất (BBA-114 V0.4 trên Drive, có chỉnh sửa của BA ngày 09/12 chưa có trên git; BBA-117 V0.1 bản 11/12), thay chữ theo từng đoạn, giữ định dạng và mã; không còn chữ tiếng Việt; bỏ tô vàng. Từ vựng: Academic year, term, half of the school year, rating, progress report, Release calendar, release period, Release type, Release to parents / Hold, assigned Centres, effective date, sample file.
 - User duyệt → đưa 2 file EN lên thư mục EN trên Drive (chưa có bản cũ); đồng bộ git: thêm .EN.md, cập nhật md VI của BBA-114 theo Drive, README.
+
+## BBA-115, BBA-116 — theo góp ý PM và hướng BBA-116 đã chốt (13/12/2026)
+- PM (BBA-115): dùng "Skip option" thay cho "Not taught yet"; "Đã dạy nhưng chưa đánh giá" cũng là skip; cấu hình hiển thị cho phụ huynh mở rộng cho mọi mức (cột mới trong bảng mức, mặc định skip = không hiển thị).
+- Claude BBA-115: bảng mức thêm Show to parents (BR-011, AC-015–018); bỏ US-003 (chọn skip option, công tắc Chưa đánh giá); gộp chỉnh sửa của BA trên Drive (FR-004, bỏ câu Điều kiện).
+- BBA-116 V0.7 theo hướng BA chốt với PM: layout bên triển khai dựng sẵn theo mẫu từng Brand; HQ đặt tên, bật/tắt (không tắt khi đang gán); HQ Curriculum duyệt 1 bước (chờ PM xác nhận), từ chối cần lý do; gán Brand/Centre/lớp, cấp nhỏ ưu tiên; đổi layout chỉ áp dụng portfolio tạo sau; kỳ portfolio theo lịch công bố BBA-117. Gộp chỉnh sửa BR-003 của BA trên Drive.
+- Demo tương tác (artifact riêng tư) cho bảng mức và gán layout.
+- User duyệt → thay 2 file trên Drive (BBA-116 đổi tên V0.7, giữ tô vàng so với bản reviewer review), đồng bộ git. Template guide V0.6 trên Drive giữ nguyên, chờ user quyết.

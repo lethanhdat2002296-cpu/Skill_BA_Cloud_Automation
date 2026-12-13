@@ -1,7 +1,7 @@
 # Functional Requirements Specification — Portfolio Layouts – CRUD
 
 **Dự án:** Busy Bees Asia SMS · **Module:** SMS — Learning › Learning setup · **Tính năng:** BBA-116 Portfolio layouts – CRUD  
-**Mã tài liệu:** FRS-3.4.4.04_Portfolio_Layouts · **Sprint:** 5 · **Phiên bản:** 0.6 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 11/12/2026  
+**Mã tài liệu:** FRS-3.4.4.04_Portfolio_Layouts · **Sprint:** 5 · **Phiên bản:** 0.7 · **Trạng thái:** BẢN NHÁP CHỜ XÁC NHẬN · **Ngày:** 13/12/2026  
 **Người soạn:** Business Analysis · **Người rà soát:** HaiNguyen · **Người duyệt:** BBA
 
 ## 1. Kiểm soát tài liệu
@@ -9,288 +9,264 @@
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
 | 0.1 | 01/12/2026 | Business Analysis | Khởi tạo |  |
-| 0.6 | 11/12/2026 | Business Analysis | Đổi sang Layout Template theo Brand: thêm, xóa, sửa template; gán lớp sử dụng template; bỏ duyệt và cấu hình theo Brand; thêm Template guide. |  |
+| 0.6 | 11/12/2026 | Business Analysis | Layout Template theo Brand: thêm, xóa, sửa template; gán lớp sử dụng template. |  |
+| 0.7 | 13/12/2026 | Business Analysis | Layout do bên triển khai dựng sẵn theo mẫu của từng Brand; HQ đặt tên, bật/tắt, duyệt và gán layout ở nhiều cấp tới lớp. |  |
 
 **Mức sẵn sàng:** Đã đặc tả User Story, FR, quy tắc, kiểm tra, dữ liệu, tiêu chí nghiệm thu.
 
 ## 2. Mục đích và bối cảnh
 
-HQ Admin và HQ Curriculum quản lý Layout Template của portfolio theo Brand. Mỗi template gồm tên và một file thiết kế, người làm template tham khảo Template guide (file Template_guide_BBA-116.pdf). HQ chọn các lớp của Brand sử dụng từng template; portfolio của trẻ trong lớp dùng template của lớp. Mọi thao tác thêm, sửa, xóa đều được lưu log.
+Bên triển khai dựng sẵn các layout portfolio cho từng Brand theo mẫu portfolio Brand đang dùng, gồm logo, màu, ảnh bìa, font và mascot hoặc hình nền. HQ Admin và HQ Curriculum đặt tên, bật hoặc tắt layout; HQ Curriculum duyệt layout. Layout đã duyệt được gán ở cấp Brand, Centre hoặc lớp; cấp nhỏ hơn được ưu tiên. Đổi layout chỉ áp dụng cho portfolio tạo sau đó. Kỳ của portfolio theo mốc công bố báo cáo tiến bộ. Mọi thao tác đều được lưu log.
 
 ## 3. Phạm vi và ranh giới phase
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Danh sách Layout Template theo Brand, bộ lọc Brand; thêm, xóa template; xem, sửa tên và file template; thêm, xóa lớp sử dụng template; log mọi thao tác; Template guide cho file template. | Thiết kế template trên hệ thống; nhập template ban đầu (bên triển khai thực hiện); làm và hủy portfolio của trẻ (thêm, xóa Work Sample, xuất PDF) trên màn Portfolios; checklist template (BBA-114); thang chấm (BBA-115); lịch phát hành (BBA-117). |
+| Danh sách layout theo Brand và bộ lọc; đặt tên, bật, tắt layout; duyệt hoặc từ chối layout; gán layout ở cấp Brand, Centre, lớp; xem layout đang áp dụng của từng lớp; log mọi thao tác. | Thiết kế và dựng layout (bên triển khai thực hiện theo mẫu đã được BBA chốt); làm portfolio của trẻ trên màn Portfolios; lịch công bố báo cáo (BBA-117); checklist template (BBA-114); thang chấm (BBA-115). |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
 | Tác nhân | Phạm vi | Quyền / Trách nhiệm |
 |---|---|---|
-| HQ Admin, HQ Curriculum | Brand được phân quyền. | Thêm, sửa, xóa Layout Template; thêm, xóa lớp sử dụng template; xem log. |
-| Centre Director, giáo viên | Centre hoặc lớp phụ trách. | Làm portfolio của trẻ theo template của lớp; không sửa template và không gán lớp. |
+| HQ Admin, HQ Curriculum | Brand được phân quyền. | Đặt tên, bật, tắt layout; gán layout; xem log. |
+| HQ Curriculum | Brand được phân quyền. | Duyệt hoặc từ chối layout. |
+| Centre Director, giáo viên | Centre hoặc lớp phụ trách. | Làm portfolio của trẻ theo layout đang áp dụng cho lớp; không sửa, không gán layout. |
 
 ## 5. Tổng quan tính năng và phân rã chức năng
 
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
-| Learning setup | Danh sách Layout Template theo Brand | Xem, lọc theo Brand; thêm, xóa template. | BBA-116: US-001 |
-| Learning setup | Chi tiết Layout Template | Xem, sửa tên và file template; xem log. | BBA-116: US-002 |
-| Learning setup | Lớp sử dụng template | Thêm, xóa lớp sử dụng template. | BBA-116: US-003 |
+| Learning setup | Danh sách layout theo Brand | Xem, lọc layout; đặt tên, bật, tắt layout. | BBA-116: US-001 |
+| Learning setup | Duyệt layout | Duyệt hoặc từ chối layout chờ duyệt. | BBA-116: US-002 |
+| Learning setup | Gán layout | Gán layout ở cấp Brand, Centre, lớp; xem layout đang áp dụng của từng lớp. | BBA-116: US-003 |
 
 ## 6. Yêu cầu chức năng theo User Story
 
-### 6.1 BBA-116: US-001 - Danh sách Layout Template theo Brand
+### 6.1 BBA-116: US-001 - Danh sách layout theo Brand
 
 #### User Story
 
-Là HQ Curriculum, tôi muốn xem danh sách Layout Template theo Brand, thêm template mới và xóa template không dùng nữa.
+Là HQ Curriculum, tôi muốn xem các layout của từng Brand, đặt tên dễ nhận biết và bật hoặc tắt layout, để chỉ những layout đang dùng mới được chọn khi gán.
 
 #### Functional Requirements (Yêu cầu chức năng)
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-001 | Hệ thống hiển thị danh sách Layout Template: Brand, tên template, số lớp sử dụng |
-| FR-002 | Hệ thống cho phép lọc danh sách theo Brand. |
-| FR-003 | Hệ thống cho phép thêm, xóa, view Layout Template. |
+| FR-001 | Hệ thống hiển thị danh sách layout: Brand, tên layout, trạng thái duyệt, trạng thái bật/tắt, số nơi đang gán. |
+| FR-002 | Hệ thống cho phép lọc danh sách theo Brand, trạng thái duyệt và trạng thái bật/tắt. |
+| FR-003 | Hệ thống cho phép đặt tên, bật, tắt layout. |
+| FR-004 | Mọi thao tác trên layout đều được ghi log. |
 
 #### Functional Flow - Main (Luồng chính)
 
-1. HQ mở Learning › Setup › Portfolio layouts; hệ thống hiển thị danh sách template (FR-001; BR-001).
-2. HQ chọn Add template, chọn Brand, nhập tên template, đính kèm file rồi Lưu (FR-003; BR-002; BR-003; VAL-001; VAL-002).
-3. Template xuất hiện trong danh sách; hệ thống ghi log (FR-001; BR-005).
+1. HQ mở Learning › Setup › Portfolio layouts; hệ thống hiển thị danh sách layout (FR-001; BR-001; BR-002).
+2. HQ đổi tên một layout rồi Lưu (FR-003; VAL-001).
+3. Hệ thống lưu và ghi log (FR-004; BR-004).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. HQ chọn Brand ở bộ lọc; danh sách chỉ còn template của Brand đó (FR-002).
-2. HQ chọn tên template để xem chi tiết (FR-003; US-002).
-3. HQ xóa một template chưa có lớp sử dụng và xác nhận; template không còn trong danh sách, các lớp đã khai báo trong template trở về chưa có template, hệ thống ghi log (FR-003; BR-004; BR-005).
+1. HQ lọc theo Brand hoặc trạng thái (FR-002).
+2. HQ tắt một layout chưa được gán ở đâu; layout chuyển sang Inactive và không còn trong danh sách chọn khi gán (FR-003; BR-003).
+3. HQ bật lại một layout Inactive (FR-003; BR-003).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
-1. Thiếu Brand, tên hoặc file; file không phải PDF hay Word: hệ thống chặn lưu (VAL-001; VAL-002).
-2. Xóa template đang có lớp sử dụng: hệ thống chặn xóa (BR-004; VAL-003).
+1. Xóa trống tên layout: hệ thống chặn lưu (VAL-001).
+2. Tắt layout đang được gán: hệ thống chặn (BR-003; VAL-002).
 
 #### Business Rules (Quy tắc nghiệp vụ)
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-001 | Quyền: HQ Admin và HQ Curriculum quản lý Layout Template của Brand được phân quyền. Centre Director và giáo viên không sửa được template. |
-| BR-002 | Số lượng: mỗi template đính kèm đúng một file. Một Brand có bao nhiêu template cũng được. |
-| BR-003 | File template: file PDF hoặc Word. Người làm template tham khảo Template guide (file Template_guide_BBA-116.pdf); hệ thống không bắt buộc file theo đúng toàn bộ guide. Template ban đầu do bên triển khai nhập sẵn; HQ dùng chức năng thêm cho các template về sau. |
-| BR-004 | Xóa template: lớp đang sử dụng template là lớp đã có portfolio của trẻ làm theo template đó. Template có lớp đang sử dụng thì không xóa được. Template xóa được khi chưa khai báo lớp nào, hoặc các lớp đã khai báo chưa có portfolio. Lớp có portfolio đã submit thì phải hủy portfolio đó trước, sau đó mới xóa được template. Hệ thống hỏi xác nhận trước khi xóa. |
-| BR-005 | Log: mọi thao tác thêm, sửa, xóa template và thêm, xóa lớp đều được ghi kèm người thực hiện và thời điểm. |
+| BR-001 | Quyền: HQ Admin và HQ Curriculum quản lý layout của Brand được phân quyền. Centre Director và giáo viên không sửa, không gán layout. |
+| BR-002 | Nguồn layout: bên triển khai dựng sẵn layout cho từng Brand theo mẫu portfolio Brand đang dùng (logo, màu, ảnh bìa, font, mascot hoặc hình nền). HQ không tải file layout lên hệ thống. Layout mới đưa vào ở trạng thái Chờ duyệt. |
+| BR-003 | Bật, tắt: chỉ layout đang bật mới có trong danh sách chọn khi gán. Layout đang được gán ở bất kỳ cấp nào thì không tắt được; HQ phải bỏ gán trước. Tắt layout không ảnh hưởng portfolio đã tạo. |
+| BR-004 | Log: mọi thao tác đặt tên, bật, tắt, duyệt, từ chối, gán, bỏ gán đều được ghi kèm người thực hiện và thời điểm. |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-001 | Lưu template thiếu Brand, tên template hoặc file. | Hệ thống chặn lưu và đánh dấu trường cần bổ sung. |
-| VAL-002 | File đính kèm không phải PDF hoặc Word. | Hệ thống chặn lưu và báo chỉ nhận file PDF hoặc Word. |
-| VAL-003 | Xóa template đang có lớp sử dụng. | Hệ thống chặn xóa và báo template đang được lớp sử dụng. |
+| VAL-001 | Lưu layout khi tên trống. | Hệ thống chặn lưu và đánh dấu trường Tên layout. |
+| VAL-002 | Tắt layout đang được gán. | Hệ thống chặn và báo “Layout đang được gán. Bỏ gán trước khi tắt.” |
 
 #### UI Reference (Tham chiếu giao diện)
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| BBA-116: UI-US-001 - Danh sách Layout Template theo Brand | https://bba-sms-crm.lovable.app/learning/setup?tab=layouts |
+| BBA-116: UI-US-001 - Danh sách layout theo Brand | https://bba-sms-crm.lovable.app/learning/setup?tab=layouts |
 
 #### UI Components / Field Specification (Thành phần giao diện)
 
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Brand (bộ lọc) | Chọn | Không | Tất cả | FR-002 | Lọc danh sách theo Brand. |
-| Bảng template | Bảng | — | — | FR-001;FR-003 | Cột Brand, Template name, Classes, Actions (Delete). Chọn tên để xem chi tiết. |
-| Add template | Thao tác | — | — | FR-003 | Mở biểu mẫu thêm template. |
-| Brand | Chọn | Có | — | FR-003;BR-001;VAL-001 | Brand trong phạm vi được phân quyền. |
-| Template name | Nhập | Có | — | FR-003;VAL-001 | Tên template. |
-| File | Đính kèm | Có | — | FR-003;BR-002;BR-003;VAL-001;VAL-002 | Một file PDF hoặc Word. |
-| Delete | Thao tác | — | — | FR-003;BR-004;VAL-003 | Hỏi xác nhận rồi xóa. |
+| Brand / Approval status / Active (bộ lọc) | Chọn | Không | Tất cả | FR-002 | Lọc danh sách. |
+| Bảng layout | Bảng | — | — | FR-001 | Cột Brand, Layout name, Approval status, Active, Assigned to, Actions. |
+| Layout name | Nhập | Có | Tên bên triển khai đặt | FR-003;VAL-001 | Đổi tên layout. |
+| Active | Công tắc | — | Bật | FR-003;BR-003;VAL-002 | Bật hoặc tắt layout. |
+| History | Tab | — | Mới nhất trước | FR-004;BR-004 | Thao tác, người thực hiện, thời điểm. |
 
 #### Data and Audit (Dữ liệu và audit)
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-001 | Lưu Layout Template: Brand, tên template, file, người tạo, thời điểm tạo. |
+| DATA-001 | Lưu layout: Brand, tên, trạng thái duyệt, trạng thái bật/tắt, người duyệt, ngày duyệt. |
+| DATA-002 | Lưu log: layout, thao tác, giá trị cũ, giá trị mới, người thực hiện, thời điểm. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
-| AC-001 | Small Wonder có 3 template: Milestone book, Term journal, Bilingual double page; Agape có 1 template | HQ lọc Brand = Small Wonder | Bảng có 3 dòng của Small Wonder, mỗi dòng có tên và số lớp sử dụng | FR-001;FR-002;DATA-001 |
-| AC-002 | — | HQ thêm template Monthly journal cho Small Wonder, đính kèm 1 file Word, Lưu | Small Wonder có 4 template; log ghi người thêm và thời điểm | FR-003;BR-002;BR-003;BR-005 |
-| AC-003 | — | HQ lưu template chưa đính kèm file | Hệ thống chặn lưu và đánh dấu trường File | VAL-001 |
-| AC-004 | — | HQ đính kèm file ảnh JPG | Hệ thống chặn lưu và báo chỉ nhận file PDF hoặc Word | BR-003;VAL-002 |
-| AC-005 | Monthly journal chưa khai báo lớp nào | HQ xóa Monthly journal và xác nhận | Monthly journal không còn trong danh sách; log ghi thao tác xóa | FR-003;BR-004;BR-005 |
-| AC-006 | Term journal đã khai báo lớp Meadow; Meadow chưa có portfolio | HQ xóa Term journal và xác nhận | Term journal bị xóa; Meadow trở về chưa có template | FR-003;BR-004 |
-| AC-007 | Milestone book được lớp Sunbeams sử dụng; Sunbeams có portfolio đã submit | HQ xóa Milestone book | Hệ thống chặn xóa và báo template đang được lớp sử dụng | BR-004;VAL-003 |
-| AC-008 | Như AC-007; portfolio của Sunbeams đã được hủy | HQ xóa Milestone book và xác nhận | Milestone book bị xóa; log ghi thao tác xóa | FR-003;BR-004;BR-005 |
-| AC-009 | Centre Director mở Portfolio layouts | CD tìm thao tác thêm hoặc xóa template | Màn hình không hiển thị các thao tác này | BR-001 |
+| AC-001 | Small Wonder có 2 layout Đã duyệt, Learning Vision có 1 layout Chờ duyệt | HQ lọc Brand = Small Wonder | Bảng có 2 dòng của Small Wonder với tên, trạng thái duyệt, bật/tắt và số nơi đang gán | FR-001;FR-002;DATA-001 |
+| AC-002 | — | HQ đổi tên layout thành “Small Wonder Classic 2027” và Lưu | Danh sách hiện tên mới; log ghi tên cũ, tên mới, người sửa, thời điểm | FR-003;FR-004;BR-004;DATA-002 |
+| AC-003 | — | HQ xóa trống tên layout và Lưu | Hệ thống chặn lưu và đánh dấu trường Tên layout | VAL-001 |
+| AC-004 | Layout “Small Wonder Bilingual” chưa được gán ở đâu | HQ tắt layout | Layout chuyển sang Inactive; không còn trong danh sách chọn khi gán | FR-003;BR-003 |
+| AC-005 | Layout “Small Wonder Classic” đang gán cho Centre Tampines | HQ tắt layout | Hệ thống chặn và báo layout đang được gán | BR-003;VAL-002 |
+| AC-006 | Centre Director mở Portfolio layouts | CD tìm thao tác đổi tên, bật, tắt, gán | Màn hình không hiển thị các thao tác này | BR-001 |
 
 #### Dependencies (Phụ thuộc)
 
-Brand (Administration › Organisation); Template guide (file Template_guide_BBA-116.pdf); màn Portfolios (hủy portfolio).
+Brand (Administration › Organisation); bộ layout bên triển khai dựng theo mẫu đã được BBA chốt.
 
-### 6.2 BBA-116: US-002 - Chi tiết Layout Template
+### 6.2 BBA-116: US-002 - Duyệt layout
 
 #### User Story
 
-Là HQ Curriculum, tôi muốn xem và sửa tên, file của một Layout Template và biết ai đã thay đổi vào lúc nào.
+Là HQ Curriculum, tôi muốn duyệt layout bên triển khai dựng sẵn trước khi đưa vào dùng, để portfolio gửi phụ huynh đúng thiết kế của Brand.
 
 #### Functional Requirements (Yêu cầu chức năng)
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-004 | Hệ thống hiển thị thông tin chi tiết template |
-| FR-005 | Hệ thống cho phép sửa tên template và thay file template. |
-| FR-006 | Hệ thống hiển thị log của template: thao tác, người thực hiện, thời điểm. |
+| FR-005 | Hệ thống hiển thị các layout Chờ duyệt cho người duyệt. |
+| FR-006 | Hệ thống cho phép duyệt hoặc từ chối layout Chờ duyệt. |
 
 #### Functional Flow - Main (Luồng chính)
 
-Điều kiện: HQ đã chọn một template trong danh sách (US-001).
-
-1. Hệ thống hiển thị chi tiết template: Brand, tên template, file (FR-004).
-2. HQ sửa tên hoặc thay file rồi Lưu (FR-005; BR-006; VAL-001; VAL-002).
-3. Hệ thống lưu và ghi log (FR-006; BR-005).
+1. HQ Curriculum mở danh sách layout, lọc trạng thái Chờ duyệt (FR-005).
+2. HQ Curriculum mở layout, kiểm tra các loại trang rồi chọn Duyệt (FR-006; BR-005).
+3. Layout chuyển sang Đã duyệt, lưu người duyệt và ngày duyệt; hệ thống ghi log (FR-006; BR-004; BR-006).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. HQ mở tab History để xem log của template, mới nhất trước (FR-006; BR-005).
+1. HQ Curriculum chọn Từ chối, nhập lý do; layout chuyển sang Từ chối và không gán được. Bên triển khai chỉnh layout rồi đưa lại ở trạng thái Chờ duyệt (FR-006; BR-007; VAL-003).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
-1. Xóa trống tên, hoặc file thay thế không phải PDF hay Word: hệ thống chặn lưu (VAL-001; VAL-002).
-2. Thay file của template đang có lớp sử dụng: hệ thống chặn lưu (BR-006; VAL-004).
+1. Từ chối mà không nhập lý do: hệ thống chặn (VAL-003).
 
 #### Business Rules (Quy tắc nghiệp vụ)
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-006 | Sửa template: tên sửa được bất cứ lúc nào; Brand không đổi được. Thay file theo cùng điều kiện như xóa template (BR-004): template có lớp đang sử dụng thì không thay được file; lớp có portfolio đã submit thì phải hủy portfolio đó trước. |
+| BR-005 | Người duyệt: HQ Curriculum duyệt layout một bước. |
+| BR-006 | Chỉ layout Đã duyệt và đang bật mới gán được. Layout Chờ duyệt hoặc Từ chối không có trong danh sách chọn khi gán. |
+| BR-007 | Từ chối: bắt buộc nhập lý do. Layout bị từ chối được bên triển khai chỉnh và đưa lại ở trạng thái Chờ duyệt. |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-004 | Thay file của template đang có lớp sử dụng. | Hệ thống chặn lưu và báo template đang được lớp sử dụng. |
+| VAL-003 | Từ chối layout khi chưa nhập lý do. | Hệ thống chặn và yêu cầu nhập lý do. |
 
 #### UI Reference (Tham chiếu giao diện)
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| BBA-116: UI-US-002 - Chi tiết Layout Template | https://bba-sms-crm.lovable.app/learning/setup?tab=layouts |
+| BBA-116: UI-US-002 - Duyệt layout | https://bba-sms-crm.lovable.app/learning/setup?tab=layouts |
 
 #### UI Components / Field Specification (Thành phần giao diện)
 
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Brand | Hiển thị | — | — | FR-004;BR-006 | Không đổi được. |
-| Template name | Nhập | Có | Tên hiện tại | FR-005;VAL-001 | Sửa được. |
-| File | Đính kèm | Có | File hiện tại | FR-005;BR-006;VAL-002;VAL-004 | Thay bằng file PDF hoặc Word khác khi template chưa có lớp sử dụng. |
-| Save | Thao tác | — | — | FR-005 | Lưu thay đổi. |
-| History | Tab | — | Mới nhất trước | FR-006;BR-005 | Thao tác, người thực hiện, thời điểm. |
-
-#### Data and Audit (Dữ liệu và audit)
-
-| ID | Yêu cầu |
-|---|---|
-| DATA-002 | Lưu log: template, thao tác (thêm, sửa tên, thay file, xóa, thêm lớp, bỏ lớp), người thực hiện, thời điểm. |
+| Approve | Thao tác | — | Chỉ hiện với layout Chờ duyệt | FR-006;BR-005 | Duyệt layout. |
+| Reject | Thao tác | — | Chỉ hiện với layout Chờ duyệt | FR-006;BR-007 | Mở hộp thoại nhập lý do. |
+| Reason | Nhập | Có khi từ chối | — | BR-007;VAL-003 | Lý do từ chối. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
-| AC-010 | — | HQ mở chi tiết Milestone book | Màn hình hiển thị Brand Small Wonder, tên template và file | FR-003;FR-004 |
-| AC-011 | Bilingual double page chưa có lớp sử dụng | HQ đổi tên thành Bilingual 2027 và thay file mới, Lưu | Danh sách hiển thị tên mới; chi tiết hiển thị file mới | FR-005;BR-006 |
-| AC-012 | Milestone book được lớp Sunbeams sử dụng | HQ thay file của Milestone book | Hệ thống chặn lưu và báo template đang được lớp sử dụng | BR-006;VAL-004 |
-| AC-013 | Như AC-012 | HQ chỉ đổi tên Milestone book và Lưu | Tên mới được lưu | FR-005;BR-006 |
-| AC-014 | Priya thêm Milestone book lúc 10:00 và Minh đổi tên lúc 11:00 ngày 11/12/2026 | HQ mở tab History | Log lần lượt hiển thị Sửa tên (Minh, 11:00) và Thêm (Priya, 10:00) | FR-006;BR-005;DATA-002 |
+| AC-007 | Bên triển khai đưa vào layout “Learning Vision Spiral” | HQ Curriculum mở danh sách | Layout ở trạng thái Chờ duyệt; không có trong danh sách chọn khi gán | FR-005;BR-002;BR-006 |
+| AC-008 | Như AC-007 | HQ Curriculum Priya chọn Duyệt ngày 13/12/2026 | Layout Đã duyệt, người duyệt Priya, ngày 13/12/2026; layout có trong danh sách chọn khi gán | FR-006;BR-005;BR-006 |
+| AC-009 | Như AC-007 | HQ Curriculum chọn Từ chối, nhập lý do “Sai màu viền” | Layout ở trạng thái Từ chối, lưu lý do; không gán được | FR-006;BR-007 |
+| AC-010 | Như AC-007 | HQ Curriculum chọn Từ chối mà không nhập lý do | Hệ thống chặn và yêu cầu nhập lý do | VAL-003 |
 
 #### Dependencies (Phụ thuộc)
 
-US-001; Template guide (file Template_guide_BBA-116.pdf).
+US-001.
 
-### 6.3 BBA-116: US-003 - Lớp sử dụng template
+### 6.3 BBA-116: US-003 - Gán layout
 
 #### User Story
 
-Là HQ Curriculum, tôi muốn chọn các lớp sử dụng một Layout Template, để portfolio của trẻ trong lớp dùng đúng template.
+Là HQ Curriculum, tôi muốn gán layout cho Brand, Centre hoặc từng lớp, để mỗi lớp dùng đúng layout khi làm portfolio.
 
 #### Functional Requirements (Yêu cầu chức năng)
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-007 | Hệ thống hiển thị danh sách lớp đang sử dụng template. |
-| FR-008 | Hệ thống cho phép thêm, xóa lớp sử dụng template. |
-| FR-009 | Mọi thao tác thêm, xóa lớp đều được ghi log. |
+| FR-007 | Hệ thống cho phép gán, đổi, bỏ gán layout ở cấp Brand, Centre và lớp. |
+| FR-008 | Hệ thống hiển thị layout đang áp dụng cho từng lớp và cấp gán mà lớp đang lấy theo. |
 
 #### Functional Flow - Main (Luồng chính)
 
-Điều kiện: HQ đang ở chi tiết của một template (US-002).
-
-1. HQ mở tab Classes; hệ thống hiển thị các lớp đã khai báo trong template (FR-007).
-2. HQ chọn Add class, chọn một hoặc nhiều lớp rồi Lưu (FR-008; BR-007; BR-008; VAL-005).
-3. Hệ thống lưu và ghi log (FR-009; BR-005).
+1. HQ mở tab Assignments, chọn cấp gán (Brand, Centre hoặc lớp) và đối tượng (FR-007).
+2. HQ chọn layout trong danh sách layout Đã duyệt, đang bật của Brand rồi Lưu (FR-007; BR-006; BR-008).
+3. Hệ thống lưu, cập nhật layout áp dụng cho các lớp và ghi log (FR-008; BR-004; BR-009).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. HQ bỏ một lớp chưa có portfolio khỏi template và xác nhận; lớp đó được chọn lại ở template khác cùng Brand (FR-008; FR-009; BR-007; BR-009).
-
-#### Functional Flow - Exception (Luồng ngoại lệ)
-
-1. Lưu khi chưa chọn lớp nào: hệ thống chặn lưu (VAL-005).
-2. Bỏ lớp đang sử dụng template: hệ thống chặn (BR-009; VAL-006).
+1. HQ đổi layout ở một cấp; portfolio đã tạo giữ layout cũ, portfolio tạo sau dùng layout mới (FR-007; BR-010).
+2. HQ bỏ gán ở cấp lớp; lớp quay về dùng layout của cấp lớn hơn (FR-007; BR-009).
 
 #### Business Rules (Quy tắc nghiệp vụ)
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-007 | Chọn lớp: danh sách chọn chỉ có lớp thuộc Brand của template và chưa được chọn ở template khác cùng Brand. Mỗi lớp dùng tối đa một template. |
-| BR-008 | Áp dụng: portfolio của trẻ trong lớp dùng template của lớp. Giáo viên không chọn template trên màn Portfolios. |
-| BR-009 | Bỏ lớp: theo cùng điều kiện như xóa template (BR-004). Lớp đã có portfolio làm theo template thì không bỏ được; lớp có portfolio đã submit thì phải hủy portfolio đó trước. Hệ thống hỏi xác nhận trước khi bỏ lớp. |
-
-#### Validation Rules (Quy tắc kiểm tra)
-
-| VAL ID | Điều kiện | Phản hồi của hệ thống |
-|---|---|---|
-| VAL-005 | HQ chọn Lưu khi chưa chọn lớp nào. | Hệ thống chặn lưu và báo cần chọn ít nhất một lớp. |
-| VAL-006 | Bỏ lớp đã có portfolio làm theo template. | Hệ thống chặn và báo lớp đang sử dụng template. |
+| BR-008 | Cấp gán: Brand, Centre, lớp. Mỗi đối tượng ở mỗi cấp gán tối đa một layout. Chỉ chọn được layout của cùng Brand (BR-006). |
+| BR-009 | Ưu tiên: cấp nhỏ hơn được ưu tiên. Lớp dùng layout gán cho lớp; không có thì dùng layout gán cho Centre; không có thì dùng layout gán cho Brand. |
+| BR-010 | Đổi layout: chỉ áp dụng cho portfolio tạo sau thời điểm đổi. Portfolio đã tạo giữ layout lúc tạo. |
+| BR-011 | Kỳ của portfolio: theo các mốc công bố báo cáo tiến bộ trong lịch công bố của Centre (BBA-117). Mỗi kỳ công bố, portfolio của trẻ dùng layout đang áp dụng cho lớp tại thời điểm tạo. |
 
 #### UI Reference (Tham chiếu giao diện)
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| BBA-116: UI-US-003 - Lớp sử dụng template | https://bba-sms-crm.lovable.app/learning/setup?tab=layouts |
+| BBA-116: UI-US-003 - Gán layout | https://bba-sms-crm.lovable.app/learning/setup?tab=layouts |
 
 #### UI Components / Field Specification (Thành phần giao diện)
 
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Bảng lớp | Bảng | — | — | FR-007 | Cột Class, Level, Centre, Actions (Remove). |
-| Add class | Thao tác | — | — | FR-008 | Mở danh sách chọn lớp. |
-| Class | Chọn nhiều | Có (ít nhất 1) | — | FR-008;BR-007;VAL-005 | Chỉ liệt kê lớp thuộc Brand và chưa dùng template khác cùng Brand. |
-| Remove | Thao tác | — | — | FR-008;FR-009;BR-009;VAL-006 | Hỏi xác nhận rồi bỏ lớp. |
+| Level | Chọn | Có | Brand | FR-007;BR-008 | Brand, Centre hoặc Class. |
+| Target | Chọn | Có | — | FR-007;BR-008 | Brand, Centre hoặc lớp được chọn. |
+| Layout | Chọn | Có | — | FR-007;BR-006 | Chỉ liệt kê layout Đã duyệt, đang bật của Brand. |
+| Bảng layout áp dụng | Bảng | — | — | FR-008;BR-009 | Cột Class, Centre, Layout, Inherited from (Brand / Centre / Class). |
+| Remove | Thao tác | — | — | FR-007;BR-009 | Bỏ gán; lớp quay về cấp lớn hơn. |
 
 #### Data and Audit (Dữ liệu và audit)
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-003 | Lưu lớp sử dụng template: template, lớp, người thêm, thời điểm thêm. |
+| DATA-003 | Lưu phép gán: cấp, đối tượng, layout, người gán, thời điểm gán. Portfolio lưu layout tại thời điểm tạo. |
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
-| AC-015 | Small Wonder có lớp Sunbeams, Bumblebees, Meadow; Sunbeams đã dùng Term journal | HQ chọn Add class ở Milestone book | Danh sách chọn có Bumblebees, Meadow; không có Sunbeams và không có lớp của Brand khác | BR-007 |
-| AC-016 | Như AC-015 | HQ chọn Bumblebees, Meadow và Lưu | Tab Classes của Milestone book có 2 lớp; log ghi người thêm và thời điểm | FR-007;FR-008;FR-009;DATA-003 |
-| AC-017 | — | HQ chọn Add class rồi Lưu mà không chọn lớp nào | Hệ thống chặn lưu và báo cần chọn ít nhất một lớp | VAL-005 |
-| AC-018 | Meadow dùng Milestone book, chưa có portfolio | HQ bỏ Meadow khỏi Milestone book và xác nhận | Meadow không còn trong tab Classes; Meadow xuất hiện trong danh sách chọn lớp của Term journal | FR-008;BR-007;BR-009 |
-| AC-019 | Bumblebees dùng Milestone book và có portfolio đã submit | HQ bỏ Bumblebees khỏi Milestone book | Hệ thống chặn và báo lớp đang sử dụng template | BR-009;VAL-006 |
-| AC-020 | Bumblebees dùng Milestone book | Giáo viên lớp Bumblebees mở portfolio của trẻ | Portfolio dùng Milestone book; màn hình không cho chọn template khác | BR-008 |
+| AC-011 | Small Wonder có các Centre Tampines, Bukit Timah | HQ gán “Small Wonder Classic” cho Brand Small Wonder | Mọi lớp của Tampines và Bukit Timah dùng Small Wonder Classic, cột Inherited from là Brand | FR-007;FR-008;BR-008;BR-009 |
+| AC-012 | Như AC-011 | HQ gán “Small Wonder Bilingual” cho Centre Bukit Timah | Các lớp của Bukit Timah dùng Small Wonder Bilingual (Inherited from: Centre); lớp của Tampines vẫn dùng Small Wonder Classic | BR-009 |
+| AC-013 | Như AC-012 | HQ gán “Small Wonder Classic” cho lớp K2 Sunbeams ở Bukit Timah | K2 Sunbeams dùng Small Wonder Classic (Inherited from: Class); các lớp khác của Bukit Timah vẫn dùng Small Wonder Bilingual | BR-009;DATA-003 |
+| AC-014 | Như AC-013 | HQ bỏ gán ở lớp K2 Sunbeams | K2 Sunbeams quay về dùng Small Wonder Bilingual của Centre | FR-007;BR-009 |
+| AC-015 | Lớp Meadow đã có portfolio kỳ Term 1 dùng Small Wonder Classic | HQ đổi layout của Brand sang “Small Wonder 2027” | Portfolio Term 1 của Meadow giữ Small Wonder Classic; portfolio tạo sau dùng Small Wonder 2027 | BR-010 |
+| AC-016 | Lịch công bố Tampines 2026 loại Termly có 4 kỳ | Giáo viên tạo portfolio cho trẻ lớp K2 Sunbeams | Portfolio gắn với kỳ công bố hiện tại (ví dụ Term 3) và dùng layout đang áp dụng cho lớp | BR-011 |
+| AC-017 | Layout “Learning Vision Spiral” đang Chờ duyệt | HQ mở danh sách chọn layout khi gán cho Learning Vision | Layout không có trong danh sách | BR-006 |
+| AC-018 | HQ Priya gán Small Wonder Bilingual cho Bukit Timah lúc 10:00 ngày 13/12/2026 | HQ mở History | Log có dòng Gán · Bukit Timah · Small Wonder Bilingual · Priya · 10:00 | BR-004;DATA-002 |
 
 #### Dependencies (Phụ thuộc)
 
-US-002; lớp học (Administration › Organisation); màn Portfolios (hủy portfolio).
+US-001; US-002; Centre, lớp (Administration › Organisation); lịch công bố báo cáo (BBA-117); màn Portfolios.
 
 ## 7. Phụ lục
 
@@ -298,7 +274,7 @@ US-002; lớp học (Administration › Organisation); màn Portfolios (hủy po
 
 | Thuật ngữ | Định nghĩa trong FRS này |
 |---|---|
-| Layout Template | Mẫu trình bày portfolio của một Brand, gồm tên và một file PDF hoặc Word. |
-| Template guide | Bản hướng dẫn khổ trang, thứ tự trang và vị trí các khung dữ liệu để người làm template tham khảo. |
-| Lớp đang sử dụng template | Lớp đã có portfolio của trẻ làm theo template đó. |
-| Work Sample | Cặp hai trang Activity Description và Child's Comment; giáo viên thêm, xóa trên màn Portfolios. |
+| Layout | Bộ thiết kế portfolio của một Brand do bên triển khai dựng theo mẫu Brand đang dùng: các loại trang, logo, màu, ảnh bìa, font, mascot hoặc hình nền. |
+| Cấp gán | Brand, Centre hoặc lớp được gán layout. Cấp nhỏ hơn được ưu tiên. |
+| Layout áp dụng | Layout lớp đang dùng khi tạo portfolio, xác định theo thứ tự ưu tiên lớp, Centre, Brand. |
+| Kỳ của portfolio | Kỳ công bố báo cáo tiến bộ trong lịch công bố của Centre (BBA-117). |
