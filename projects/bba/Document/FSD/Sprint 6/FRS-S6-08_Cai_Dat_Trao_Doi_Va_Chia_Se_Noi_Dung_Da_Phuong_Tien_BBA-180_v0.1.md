@@ -1,20 +1,18 @@
-**Cài đặt trao đổi và chia sẻ nội dung đa phương tiện**
+**[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện**
 
-Dự án: Busy Bees Asia SMS · Module: Parent communication › Communication settings & events
-
+Dự án: Busy Bees Asia SMS     Module: Parent communication › Communication settings & events
 Tính năng: BBA-180 · 3.8.4.01 Communication settings (media sharing, centre & country)
 
-Mã tài liệu: BBA-180-3.8.4.01_Communication_Settings
+Mã tài liệu: FRS-S6-08_BBA-180
+Phiên bản: 0.1     Trạng thái: Chờ xác nhận     Ngày: 14/12/2026
 
-Phiên bản: 0.1 · Trạng thái: Chờ xác nhận · Ngày: 11/12/2026
-
-Người soạn: Business Analysis · Người duyệt: HaiNguyen · Xác nhận: BBA
+Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nhận: BBA
 
 # 1. Kiểm soát tài liệu
 
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
-| 0.1 | 11/12/2026 | Business Analysis | Tạo tài liệu | Chờ xác nhận |
+| 0.1 | 14/12/2026 | Business Analysis | Tạo tài liệu. ==Sửa theo review 14/12/2026: Các item liên quan theo file kế hoạch S6; định dạng theo mẫu FRS. Bỏ: các item ngoài Sprint 6.== | Chờ xác nhận |
 
 # 2. Mục tiêu và bối cảnh
 
@@ -26,18 +24,13 @@ Các module dùng cài đặt: Communication (announcement, message, notificatio
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Xem và chỉnh cài đặt truyền thông theo country / brand / cluster / centre: kế thừa, ghi đè, bỏ ghi đè, xem tác động, xác nhận giá trị mặc định, lịch sử, xuất. Cài đặt người được đăng class update và announcement. Cài đặt chia sẻ media: phụ huynh tải ảnh, hạn link tải, watermark, giới hạn video và tệp đính kèm, duyệt class update trước khi đăng. Cài đặt reaction, danh mục, giờ yên lặng, nhóm thông báo mặc định, cảnh báo School Admin Malaysia. | Quy trình duyệt / từ chối ảnh (BBA-211, Sprint 7). Màn cài đặt trên Centre Director App (BBA-237). Đăng class update, Gallery, announcement, message (SRS Learning, SRS Communication). Phân quyền vai trò (Roles & permissions, SRS Administration 2). Media consent của trẻ (Communication › Surveys & consents). Cấu hình quy trình BPMN gửi thông báo (BBA-39). |
+| Xem và chỉnh cài đặt truyền thông theo country / brand / cluster / centre: kế thừa, ghi đè, bỏ ghi đè, xem tác động, xác nhận giá trị mặc định, lịch sử, xuất. Cài đặt người được đăng class update và announcement. Cài đặt chia sẻ media: phụ huynh tải ảnh, hạn link tải, watermark, giới hạn video và tệp đính kèm, duyệt class update trước khi đăng. Cài đặt reaction, danh mục, giờ yên lặng, nhóm thông báo mặc định, cảnh báo School Admin Malaysia. | Quy trình duyệt / từ chối ảnh. Màn cài đặt trên Centre Director App. Đăng class update, Gallery, announcement, message (SRS Learning, SRS Communication). Phân quyền vai trò (Roles & permissions, SRS Administration 2). Media consent của trẻ (Communication › Surveys & consents). Cấu hình quy trình BPMN gửi thông báo. |
 
 ## Các item liên quan
 
 | Mã item / Tính năng | Tên yêu cầu | Liên quan tới BBA-180 |
 |---|---|---|
-| BBA-211 · 3.4.1.01 | Photo approval – approve / reject | Dùng cài đặt duyệt class update trước khi đăng của tài liệu này. Cần BBA-180 trước. |
-| BBA-237 · 4.3.1.10 | Settings: who can approve, photo approval toggle | Centre Director bật / tắt duyệt ảnh trên app, dùng cùng giá trị cài đặt. |
-| BBA-545 | BBA input: Class updates and photo sharing settings | Khách chưa trả lời: ai được đăng class update; ảnh tải về có watermark không. |
-| BBA-491 | BBA input: Notification rules (quiet hours, email fallback) | Giờ hoạt động Mon–Fri 07:00–19:00; auto-reply ngoài giờ; quiet hours cấu hình trong BPMN theo brand / centre. |
-| BBA-53 · 1.5.5.01 | BBA approval flows configuration | Luồng duyệt dùng chung, gồm luồng photo. |
-| SRS Administration 4.1 | Settings by level | Cơ chế kế thừa, ghi đè, tác động, lịch sử (BR-ADM-035 → BR-ADM-037). |
+| ==—== | ==—== | ==Kế hoạch S6 không có item cần rà soát trước cho BBA-180.== |
 
 # 4. Tác nhân, vai trò và quyền truy cập
 
@@ -66,16 +59,14 @@ Các module dùng cài đặt: Communication (announcement, message, notificatio
 
 Là HQ Admin, tôi muốn xem và đổi cài đặt truyền thông theo country, brand, cluster hoặc từng centre, biết giá trị đang lấy từ cấp nào và tác động trước khi lưu, để mỗi nơi chạy đúng quy định của mình.
 
-### Functional Requirements (Yêu cầu chức năng)
-
+### Functional Requirements
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-001 | Hệ thống phải hiển thị nhóm cài đặt Communication và, với từng cài đặt, giá trị của mỗi centre kèm nguồn (default, country, brand, cluster, centre), người đặt, thời điểm. |
 | FR-002 | Hệ thống phải cho đổi giá trị theo phạm vi country, brand, cluster hoặc centre được chọn, kiểm tra giá trị và hiển thị tác động trước khi lưu. |
 | FR-003 | Hệ thống phải cho ghi đè ở centre, bỏ ghi đè, xác nhận giá trị mặc định, xuất cài đặt theo centre và xem lịch sử. |
 
-### Functional Flow - Main (Luồng chính)
-
+### Functional Flow - Main
 1\. HQ Admin mở Settings › Communication. Hệ thống liệt kê cài đặt của nhóm, tìm theo tên cài đặt (FR-001).
 
 2\. HQ Admin mở một cài đặt. Hệ thống hiển thị giá trị từng centre, nguồn, người đặt, thời điểm; lọc theo country, brand, cluster, "khác mặc định", "chưa xác nhận" (FR-001, BR-001).
@@ -84,40 +75,34 @@ Là HQ Admin, tôi muốn xem và đổi cài đặt truyền thông theo countr
 
 4\. HQ Admin xác nhận. Các centre không có ghi đè riêng nhận giá trị mới; thay đổi được ghi lịch sử (FR-002, BR-002, BR-003).
 
-### Functional Flow - Alternative (Luồng thay thế)
-
+### Functional Flow - Alternative
 1\. Ghi đè ở centre. Người dùng đặt giá trị riêng cho một centre; giá trị centre thay giá trị kế thừa (FR-003, BR-001).
 
 2\. Bỏ ghi đè. Centre quay lại giá trị kế thừa (FR-003, BR-001).
 
 3\. Xác nhận mặc định. Giá trị mặc định hiển thị "To confirm" tới khi người dùng xác nhận (FR-003).
 
-### Functional Flow - Exceptions (Luồng ngoại lệ)
-
+### Functional Flow - Exceptions
 1\. Giá trị không hợp lệ hoặc người dùng không có quyền với phạm vi đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).
 
-### Business Rules (Quy tắc nghiệp vụ)
-
+### Business Rules
 | BR ID | Quy tắc |
 |---|---|
 | BR-001 | Giá trị cài đặt kế thừa từ country → brand → cluster → centre. Cấp dưới ghi đè được; bỏ ghi đè thì nhận lại giá trị kế thừa (BR-ADM-036). |
 | BR-002 | Mọi thay đổi được kiểm tra, hiển thị tác động trước khi lưu và ghi lịch sử với giá trị cũ, giá trị mới, người dùng, thời điểm (BR-ADM-037). |
 | BR-003 | Settings là nơi duy nhất lưu cấu hình; màn cài đặt của Learning và Communication mở cùng giá trị (BR-ADM-035). Centre Director chỉ chỉnh cài đặt cấp centre được cấp quyền. |
 
-### Validation Rules (Quy tắc kiểm tra)
-
+### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
 | VAL-001 | Giá trị sai kiểu hoặc ngoài miền cho phép; người dùng không có quyền với phạm vi đã chọn. | Không lưu. Hiển thị lỗi dưới trường giá trị. |
 
-### UI References (Tham chiếu giao diện)
-
+### UI References
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-180: UI-US-001-01 - Settings › Communication | Prototype organisation/features (SRS Administration 4.1) |
 
-### UI Components / Field Specification (Thành phần giao diện)
-
+### UI Components / Field Specification
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Danh sách cài đặt | Bảng | — | Nhóm Communication | FR-001 | Tìm theo tên cài đặt. |
@@ -128,14 +113,12 @@ Là HQ Admin, tôi muốn xem và đổi cài đặt truyền thông theo countr
 | Ghi đè / Bỏ ghi đè / Xác nhận | Nút | — | — | FR-003 | — |
 | Lịch sử / Xuất | Nút | — | — | FR-003 | Một dòng mỗi thay đổi; xuất cài đặt theo centre. |
 
-### Data and Audit (Dữ liệu và audit)
-
+### Data and Audit
 | ID | Yêu cầu |
 |---|---|
 | DATA-001 | Lưu cài đặt theo cấp: khoá cài đặt, cấp (country, brand, cluster, centre), giá trị, trạng thái xác nhận, người đặt, thời điểm. Ghi lịch sử: giá trị cũ, giá trị mới, phạm vi, người dùng, thời điểm. |
 
-### Acceptance Criteria (Tiêu chí nghiệm thu)
-
+### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-001 | Country Singapore đặt giá trị A; centre C1 không ghi đè; centre C2 ghi đè giá trị B. | Mở cài đặt. | C1 hiển thị A, nguồn country; C2 hiển thị B, nguồn centre. | FR-001, BR-001, DATA-001 |
@@ -149,64 +132,54 @@ Là HQ Admin, tôi muốn xem và đổi cài đặt truyền thông theo countr
 
 Là HQ Admin, tôi muốn đặt ai được đăng class update và announcement, và centre nào phải duyệt class update trước khi đăng, để nội dung gửi phụ huynh đúng người đăng và được kiểm soát.
 
-### Functional Requirements (Yêu cầu chức năng)
-
+### Functional Requirements
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-004 | Hệ thống phải cho đặt vai trò được đăng class update và announcement theo country / centre. |
 | FR-005 | Hệ thống phải cho bật / tắt duyệt class update trước khi đăng theo centre. |
 
-### Functional Flow - Main (Luồng chính)
-
+### Functional Flow - Main
 1\. HQ Admin mở cài đặt người được đăng, chọn phạm vi và các vai trò được đăng (Teacher, Centre Director, HQ) cho class update và announcement (FR-004, BR-004).
 
 2\. HQ Admin xác nhận. Hệ thống áp giá trị theo US-001 (FR-004, BR-002).
 
 3\. HQ Admin bật duyệt class update trước khi đăng cho một centre. Từ thời điểm đó, class update của centre chờ Centre Director hoặc Senior Teacher được uỷ quyền duyệt (FR-005, BR-005).
 
-### Functional Flow - Alternative (Luồng thay thế)
-
+### Functional Flow - Alternative
 1\. Centre Director bật / tắt duyệt ảnh. Centre Director được cấp quyền cài đặt này bật duyệt ảnh cho centre; hệ thống yêu cầu xác nhận và ghi lịch sử (FR-005, BR-005).
 
-### Functional Flow - Exceptions (Luồng ngoại lệ)
-
+### Functional Flow - Exceptions
 1\. Không chọn vai trò nào được đăng. Hệ thống không lưu và báo lỗi (VAL-002).
 
-### Business Rules (Quy tắc nghiệp vụ)
-
+### Business Rules
 | BR ID | Quy tắc |
 |---|---|
 | BR-004 | Quyền tạo announcement, survey, consent là quyền trong Roles & permissions; mặc định bật cho HQ Admin và Centre Director, tắt cho Teacher (BR-COM-002). Người tạo chỉ gửi trong phạm vi của mình (BR-COM-003). Ai được đăng class update theo country / centre chờ BBA trả lời (BBA-545, OQ-01). |
-| BR-005 | Duyệt trước khi đăng bật / tắt theo centre, mặc định tắt ở Singapore, bật ở Malaysia. Khi bật, Centre Director hoặc Senior Teacher được uỷ quyền duyệt từng class update (BR-LRN-010). Quy trình duyệt thuộc BBA-211. |
+| BR-005 | Duyệt trước khi đăng bật / tắt theo centre, mặc định tắt ở Singapore, bật ở Malaysia. Khi bật, Centre Director hoặc Senior Teacher được uỷ quyền duyệt từng class update (BR-LRN-010). ==Quy trình duyệt / từ chối ảnh nằm ngoài tài liệu này.== |
 
-### Validation Rules (Quy tắc kiểm tra)
-
+### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
 | VAL-002 | Không có vai trò nào được đăng class update hoặc announcement ở phạm vi đã chọn. | Không lưu. Hiển thị "Chọn ít nhất một vai trò được đăng." |
 
-### UI References (Tham chiếu giao diện)
-
+### UI References
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-180: UI-US-002-01 - Người được đăng và duyệt trước khi đăng | UI/UX theo kế hoạch S6 (UX 1, 6 giờ). Centre Director App: Centre settings (SRS Centre Director App 8). |
 
-### UI Components / Field Specification (Thành phần giao diện)
-
+### UI Components / Field Specification
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Được đăng class update | Chọn nhiều vai trò | Có | Theo OQ-01 | VAL-002, BR-004 | Teacher, Centre Director, HQ. |
 | Được đăng announcement | Chọn nhiều vai trò | Có | HQ Admin, Centre Director | VAL-002, BR-004 | Liên kết quyền "Create announcement" trong Roles & permissions. |
 | Duyệt class update trước khi đăng | Công tắc theo centre | — | Tắt (Singapore), Bật (Malaysia) | BR-005 | Bật thì class update chờ duyệt. |
 
-### Data and Audit (Dữ liệu và audit)
-
+### Data and Audit
 | ID | Yêu cầu |
 |---|---|
 | DATA-002 | Lưu vai trò được đăng theo phạm vi và công tắc duyệt theo centre như một cài đặt (DATA-001). |
 
-### Acceptance Criteria (Tiêu chí nghiệm thu)
-
+### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-005 | Country Malaysia, centre M1 chưa ghi đè. | Mở công tắc duyệt class update của M1. | Giá trị là Bật, nguồn country. | FR-005, BR-005, DATA-002 |
@@ -220,32 +193,27 @@ Là HQ Admin, tôi muốn đặt ai được đăng class update và announcemen
 
 Là HQ Admin, tôi muốn đặt phụ huynh có được tải ảnh không, link tải hết hạn sau bao lâu, ảnh tải về có watermark không và giới hạn video, tệp đính kèm, để ảnh của trẻ được chia sẻ đúng quy định.
 
-### Functional Requirements (Yêu cầu chức năng)
-
+### Functional Requirements
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-006 | Hệ thống phải cho bật / tắt việc phụ huynh tải ảnh và đặt số ngày hết hạn của link tải hàng loạt. |
 | FR-007 | Hệ thống phải cho bật / tắt watermark trên ảnh tải về. |
 | FR-008 | Hệ thống phải cho đặt giới hạn độ dài video của class update, dung lượng tệp và độ dài video đính kèm trong message. |
 
-### Functional Flow - Main (Luồng chính)
-
+### Functional Flow - Main
 1\. HQ Admin mở cài đặt chia sẻ media, chọn phạm vi (FR-006).
 
 2\. HQ Admin đặt Cho phụ huynh tải ảnh, Hạn link tải (ngày), Watermark, Độ dài video class update, Dung lượng tệp đính kèm, Độ dài video đính kèm (FR-006, FR-007, FR-008, BR-006, BR-007, BR-008).
 
 3\. HQ Admin xác nhận. Hệ thống áp giá trị theo US-001. Gallery, Parents App và Messages dùng giá trị mới cho thao tác tải lên / tải về tiếp theo (BR-002, BR-009).
 
-### Functional Flow - Alternative (Luồng thay thế)
-
+### Functional Flow - Alternative
 1\. Tắt tải ảnh. Phụ huynh của centre không thấy chức năng tải ảnh trong Parents App (FR-006, BR-006).
 
-### Functional Flow - Exceptions (Luồng ngoại lệ)
-
+### Functional Flow - Exceptions
 1\. Giá trị số không hợp lệ (bằng 0, âm, không phải số). Hệ thống không lưu và báo lỗi (VAL-003).
 
-### Business Rules (Quy tắc nghiệp vụ)
-
+### Business Rules
 | BR ID | Quy tắc |
 |---|---|
 | BR-006 | Phụ huynh hiện tải được ảnh; link tải hàng loạt hết hạn sau 7 ngày (BR-LRN-016; BBA-545 ghi "1 tuần"). Phụ huynh chỉ thấy ảnh gắn trẻ hoặc lớp của mình (BR-LRN-013). |
@@ -253,20 +221,17 @@ Là HQ Admin, tôi muốn đặt phụ huynh có được tải ảnh không, li
 | BR-008 | Class update chỉ có ảnh và video, không có audio; giới hạn video là cài đặt, mặc định 2 phút (BR-LRN-007). Tệp đính kèm message giới hạn 25 MB mỗi tệp và 3 phút mỗi video, là cài đặt (BR-COM-027). Hai giới hạn video khác nhau theo OQ-03. |
 | BR-009 | Trẻ không có media consent không được gắn vào class update hay ảnh (BR-LRN-009). Quy tắc này cố định, không phải cài đặt. |
 
-### Validation Rules (Quy tắc kiểm tra)
-
+### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
 | VAL-003 | Hạn link, độ dài video hoặc dung lượng tệp không phải số nguyên dương. | Không lưu. Hiển thị "Nhập số lớn hơn 0." |
 
-### UI References (Tham chiếu giao diện)
-
+### UI References
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-180: UI-US-003-01 - Chia sẻ media | UI/UX theo kế hoạch S6 (UX 1). Prototype learning/gallery (SRS Learning 4.1). |
 
-### UI Components / Field Specification (Thành phần giao diện)
-
+### UI Components / Field Specification
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Cho phụ huynh tải ảnh | Công tắc | — | Bật | BR-006 | Tắt thì Parents App ẩn chức năng tải ảnh. |
@@ -276,14 +241,12 @@ Là HQ Admin, tôi muốn đặt phụ huynh có được tải ảnh không, li
 | Dung lượng tệp đính kèm (MB) | Số | Có | 25 | VAL-003, BR-008 | Áp cho message. |
 | Độ dài video đính kèm (phút) | Số | Có | 3 | VAL-003, BR-008 | Áp cho message. |
 
-### Data and Audit (Dữ liệu và audit)
-
+### Data and Audit
 | ID | Yêu cầu |
 |---|---|
 | DATA-003 | Lưu các cài đặt chia sẻ media theo cấp như DATA-001. |
 
-### Acceptance Criteria (Tiêu chí nghiệm thu)
-
+### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-009 | Centre C1 tắt Cho phụ huynh tải ảnh. | Phụ huynh C1 mở Gallery trên Parents App. | Không có chức năng tải ảnh. | FR-006, BR-006, DATA-003 |
@@ -299,8 +262,7 @@ Là HQ Admin, tôi muốn đặt phụ huynh có được tải ảnh không, li
 
 Là HQ Admin, tôi muốn đặt phụ huynh được thả reaction hay không, danh mục dùng cho bài đăng và yêu cầu, giờ yên lặng và nhóm thông báo mặc định, để trao đổi với phụ huynh đúng thói quen từng country và centre.
 
-### Functional Requirements (Yêu cầu chức năng)
-
+### Functional Requirements
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-009 | Hệ thống phải cho bật / tắt reaction của phụ huynh trên class update. |
@@ -308,8 +270,7 @@ Là HQ Admin, tôi muốn đặt phụ huynh được thả reaction hay không,
 | FR-011 | Hệ thống phải cho đặt giờ hoạt động / giờ yên lặng theo brand hoặc centre, dùng cho việc hoãn thông báo và trả lời tự động ngoài giờ. |
 | FR-012 | Hệ thống phải cho đặt nhóm thông báo bật sẵn cho người giám hộ mới, và bật / tắt cảnh báo School Admin Malaysia theo centre. |
 
-### Functional Flow - Main (Luồng chính)
-
+### Functional Flow - Main
 1\. HQ Admin bật hoặc tắt reaction cho phạm vi đã chọn (FR-009, BR-010).
 
 2\. HQ Admin thêm, sửa, ngưng danh mục announcement và danh mục inquiry (FR-010, BR-011).
@@ -318,16 +279,13 @@ Là HQ Admin, tôi muốn đặt phụ huynh được thả reaction hay không,
 
 4\. HQ Admin đặt nhóm thông báo bật sẵn cho người giám hộ mới và cảnh báo School Admin theo centre (FR-012, BR-013).
 
-### Functional Flow - Alternative (Luồng thay thế)
-
+### Functional Flow - Alternative
 1\. Phụ huynh tắt một nhóm thông báo trong Parents App. Push của nhóm dừng; mục vẫn hiển thị trong notification centre (BR-013).
 
-### Functional Flow - Exceptions (Luồng ngoại lệ)
-
+### Functional Flow - Exceptions
 1\. Giờ bắt đầu sau giờ kết thúc, hoặc danh mục trùng tên. Hệ thống không lưu và báo lỗi (VAL-004).
 
-### Business Rules (Quy tắc nghiệp vụ)
-
+### Business Rules
 | BR ID | Quy tắc |
 |---|---|
 | BR-010 | Phụ huynh chỉ thả reaction trái tim, không comment trên class update (BR-LRN-012; BBA-545). Plane cho reaction bật / tắt theo cài đặt; mặc định bật. Comment không phải cài đặt. |
@@ -335,20 +293,17 @@ Là HQ Admin, tôi muốn đặt phụ huynh được thả reaction hay không,
 | BR-012 | Giờ hoạt động hiện tại Mon–Fri 07:00–19:00. Tin nhắn phụ huynh gửi ngoài giờ nhận trả lời tự động theo mẫu. Giờ yên lặng cấu hình theo brand / centre trong quy trình BPMN; thông báo khác được hoãn tới thời điểm cấu hình của ngày làm việc kế tiếp (BBA-491). |
 | BR-013 | Phụ huynh bật / tắt từng nhóm: Routines, Fees, Messages, Announcements, Surveys & Consents, Approvals; HQ Admin đặt nhóm bật sẵn cho người giám hộ mới, mặc định bật hết. Cảnh báo School Admin Malaysia bật / tắt theo centre, mặc định bật ở centre Malaysia, tắt ở centre Singapore (SRS Communication 5.2, BR-COM-028, BR-COM-049). |
 
-### Validation Rules (Quy tắc kiểm tra)
-
+### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
 | VAL-004 | Giờ bắt đầu bằng hoặc sau giờ kết thúc; tên danh mục trùng danh mục đang dùng. | Không lưu. Hiển thị lỗi dưới trường. |
 
-### UI References (Tham chiếu giao diện)
-
+### UI References
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-180: UI-US-004-01 - Reaction, danh mục, giờ yên lặng | UI/UX theo kế hoạch S6 (UX 1). Prototype communication/notifications (SRS Communication 5.2). |
 
-### UI Components / Field Specification (Thành phần giao diện)
-
+### UI Components / Field Specification
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Reaction của phụ huynh | Công tắc | — | Bật | BR-010 | Tắt thì Parents App ẩn reaction. |
@@ -359,14 +314,12 @@ Là HQ Admin, tôi muốn đặt phụ huynh được thả reaction hay không,
 | Nhóm thông báo mặc định | Chọn nhiều | — | Tất cả | BR-013 | Áp cho người giám hộ mới. |
 | Cảnh báo School Admin (Malaysia) | Công tắc theo centre | — | Bật (Malaysia), Tắt (Singapore) | BR-013 | — |
 
-### Data and Audit (Dữ liệu và audit)
-
+### Data and Audit
 | ID | Yêu cầu |
 |---|---|
 | DATA-004 | Lưu công tắc reaction, giờ hoạt động, mẫu trả lời tự động, nhóm thông báo mặc định, cảnh báo School Admin như DATA-001. Lưu danh mục với trạng thái đang dùng / ngưng, người sửa, thời điểm. |
 
-### Acceptance Criteria (Tiêu chí nghiệm thu)
-
+### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-015 | Reaction tắt cho centre C1. | Phụ huynh C1 mở class update. | Không có reaction và không có ô comment. | FR-009, BR-010, DATA-004 |

@@ -1,20 +1,18 @@
-**Các tab tra cứu trong hồ sơ trẻ**
+**[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ**
 
-Dự án: Busy Bees Asia SMS · Module: Children & families › Child record
-
+Dự án: Busy Bees Asia SMS     Module: Children & families › Child record
 Tính năng: BBA-67 · 3.1.1.02 Child record tabs: Enrolment, Enrichment, Attendance, Finance, Communication (read views)
 
-Mã tài liệu: BBA-67-3.1.1.02_Child_Record_Tabs
+Mã tài liệu: FRS-S6-12_BBA-67
+Phiên bản: 0.1     Trạng thái: Chờ xác nhận     Ngày: 14/12/2026
 
-Phiên bản: 0.1 · Trạng thái: Chờ xác nhận · Ngày: 11/12/2026
-
-Người soạn: Business Analysis · Người duyệt: HaiNguyen · Xác nhận: BBA
+Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nhận: BBA
 
 # 1. Kiểm soát tài liệu
 
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
-| 0.1 | 11/12/2026 | Business Analysis | Tạo tài liệu Sprint 6 từ bản nháp Sprint 4 (3.1 Child Record Tabs – Read Views, 11/11/2026), theo khung FRS Sprint 5; bổ sung trả lời của BBA về chuyển centre (BBA-1053, BBA-1054) | Chờ xác nhận |
+| 0.1 | 14/12/2026 | Business Analysis | Tạo tài liệu; bổ sung trả lời của BBA về chuyển centre (BBA-1053, BBA-1054). ==Sửa theo review 14/12/2026: Các item liên quan theo file kế hoạch S6; định dạng theo mẫu FRS. Bỏ: các item ngoài Sprint 6.== | Chờ xác nhận |
 
 # 2. Mục tiêu và bối cảnh
 
@@ -31,13 +29,6 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 | Mã item / Tính năng | Tên yêu cầu | Liên quan tới BBA-67 |
 |---|---|---|
 | BBA-66 · 3.1.1.01 | Child record – Overview | Khung hồ sơ trẻ, header, tab Overview, quyền mở hồ sơ. |
-| SRS Joining & Leaving | Tạm nghỉ, thôi học, tốt nghiệp | Nguồn trạng thái và thay đổi sau ghi danh cho tab Enrolment. |
-| SRS Learning 7 | Enrichment classes, students | Nguồn tab Enrichment. |
-| SRS Daily Operations 1 | Child attendance | Nguồn tab Attendance. |
-| BBA-80 → BBA-82, BBA-88, BBA-89 → BBA-94, BBA-95 | Lịch thanh toán, hoá đơn, GIRO, trợ cấp (FRS Sprint 4–5) | Nguồn tab Finance. |
-| BBA-178 · FRS-S6-13 | Chi tiết số dư theo loại (BA 1, bàn giao 22/12/2026) | Số dư hiển thị trên tab Finance khớp với màn Balance Detail. |
-| SRS Communication | Announcements, Messages, Inquiries, Surveys & consents, Notifications | Nguồn tab Communication. |
-| BBA-1053, BBA-1054 | BBA input: hồ sơ trẻ sau chuyển centre | GIRO khi chuyển sang pháp nhân khác; tin nhắn cũ sau chuyển centre. |
 
 # 4. Tác nhân, vai trò và quyền truy cập
 
@@ -53,7 +44,7 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 
 **Quy tắc chung:** quyền theo khu vực, quyền đặc biệt và trường được bảo vệ (Hidden / Masked / Read / Edit), điều không được làm thì không hiển thị ; HQ thấy trẻ mọi Centre, nhân viên Centre thấy trẻ Centre mình, Teacher thấy trẻ lớp mình .
 
-# 5. Tổng quan tính năng và phân rã chức năng
+# 5. Tổng quan và phân rã tính năng
 
 | Tab | Chức năng | Module sở hữu | User Story |
 |---|---|---|---|
@@ -71,8 +62,7 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 
 Là School Admin, tôi muốn xem trên hồ sơ trẻ trẻ được ghi danh vào Centre, lớp, chương trình nào, từ ngày nào và sau đó đã có thay đổi gì, để trả lời phụ huynh mà không phải mở Joining & leaving.
 
-### Functional Requirements (Yêu cầu chức năng)
-
+### Functional Requirements
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-001 | Tab Enrolment chỉ hiển thị, không có thao tác sửa hay tạo; gồm 2 phần: Thông tin ghi danh, Thay đổi sau ghi danh. |
@@ -81,51 +71,43 @@ Là School Admin, tôi muốn xem trên hồ sơ trẻ trẻ được ghi danh v
 | FR-004 | Phần "Thay đổi sau ghi danh" liệt kê các thay đổi do Joining & leaving ghi nhận (tạm nghỉ, thôi học, tốt nghiệp), mới nhất trước; mỗi dòng ghi loại thay đổi và ngày hiệu lực. Chưa có thay đổi nào thì hiển thị một dòng thông báo chưa có thay đổi. |
 | FR-005 | Chọn thông tin ghi danh mở màn ghi danh của module Enrolment; chọn một thay đổi mở màn tương ứng của Joining & leaving. |
 
-### Functional Flow - Main (Luồng chính)
-
+### Functional Flow - Main
 1. School Admin mở hồ sơ trẻ và chọn tab Enrolment (FR-001).
 2. Hệ thống hiển thị thông tin ghi danh và các thay đổi sau ghi danh (FR-002, FR-004).
 3. School Admin chọn thông tin ghi danh hoặc một thay đổi để mở màn của module sở hữu (FR-005).
 
-### Functional Flow - Alternative (Luồng thay thế)
-
+### Functional Flow - Alternative
 1. Trẻ đã ghi danh nhưng chưa tới ngày bắt đầu học: trạng thái Enrolled kèm ngày bắt đầu học (FR-003; BR-001).
 2. Trẻ chưa sinh: thông tin ghi danh có ngày dự sinh (FR-003).
 3. Trẻ đã thôi học hoặc tốt nghiệp: tab vẫn hiển thị đủ thông tin ghi danh và các thay đổi (FR-004; BR-003).
 
-### Functional Flow - Exceptions (Luồng ngoại lệ)
-
+### Functional Flow - Exceptions
 1. Không có. Tab chỉ hiển thị; quyền mở hồ sơ trẻ theo FRD Child Record Overview.
 
-### Business Rules (Quy tắc nghiệp vụ)
-
+### Business Rules
 | BR ID | Quy tắc |
 |---|---|
 | BR-001 | Trẻ có trạng thái Enrolled ngay khi ghi danh được xác nhận, kể cả trước ngày bắt đầu học (AC-CHF-001). |
 | BR-002 | Mọi thay đổi sau ghi danh (tạm nghỉ, thôi học, tốt nghiệp) thuộc Joining & leaving; tab Enrolment chỉ hiển thị (BR-CHF-006; AC-CHF-005). |
 | BR-003 | Thông tin ghi danh và các thay đổi không bị xoá; trẻ đã thôi học, tốt nghiệp vẫn xem được (BR-CHF-007; BR-CHF-008). |
 
-### UI References (Tham chiếu giao diện)
-
+### UI References
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-67: UI-US-001-01 - Tab Enrolment | Chưa có wireframe cho bản nháp này. |
 
-### UI Components / Field Specification (Thành phần giao diện)
-
+### UI Components / Field Specification
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Thông tin ghi danh | Phần | Có | — | — | FR-002; FR-003; chọn mở màn ghi danh (FR-005). |
 | Thay đổi sau ghi danh | Danh sách | Có | Mới nhất trước; dòng thông báo khi chưa có thay đổi | — | FR-004; chọn mở màn Joining & leaving (FR-005). |
 
-### Data and Audit (Dữ liệu và audit)
-
+### Data and Audit
 | ID | Yêu cầu |
 |---|---|
 | DATA-001 | Tab đọc từ Enrolment: Centre, level, lớp, programme, ngày ghi danh, ngày bắt đầu học; từ hồ sơ trẻ: ngày dự sinh; từ Joining & leaving: trạng thái hiện tại, các thay đổi (loại, ngày hiệu lực). Tab không ghi dữ liệu. |
 
-### Acceptance Criteria (Tiêu chí nghiệm thu)
-
+### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-001 | Ethan được ghi danh ở Small Wonder Tampines ngày 2025-11-24, bắt đầu học 2026-01-05, N2 · Sunbeams, Full day | School Admin mở tab Enrolment | phần Thông tin ghi danh hiện đủ Centre, level, lớp, programme, 2 ngày và trạng thái Enrolled; không có nút sửa | FR-001; FR-002; DATA-001 |
@@ -136,18 +118,13 @@ Là School Admin, tôi muốn xem trên hồ sơ trẻ trẻ được ghi danh v
 | AC-006 | Ethan có trạng thái Enrolled | Centre Director mở tab Enrolment | không có thao tác đổi trạng thái trên tab | BR-002 |
 | AC-007 | Mia có dòng thôi học | người dùng chọn dòng đó | màn tương ứng của Joining & leaving mở | FR-005 |
 
-### Dependencies (Phụ thuộc)
-
-Enrolment (thông tin ghi danh); Joining & leaving (trạng thái và các thay đổi sau ghi danh); hồ sơ trẻ (ngày dự sinh).
-
 ## 6.2 BBA-67: US-002 - Tab Enrichment: các lớp enrichment của trẻ
 
 ### User Story
 
 Là School Admin, tôi muốn xem trẻ đang học thêm những lớp enrichment nào, từ khi nào, với trainer nào, lịch học và phí mỗi buổi, để trả lời phụ huynh, giải thích hoá đơn enrichment và biết lịch của trẻ trong ngày.
 
-### Functional Requirements (Yêu cầu chức năng)
-
+### Functional Requirements
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-006 | Tab Enrichment chỉ hiển thị; không có nút thêm, sửa hay gỡ trẻ khỏi lớp. Mọi thay đổi thực hiện ở Learning › Enrichment. |
@@ -158,24 +135,20 @@ Là School Admin, tôi muốn xem trẻ đang học thêm những lớp enrichme
 | FR-011 | Chọn tên lớp tại màn hình enrichment. Hệ thống tự chuyển người dùng đến Learning để xem chi tiết |
 | FR-012 | Trẻ chưa học lớp enrichment nào: hiển thị "No enrichment programme for this child." |
 
-### Functional Flow - Main (Luồng chính)
-
+### Functional Flow - Main
 1. Người dùng chọn tab Enrichment; hệ thống hiển thị các lớp đang học (FR-006, FR-007, FR-008).
 2. Người dùng xem lịch học, trainer, phí mỗi buổi để trả lời phụ huynh (FR-007).
 3. Người dùng chọn tên lớp (FR-011).
 
-### Functional Flow - Alternative (Luồng thay thế)
-
+### Functional Flow - Alternative
 1. Người dùng chọn Past để xem các lớp đã kết thúc và cách kết thúc (FR-008, FR-010).
 2. Trẻ thôi học ở Centre: mọi lớp enrichment đang học kết thúc vào ngày học cuối (FR-010; BR-008).
 3. Trẻ chưa học enrichment: trạng thái rỗng (FR-012).
 
-### Functional Flow - Exceptions (Luồng ngoại lệ)
-
+### Functional Flow - Exceptions
 1. Enrichment Trainer mở hồ sơ trẻ không thuộc lớp enrichment của mình: hồ sơ không mở (VAL-001).
 
-### Business Rules (Quy tắc nghiệp vụ)
-
+### Business Rules
 | BR ID | Quy tắc |
 |---|---|
 | BR-004 | Enrichment Trainer chỉ thấy lớp enrichment được giao cho mình (BR-LRN-033). |
@@ -186,20 +159,17 @@ Là School Admin, tôi muốn xem trẻ đang học thêm những lớp enrichme
 | BR-009 | Lớp bị đóng thì trẻ đang học có ngày kết thúc là ngày đóng lớp (SRS Learning §7.1 Close class). |
 | BR-010 | Phí enrichment hằng tháng của mỗi lớp = số buổi theo lịch trong tháng, từ ngày bắt đầu đến ngày kết thúc, × phí mỗi buổi; ngày lễ vẫn tính, buổi vắng không trừ (BR-LRN-040; BR-LRN-042). |
 
-### Validation Rules (Quy tắc kiểm tra)
-
+### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
 | VAL-001 | Trẻ không thuộc lớp enrichment nào của Enrichment Trainer. | Không hiển thị hồ sơ trẻ cho Enrichment Trainer. |
 
-### UI References (Tham chiếu giao diện)
-
+### UI References
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-67: UI-US-002-01 - Tab Enrichment | Chưa có wireframe cho bản nháp này. |
 
-### UI Components / Field Specification (Thành phần giao diện)
-
+### UI Components / Field Specification
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Current / Past | Bộ lọc | Có | Current | — | FR-008. |
@@ -207,14 +177,12 @@ Là School Admin, tôi muốn xem trẻ đang học thêm những lớp enrichme
 | Cách kết thúc | Text | Khi trạng thái Left | — | — | FR-010. |
 | Trạng thái rỗng | Text | Khi không có lớp | "No enrichment programme for this child." | — | FR-012. |
 
-### Data and Audit (Dữ liệu và audit)
-
+### Data and Audit
 | ID | Yêu cầu |
 |---|---|
 | DATA-002 | Tab đọc từ Learning › Enrichment: lớp (class name, programme, weekdays, start time, end time, trainer, fee per session, status Active / Closed, ngày đóng lớp), trẻ trong lớp (start date, end date, status Active / Left, cách kết thúc: gỡ khỏi lớp, lớp đóng, thôi học ở Centre). Tab không ghi dữ liệu. |
 
-### Acceptance Criteria (Tiêu chí nghiệm thu)
-
+### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-008 | Ethan học Mandarin Explorers (thứ Ba 15:30–16:15, SGD 30 mỗi buổi) và Speech & Drama (thứ Năm 15:30–16:30) từ 2026-07-01 | School Admin mở tab Enrichment | có 2 dòng, mỗi dòng có Class name, Programme, Schedule, Trainer, Fee per session, Start date 2026-07-01, End date "—", Status Active | FR-007; FR-008; FR-009; DATA-002 |
@@ -227,18 +195,13 @@ Là School Admin, tôi muốn xem trẻ đang học thêm những lớp enrichme
 | AC-015 | Adam chưa học enrichment | School Admin mở tab Enrichment | hiện "No enrichment programme for this child." | FR-012 |
 | AC-016 | Enrichment Trainer dạy Speech & Drama, Adam không học lớp này | trainer tìm Adam | không mở được hồ sơ Adam | VAL-001; BR-004 |
 
-### Dependencies (Phụ thuộc)
-
-Learning › Enrichment (lớp, trẻ trong lớp); Joining & leaving (ngày học cuối khi trẻ thôi học); Fees & Payments (hoá đơn enrichment).
-
 ## 6.3 BBA-67: US-003 - Tab Attendance: lịch sử đi học của trẻ
 
 ### User Story
 
 Là Centre Director, tôi muốn xem lịch sử đi học của một trẻ theo từng ngày (ai đưa, ai đón, mấy giờ, nhiệt độ, đi muộn, nghỉ phép) và tóm tắt theo tháng, để trả lời phụ huynh, theo dõi chuyên cần và kiểm tra điều kiện trợ cấp.
 
-### Functional Requirements (Yêu cầu chức năng)
-
+### Functional Requirements
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-013 | Tab Attendance là lịch sử đi học của một trẻ, chỉ hiển thị; không có thao tác sửa giờ hay void. Ở chi tiết một ngày có liên kết "Open in Child attendance": mở màn Daily Operations › Child attendance (màn điểm danh theo lớp và ngày), chọn sẵn lớp của trẻ và ngày đang xem; việc sửa giờ và void làm ở màn đó. |
@@ -251,24 +214,20 @@ Là Centre Director, tôi muốn xem lịch sử đi học của một trẻ the
 | FR-020 | Trẻ công dân Singapore: từ ngày chạy kiểm tra (mặc định ngày 18) của tháng hiện tại, nếu trẻ chưa có ngày đi học nào trong tháng thì tab hiện cảnh báo "No attendance this month" — cùng danh sách Centre Director thấy ở mục "No attendance this month". |
 | FR-021 | Trẻ chưa có bản ghi điểm danh nào (ví dụ chưa tới ngày bắt đầu học): hiển thị "No attendance recorded yet." |
 
-### Functional Flow - Main (Luồng chính)
-
+### Functional Flow - Main
 1. Người dùng chọn tab Attendance; hệ thống hiển thị danh sách ngày, mới nhất trước (FR-014).
 2. Người dùng chọn một ngày; dòng đó mở rộng để hiện chi tiết ngày (FR-015).
 3. Cần sửa giờ hoặc void: người dùng chọn "Open in Child attendance" ở chi tiết ngày để sang màn Daily Operations › Child attendance (FR-013).
 
-### Functional Flow - Alternative (Luồng thay thế)
-
+### Functional Flow - Alternative
 1. Người dùng chuyển trang để xem các ngày cũ hơn (FR-014).
 2. Ngày có bản ghi đã void hoặc giờ đã sửa: chi tiết ngày hiển thị thông tin void hoặc giờ cũ → giờ mới (FR-016, FR-017).
 3. Trẻ công dân Singapore chưa có ngày đi học nào trong tháng, đã qua ngày 18: tab hiện cảnh báo "No attendance this month" (FR-020).
 
-### Functional Flow - Exceptions (Luồng ngoại lệ)
-
+### Functional Flow - Exceptions
 1. Trẻ chưa có bản ghi điểm danh nào: hiển thị thông báo rỗng (VAL-002).
 
-### Business Rules (Quy tắc nghiệp vụ)
-
+### Business Rules
 | BR ID | Quy tắc |
 |---|---|
 | BR-011 | Mỗi trẻ được điểm danh một lần mỗi ngày; lần check-in đó là bản ghi điểm danh; ngày có check-in không bị void là một ngày đi học (BR-OPS-001). |
@@ -281,20 +240,17 @@ Là Centre Director, tôi muốn xem lịch sử đi học của một trẻ the
 | BR-018 | Điểm danh enrichment tách riêng, không tính vào chuyên cần của trẻ (BR-LRN-039). |
 | BR-019 | Ngày chạy kiểm tra (mặc định ngày 18) chỉ áp cho trẻ công dân Singapore, liệt kê trẻ chưa có ngày đi học nào trong tháng (BR-OPS-025). |
 
-### Validation Rules (Quy tắc kiểm tra)
-
+### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
 | VAL-002 | Trẻ chưa có bản ghi điểm danh nào. | Hiển thị "No attendance recorded yet." (FR-021). |
 
-### UI References (Tham chiếu giao diện)
-
+### UI References
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-67: UI-US-003-01 - Tab Attendance | Wireframe: Diagram/Wireframe/attendance-draft-sprint4.html |
 
-### UI Components / Field Specification (Thành phần giao diện)
-
+### UI Components / Field Specification
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | No attendance this month | Cảnh báo | Khi đủ điều kiện FR-020 | Ẩn | — | FR-020. |
@@ -302,14 +258,12 @@ Là Centre Director, tôi muốn xem lịch sử đi học của một trẻ the
 | Chi tiết ngày | Dòng mở rộng | Khi chọn ngày | — | — | FR-015; FR-016; FR-017. |
 | Open in Child attendance | Liên kết | Trong chi tiết ngày | — | — | Mở Daily Operations › Child attendance, đúng lớp và ngày (FR-013). |
 
-### Data and Audit (Dữ liệu và audit)
-
+### Data and Audit
 | ID | Yêu cầu |
 |---|---|
 | DATA-003 | Tab đọc từ Daily Operations › Child attendance: bản ghi điểm danh (ngày, lớp, trạng thái, giờ check-in, người đưa, ảnh check-in, giờ check-out, người đón, ảnh check-out, dấu đi muộn), các lần đo nhiệt độ (giờ, nhiệt độ, dấu sốt), nghỉ phép (loại), void (người yêu cầu, người duyệt, thời điểm, lý do), lịch sử sửa (giá trị cũ, giá trị mới, người sửa, thời điểm, lý do); danh sách "No attendance this month". Tab không đọc điểm danh enrichment và không ghi dữ liệu. |
 
-### Acceptance Criteria (Tiêu chí nghiệm thu)
-
+### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-017 | Mia được check-in lúc 8:10 với bố là người đưa, có ảnh; check-out lúc 17:30 với bà là người đón, có ảnh | Centre Director chọn ngày đó | dòng của ngày mở rộng ngay trong tab, hiện giờ, người đưa, ảnh check-in; giờ, người đón, ảnh check-out | FR-014; FR-015; BR-012; DATA-003 |
@@ -323,18 +277,13 @@ Là Centre Director, tôi muốn xem lịch sử đi học của một trẻ the
 | AC-025 | ngày 19/10/2026, Ava là công dân Singapore và Ben là trẻ nước ngoài, cả hai chưa có ngày đi học nào trong tháng 10 | Centre Director mở tab Attendance của Ava, rồi của Ben | tab của Ava hiện cảnh báo "No attendance this month"; tab của Ben không có cảnh báo | FR-020; BR-019 |
 | AC-026 | Chloe đã ghi danh, ngày bắt đầu học 2027-01-04, chưa có bản ghi điểm danh | Centre Director mở tab Attendance của Chloe | hiện "No attendance recorded yet." | FR-021; VAL-002 |
 
-### Dependencies (Phụ thuộc)
-
-Daily Operations › Child attendance (điểm danh, nhiệt độ, đi muộn, void, lịch sử sửa, danh sách ngày 18); Daily Operations › Child leave requests (nghỉ phép); Learning › Enrichment (điểm danh enrichment tách riêng).
-
 ## 6.4 BBA-67: US-004 - Tab Finance: hoá đơn, công nợ, GIRO
 
 ### User Story
 
 Là HQ Finance, tôi muốn xem trên hồ sơ trẻ tình hình tài chính của trẻ — phương thức thanh toán, hoá đơn, số còn nợ, tài khoản GIRO / CDA, trợ cấp, giảm giá, tiền đặt cọc — và mở nhanh màn của Fees & Payments, để trả lời phụ huynh và xử lý công nợ.
 
-### Functional Requirements (Yêu cầu chức năng)
-
+### Functional Requirements
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-022 | Khối "How this family pays": Payment method của trẻ (GIRO, GIRO CDA hoặc PayNow — giá trị ghi trên hồ sơ trẻ), citizenship dùng để tính học phí, Bill to (Parent / Company), tiền đặt cọc đang giữ và pháp nhân, tổng còn nợ (Outstanding). |
@@ -342,27 +291,23 @@ Là HQ Finance, tôi muốn xem trên hồ sơ trẻ tình hình tài chính c�
 | FR-024 | Bảng "Invoices" nhóm theo loại (School fees, Enrichment, Registration, Ad hoc): số hoá đơn, tháng, hạn thanh toán, phương thức mà hoá đơn mang theo, tài khoản (CDA / non-CDA), status (Draft, Billed, Paid, Partially paid, Void), số tiền, số còn lại; mới nhất trước; chọn số hoá đơn mở chi tiết hoá đơn (SRS F&P — Invoices). |
 | FR-025 | Khối "Outstanding": tổng còn nợ, từng hóa đơn chưa trả với hạn và nhóm tuổi nợ (1–30, 31–60, 61–90, trên 90 ngày), lịch sử nhắc phí đã gửi (ngày, người nhận); liên kết "Open in Receivables". |
 | FR-026 | Bảng "GIRO and CDA accounts" (một trẻ có tối đa 2 tài khoản GIRO: CDA và non-CDA): loại (GIRO / CDA), ngân hàng, số tài khoản che chỉ còn 4 số cuối, DDA reference, cách nộp (paper form / e-GIRO), status (Pending with bank, Active, Rejected, Inactive), "Pays by GIRO"; liên kết "Open in GIRO accounts" (SRS F&P §4.1). |
-| FR-027 | Khối "Subsidies": loại (Basic, Additional), số tiền mỗi tháng, ngày hết hạn, mẫu ECDA và số tham chiếu; trợ cấp sắp hết hạn (trong 30 ngày) được đánh dấu (AS-03). |
+| FR-027 | Khối "Subsidies": loại (Basic, Additional), số tiền mỗi tháng, ngày hết hạn, mẫu ECDA và số tham chiếu; trợ cấp sắp hết hạn (trong 30 ngày) được đánh dấu (OQ-20). |
 | FR-028 | Khối "Discounts": giảm giá đang áp (tên, mức, kỳ, từ ngày → đến ngày, người thêm), và giảm giá không áp kèm lý do (vd. "only one discount applies to an invoice"). |
 | FR-029 | Khối "Deposit": ngày nhận, số tham chiếu, số tiền, số còn lại; liên kết "Open in Deposits". Khối "Payment schedule": học phí, giảm giá, số phải trả theo từng tháng của năm học; liên kết "Open schedule". |
 | FR-030 | Số tài khoản ngân hàng và tiền đặt cọc là trường được bảo vệ: hiển thị đầy đủ, che hoặc ẩn theo vai trò (SRS GEN §3.1; SRS ADM — Edit protected fields). |
 
-### Functional Flow - Main (Luồng chính)
-
+### Functional Flow - Main
 1. HQ Finance chọn tab Finance; hệ thống hiển thị How this family pays, What needs doing, Invoices, Outstanding, GIRO and CDA accounts, Subsidies, Discounts, Deposit, Payment schedule (FR-022 đến FR-029).
 2. HQ Finance chọn một hoá đơn hoặc một việc cần làm để mở màn của Fees & Payments (FR-023, FR-024).
 
-### Functional Flow - Alternative (Luồng thay thế)
-
+### Functional Flow - Alternative
 1. Không có việc cần làm: khối What needs doing hiện "Nothing needs doing." (FR-023).
 2. Trẻ ở Centre Malaysia: không có khối GIRO and CDA accounts và không có Subsidies ECDA (VAL-003).
 
-### Functional Flow - Exceptions (Luồng ngoại lệ)
-
+### Functional Flow - Exceptions
 1. Vai trò không được xem tab Finance: tab không hiển thị (VAL-004).
 
-### Business Rules (Quy tắc nghiệp vụ)
-
+### Business Rules
 | BR ID | Quy tắc |
 |---|---|
 | BR-020 | GIRO, CDA và ECDA chỉ áp cho Centre Singapore |
@@ -372,21 +317,18 @@ Là HQ Finance, tôi muốn xem trên hồ sơ trẻ tình hình tài chính c�
 | BR-024 | Một trẻ có thể có 2 tài khoản GIRO (CDA và non-CDA); phần thu từ CDA và non-CDA được xuất thành hoá đơn riêng. |
 | BR-033 | Trẻ chuyển sang centre thuộc pháp nhân khác thì phụ huynh đăng ký GIRO lại với pháp nhân mới, vì khác tài khoản ngân hàng (BBA-1053). |
 
-### Validation Rules (Quy tắc kiểm tra)
-
+### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
 | VAL-003 | Trẻ thuộc Centre Malaysia. | Ẩn khối GIRO and CDA accounts và trợ cấp ECDA |
 | VAL-004 | Vai trò không có quyền xem Fees & Payments. | Không hiển thị tab Finance |
 
-### UI References (Tham chiếu giao diện)
-
+### UI References
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-67: UI-US-004-01 - Tab Finance |  |
 
-### UI Components / Field Specification (Thành phần giao diện)
-
+### UI Components / Field Specification
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | How this family pays | Summary cards | Có | — | — | FR-022. |
@@ -398,14 +340,12 @@ Là HQ Finance, tôi muốn xem trên hồ sơ trẻ tình hình tài chính c�
 | Discounts | List | Có | — | — | FR-028. |
 | Deposit, Payment schedule | Section | Có | — | — | FR-029. |
 
-### Data and Audit (Dữ liệu và audit)
-
+### Data and Audit
 | ID | Yêu cầu |
 |---|---|
 | DATA-004 | Tab đọc payment method từ hồ sơ trẻ; đọc từ Fees & Payments: billing profile (citizenship used, bill to), invoice (number, type, month, due date, payment method carried, account CDA / non-CDA, status, amount, balance), receivable ageing và reminders, GIRO / CDA account (type, bank, masked number, DDA reference, method, status, pays by GIRO), subsidy (type, amount, expiry, form, reference), discount (name, rate, period, from, to, added by, applied / not applied reason), deposit (date, reference, amount, remaining), schedule (month, fee, discount, net). |
 
-### Acceptance Criteria (Tiêu chí nghiệm thu)
-
+### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-027 | hồ sơ Ethan ghi payment method GIRO, citizenship Singapore Citizen, cọc 1.180 SGD ở Small Wonder Preschools Pte Ltd | HQ Finance mở tab Finance | How this family pays hiện GIRO, Singapore Citizen, "SGD 1,180 · Small Wonder Preschools Pte Ltd" và tổng còn nợ | FR-022; DATA-004 |
@@ -420,18 +360,13 @@ Là HQ Finance, tôi muốn xem trên hồ sơ trẻ tình hình tài chính c�
 | AC-036 | Adam thuộc Centre Malaysia | HQ Finance mở tab Finance | không có khối GIRO and CDA accounts và Subsidies ECDA | VAL-003; BR-020 |
 | AC-037 | Teacher không có quyền xem Fees & Payments | Teacher mở hồ sơ Ethan | không có tab Finance | VAL-004 |
 
-### Dependencies (Phụ thuộc)
-
-Fees & Payments (invoices, receivables, GIRO accounts, subsidy, discounts, deposits, schedule); hồ sơ trẻ (payment method); Roles & permissions (trường bảo vệ);
-
 ## 6.5 BBA-67: US-005 - Tab Communication: thông báo, chat, inquiry, khảo sát, thông báo tới phụ huynh
 
 ### User Story
 
 Là Centre Director, tôi muốn xem trên hồ sơ trẻ mọi thông báo, cuộc chat, inquiry, khảo sát và giấy đồng ý liên quan đến trẻ, và thấy được phụ huynh đang thấy gì và còn phải làm gì, để biết gia đình đã được báo gì, đang chờ trả lời gì trước khi gọi cho họ.
 
-### Functional Requirements (Yêu cầu chức năng)
-
+### Functional Requirements
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-031 | Tab Communication có 5 phần chọn bằng segmented control, mỗi phần ghi số mục: Announcements, Messages, Inquiries, Surveys & consents, Notifications. Mặc định mở Messages. |
@@ -445,27 +380,23 @@ Là Centre Director, tôi muốn xem trên hồ sơ trẻ mọi thông báo, cu�
 | FR-039 | Khối **"Needs you"** đầu màn Notifications: việc guardian phải làm — trả hoá đơn, ký consent, trả lời khảo sát, điền form inquiry — mỗi việc có hạn và liên kết sang màn module. Việc chỉ biến mất khi đã làm xong (đã trả, đã ký, đã trả lời), không biến mất khi guardian chỉ đọc. |
 | FR-040 | Mỗi tin nhắn gửi theo trẻ hiển thị người nhận thực tế: mặc định cả bố và mẹ; khi một guardian bị bỏ chọn (vd. ly hôn), dòng chat ghi "Sent to <tên> only". |
 
-### Functional Flow - Main (Luồng chính)
-
+### Functional Flow - Main
 1. Người dùng chọn tab Communication; hệ thống mở phần Messages với số mục của 5 phần (FR-031, FR-033).
 2. Người dùng chọn Announcements, Inquiries hoặc Surveys & consents (FR-032, FR-034, FR-037).
 3. Người dùng chọn Notifications, chọn guardian ở "Viewing as guardian" để xem phụ huynh đó thấy gì và còn việc gì trong "Needs you" (FR-038, FR-039).
 4. Người dùng chọn một mục để mở màn Communication và xử lý ở đó (FR-035).
 
-### Functional Flow - Alternative (Luồng thay thế)
-
+### Functional Flow - Alternative
 1. Phần không có mục: hiện "No <announcements / messages / inquiries / surveys or consents> for this child."
 2. Teacher mở tab: chỉ thấy chat và inquiry của mình, không có Private chat Centre Director – phụ huynh (FR-036).
 3. Trẻ đã lên lớp: Class thread lớp mới ở đầu, thread lớp cũ có nhãn "Previous class · read only" (FR-033).
 4. Inquiry đã được Centre Director chuyển cho giáo viên: dòng hiện người đang phụ trách là giáo viên, Centre Director vẫn thấy (FR-034; BR-030).
 
-### Functional Flow - Exceptions (Luồng ngoại lệ)
-
+### Functional Flow - Exceptions
 1. Thông báo đã thu hồi (Recalled): vẫn hiển thị với nhãn Recalled, mở chi tiết chỉ đọc (VAL-005).
 2. Guardian chưa kích hoạt Parents App: không có trong "Viewing as guardian" (VAL-006).
 
-### Business Rules (Quy tắc nghiệp vụ)
-
+### Business Rules
 | BR ID | Quy tắc |
 |---|---|
 | BR-025 | Announcement là một chiều: không trả lời, không bình luận; phụ huynh muốn hỏi thì dùng chat hoặc inquiry. Người gửi là HQ hoặc Centre Director (quyền cấu hình được), Teacher chỉ xem. Không có bước duyệt; có hẹn giờ đăng; mọi announcement đính kèm được tệp, chèn ảnh vào thân bài và có lựa chọn gửi kèm email. Thông báo thu hồi bị gỡ khỏi Parents App nhưng bản ghi được giữ với status Recalled. |
@@ -478,15 +409,13 @@ Là Centre Director, tôi muốn xem trên hồ sơ trẻ mọi thông báo, cu�
 | BR-032 | Việc trong "Needs you" chỉ biến mất khi guardian đã làm xong, không biến mất khi đã đọc. |
 | BR-034 | Trẻ chuyển centre: nhân viên centre mới xem được tin nhắn và inquiry trước đó với centre cũ, theo phân công centre và quyền của nhân viên (BBA-1054). |
 
-### Validation Rules (Quy tắc kiểm tra)
-
+### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
 | VAL-005 | Thông báo có status Recalled. | Hiển thị nhãn "Recalled"; chi tiết mở ở chế độ chỉ đọc. |
 | VAL-006 | Guardian chưa có tài khoản Parents App đã kích hoạt. | Không có trong ô "Viewing as guardian"; dưới ô ghi "<tên> has not activated the Parents App." |
 
-### UI References (Tham chiếu giao diện)
-
+### UI References
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-67: UI-US-005-01 - Tab Communication | Prototype: https://bba-sms-crm.lovable.app/records/child/s1 (tab Communication), https://bba-sms-crm.lovable.app/communication · Wireframe: Diagram/Wireframe/child-tabs-sprint4.html#scr-05 |
@@ -526,8 +455,7 @@ Là Centre Director, tôi muốn xem trên hồ sơ trẻ mọi thông báo, cu�
 
 
 
-### UI Components / Field Specification (Thành phần giao diện)
-
+### UI Components / Field Specification
 | Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Announcements (n) / Messages (n) / Inquiries (n) / Surveys & consents (n) / Notifications | Segmented | Có | Messages | — | FR-031. |
@@ -539,14 +467,12 @@ Là Centre Director, tôi muốn xem trên hồ sơ trẻ mọi thông báo, cu�
 | Needs you | Card list | Có | Việc chưa xong | — | FR-039; mỗi việc là liên kết. |
 | Open in Communication | Link | Có | Mỗi mục | — | FR-035. |
 
-### Data and Audit (Dữ liệu và audit)
-
+### Data and Audit
 | ID | Yêu cầu |
 |---|---|
 | DATA-005 | Tab đọc từ Communication: announcement (title, audience scope, sender, scheduled / sent date, status, attachments, email flag, read by guardian), thread (type: class / previous class / group / private CD, participants, recipients per child, last message, waiting time, read-only flag), inquiry (subject, category, routed to, current assignee, status, waiting time), survey / consent (name, type, version, status, answer for this child, answered date, linked announcement, attachments), guardian feed và danh sách "Needs you" (task type, due date, done flag). |
 
-### Acceptance Criteria (Tiêu chí nghiệm thu)
-
+### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-038 | phụ huynh Ethan có 3 thông báo, 5 cuộc chat, 1 inquiry, 4 khảo sát / giấy đồng ý | Centre Director mở tab Communication | segmented hiện "Announcements (3)", "Messages (5)", "Inquiries (1)", "Surveys & consents (4)", "Notifications"; phần Messages được chọn | FR-031 |
@@ -566,44 +492,32 @@ Là Centre Director, tôi muốn xem trên hồ sơ trẻ mọi thông báo, cu�
 | AC-052 | Ethan chuyển từ centre A sang centre B thuộc pháp nhân khác; phụ huynh chưa đăng ký GIRO mới | School Admin centre B mở tab Finance | khối GIRO không có tài khoản GIRO đang hiệu lực với pháp nhân của centre B | BR-033 |
 | AC-053 | Ethan chuyển từ centre A sang centre B; có class thread và inquiry với centre A trước ngày chuyển | Centre Director centre B mở tab Communication | Messages và Inquiries có các mục trước ngày chuyển, trong phạm vi quyền của Centre Director | BR-034 |
 
-### Dependencies (Phụ thuộc)
-
-Communication (announcements, messages, inquiries, surveys & consents, Parents App feed); Fees & Payments (việc trả hoá đơn trong "Needs you"); OQ-06, OQ-07, OQ-09.
-
 # 7. Câu hỏi mở
 
-| Mã câu hỏi | Quyết định cần có | Người quyết định | Ưu tiên | Quyết định của BBA |
-|---|---|---|---|---|
-| OQ-01 | Vai trò nào thấy tab Finance (Teacher, HQ Enrolment, Enrolment Specialist) và tab Communication (Enrichment Trainer)? | Business Owner | Cao |  |
-| OQ-02 | Enrichment Trainer mở hồ sơ trẻ ở mức nào: đủ tab hay chỉ Enrichment? | Business Owner | Trung bình |  |
-| OQ-03 | Tab Enrichment có cần hiển thị số buổi tham dự hoặc chi tiết từng buổi (có mặt / vắng) không? SRS Learning §7.3 có điểm danh từng buổi nhưng chỉ để theo dõi, không ảnh hưởng phí. | Business Owner | Thấp |  |
-| OQ-04 | Đánh dấu SUG child, Staff child, KA child có cần hiển thị trên hồ sơ trẻ không, nếu có thì ở tab nào (đề xuất: tab Finance); sửa ở đâu, ai được sửa; ý nghĩa của SUG và KA? | Business Owner | Cao |  |
-| OQ-05 | Danh sách status hoá đơn cuối cùng (Draft, Billed, Paid, Partially paid, Void…) và các nhóm tuổi nợ. | Business Owner | Trung bình |  |
-| OQ-06 | Announcements trên tab: hiển thị mọi thông báo phụ huynh của trẻ nhận (HQ, brand, Centre, lớp, level) — xác nhận có cần lọc theo phạm vi không? | Business Owner | Thấp |  |
-| OQ-07 | Inquiries: gồm cả inquiry nhân viên ghi nhận qua điện thoại / email không? Có hiện inquiry đã đóng không? | Business Owner | Thấp |  |
-| OQ-08 | Có cần xuất (export) dữ liệu từng tab trên hồ sơ trẻ không, hay chỉ xuất ở module? | Business Owner | Thấp |  |
-| OQ-09 | Notifications "What one guardian sees": BBA thích cách chia khối "Needs you"; design có thể làm gọn hơn — chốt bố cục với Design. | Design | Trung bình |  |
-| OQ-10 | Payment method của Centre Malaysia (BBA mới nêu GIRO, GIRO CDA, PayNow cho Singapore). | Business Owner | Cao |  |
-| OQ-11 | Chuyển Centre có nằm trong các thay đổi sau ghi danh không, và trạng thái của trẻ khi chuyển là gì? SRS chỉ có Enrolled, Temporary withdrawal, Withdrawn, Graduated. | Business Owner | Cao |  |
-| OQ-12 | Thông tin ghi danh có cần thêm brand, pháp nhân, loại chương trình, năm học không? Ticket BBA-67 chỉ nêu Centre, lớp, programme, các ngày, thay đổi trạng thái. | Business Owner | Trung bình |  |
-| OQ-13 | Lịch sử lớp học (tab "Class history" trong SRS) hiển thị ở đâu trên hồ sơ trẻ? | Business Owner | Trung bình |  |
-| OQ-14 | Tab Enrolment có cần hiển thị case đang mở (thôi học, tạm nghỉ đang chờ duyệt) và liên kết bắt đầu case không? | Business Owner | Trung bình |  |
-| OQ-15 | Một trẻ có thể có nhiều lần ghi danh không (ví dụ thôi học rồi ghi danh lại)? Nếu có, tab hiển thị tất cả hay chỉ lần gần nhất? | Business Owner | Trung bình |  |
-| OQ-16 | FRD v0.4 có quy tắc "rút enrichment qua Parents App, không hoàn tiền" và "đổi chương trình báo trước 1 tháng". SRS Learning §1.2 ghi đăng ký và rút qua Parents App không thuộc Phase 1, và không nói tới đổi chương trình. Hai quy tắc này có áp dụng ở Phase 1 không? | Business Owner | Cao |  |
-| OQ-17 | Khối "Bus service" (tuyến xe buýt của trẻ) có cần trên tab Attendance không? SRS cho gán trẻ vào xe buýt từ hồ sơ trẻ, nhưng không nói hiển thị ở tab nào. | Business Owner | Thấp |  |
-| OQ-18 | Danh sách tab cuối cùng: SRS Children & Families ghi Overview, Family, Health, Documents, Pickup, Class history, Consents, Billing; prototype ghi Overview, Enrolment, Enrichment, Guardians, Attendance, Finance, Health, Communication, Documents, History. Tài liệu theo Plane BBA-67 (5 tab Enrolment, Enrichment, Attendance, Finance, Communication). | Business Owner | Cao |  |
-| OQ-19 | Tab Finance hiển thị loại số dư nào (credit note, overpayment, advance payment, deposit) cho khớp BBA-178 Balance Detail và BBA-316 Student Balance Report? | Business Owner | Trung bình |  |
-
-## Giả định của BA (SRS chưa nêu — cần xác nhận cùng mục 7)
-
-| Mã | Giả định | Dùng ở |
-|---|---|---|
-| AS-01 | Teacher không thấy tab Finance; vai trò không có quyền Fees & Payments không thấy tab Finance. | Mục 4; VAL-004 — chờ OQ-01 |
-| AS-02 | Enrichment Trainer chỉ thấy tab Enrichment của trẻ thuộc lớp mình. | Mục 4 — chờ OQ-02 |
-| AS-03 | Trợ cấp hết hạn trong 30 ngày được đánh dấu sắp hết hạn. | FR-027 |
-| AS-04 | Mỗi hoá đơn chỉ áp một giảm giá, chọn giảm giá cao hơn. | BR-022 |
-| AS-05 | Teacher thấy Group chat mình tham gia (ngoài Class thread lớp mình). | FR-036 |
-| AS-06 | Tab hiển thị một lần ghi danh (lần gần nhất) của trẻ. | FR-002 — chờ OQ-15 |
+| Mã câu hỏi | Cần quyết định |
+|---|---|
+| OQ-01 | Vai trò nào thấy tab Finance (Teacher, HQ Enrolment, Enrolment Specialist) và tab Communication (Enrichment Trainer)? ==Hiện tài liệu giả định: Teacher không thấy tab Finance; vai trò không có quyền Fees & Payments không thấy tab Finance.== |
+| OQ-02 | Enrichment Trainer mở hồ sơ trẻ ở mức nào: đủ tab hay chỉ Enrichment? ==Hiện tài liệu giả định: Enrichment Trainer chỉ thấy tab Enrichment của trẻ thuộc lớp mình.== |
+| OQ-03 | Tab Enrichment có cần hiển thị số buổi tham dự hoặc chi tiết từng buổi (có mặt / vắng) không? SRS Learning §7.3 có điểm danh từng buổi nhưng chỉ để theo dõi, không ảnh hưởng phí. |
+| OQ-04 | Đánh dấu SUG child, Staff child, KA child có cần hiển thị trên hồ sơ trẻ không, nếu có thì ở tab nào (đề xuất: tab Finance); sửa ở đâu, ai được sửa; ý nghĩa của SUG và KA? |
+| OQ-05 | Danh sách status hoá đơn cuối cùng (Draft, Billed, Paid, Partially paid, Void…) và các nhóm tuổi nợ. |
+| OQ-06 | Announcements trên tab: hiển thị mọi thông báo phụ huynh của trẻ nhận (HQ, brand, Centre, lớp, level) — xác nhận có cần lọc theo phạm vi không? |
+| OQ-07 | Inquiries: gồm cả inquiry nhân viên ghi nhận qua điện thoại / email không? Có hiện inquiry đã đóng không? |
+| OQ-08 | Có cần xuất (export) dữ liệu từng tab trên hồ sơ trẻ không, hay chỉ xuất ở module? |
+| OQ-09 | Notifications "What one guardian sees": BBA thích cách chia khối "Needs you"; design có thể làm gọn hơn — chốt bố cục với Design. |
+| OQ-10 | Payment method của Centre Malaysia (BBA mới nêu GIRO, GIRO CDA, PayNow cho Singapore). |
+| OQ-11 | Chuyển Centre có nằm trong các thay đổi sau ghi danh không, và trạng thái của trẻ khi chuyển là gì? SRS chỉ có Enrolled, Temporary withdrawal, Withdrawn, Graduated. |
+| OQ-12 | Thông tin ghi danh có cần thêm brand, pháp nhân, loại chương trình, năm học không? Ticket BBA-67 chỉ nêu Centre, lớp, programme, các ngày, thay đổi trạng thái. |
+| OQ-13 | Lịch sử lớp học (tab "Class history" trong SRS) hiển thị ở đâu trên hồ sơ trẻ? |
+| OQ-14 | Tab Enrolment có cần hiển thị case đang mở (thôi học, tạm nghỉ đang chờ duyệt) và liên kết bắt đầu case không? |
+| OQ-15 | Một trẻ có thể có nhiều lần ghi danh không (ví dụ thôi học rồi ghi danh lại)? Nếu có, tab hiển thị tất cả hay chỉ lần gần nhất? ==Hiện tài liệu giả định: Tab hiển thị một lần ghi danh (lần gần nhất) của trẻ.== |
+| OQ-16 | FRD v0.4 có quy tắc "rút enrichment qua Parents App, không hoàn tiền" và "đổi chương trình báo trước 1 tháng". SRS Learning §1.2 ghi đăng ký và rút qua Parents App không thuộc Phase 1, và không nói tới đổi chương trình. Hai quy tắc này có áp dụng ở Phase 1 không? |
+| OQ-17 | Khối "Bus service" (tuyến xe buýt của trẻ) có cần trên tab Attendance không? SRS cho gán trẻ vào xe buýt từ hồ sơ trẻ, nhưng không nói hiển thị ở tab nào. |
+| OQ-18 | Danh sách tab cuối cùng: SRS Children & Families ghi Overview, Family, Health, Documents, Pickup, Class history, Consents, Billing; prototype ghi Overview, Enrolment, Enrichment, Guardians, Attendance, Finance, Health, Communication, Documents, History. Tài liệu theo Plane BBA-67 (5 tab Enrolment, Enrichment, Attendance, Finance, Communication). |
+| OQ-19 | Tab Finance hiển thị loại số dư nào (credit note, overpayment, advance payment, deposit) ==cho khớp màn chi tiết số dư của Fees & Payments?== |
+| OQ-20 | ==Trợ cấp hết hạn trong 30 ngày được đánh dấu sắp hết hạn — cần BBA xác nhận (dùng ở FR-027).== |
+| OQ-21 | ==Mỗi hoá đơn chỉ áp một giảm giá, chọn giảm giá cao hơn — cần BBA xác nhận (dùng ở BR-022).== |
+| OQ-22 | ==Teacher thấy Group chat mình tham gia (ngoài Class thread lớp mình) — cần BBA xác nhận (dùng ở FR-036).== |
 
 # 8. Thuật ngữ
 
