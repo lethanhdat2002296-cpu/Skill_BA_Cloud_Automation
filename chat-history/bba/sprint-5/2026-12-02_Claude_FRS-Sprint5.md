@@ -672,3 +672,8 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 ## BBA-151 — sửa theo comment của sếp trên prototypemobi (13/12/2026)
 - Comment (prototypemobi.vercel.app, mục US · FR · BR · VAL): bộ chọn nhiệt độ mặc định 36.5, nhân viên chọn mức khác hoặc tự nhập, không hiển thị sẵn nhiều mức; khung mức 36.0–40.0 (không phải 36.3). Hai comment thử ở BBA-148 ("â", "đá") không có nội dung, bỏ qua.
 - Claude: sửa BR-002, mục 3, UI component Nhiệt độ, AC-002; BR-006/VAL-002 vốn đã 36.0–40.0. User duyệt → thay file trên Drive (giữ tô vàng), đồng bộ git. Chưa đổi trạng thái comment trên prototype.
+
+## BBA-149 + BBA-150 + BBA-151 — gộp thành một tài liệu theo mẫu (14/12/2026)
+- User gửi mẫu FRS BBA-80/81/82 (Child Payment Template and Payment Schedule), yêu cầu gộp 149, 150, 151 bắt chước y chang mẫu.
+- Claude: dựng trên chính file mẫu (giữ header, footer, style, bảng); phần khung tiếng Anh như mẫu, nội dung tiếng Việt từ bản mới nhất trên Drive (151 bản 13/12); mã đánh liên tục US-001–003 (149, 150, 151), FR-001–010, BR-001–014, VAL-001–004, DATA-001–003, AC-001–018; thêm Related Items, Actors có System, Glossary gộp, Appendix 8.1 thông báo, 8.2 thông báo lỗi; bỏ câu treo OQ-01 ở DATA-001.
+- User duyệt → đưa file gộp lên Drive (cùng thư mục), giữ nguyên 3 file riêng; đồng bộ git.
