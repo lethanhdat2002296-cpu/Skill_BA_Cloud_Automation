@@ -681,3 +681,7 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 ## BBA-149, BBA-150, BBA-151 và tài liệu gộp — bản tiếng Anh (14/12/2026)
 - User: dịch 4 tài liệu sang tiếng Anh. Claude: dịch trên file Word mới nhất (149, 150 từ Drive; 151 bản 13/12; tài liệu gộp 14/12), thay chữ theo đoạn, giữ định dạng và mã; không còn chữ tiếng Việt. Ghi chú: DATA-001 bản riêng BBA-149 còn câu "OQ-01" như bản VI.
 - User duyệt → đưa 4 file EN lên thư mục EN trên Drive (chưa có bản cũ); đồng bộ git (.EN.md, README).
+
+## BBA-148 — bản tiếng Anh (14/12/2026)
+- User: dịch bản VI trên Drive sang tiếng Anh. Claude: dịch trên file Word bản 08/12, giữ định dạng và mã, bỏ tô vàng; giữ nguyên nhãn app và tên trường; OQ-04 (danh mục Mood), OQ-06 (sửa/xóa routine ngày trước) dịch nguyên như bản VI.
+- User duyệt → đưa file EN lên thư mục EN trên Drive; đồng bộ git (.EN.md, README).
