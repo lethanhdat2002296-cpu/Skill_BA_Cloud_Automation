@@ -33,3 +33,12 @@ Appendix: danh mục cột dùng chung (ý nghĩa + nguồn dữ liệu) và b�
 Trang bìa: tên tính năng · Project / Module · Feature: `BBA-xx · <WBS> <tên>` (mỗi item một dòng) · Document ID · Version 0.1 · Status Pending confirmation · Prepared by Business Analysis / Approved by / Sign-off BBA.
 1. Document Control · 2. Purpose and Background · 3. Scope (In / Out, Out ghi rõ item nào lo) + Related Items (Item ID · Requirement · Relevance) · 4. Actors, Roles and Access · 5. Feature Overview and Breakdown (Module · Feature · Description · `US-00n · BBA-xx`) · 6. Functional Requirements by User Story — mỗi `6.n BBA-xx: US-00n - <tên>` gồm: User Story · Functional Requirements (FR-00n) · Functional Flow - Main / Alternative / Exceptions · Business Rules (BR-00n) · Validation Rules · UI References (`BBA-xx: UI-US-00n-0m`) · UI Components / Field Specification · Data and Audit (DATA-00n) · Acceptance Criteria (AC · Given · When · Then · Related Rules) · 7. Glossary · 8. Appendix (ví dụ, Error messages).
 Mã FR/BR/AC đánh liên tục toàn tài liệu, không reset theo US. Một FRS gộp nhiều item: mỗi US ghi item sở hữu.
+
+## Bổ sung 14/12/2026 — mẫu báo cáo thật (Let Quill) và Figma
+- Figma BBA (link trong FRS BBA-83, node 3009-5 / 3010-23 / 3010-202): Figma connector đăng nhập tài khoản cá nhân của user, KHÔNG có quyền vào file → cần chia sẻ file cho tài khoản đó hoặc gửi ảnh chụp.
+- Payment mode report Taidii (LVW, 08/2026) — 21 cột: # · Center · Name · NRIC_Passport · Registration Number · Class · Program Type · Invoice Number · Invoice For · Receipt Number · Date of Payment · Paid By · Nett · Paid Amount · Reference/Cheque No. · Salesperson · Invoice Remarks · Receipt Remarks · Void Status · Void Date · Void Reason. Đầu báo cáo: tên đơn vị, Export Date, Date Range. Paid By ví dụ "DBS Paynow QR".
+- Credit note report (BB@W 08/2026) — 9 cột: # · center · Credit Note No. · Child Name · Student ID · Class · Date Created · Balance · Remarks.
+- Subsidy Reconciliation.xlsx: sheet "GS II vs Taidii" / "Taidii vs GS II" — Cost Centre · Amount · Report; bảng con Cost Centre · Result · Taidii/GS II · Variance.
+- Transaction report (by date / by creation date): Quill chỉ đọc được 3 dòng đầu báo cáo (Export Time, Type "Transaction Report - By Date For" / "By Transaction Date", Date range); chưa có hàng tiêu đề cột.
+- Trade Debtor, Deposit Balance, Advance payment, FeeRevenuePOP3, Monthly POP, BBW Revenue CSV: Quill không đọc được nội dung → cần file gốc.
+- Không có báo cáo nào trong số đã đọc có cột theo loại phí.
