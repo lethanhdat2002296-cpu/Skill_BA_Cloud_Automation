@@ -677,3 +677,7 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User gửi mẫu FRS BBA-80/81/82 (Child Payment Template and Payment Schedule), yêu cầu gộp 149, 150, 151 bắt chước y chang mẫu.
 - Claude: dựng trên chính file mẫu (giữ header, footer, style, bảng); phần khung tiếng Anh như mẫu, nội dung tiếng Việt từ bản mới nhất trên Drive (151 bản 13/12); mã đánh liên tục US-001–003 (149, 150, 151), FR-001–010, BR-001–014, VAL-001–004, DATA-001–003, AC-001–018; thêm Related Items, Actors có System, Glossary gộp, Appendix 8.1 thông báo, 8.2 thông báo lỗi; bỏ câu treo OQ-01 ở DATA-001.
 - User duyệt → đưa file gộp lên Drive (cùng thư mục), giữ nguyên 3 file riêng; đồng bộ git.
+
+## BBA-149, BBA-150, BBA-151 và tài liệu gộp — bản tiếng Anh (14/12/2026)
+- User: dịch 4 tài liệu sang tiếng Anh. Claude: dịch trên file Word mới nhất (149, 150 từ Drive; 151 bản 13/12; tài liệu gộp 14/12), thay chữ theo đoạn, giữ định dạng và mã; không còn chữ tiếng Việt. Ghi chú: DATA-001 bản riêng BBA-149 còn câu "OQ-01" như bản VI.
+- User duyệt → đưa 4 file EN lên thư mục EN trên Drive (chưa có bản cũ); đồng bộ git (.EN.md, README).
