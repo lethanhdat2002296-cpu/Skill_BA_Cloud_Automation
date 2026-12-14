@@ -8,3 +8,11 @@
 - [2026-12-14] Bỏ mọi nội dung Sprint 7–10 khỏi bộ tài liệu S6; chỉ tập trung Sprint 6 — nguồn: user
 - [2026-12-14] Word xuất theo đúng file mẫu FRS S5 (header/footer DOTB, trang bìa, kiểu bảng) bằng projects/bba/templates/frs_docx.py — nguồn: user
 - [2026-12-14] Đã nhận comment US-003 (Apply New Logic): không nguồn nào ngoài 1 câu Plane; BR-010 là suy luận — chờ user chốt cách sửa
+- [2026-12-14] Danh sách cột trên Plane (School Fees, Meal, Transport…) chỉ để tham khảo, không làm căn cứ — nguồn: user
+- [2026-12-14] Báo cáo: mỗi dòng là một trẻ (thông tin trẻ) + cột các mục phí thuộc danh mục phí của báo cáo (danh mục A có a..e → báo cáo danh mục A hiển thị mục phí A trẻ phát sinh) — nguồn: user (comment BR-001)
+- [2026-12-14] Bộ lọc chỉ còn IC (bỏ tên, mã trẻ) — nguồn: user
+- [2026-12-14] Bỏ quy tắc che IC (BR-007 cũ) khỏi báo cáo. LƯU THAM KHẢO: BBA-512 (Plane, khách trả lời 04/11) — thu số đầy đủ, chứng từ tài chính hiển thị che còn 4 ký tự cuối; người được xem đầy đủ: Teacher, Admin, CD, Finance — nguồn: user
+- [2026-12-14] Dòng tổng / cột tổng không bắt buộc → OQ-05 — nguồn: user (comment FR-002 cũ)
+- [2026-12-14] Apply New Logic: khai báo trên hệ thống (Settings › Fees), phương án liên hệ DOTB để tham khảo — nguồn: user
+- [2026-12-14] FR-005 (phạm vi centre / legal entity) user duyệt; BR-004 user OK; US-004 giữ nguyên (chỉ sửa chỗ nhắc IC che / dòng tổng cho đồng nhất)
+- [2026-12-14] Phiên bản mặc định 1.0, ngày = ngày BA bắt đầu trên Excel (FRS-S6-15: 18/12/2026) — nguồn: user
