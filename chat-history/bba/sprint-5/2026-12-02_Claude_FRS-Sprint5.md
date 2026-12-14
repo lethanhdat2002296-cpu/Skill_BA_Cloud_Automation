@@ -685,3 +685,9 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 ## BBA-148 — bản tiếng Anh (14/12/2026)
 - User: dịch bản VI trên Drive sang tiếng Anh. Claude: dịch trên file Word bản 08/12, giữ định dạng và mã, bỏ tô vàng; giữ nguyên nhãn app và tên trường; OQ-04 (danh mục Mood), OQ-06 (sửa/xóa routine ngày trước) dịch nguyên như bản VI.
 - User duyệt → đưa file EN lên thư mục EN trên Drive; đồng bộ git (.EN.md, README).
+
+## BBA-115 — viết lại BR Skip option và hiển thị cho phụ huynh, bản tiếng Anh (14/12/2026)
+- User: review nhanh thay đổi 13/12; viết lại BR-010, BR-011 cho dễ hiểu rồi dịch sang tiếng Anh.
+- Claude: gộp chỉnh sửa của BA trên Drive (Người rà soát, bỏ Phụ lục B). User đưa câu chữ: Skip option = mức không chấm điểm, mặc định không tích; tách hiển thị cho phụ huynh thành 2 BR (chọn mức phụ huynh được xem; nội dung Display text, trống thì dùng tên mức).
+- User duyệt sửa thêm: bỏ BR "Chữ hiển thị" cũ trùng ý (dẫn chiếu chuyển sang BR mới), đánh số lại BR-001–011; bỏ đuôi "(+ show unrated to parents per brand)" ở tên tính năng; sửa thuật ngữ "Chi tiết thang chấm".
+- Đưa lên Drive: thay bản VI (tô vàng tích lũy), thêm bản EN vào thư mục EN; đồng bộ git (md, .EN.md, README).
