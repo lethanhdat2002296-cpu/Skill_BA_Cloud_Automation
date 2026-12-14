@@ -12,19 +12,19 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
-| 0.1 | 14/12/2026 | Business Analysis | Tạo tài liệu. ==Sửa theo review 14/12/2026: Các item liên quan theo file kế hoạch S6; định dạng theo mẫu FRS. Bỏ: các item ngoài Sprint 6.== | Chờ xác nhận |
+| 0.1 | 14/12/2026 | Business Analysis | Tạo tài liệu. | Chờ xác nhận |
 
 # 2. Mục tiêu và bối cảnh
 
-Nhân viên tuyển sinh và centre cần một lịch chung để xem lượt tham quan, Open Day, trial, sự kiện và ngày nghỉ lễ của centre, mở nhanh chi tiết và đặt lịch vào khung giờ còn trống (BBA-156). Lịch được lọc theo centre, người phụ trách (host) và loại (BBA-157). Ngày nghỉ lễ và sự kiện của centre (sự kiện, đóng cửa, diễn tập phòng cháy, đào tạo nhân viên, Learning Journey) được thêm, xem, sửa và huỷ ngay trên lịch, vì chúng ảnh hưởng tới khung giờ tham quan.
+Nhân viên tuyển sinh và centre cần một lịch chung để xem lượt tham quan, ==Open Day, trial, sự kiện và ngày nghỉ lễ của centre (BBA-156).== Lịch được lọc theo centre, người phụ trách (host) và loại (BBA-157). Ngày nghỉ lễ và sự kiện của centre (sự kiện, đóng cửa, diễn tập phòng cháy, đào tạo nhân viên, Learning Journey) được thêm, xem, sửa và huỷ ngay trên lịch, vì chúng ảnh hưởng tới khung giờ tham quan.
 
-Lịch dùng khung giờ (Slot) sinh từ Visit Slot Schedule (BBA-63), ==và việc huỷ Slot (BBA-65)==. Việc đặt, sửa, huỷ lượt tham quan thuộc FRS-S6-02 (BBA-158 và các item liên quan).
+Lịch dùng khung giờ (Slot) sinh từ Visit Slot Schedule (BBA-63), và việc huỷ Slot (BBA-65). Việc đặt, sửa, huỷ lượt tham quan thuộc FRS-S6-02 (BBA-158 và các item liên quan).
 
 # 3. Phạm vi
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Xem lịch theo Day / Week / Month / Agenda: Visit, Slot còn trống, Open Day, Trial, sự kiện, ngày nghỉ lễ, phân biệt theo màu loại; điều hướng Today / Prev / Next; tuân thủ khung hoạt động và vùng không đặt được (BBA-156). Mở chi tiết từ lịch và mở đặt lịch từ Slot (BBA-156). Thêm, xem, sửa, huỷ ngày nghỉ lễ và sự kiện của centre; nhập từ Excel; xuất theo kỳ (BBA-156). Lọc theo centre, host, loại (BBA-157). | Đặt, sửa, huỷ, dời lượt tham quan và ghi kết quả (BBA-158, BBA-160, BBA-161, BBA-162, BBA-164, BBA-165, BBA-168). Khả dụng và sức chứa Slot (BBA-159). Cấu hình Visit Slot Schedule và huỷ Slot (BBA-63, BBA-65). Tạo Open Day. Side panel Not confirmed / Needs reschedule / Waiting to book (2.4.1.03, Phase 2). Danh sách ngày nghỉ lễ quốc gia trong Shared lists (SRS Administration). Hồ sơ diễn tập (thời gian sơ tán, sĩ số, đánh giá) lưu ngoài hệ thống ở Phase 1 (BR-OPS-040). |
+| Xem lịch theo Day / Week / Month / Agenda: Visit, Slot còn trống, Open Day, Trial, sự kiện, ngày nghỉ lễ, phân biệt theo màu loại; điều hướng Today / Prev / Next; tuân thủ khung hoạt động và vùng không đặt được (BBA-156). Thêm, xem, sửa, huỷ ngày nghỉ lễ và sự kiện của centre; nhập từ Excel; xuất theo kỳ (BBA-156). Lọc theo centre, host, loại (BBA-157). | Đặt, sửa, huỷ, dời lượt tham quan và ghi kết quả (BBA-158, BBA-160, BBA-161, BBA-162, BBA-164, BBA-165, BBA-168). Khả dụng và sức chứa Slot (BBA-159). Cấu hình Visit Slot Schedule và huỷ Slot (BBA-63, BBA-65). Tạo Open Day. Side panel Not confirmed / Needs reschedule / Waiting to book (2.4.1.03, Phase 2). Danh sách ngày nghỉ lễ quốc gia trong Shared lists (SRS Administration). Hồ sơ diễn tập (thời gian sơ tán, sĩ số, đánh giá) lưu ngoài hệ thống ở Phase 1 (BR-OPS-040). |
 
 ## Các item liên quan
 
@@ -37,7 +37,7 @@ Lịch dùng khung giờ (Slot) sinh từ Visit Slot Schedule (BBA-63), ==và vi
 
 | Tác nhân | Phạm vi | Quyền / Trách nhiệm |
 |---|---|---|
-| Nhân viên tuyển sinh (CS / Enrolment), Principal / Centre Director | Centre được phân quyền. | Xem lịch, lọc, mở chi tiết, đặt lịch từ Slot theo quyền Book Visit. |
+| Nhân viên tuyển sinh (CS / Enrolment), Principal / Centre Director | Centre được phân quyền. | ==Xem lịch, lọc lịch.== |
 | Centre Director, Centre Admin | Centre của mình. | Tạo mọi loại sự kiện, kể cả Centre closure; sửa, huỷ, nhập, xuất sự kiện. |
 | Teacher | Lớp của mình. | Xem lịch; tạo Event, Learning journey, Other cho lớp của mình (BR-OPS-035). |
 | HQ Admin | Toàn hệ thống. | Quản lý danh sách ngày nghỉ lễ theo country; mọi quyền trên lịch. |
@@ -48,7 +48,6 @@ Lịch dùng khung giờ (Slot) sinh từ Visit Slot Schedule (BBA-63), ==và vi
 | **Module** | **Tính năng** | **Mô tả** | **User Story** |
 |---|---|---|---|
 | **Visit calendar** | Xem lịch theo Day / Week / Month / Agenda | Hiển thị các loại mục theo màu, điều hướng ngày, khung hoạt động. | US-001 · BBA-156 |
-| **Visit calendar** | Mở chi tiết và đặt lịch từ lịch | Mở Visit, Open Day, Trial, sự kiện; mở đặt lịch từ Slot. | US-002 · BBA-156 |
 | **Visit calendar** | Quản lý ngày nghỉ lễ và sự kiện | Thêm, xem, sửa, huỷ; nhập Excel; xuất; hiển thị cho phụ huynh. | US-003 · BBA-156 |
 | **Visit calendar** | Lọc lịch | Lọc theo centre, host, loại. | US-004 · BBA-157 |
 
@@ -71,9 +70,9 @@ Là nhân viên tuyển sinh, tôi muốn xem lịch theo ngày, tuần, tháng 
 ### Functional Flow - Main
 1\. Người dùng mở Visit calendar. Hệ thống mở chế độ mặc định ở ngày hiện tại cho các centre trong phạm vi người dùng (FR-001, BR-001).
 
-2\. Hệ thống tải các mục trong khoảng đang xem: Visit (ngày giờ, centre, host, trạng thái), Slot còn trống, Open Day, Trial, sự kiện, ngày nghỉ lễ (FR-002, BR-002, BR-003).
+2\. Hệ thống tải các mục trong khoảng đang xem: Visit (ngày giờ, centre, host, trạng thái), Slot còn trống, Open Day, Trial, sự kiện, ngày nghỉ lễ ==(FR-002, BR-002).==
 
-3\. Hệ thống tô màu theo loại mục và đánh dấu vùng ngoài khung hoạt động, vùng nghỉ lễ / sự kiện loại trừ Slot (FR-002, FR-004, BR-004, BR-005).
+3\. Hệ thống tô màu theo loại mục và đánh dấu vùng ngoài khung hoạt động, vùng nghỉ lễ / sự kiện loại trừ Slot ==(FR-002, FR-004, BR-004, BR-005, BR-014).==
 
 4\. Người dùng đổi chế độ Day / Week / Month / Agenda hoặc chọn Today / Prev / Next. Hệ thống tải lại khoảng ngày tương ứng (FR-001, FR-003).
 
@@ -87,10 +86,10 @@ Là nhân viên tuyển sinh, tôi muốn xem lịch theo ngày, tuần, tháng 
 | BR ID | Quy tắc |
 |---|---|
 | BR-001 | Lịch chỉ hiển thị dữ liệu của centre trong phạm vi người dùng. |
-| BR-002 | Slot chỉ hiển thị là còn trống khi Slot đang active, hợp lệ, không bị loại trừ và còn sức chứa (SRS CRM 4.1). Slot Pending approve hoặc Canceled không nhận đặt lịch (BBA-65). |
-| BR-003 | Open Day hiển thị như một sự kiện; mỗi người tham dự có kết quả riêng, không coi là một Visit chung (SRS CRM 4.1, BR-CRM-033). Trial hiển thị tách khỏi Visit thường và giữ liên kết Trial; SRS CRM xếp Trial session vào Phase 2 (OQ-03). |
-| BR-004 | Mỗi loại mục có một màu: Visit, Trial, Open Day, sự kiện, ngày nghỉ lễ (Plane BBA-156). Trial dùng cùng quy ước màu trạng thái với Visit. Bảng màu cụ thể theo OQ-02. |
-| BR-005 | Ngày nghỉ lễ áp theo country; sự kiện áp theo một hoặc nhiều centre (SRS CRM). Ngày nghỉ lễ loại trừ Slot khi Visit Slot Schedule bật Exclude public holidays (BBA-63). Lịch thể hiện vùng ngoài khung hoạt động và vùng bị loại trừ là không đặt được. |
+| BR-002 | Calendar chỉ hiển thị còn trống khi Slot đang active, hợp lệ, không bị loại trừ và còn trống. Calendar không hiển thị trạng thái Pending approve hoặc Canceled lên (BBA-65). |
+| BR-004 | Mỗi loại mục có một màu: Visit, Trial, Open Day, sự kiện, ngày nghỉ lễ (Plane BBA-156). Trial dùng cùng quy ước màu trạng thái với Visit. |
+| BR-005 | ==Ngày nghỉ lễ áp theo country; sự kiện áp theo một hoặc nhiều centre. Ngày nghỉ lễ loại trừ Slot khi Visit Slot Schedule bật Exclude public holidays (BBA-63).== |
+| BR-014 | ==Lịch thể hiện vùng ngoài khung hoạt động của centre và vùng bị loại trừ (ngày nghỉ lễ theo BR-005) là vùng không đặt được (Plane BBA-156).== |
 
 ### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
@@ -105,12 +104,12 @@ Là nhân viên tuyển sinh, tôi muốn xem lịch theo ngày, tuần, tháng 
 ### UI Components / Field Specification
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Chế độ xem | Nhóm nút | — | Theo OQ-04 | FR-001 | Day, Week, Month, Agenda. |
+| Chế độ xem | Nhóm nút | — | — | FR-001 | Day, Week, Month, Agenda. |
 | Today / Prev / Next | Nút | — | Today = ngày hiện tại | FR-003 | Chuyển khoảng ngày theo chế độ đang xem. |
-| Mục Visit | Thẻ trên lịch | — | — | BR-001 | Giờ, centre, host, trạng thái. Chọn để mở chi tiết (US-002). |
-| Slot còn trống | Ô trên lịch | — | — | BR-002 | Chọn để mở đặt lịch (US-002). |
-| Open Day / Trial / Sự kiện / Ngày nghỉ lễ | Thẻ trên lịch | — | — | BR-003, BR-004 | Màu theo loại. |
-| Vùng không đặt được | Nền mờ | — | — | BR-005 | Ngoài khung hoạt động, ngày nghỉ lễ, sự kiện loại trừ. |
+| Mục Visit | Thẻ trên lịch | — | — | BR-001 | ==Giờ, centre, host, trạng thái.== |
+| Slot còn trống | Ô trên lịch | — | — | BR-002 | ==Chỉ hiển thị Slot còn trống theo BR-002.== |
+| Open Day / Trial / Sự kiện / Ngày nghỉ lễ | Thẻ trên lịch | — | — | ==BR-004== | Màu theo loại. |
+| Vùng không đặt được | Nền mờ | — | — | ==BR-014== | ==Ngoài khung hoạt động, ngày nghỉ lễ bị loại trừ.== |
 
 ### Data and Audit
 | ID | Yêu cầu |
@@ -121,78 +120,12 @@ Là nhân viên tuyển sinh, tôi muốn xem lịch theo ngày, tuần, tháng 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-001 | Centre A có Visit, Slot còn trống, Open Day và ngày nghỉ lễ trong tuần. Người dùng có quyền centre A. | Mở lịch chế độ Week. | Lịch hiển thị đủ các mục trong tuần với màu theo loại. | FR-001, FR-002, BR-001, BR-004, DATA-001 |
-| AC-002 | Slot đã Booked, Slot Canceled và Slot còn chỗ cùng ngày. | Xem lịch ngày đó. | Chỉ Slot còn chỗ hiển thị là còn trống. | BR-002 |
-| AC-003 | Visit Slot Schedule bật Exclude public holidays và có ngày nghỉ lễ thứ Hai. | Xem tuần có ngày nghỉ lễ. | Ngày thứ Hai không có Slot còn trống và được đánh dấu không đặt được. | FR-004, BR-005 |
+| AC-002 | Slot đã Booked, Slot Canceled và Slot còn chỗ cùng ngày. | Xem lịch ngày đó. | ==Chỉ Slot còn chỗ hiển thị là còn trống; Slot Canceled không hiển thị trên lịch.== | BR-002 |
+| AC-003 | Visit Slot Schedule bật Exclude public holidays và có ngày nghỉ lễ thứ Hai. | Xem tuần có ngày nghỉ lễ. | Ngày thứ Hai không có Slot còn trống và được đánh dấu không đặt được. | ==FR-004, BR-005, BR-014== |
 | AC-004 | Đang xem Month tháng 12. | Chọn Next, rồi Today. | Lịch chuyển sang tháng 1, rồi về tháng chứa ngày hiện tại. | FR-003 |
 | AC-005 | Tuần đang xem không có mục nào. | Mở lịch. | Lịch trống và hiển thị thông báo không có lịch. | VAL-001 |
-| AC-006 | Có Open Day 3 người tham dự. | Xem lịch ngày Open Day. | Open Day hiển thị là một sự kiện, không hiển thị như một Visit. | BR-003 |
 
-## 6.2 BBA-156: US-002 - Mở chi tiết và đặt lịch từ lịch
-
-### User Story
-
-Là nhân viên tuyển sinh, tôi muốn chọn một mục trên lịch để mở chi tiết, hoặc chọn một Slot còn trống để đặt lịch, để xử lý ngay trên lịch.
-
-### Functional Requirements
-| FR ID | Yêu cầu chức năng |
-|---|---|
-| FR-005 | Hệ thống phải mở Visit Detail khi người dùng chọn một Visit trên lịch. |
-| FR-006 | Hệ thống phải mở màn quản lý người tham dự khi chọn Open Day, mở session khi chọn Trial, mở chi tiết khi chọn sự kiện. |
-| FR-007 | Hệ thống phải mở Book Visit với Slot đã chọn khi người dùng chọn Slot còn trống. |
-
-### Functional Flow - Main
-1\. Người dùng chọn một Visit trên lịch. Hệ thống mở Visit Detail; từ đó người dùng ghi kết quả hoặc dời lịch theo FRS-S6-02 (FR-005).
-
-2\. Người dùng chọn một Slot còn trống. Hệ thống mở Book Visit với centre, ngày giờ, loại visit và host lấy từ Slot (FR-007, BR-006, BR-007).
-
-### Functional Flow - Alternative
-1\. Chọn Open Day. Hệ thống mở màn quản lý người tham dự (FR-006, BR-003).
-
-2\. Chọn Trial. Hệ thống mở session đó với ngày giờ, lớp, host và Enquiry (FR-006).
-
-3\. Chọn sự kiện hoặc ngày nghỉ lễ. Hệ thống mở chi tiết sự kiện theo US-003 (FR-006).
-
-### Functional Flow - Exceptions
-1\. Slot không còn trống khi mở. Hệ thống báo Slot đã hết chỗ hoặc không còn nhận đặt lịch và tải lại lịch (VAL-002).
-
-### Business Rules
-| BR ID | Quy tắc |
-|---|---|
-| BR-006 | Visit mới thừa hưởng host của Slot; người đặt đổi hoặc thêm host được (BR-CRM-025). |
-| BR-007 | Khi đặt từ lịch, ô chọn phụ huynh hiển thị số Lead và Enquiry liên kết. Một Visit gia đình liên kết nhiều Enquiry chỉ khi tất cả thuộc cùng centre (BR-CRM-035). |
-
-### Validation Rules
-| VAL ID | Điều kiện | Phản hồi của hệ thống |
-|---|---|---|
-| VAL-002 | Slot đã Booked, hết sức chứa, Pending approve hoặc Canceled tại thời điểm người dùng chọn. | Không mở Book Visit. Hiển thị "Khung giờ này không còn nhận đặt lịch." và tải lại lịch. |
-
-### UI References
-| Mã màn hình / Phiên bản | Tham chiếu / Link |
-|---|---|
-| BBA-156: UI-US-002-01 - Mở Visit Detail / Book Visit từ lịch | Prototype: Visit Calendar, Visit Booking, Visit Detail (SRS CRM 4.1–4.3) |
-
-### UI Components / Field Specification
-| Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
-|---|---|---|---|---|---|
-| Visit trên lịch | Thẻ, chọn được | — | — | FR-005 | Mở Visit Detail. |
-| Slot còn trống | Ô, chọn được | — | — | FR-007, VAL-002 | Mở Book Visit với Slot đã chọn. |
-| Open Day / Trial / Sự kiện | Thẻ, chọn được | — | — | FR-006 | Mở màn tương ứng. |
-
-### Data and Audit
-| ID | Yêu cầu |
-|---|---|
-| DATA-002 | Truyền sang Book Visit: Slot ID, centre, ngày giờ, loại visit, host. Truyền sang Visit Detail: Visit ID. |
-
-### Acceptance Criteria
-| AC ID | Given | When | Then | Quy tắc liên quan |
-|---|---|---|---|---|
-| AC-007 | Lịch có Visit của Enquiry E1. | Chọn Visit. | Visit Detail của Visit đó mở ra. | FR-005, DATA-002 |
-| AC-008 | Slot 10:00 centre A, host H còn chỗ. | Chọn Slot. | Book Visit mở với centre A, 10:00, loại visit của Slot và host H. | FR-007, BR-006, DATA-002 |
-| AC-009 | Phụ huynh có hai Enquiry cùng centre A. | Đặt Visit gia đình từ Slot của centre A. | Hai Enquiry chọn được cho cùng một Visit; ô phụ huynh hiển thị số Lead và Enquiry liên kết. | BR-007 |
-| AC-010 | Slot vừa được người khác đặt hết chỗ. | Chọn Slot đó. | Book Visit không mở; hiển thị "Khung giờ này không còn nhận đặt lịch." và lịch tải lại. | VAL-002 |
-| AC-011 | Lịch có Open Day và Trial. | Chọn từng mục. | Open Day mở màn quản lý người tham dự; Trial mở session với ngày giờ, lớp, host, Enquiry. | FR-006 |
-
-## 6.3 BBA-156: US-003 - Quản lý ngày nghỉ lễ và sự kiện của centre
+## 6.2 BBA-156: US-003 - Quản lý ngày nghỉ lễ và sự kiện của centre
 
 ### User Story
 
@@ -201,14 +134,14 @@ Là Centre Director, tôi muốn thêm, xem, sửa và huỷ ngày nghỉ, sự 
 ### Functional Requirements
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-008 | Hệ thống phải cho tạo sự kiện với loại, tiêu đề, ngày giờ, centre, lớp, đối tượng và mô tả. |
+| FR-008 | Hệ thống phải cho tạo sự kiện với loại, tiêu đề, ngày giờ, brand ,centre, lớp, đối tượng và mô tả |
 | FR-009 | Hệ thống phải cho sửa mọi trường của sự kiện tới ngày diễn ra, và huỷ sự kiện có lý do. |
 | FR-010 | Hệ thống phải tự tạo ngày nghỉ lễ từ danh sách HQ Admin đặt theo country. |
 | FR-011 | Hệ thống phải cho tải mẫu Excel, nhập sự kiện có báo lỗi từng dòng, và xuất sự kiện trong kỳ đang lọc. |
-| FR-012 | Hệ thống phải hiển thị sự kiện có đối tượng phụ huynh trong Parents App và thông báo phụ huynh khi sự kiện được đăng, sửa hoặc huỷ. |
+| FR-012 | Hệ thống phải hiển thị sự kiện có đối tượng phụ huynh trong Parents App và thông báo phụ huynh khi sự kiện được đăng, sửa hoặc hủy. |
 
 ### Functional Flow - Main
-1\. Centre Director chọn thêm sự kiện trên lịch, chọn loại (Event, Centre closure, Fire drill, PTC, Learning journey, Other), nhập tiêu đề, ngày giờ, centre, lớp, đối tượng và mô tả (FR-008, BR-008, BR-009).
+1\. Centre Director chọn thêm sự kiện trên lịch, chọn loại (Event, Centre closure, Fire drill, PTC, Learning journey, Other), ==nhập tiêu đề, ngày giờ, brand, centre, lớp, đối tượng và mô tả (FR-008, BR-008, BR-009).==
 
 2\. Centre Director lưu. Hệ thống hiển thị sự kiện trên lịch; sự kiện có đối tượng phụ huynh hiển thị trong Parents App và phụ huynh trong đối tượng nhận thông báo (FR-012, BR-012).
 
@@ -230,7 +163,7 @@ Là Centre Director, tôi muốn thêm, xem, sửa và huỷ ngày nghỉ, sự 
 | BR ID | Quy tắc |
 |---|---|
 | BR-008 | Teacher tạo Event, Learning journey, Other cho lớp của mình. Centre Director và Centre Admin tạo mọi loại cho centre của mình. HQ Admin quản lý ngày nghỉ lễ (BR-OPS-035). Chỉ Centre Director, Centre Admin và HQ Admin tạo Centre closure (BR-OPS-036). |
-| BR-009 | Sinh nhật, ngày nghỉ lễ và lượt tham quan được tạo tự động, không nhập tay (BR-OPS-037). Mỗi sự kiện chọn đối tượng trước khi lưu: chỉ nhân viên, hoặc nhân viên và phụ huynh. Đào tạo nhân viên không có loại riêng trong SRS (OQ-01). |
+| BR-009 | Sinh nhật, ngày nghỉ lễ và lượt tham quan được tạo tự động, không nhập tay (BR-OPS-037). Mỗi sự kiện chọn đối tượng trước khi lưu: chỉ nhân viên, hoặc nhân viên và phụ huynh. |
 | BR-010 | Sửa được mọi trường tới ngày diễn ra; Fire drill chỉ sửa ngày giờ. Sự kiện không bị xoá; "xoá" thực hiện bằng huỷ có lý do (SRS Daily Operations 3.1, 3.2). |
 | BR-011 | Fire drill là sự kiện loại Fire drill. Khoảng diễn tập là cài đặt, mặc định 3 tháng; centre quá khoảng bị gắn cờ và Centre Director được thông báo (BR-OPS-039). |
 | BR-012 | Sự kiện có đối tượng phụ huynh hiển thị trong Parents App. Phụ huynh trong đối tượng nhận thông báo in-app khi sự kiện hoặc ngày đóng cửa được đăng, sửa, huỷ. Sự kiện sinh nhật và sự kiện có đồ ăn hiển thị dị ứng của trẻ trong lớp (BR-OPS-038). |
@@ -253,6 +186,7 @@ Là Centre Director, tôi muốn thêm, xem, sửa và huỷ ngày nghỉ, sự 
 | Loại | Chọn một | Có | — | BR-008, VAL-003 | Event, Centre closure, Fire drill, PTC, Learning journey, Other; chỉ hiện loại người dùng được tạo. |
 | Tiêu đề | Văn bản | Có | Trống | VAL-003 | — |
 | Ngày giờ | Ngày, giờ bắt đầu / kết thúc | Có | — | VAL-003 | — |
+| Brand | ==Chọn== | ==—== | ==—== | ==FR-008== | ==Brand của sự kiện.== |
 | Centre | Chọn | Có | Centre đang xem | VAL-003 | Centre trong phạm vi người dùng. |
 | Lớp | Chọn nhiều | Không | — | BR-008 | Teacher chỉ chọn lớp của mình. |
 | Đối tượng | Chọn một | Có | — | BR-009, VAL-003 | Chỉ nhân viên / Nhân viên và phụ huynh. |
@@ -263,7 +197,7 @@ Là Centre Director, tôi muốn thêm, xem, sửa và huỷ ngày nghỉ, sự 
 ### Data and Audit
 | ID | Yêu cầu |
 |---|---|
-| DATA-003 | Lưu sự kiện: loại, tiêu đề, ngày giờ, centre, lớp, đối tượng, mô tả, trạng thái, lý do huỷ, người tạo / sửa / huỷ và thời điểm. Lưu ngày diễn tập gần nhất và kế tiếp theo centre. |
+| DATA-003 | ==Lưu sự kiện: loại, tiêu đề, ngày giờ, brand, centre, lớp, đối tượng, mô tả, trạng thái, lý do huỷ, người tạo / sửa / huỷ và thời điểm. Lưu ngày diễn tập gần nhất và kế tiếp theo centre.== |
 
 ### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
@@ -277,7 +211,7 @@ Là Centre Director, tôi muốn thêm, xem, sửa và huỷ ngày nghỉ, sự 
 | AC-018 | File nhập có 1 dòng thiếu ngày. | Tải file lên. | Dòng lỗi được liệt kê; không lưu dòng nào tới khi người dùng xác nhận. | FR-011, VAL-004 |
 | AC-019 | Sự kiện sinh nhật lớp K1 có trẻ dị ứng sữa. | Mở sự kiện. | Sự kiện hiển thị dị ứng của trẻ trong lớp. | BR-012 |
 
-## 6.4 BBA-157: US-004 - Lọc lịch theo centre, host và loại
+## 6.3 BBA-157: US-004 - Lọc lịch theo centre, host và loại
 
 ### User Story
 
@@ -333,36 +267,26 @@ Không có.
 | AC-021 | Lịch có Tour, Trial, Open day, Event, Holiday. | Lọc Loại = Event, Holiday. | Lịch chỉ hiển thị Event và Holiday; chế độ xem và tuần đang xem giữ nguyên. | FR-013, FR-014 |
 | AC-022 | Người dùng chỉ có quyền centre A. | Mở bộ lọc Centre. | Chỉ centre A có trong danh sách. | BR-013 |
 
-# 7. Câu hỏi mở
-
-| Mã câu hỏi | Cần quyết định |
-|---|---|
-| OQ-01 | Đào tạo nhân viên dùng loại nào? SRS Daily Operations chỉ có Event, Centre closure, Fire drill, PTC, Learning journey, Other. Hiện tài liệu xếp vào Other với đối tượng chỉ nhân viên, chờ BBA xác nhận hay thêm loại riêng. |
-| OQ-02 | Bảng màu theo loại mục và theo trạng thái Visit. Nguồn hiện có chỉ nêu phân biệt màu theo loại (Plane) và Trial dùng màu trạng thái như Visit. |
-| OQ-03 | Trial session trên lịch: SRS CRM xếp Phase 2, Plane BBA-156 liệt kê Trial trong Phase 1. Trial có hiển thị trên lịch Phase 1 không (Singapore không có luồng Trial trước ghi danh, BR-CRM-034)? |
-| OQ-04 | Chế độ xem mặc định khi mở lịch (Day, Week hay Month) và khung hoạt động lấy từ đâu (giờ hoạt động centre, BBA-491: Mon–Fri 07:00–19:00). |
-| OQ-05 | Sự kiện centre (Centre closure, Event) có loại trừ Slot tham quan không? BBA-63 v0.2 đã bỏ tuỳ chọn Exclude Event; BR-CRM-026 vẫn ghi ngày nghỉ lễ và sự kiện centre loại trừ Slot. |
-
-# 8. Thuật ngữ
+# 7. Thuật ngữ
 
 | Thuật ngữ | Định nghĩa trong FRS này |
 |---|---|
 | Slot | Khung giờ tham quan sinh từ Visit Slot Schedule (BBA-63). |
 | Host | Người phụ trách lượt tham quan, gán trên Slot và Visit. |
-| Open Day | Ngày hội tham quan của centre; mỗi người tham dự có kết quả riêng. |
+| Open Day | ==Ngày hội tham quan của centre.== |
 | Agenda | Chế độ xem dạng danh sách theo ngày. |
 | Centre closure | Ngày đóng cửa trên lịch, khác với đóng centre vĩnh viễn (SRS Administration). |
 | Khung hoạt động | Khoảng giờ centre nhận lịch; ngoài khoảng này không đặt được. |
 
-# 9. Phụ lục
+# 8. Phụ lục
 
-## 9.1 Loại mục trên lịch
+## 8.1 Loại mục trên lịch
 
 | Loại | Nguồn | Tạo bởi |
 |---|---|---|
 | Visit (tour, tour + trial) | Đặt lịch tham quan (BBA-158) | Người có quyền Book Visit |
-| Trial | Trial session (Phase 2 theo SRS CRM, OQ-03) | Từ Enquiry |
-| Open Day | ==Tạo Open Day (ngoài phạm vi tài liệu)== | Người có quyền |
+| Trial | ==Trial session (Phase 2 theo SRS CRM)== | Từ Enquiry |
+| Open Day | Tạo Open Day (ngoài phạm vi tài liệu) | Người có quyền |
 | Event, PTC, Learning journey, Other | US-003 | Teacher (lớp mình), Centre Director, Centre Admin |
 | Centre closure | US-003 | Centre Director, Centre Admin, HQ Admin |
 | Fire drill | US-003 | Centre Director |
