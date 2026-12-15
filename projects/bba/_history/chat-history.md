@@ -575,3 +575,7 @@
 ## 15/12/2026 — BBA-53: đối chiếu SRS
 **Hỏi:** Mày có check trong tài liệu SRS chưa ???
 **Đáp:** Chưa đọc trực tiếp (chỉ qua Phụ lục B BBA-53 và Flow). Đã đọc 13 file SRS v0.1 và cập nhật "Quy tắc người duyệt". Chung: người duyệt chỉ cấu hình ở Approval routes (BR-GEN-008, BR-ADM-018), SRS tối đa 2 cấp + ngưỡng tiền (BR-ADM-019) ↔ BBA-53 nhiều bước; một hộp duyệt + Finance approvals; CD chỉ giao quyền cho nhân viên centre mình (BR-ADM-016/017). Lệch: AP-08 (SRS CD → Finance cho loại Needs approval / BBA-524 Finance chỉ BBS / BBA-86 người gắn ngoài Finance); AP-12 credit note (SRS Finance ↔ BBA-524 Cluster Head); AP-13 refund (Finance ↔ Finance Super Admin); AP-05 (District Manager ↔ Cluster Head); AP-09 (SRS + Phụ lục B Finance 1 bước ↔ Flow 3 bước); AP-17, AP-18 (SRS: CD hoặc School Admin); AP-19 (BR-ADM-040 cài người duyệt ở Centre settings trái BR-ADM-018); AP-22 (SRS xoá Slot có Visit ↔ BBA-65 chỉ Slot chưa book). SRS không nhắc duyệt cho AP-23 → 26. Chưa commit HTML.
+
+## 15/12/2026 — BBA-53: chốt AP-08, AP-12, AP-13 theo BBA-524
+**Hỏi:** AP-08, AP-12, AP-13 theo BBA-524 nhé
+**Đáp:** AP-08: bắt đầu khi Loại giảm giá = BBS Discount, Finance duyệt một bước (bỏ vòng nhiều cấp và tiêu chí "người gắn ngoài Finance" của BBA-86; giữ timer Valid to → Ended và 3 thông báo của BBA-86). AP-12: Cluster Head. AP-13: Finance Super Admin, khác người lập. Quy tắc người duyệt ghi "Chốt theo BBA-524" và ghi rõ không theo SRS / BBA-86. ⚠ còn lại: BBA-86 cần sửa cho khớp; Cluster Head duyệt credit note ở Finance approvals hay My approvals. Chưa commit HTML.
