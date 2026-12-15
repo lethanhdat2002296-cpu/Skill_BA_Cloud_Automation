@@ -16,3 +16,6 @@
 - [2026-12-15] Thêm loại sự kiện Đào tạo nội bộ, dành riêng cho nhân viên (đối tượng cố định Chỉ nhân viên) — nguồn: user
 - [2026-12-15] Holiday có cấu hình riêng (danh mục theo Country, Brand, Centre; Import/Create/Edit/Delete/View), viết tài liệu riêng FRS_Danh_Muc_Holiday, không đưa vào FRS-S6-06 — nguồn: user (sếp)
 - [2026-12-15] User đã viết lại câu chữ FRS-S6-06 trên Drive và đánh lại số US (sự kiện = US-002, lọc = US-003); bản cập nhật lấy bản Drive làm gốc — nguồn: user (sửa trên Drive)
+- [2026-12-15] Slot bị ảnh hưởng = Slot đang hiển thị trên lịch (đã duyệt); Pending approve / Canceled không kiểm tra — nguồn: user
+- [2026-12-15] Sửa ngày sự kiện cũng kiểm tra lại Slot bị ảnh hưởng như khi tạo — nguồn: user. Khôi phục Slot đã huỷ khi đổi ngày: chờ user chọn giải pháp
+- [2026-12-15] Holiday cấp Centre cùng ý nghĩa Centre closure; quản lý cấp Centre theo quy tắc cũ (BR-OPS-036). Giới hạn 1.000 dòng / 100 / 500 ký tự: OK. Không lặp hằng năm. Mã tài liệu FRS_Holiday_Country_Brand_Centre: OK — nguồn: user
