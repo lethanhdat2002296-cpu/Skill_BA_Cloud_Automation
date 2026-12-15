@@ -27,3 +27,9 @@
 - Bỏ FR-010 (trùng hiển thị Holiday ở US-001), FR-017 (Staff training chỉ là Create thường), FR-012/BR-012/AC-019 (Parents App — scope web).
 - Bỏ Centre closure khỏi loại sự kiện (Holiday cấp Centre thay thế); bỏ trường Lớp (user bỏ ở FR-008).
 - BR-009: "tự động hiển thị" thay "tự tạo"; bỏ ngày nghỉ lễ khỏi BR-009.
+
+## 2026-12-15 — Sếp xác nhận: sửa ngày kiểm tra lại, KHÔNG khôi phục Slot
+- Sửa ngày sự kiện (vd. 01/01–03/01 → 01/01–04/01) → kiểm tra lại Slot bị ảnh hưởng trong khoảng mới, hỏi giữ/huỷ như khi tạo.
+- Slot đã huỷ do sự kiện giữ Canceled, không khôi phục (kể cả thu hẹp ngày hoặc huỷ sự kiện) — BR-020, AC-036, AC-037. Bỏ hướng C (Slot chờ khôi phục).
+- Áp dụng đồng nhất cho danh mục Holiday (BR-015 mới, BR-009 xoá Holiday không khôi phục; AC-017, AC-027 viết lại).
+- User xoá dòng lịch sử phiên bản trên Drive → không thêm dòng lịch sử cho các lần sửa trong v0.1.
