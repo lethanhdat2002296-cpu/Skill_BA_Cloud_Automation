@@ -20,3 +20,10 @@
 - [2026-12-15] Sửa ngày sự kiện cũng kiểm tra lại Slot bị ảnh hưởng như khi tạo — nguồn: user. Khôi phục Slot đã huỷ khi đổi ngày: chờ user chọn giải pháp
 - [2026-12-15] Holiday cấp Centre cùng ý nghĩa Centre closure; quản lý cấp Centre theo quy tắc cũ (BR-OPS-036). Giới hạn 1.000 dòng / 100 / 500 ký tự: OK. Không lặp hằng năm. Mã tài liệu FRS_Holiday_Country_Brand_Centre: OK — nguồn: user
 - [2026-12-15] Khôi phục Slot khi sự kiện / Holiday đổi ngày, đổi phạm vi, bị huỷ hoặc xoá: hướng C — hiển thị "Slot chờ khôi phục" (do chính sự kiện / Holiday đó huỷ, nay không còn trùng), người dùng chọn; Slot được chọn về Available, giữ mã Slot; kèm điều kiện (giờ chưa qua, schedule Active, không bị loại trừ khác, không trùng Slot) — nguồn: user chọn
+
+## 2026-12-15 — FRS-S6-06 sửa theo comment trên Drive (9 comment)
+- Thêm loại Staff training trên lịch (màu riêng); coi Staff training = Đào tạo nội bộ (chờ user xác nhận).
+- FR chỉ mô tả tính năng; điều kiện/ràng buộc nằm ở BR/VAL (FR-009, FR-015, FR-016, FR-018 viết lại; BR-010, BR-015, BR-016, BR-018 bổ sung).
+- Bỏ FR-010 (trùng hiển thị Holiday ở US-001), FR-017 (Staff training chỉ là Create thường), FR-012/BR-012/AC-019 (Parents App — scope web).
+- Bỏ Centre closure khỏi loại sự kiện (Holiday cấp Centre thay thế); bỏ trường Lớp (user bỏ ở FR-008).
+- BR-009: "tự động hiển thị" thay "tự tạo"; bỏ ngày nghỉ lễ khỏi BR-009.
