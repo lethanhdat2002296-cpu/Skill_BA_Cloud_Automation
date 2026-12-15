@@ -555,3 +555,7 @@
 ## 15/12/2026 — BBA-53: làm tiếp quy trình duyệt AP-04 → AP-22
 **Hỏi:** ok làm tiếp AP-04 đến AP-22 đi
 **Đáp:** Bản nháp HTML có 19 quy trình duyệt kiểu SugarBPM: mỗi mục gồm sơ đồ (Start Event, Activity, Exclusive/Parallel Gateway, Change Field, Add Related Record, Wait, End / Send Message), bảng cài đặt từng thành phần, bảng đã lược bỏ so với Flow, điểm ⚠. Flow gốc gập lại dưới mỗi mục. Nguyên tắc lược: làn bỏ; kiểm tra màn hình bỏ; rẽ nhánh "không cần duyệt" chuyển vào tiêu chí Start Event; vòng lặp gửi lại → quy trình mới khi cập nhật; các bước Rejected gộp. Dùng Parallel ở AP-05 (2 Cluster Head), Add Related Record ở AP-04 (phí giữ chỗ MY), AP-13 (yêu cầu hoàn tiền mới khi thất bại), Wait ở AP-04 (nhắc trước 2 tuần), AP-20 (hẹn ngày phát hành). Chưa commit HTML.
+
+## 15/12/2026 — BBA-53: bỏ các quy trình liên quan Withdrawal
+**Hỏi:** Bỏ luôn các quy trình liên quan đến withdrawl đi
+**Đáp:** Bỏ AP-04 (tạm nghỉ), AP-10 (miễn phí giữ chỗ khi tạm nghỉ), AP-11 (miễn phạt báo trước khi rút học) — cùng AP-01→03 đã bỏ trước. Còn 16 quy trình: AP-05→09, AP-12→22. Giữ AP-13 hoàn tiền (rút học chỉ là một nguồn tạo yêu cầu). Chưa commit HTML.
