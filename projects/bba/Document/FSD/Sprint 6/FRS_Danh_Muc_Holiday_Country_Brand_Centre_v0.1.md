@@ -167,7 +167,7 @@ Là HQ Admin, tôi muốn tạo và sửa Holiday cho country, brand hoặc cent
 | BR-003 | HQ Admin tạo, sửa Holiday mọi cấp. Centre Director và Centre Admin chỉ tạo, sửa Holiday cấp Centre cho centre của mình. |
 | BR-004 | Trùng lặp: không có hai Holiday cùng tên (không phân biệt hoa thường), cùng cấp, cùng đối tượng áp dụng mà khoảng ngày giao nhau. Holiday khác tên trong cùng ngày được lưu kèm cảnh báo. |
 | BR-005 | Đến ngày không trước từ ngày; đến ngày để trống thì bằng từ ngày. Không tạo Holiday có từ ngày trước ngày hiện tại. Holiday đã hoặc đang diễn ra không đổi ngày và phạm vi áp dụng. |
-| BR-006 | Slot bị ảnh hưởng là Slot visit của các centre áp dụng (BR-002), có ngày trong khoảng Holiday, trừ Slot Pending approve hoặc Canceled. Chọn Không: Slot chuyển Canceled, người tạo Slot visit và người tạo Holiday nhận thông báo. Chọn Có: Slot giữ nguyên. Cùng cách xử lý với sự kiện trên lịch (FRS-S6-06, US-002). |
+| BR-006 | ==Slot bị ảnh hưởng là Slot visit đang hiển thị trên lịch (theo FRS-S6-06) của các centre áp dụng (BR-002), có ngày trong khoảng Holiday; Slot Pending approve hoặc Canceled không hiển thị trên lịch nên không được kiểm tra.== Chọn Không: Slot chuyển Canceled, người tạo Slot visit và người tạo Holiday nhận thông báo. Chọn Có: Slot giữ nguyên. Cùng cách xử lý với sự kiện trên lịch (FRS-S6-06, US-002). |
 | BR-007 | Holiday hiển thị trên lịch của các centre áp dụng; hiển thị trong Parents App khi bật Hiển thị cho phụ huynh. Schedule bật Exclude public holidays không sinh Slot còn trống trong ngày Holiday (BBA-63). |
 
 ### Validation Rules
@@ -358,10 +358,10 @@ Là HQ Admin, tôi muốn nhập nhiều Holiday từ file Excel, để khai bá
 
 | Thuật ngữ | Định nghĩa trong FRS này |
 |---|---|
-| Holiday | Ngày hoặc khoảng ngày nghỉ khai báo trong danh mục, áp cho một country, một brand hoặc một số centre. |
+| Holiday | Ngày hoặc khoảng ngày nghỉ khai báo trong danh mục, áp cho một country, một brand hoặc một số centre. ==Holiday cấp Centre cùng ý nghĩa với Centre closure; quyền quản lý cấp Centre theo quy tắc cũ của Centre closure (BR-OPS-036).== |
 | Cấp áp dụng | Country, Brand hoặc Centre. |
 | Áp dụng cộng dồn | Centre nhận Holiday của cả ba cấp chứa nó (BR-002). |
-| Slot bị ảnh hưởng | Slot visit của centre áp dụng có ngày trong khoảng Holiday (BR-006). |
+| Slot bị ảnh hưởng | ==Slot visit đang hiển thị trên lịch của centre áp dụng, có ngày trong khoảng Holiday (BR-006).== |
 
 # 8. Phụ lục
 
