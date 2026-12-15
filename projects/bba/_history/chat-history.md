@@ -539,3 +539,11 @@
 **Hỏi:** Cho phần change log thay đổi của BBA-72 để ghi ở đầu mục (Kiểm soát tài liệu).
 
 **Trả lời:** Đưa dòng change log (EN + VI) cho phiên bản 0.2, ngày 07/12/2026: vượt sĩ số thì chặn (BR-008, VAL-003, AC-009); lớp cũ đánh dấu trẻ đã chuyển kèm lớp mới (BR-009, AC-011); trường quyết định lên lớp, không tự động, trẻ ở lại được cả K2 / Infant / Playgroup (BR-011, AC-015). Chưa sửa file, chờ user tự ghi hoặc bảo cập nhật.
+
+## 15/12/2026 — BBA-53: còn nhớ không
+**Hỏi:** Mày còn nhớ đến BBA-53 không cái Approve
+**Đáp:** Còn: 2.8_Approval_Flows_Configuration_VI.md v0.1 (18/11), 5 FR, 6 OQ. Báo: máy phiên mới làm mất các bản nháp chưa commit (BPMN approval, HTML giao diện nháp, BBA-73 đánh số lại).
+
+## 15/12/2026 — BBA-53: Flow → Quy trình duyệt kiểu Camunda
+**Hỏi:** Gửi file BBA_approval_flows_diagrams.html + 2 ảnh Start Event (Module / Applies to / Criteria). Bỏ phần Withdraw. Flow chưa phải "quy trình duyệt"; quy trình cần điều kiện bắt đầu (vd. huỷ điểm danh bắt đầu khi xoá điểm danh) và tiêu chí; bắt chước Camunda làm thử.
+**Đáp:** Làm bản HTML nháp (frd-draft/BBA-53_quy-trinh-duyet_thu.html, chưa commit): bỏ AP-01→03 (giữ mã AP-04→22); thêm mục "Quy trình duyệt khác Flow thế nào" (4 phần: sự kiện bắt đầu, bước duyệt theo Approval routes, rẽ nhánh, kết quả) + màn mô phỏng Start Event cho AP-15; mỗi luồng có khung Sự kiện bắt đầu (Đối tượng · Bắt đầu khi · Tiêu chí, ⚠ điểm cần xác nhận). Thêm lựa chọn "Khi xoá / huỷ bản ghi" (SugarBPM không có). Chỉ lấy tiêu chí từ nội dung flow, chỗ chưa rõ để ⚠.
