@@ -509,13 +509,13 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157": {
-      "file_id": "1x86O3X-In0Bofsun10Vnz3hpu-xEZ_so",
-      "url": "https://drive.google.com/file/d/1x86O3X-In0Bofsun10Vnz3hpu-xEZ_so/view?usp=drivesdk",
+      "file_id": "1GA1ibx4cce5rETsy1EEdZJ5Kmhxewc5g",
+      "url": "https://drive.google.com/file/d/1GA1ibx4cce5rETsy1EEdZJ5Kmhxewc5g/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "d57fc23fea711da6ecb48ed56f298c2b564e812c45f128092805ca8ebc2bb23c",
-      "synced_at": "2026-12-11 13:01"
+      "source_sha256": "00005df12c9c71cb0ae12f57dea0966df98d4c6a622c14f312f4012c1d1ef1ba",
+      "synced_at": "2026-12-15 07:54"
     },
     "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
       "file_id": "13SlN4d_SuH5lYGzmCAdtMAxe5he4DdKD",
@@ -543,6 +543,24 @@
       "version": "1.0",
       "source_sha256": "57083a4410ed4b7a9a708cd89ecd32dfeddfe0aadccf6073a7d00011fcdfa007",
       "synced_at": "2026-12-11 12:51"
+    },
+    "FSD/Sprint 6/FRS_Danh_Muc_Holiday_Country_Brand_Centre": {
+      "file_id": "10cuDW0GZgbPknVMveeW7Nl98tHb2W6vO",
+      "url": "https://drive.google.com/file/d/10cuDW0GZgbPknVMveeW7Nl98tHb2W6vO/view?usp=drivesdk",
+      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
+      "title": "[FRS] Danh mục Holiday - Country, Brand, Centre_v0.1.docx",
+      "version": "",
+      "source_sha256": "c48e2e08c76f8157557edf0d6cf9b0a2fcaa7145e5b8d4b3e52b7e3145fb1b97",
+      "synced_at": "2026-12-15 07:54"
+    },
+    "FSD/Sprint 6/Mau_Nhap_Holiday.xlsx": {
+      "file_id": "129Lts6pGNBlTmG9L-i92pNScNbaXgaH6",
+      "url": "https://drive.google.com/file/d/129Lts6pGNBlTmG9L-i92pNScNbaXgaH6/view?usp=drivesdk",
+      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
+      "title": "Mau_Nhap_Holiday.xlsx",
+      "version": "",
+      "source_sha256": "13010f1e1ac2f3d36adf5723eee62040f101a07265e17738905fba66c2523475",
+      "synced_at": "2026-12-15 07:54"
     }
   },
   "folders_used": {
@@ -875,6 +893,7 @@
       "key": "FSD/Sprint 6/FRS-S6-15_Bao_Cao_Tai_Chinh_Cot_Loai_Phi_Dong_Va_Logic_Moi_BBA-187",
       "file_id": "132RxwgvIyt5ufnDNosTEteQuyb3hWE5E",
       "note": "bản v0.1 có 11 comment của user (14/12/2026) — trashed, thay bằng v1.0"
-    }
+    },
+    "2026-12-15: FRS-S6-06 thay bản 1x86O3X… (bỏ vào thùng rác) bằng 1GA1ibx…; thêm FRS Danh mục Holiday và Mau_Nhap_Holiday.xlsx"
   ]
 }
