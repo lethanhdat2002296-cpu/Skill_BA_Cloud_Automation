@@ -135,7 +135,6 @@ Là HQ Admin, tôi muốn tạo và sửa Holiday cho country, brand hoặc cent
 | FR-004 | Hệ thống phải cho tạo Holiday với tên, cấp áp dụng, country, brand, centre, từ ngày, đến ngày, hiển thị cho phụ huynh và ghi chú. |
 | FR-005 | Hệ thống phải cho sửa Holiday chưa diễn ra ở mọi trường; Holiday đã hoặc đang diễn ra chỉ sửa tên, ghi chú, hiển thị cho phụ huynh. |
 | FR-006 | Khi tạo Holiday, hoặc sửa ngày hay phạm vi áp dụng, hệ thống phải kiểm tra Slot visit bị ảnh hưởng, hiển thị danh sách và hỏi giữ hay huỷ Slot khi lưu. |
-| FR-011 | ==Khi người dùng lưu Holiday đã sửa ngày hoặc phạm vi áp dụng, hoặc xoá Holiday, hệ thống phải hiển thị danh sách Slot chờ khôi phục và cho người dùng chọn Slot cần khôi phục.== |
 
 ### Functional Flow - Main
 1\. Người dùng chọn Tạo mới, nhập tên, chọn cấp áp dụng và đối tượng áp dụng (country, brand hoặc centre), từ ngày, đến ngày, hiển thị cho phụ huynh, ghi chú (FR-004, BR-003).
@@ -153,7 +152,7 @@ Là HQ Admin, tôi muốn tạo và sửa Holiday cho country, brand hoặc cent
 
 2\. Chọn Có giữ Slot. Hệ thống giữ nguyên Slot và lưu Holiday; Holiday và Slot cùng hiển thị trong ngày (BR-006).
 
-3\. Sửa Holiday chưa diễn ra. Người dùng mở Holiday, sửa trường cần đổi. Nếu đổi ngày hoặc phạm vi áp dụng, hệ thống kiểm tra lại Slot bị ảnh hưởng theo bước 3, 4 (FR-005, FR-006). ==Nếu Holiday trước đó đã làm huỷ Slot và các Slot này không còn trong khoảng ngày hoặc phạm vi mới, khi lưu hệ thống hiển thị danh sách Slot chờ khôi phục (FR-011, BR-013, BR-014).==
+3\. Sửa Holiday chưa diễn ra. Người dùng mở Holiday, sửa trường cần đổi. Nếu đổi ngày hoặc phạm vi áp dụng, hệ thống kiểm tra lại Slot bị ảnh hưởng theo bước 3, 4 (FR-005, FR-006). ==Slot đã huỷ trước đó giữ Canceled (BR-015).==
 
 4\. Sửa Holiday đã hoặc đang diễn ra. Hệ thống khoá các trường ngày và phạm vi áp dụng; chỉ cho sửa tên, ghi chú, hiển thị cho phụ huynh (FR-005, BR-005).
 
@@ -168,10 +167,9 @@ Là HQ Admin, tôi muốn tạo và sửa Holiday cho country, brand hoặc cent
 | BR-003 | HQ Admin tạo, sửa Holiday mọi cấp. Centre Director và Centre Admin chỉ tạo, sửa Holiday cấp Centre cho centre của mình. |
 | BR-004 | Trùng lặp: không có hai Holiday cùng tên (không phân biệt hoa thường), cùng cấp, cùng đối tượng áp dụng mà khoảng ngày giao nhau. Holiday khác tên trong cùng ngày được lưu kèm cảnh báo. |
 | BR-005 | Đến ngày không trước từ ngày; đến ngày để trống thì bằng từ ngày. Không tạo Holiday có từ ngày trước ngày hiện tại. Holiday đã hoặc đang diễn ra không đổi ngày và phạm vi áp dụng. |
-| BR-006 | ==Slot bị ảnh hưởng là Slot visit đang hiển thị trên lịch (theo FRS-S6-06) của các centre áp dụng (BR-002), có ngày trong khoảng Holiday; Slot Pending approve hoặc Canceled không hiển thị trên lịch nên không được kiểm tra.== Chọn Không: Slot chuyển Canceled, người tạo Slot visit và người tạo Holiday nhận thông báo. Chọn Có: Slot giữ nguyên. Cùng cách xử lý với sự kiện trên lịch (FRS-S6-06, US-002). |
+| BR-006 | Slot bị ảnh hưởng là Slot visit đang hiển thị trên lịch (theo FRS-S6-06) của các centre áp dụng (BR-002), có ngày trong khoảng Holiday; Slot Pending approve hoặc Canceled không hiển thị trên lịch nên không được kiểm tra. Chọn Không: Slot chuyển Canceled, người tạo Slot visit và người tạo Holiday nhận thông báo. Chọn Có: Slot giữ nguyên. Cùng cách xử lý với sự kiện trên lịch (FRS-S6-06, US-002). |
 | BR-007 | Holiday hiển thị trên lịch của các centre áp dụng; hiển thị trong Parents App khi bật Hiển thị cho phụ huynh. Schedule bật Exclude public holidays không sinh Slot còn trống trong ngày Holiday (BBA-63). |
-| BR-013 | ==Slot chờ khôi phục là Slot đã chuyển Canceled do chính Holiday này (không gồm Slot huỷ thủ công theo BBA-65) và nay không còn nằm trong khoảng ngày hoặc phạm vi áp dụng của Holiday. Slot chỉ được khôi phục khi: giờ của Slot chưa qua; Visit Slot Schedule sinh ra Slot vẫn Active; ngày của Slot không bị Holiday hoặc sự kiện khác loại trừ; không có Slot khác trùng giờ (BBA-63). Slot không đủ điều kiện vẫn hiển thị trong danh sách, bị khoá và kèm lý do.== |
-| BR-014 | ==Khôi phục là chuyển Slot từ Canceled về Available, giữ nguyên mã Slot, ngày giờ, host và loại visit; không tạo Slot mới. Danh sách mặc định không chọn Slot nào; chỉ Slot người dùng chọn được khôi phục. Người tạo Slot visit nhận thông báo; lịch sử Slot ghi lần khôi phục và Holiday liên quan.== |
+| BR-015 | ==Slot đã chuyển Canceled do Holiday không được khôi phục, kể cả khi Holiday đổi ngày, đổi phạm vi áp dụng hoặc bị xoá. Cùng cách xử lý với sự kiện trên lịch (FRS-S6-06).== |
 
 ### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
@@ -200,13 +198,12 @@ Là HQ Admin, tôi muốn tạo và sửa Holiday cho country, brand hoặc cent
 | Hiển thị cho phụ huynh | Công tắc | — | Bật | BR-007 | Bật: Holiday hiển thị trong Parents App. |
 | Ghi chú | Văn bản nhiều dòng, tối đa 500 ký tự | Không | Trống | — | — |
 | Slot bị ảnh hưởng | Danh sách | — | Ẩn khi không có Slot | FR-006, BR-006 | Centre, ngày giờ, loại visit, host, trạng thái. |
-| ==Slot chờ khôi phục== | ==Danh sách có ô chọn== | — | ==Ẩn khi không có Slot; mặc định không chọn== | ==FR-011, BR-013== | ==Centre, ngày giờ, loại visit, host; Slot không đủ điều kiện bị khoá kèm lý do.== |
 | Thông báo giữ Slot | Hộp thoại, nút Có / Không | — | — | BR-006 | "Bạn có muốn giữ các slot visit này lại không?" |
 
 ### Data and Audit
 | ID | Yêu cầu |
 |---|---|
-| DATA-002 | Lưu Holiday: tên, cấp áp dụng, country, brand, danh sách centre, từ ngày, đến ngày, hiển thị cho phụ huynh, ghi chú, người tạo, người sửa, thời điểm. Ghi lịch sử mỗi lần tạo, sửa với giá trị cũ và mới. Ghi nhận lựa chọn giữ hoặc huỷ Slot, danh sách Slot bị huỷ, người chọn, thời điểm. ==Với mỗi Slot bị huỷ do Holiday, lưu Holiday gây huỷ. Ghi nhận lần khôi phục Slot: Slot, Holiday liên quan, người chọn, thời điểm.== |
+| DATA-002 | Lưu Holiday: tên, cấp áp dụng, country, brand, danh sách centre, từ ngày, đến ngày, hiển thị cho phụ huynh, ghi chú, người tạo, người sửa, thời điểm. Ghi lịch sử mỗi lần tạo, sửa với giá trị cũ và mới. Ghi nhận lựa chọn giữ hoặc huỷ Slot, danh sách Slot bị huỷ, người chọn, thời điểm. ==Với mỗi Slot bị huỷ do Holiday, lưu Holiday gây huỷ.== |
 
 ### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
@@ -215,7 +212,7 @@ Là HQ Admin, tôi muốn tạo và sửa Holiday cho country, brand hoặc cent
 | AC-007 | Centre Small Wonder Tampines có 2 Slot visit Available ngày 10/4. | HQ Admin tạo Holiday 10/4 cấp Centre Small Wonder Tampines. | Danh sách hiển thị 2 Slot bị ảnh hưởng; khi lưu, hiển thị "Bạn có muốn giữ các slot visit này lại không?". | FR-006, BR-006 |
 | AC-008 | Như AC-007. | Chọn Không. | Holiday được lưu; 2 Slot chuyển Canceled; người tạo Slot visit và người tạo Holiday nhận thông báo. | BR-006, DATA-002 |
 | AC-009 | Như AC-007. | Chọn Có. | Holiday được lưu; 2 Slot giữ Available; lịch ngày 10/4 hiển thị Holiday và 2 Slot. | BR-006 |
-| AC-027 | ==Holiday 10/4 đến 11/4 cấp Centre Small Wonder Tampines đã làm huỷ 2 Slot ngày 10/4, các Slot còn đủ điều kiện.== | ==Sửa Holiday thành 11/4 và lưu.== | ==Danh sách Slot chờ khôi phục hiển thị 2 Slot ngày 10/4, chưa chọn. Chọn 1 Slot: Slot đó về Available, Slot còn lại giữ Canceled; người tạo Slot visit nhận thông báo.== | FR-011, BR-013, BR-014, DATA-002 |
+| AC-027 | ==Holiday 10/4 cấp Centre Small Wonder Tampines đã làm huỷ 2 Slot ngày 10/4. Centre có 1 Slot visit Available ngày 11/4.== | ==Sửa Holiday thành 10/4 đến 11/4 và lưu.== | ==Danh sách Slot bị ảnh hưởng hiển thị Slot ngày 11/4 và hỏi giữ Slot; 2 Slot ngày 10/4 giữ Canceled, không có trong danh sách.== | ==FR-006, BR-006, BR-015== |
 | AC-010 | Đã có Holiday "New Year's Day" 01/1 cấp Country Singapore. | Tạo thêm "new year's day" 01/1 cấp Country Singapore. | Không lưu; hiển thị "Holiday này đã tồn tại." | BR-004, VAL-005 |
 | AC-011 | Centre Director centre Small Wonder Tampines. | Chọn cấp áp dụng. | Chỉ có cấp Centre và chỉ chọn được centre Small Wonder Tampines. | BR-003, VAL-006 |
 | AC-012 | Holiday 01/1 đã qua. | Mở Sửa. | Từ ngày, đến ngày, cấp và đối tượng áp dụng bị khoá; sửa được tên, ghi chú, hiển thị cho phụ huynh. | FR-005, BR-005 |
@@ -235,9 +232,9 @@ Là HQ Admin, tôi muốn xoá Holiday tạo nhầm khi chưa tới ngày, để
 | FR-007 | Hệ thống phải cho xoá Holiday chưa diễn ra sau khi người dùng xác nhận. |
 
 ### Functional Flow - Main
-1\. Người dùng chọn Xoá ở một Holiday chưa diễn ra. Hệ thống hiển thị "Bạn có chắc muốn xoá Holiday <tên>?" (FR-007, BR-008). ==Nếu Holiday đã làm huỷ Slot, hộp thoại hiển thị thêm danh sách Slot chờ khôi phục để người dùng chọn (FR-011, BR-009).==
+1\. Người dùng chọn Xoá ở một Holiday chưa diễn ra. Hệ thống hiển thị "Bạn có chắc muốn xoá Holiday <tên>?" (FR-007, BR-008).
 
-2\. Người dùng xác nhận. Hệ thống xoá Holiday khỏi danh mục và khỏi lịch các centre áp dụng, ==khôi phục các Slot đã chọn,== ghi lịch sử (BR-008, BR-009, DATA-003).
+2\. Người dùng xác nhận. Hệ thống xoá Holiday khỏi danh mục và ==khỏi lịch các centre áp dụng và ghi lịch sử. Slot đã huỷ do Holiday giữ Canceled (BR-008, BR-009, DATA-003).==
 
 ### Functional Flow - Alternative
 1\. Người dùng chọn Huỷ ở hộp thoại xác nhận. Hệ thống đóng hộp thoại, không xoá.
@@ -249,7 +246,7 @@ Là HQ Admin, tôi muốn xoá Holiday tạo nhầm khi chưa tới ngày, để
 | BR ID | Quy tắc |
 |---|---|
 | BR-008 | Chỉ xoá Holiday có từ ngày sau ngày hiện tại; quyền xoá theo BR-003. Holiday bị xoá không còn trên danh mục và lịch, vẫn còn trong lịch sử. |
-| BR-009 | ==Khi xoá Holiday đã làm huỷ Slot, mọi Slot đó trở thành Slot chờ khôi phục và được xử lý theo BR-013, BR-014.== |
+| BR-009 | ==Khi xoá Holiday đã làm huỷ Slot, các Slot đó giữ Canceled, không được khôi phục (BR-015).== |
 
 ### Validation Rules
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
@@ -265,20 +262,19 @@ Là HQ Admin, tôi muốn xoá Holiday tạo nhầm khi chưa tới ngày, để
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Xoá | Nút | — | Ẩn với Holiday đã hoặc đang diễn ra | BR-008, VAL-007 | Mở hộp thoại xác nhận. |
-| Xác nhận xoá | Hộp thoại, nút Xoá / Huỷ | — | — | FR-007 | "Bạn có chắc muốn xoá Holiday <tên>?" ==Kèm danh sách Slot chờ khôi phục nếu có (BR-009).== |
+| Xác nhận xoá | Hộp thoại, nút Xoá / Huỷ | — | — | FR-007 | "Bạn có chắc muốn xoá Holiday <tên>?" |
 
 ### Data and Audit
 | ID | Yêu cầu |
 |---|---|
-| DATA-003 | Ghi lịch sử xoá: Holiday, người xoá, thời điểm. ==Ghi nhận Slot được khôi phục khi xoá như DATA-002.== |
+| DATA-003 | ==Ghi lịch sử xoá: Holiday, người xoá, thời điểm.== |
 
 ### Acceptance Criteria
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-015 | Holiday 10/4 chưa diễn ra. | HQ Admin chọn Xoá, xác nhận. | Holiday không còn trên danh mục và lịch; lịch sử ghi lần xoá. | FR-007, BR-008, DATA-003 |
 | AC-016 | Holiday 01/1 đã qua. | Mở danh mục. | Holiday 01/1 không có nút Xoá. | BR-008, VAL-007 |
-| AC-017 | Holiday 10/4 đã làm 2 Slot chuyển Canceled. | ==Xoá Holiday 10/4, chọn khôi phục cả 2 Slot, xác nhận.== | ==Holiday bị xoá; 2 Slot về Available, giữ nguyên mã Slot; người tạo Slot visit nhận thông báo.== | ==FR-011, BR-009, BR-014== |
-| AC-028 | ==Như AC-017, nhưng giờ của 1 Slot đã qua.== | ==Xoá Holiday 10/4.== | ==Slot đã qua giờ hiển thị bị khoá với lý do "Giờ của Slot đã qua"; chỉ chọn được Slot còn lại.== | BR-013 |
+| AC-017 | Holiday 10/4 đã làm 2 Slot chuyển Canceled. | ==Xoá Holiday 10/4, xác nhận.== | ==Holiday bị xoá; hộp thoại không hiển thị lựa chọn khôi phục; 2 Slot giữ Canceled.== | ==FR-007, BR-009, BR-015== |
 
 ## 6.4 Holiday: US-004 - Nhập Holiday từ Excel
 
@@ -364,11 +360,10 @@ Là HQ Admin, tôi muốn nhập nhiều Holiday từ file Excel, để khai bá
 
 | Thuật ngữ | Định nghĩa trong FRS này |
 |---|---|
-| Holiday | Ngày hoặc khoảng ngày nghỉ khai báo trong danh mục, áp cho một country, một brand hoặc một số centre. ==Holiday cấp Centre cùng ý nghĩa với Centre closure; quyền quản lý cấp Centre theo quy tắc cũ của Centre closure (BR-OPS-036).== |
+| Holiday | Ngày hoặc khoảng ngày nghỉ khai báo trong danh mục, áp cho một country, một brand hoặc một số centre. Holiday cấp Centre cùng ý nghĩa với Centre closure; quyền quản lý cấp Centre theo quy tắc cũ của Centre closure (BR-OPS-036). |
 | Cấp áp dụng | Country, Brand hoặc Centre. |
 | Áp dụng cộng dồn | Centre nhận Holiday của cả ba cấp chứa nó (BR-002). |
-| ==Slot chờ khôi phục== | ==Slot đã bị huỷ do Holiday, nay không còn trùng sau khi Holiday đổi ngày, đổi phạm vi hoặc bị xoá (BR-013).== |
-| Slot bị ảnh hưởng | ==Slot visit đang hiển thị trên lịch của centre áp dụng, có ngày trong khoảng Holiday (BR-006).== |
+| Slot bị ảnh hưởng | Slot visit đang hiển thị trên lịch của centre áp dụng, có ngày trong khoảng Holiday (BR-006). |
 
 # 8. Phụ lục
 
