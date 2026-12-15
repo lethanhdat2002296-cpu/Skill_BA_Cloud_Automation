@@ -153,6 +153,7 @@ Là Centre Director, tôi muốn thêm, xem, sửa và hủy các sự kiện ng
 | FR-015 | ==Khi người dùng tạo sự kiện thủ công hoặc sửa ngày của sự kiện, hệ thống phải kiểm tra các Slot visit đang hiển thị trên lịch, cùng ngày, cùng centre với sự kiện.== Nếu có, hệ thống hiển thị danh sách Slot bị ảnh hưởng; nếu không có, hệ thống không hiển thị. |
 | FR-016 | Khi người dùng lưu sự kiện có Slot bị ảnh hưởng, hệ thống phải hiển thị thông báo "Bạn có muốn giữ các slot visit này lại không?" và xử lý Slot theo lựa chọn của người dùng. |
 | FR-017 | Hệ thống phải cho phép tạo sự kiện loại Đào tạo nội bộ, dành riêng cho nhân viên. |
+| FR-018 | ==Khi người dùng lưu sự kiện đã sửa ngày hoặc hủy sự kiện, hệ thống phải hiển thị danh sách Slot chờ khôi phục và cho người dùng chọn Slot cần khôi phục.== |
 
 ### Functional Flow - Main
 
@@ -180,6 +181,10 @@ Là Centre Director, tôi muốn thêm, xem, sửa và hủy các sự kiện ng
 
 6\. ==Centre Director sửa ngày của sự kiện. Hệ thống kiểm tra lại Slot bị ảnh hưởng trong khoảng ngày mới và xử lý như bước 2, 3 của luồng chính (FR-015, FR-016, BR-015).==
 
+7\. ==Khôi phục Slot khi sửa ngày. Nếu sự kiện trước đó đã làm hủy Slot và các Slot này không còn nằm trong khoảng ngày mới, khi lưu hệ thống hiển thị danh sách Slot chờ khôi phục. Centre Director chọn Slot cần khôi phục; hệ thống chuyển các Slot đã chọn về Available và gửi thông báo cho người tạo Slot visit (FR-018, BR-018, BR-019).==
+
+8\. ==Khôi phục Slot khi hủy sự kiện. Khi Centre Director hủy sự kiện đã làm hủy Slot, hộp thoại hủy hiển thị danh sách Slot chờ khôi phục và xử lý như bước 7 (FR-018, BR-018, BR-019).==
+
 ### Functional Flow - Exceptions
 
 1\. Thiếu trường bắt buộc hoặc người dùng không có quyền tạo loại đã chọn. Hệ thống không lưu và báo lỗi (VAL-003).
@@ -195,6 +200,8 @@ Là Centre Director, tôi muốn thêm, xem, sửa và hủy các sự kiện ng
 | BR-015 | ==Slot bị ảnh hưởng là Slot visit đang hiển thị trên lịch (BR-002) của centre có sự kiện, có ngày nằm trong khoảng ngày của sự kiện. Slot Pending approve hoặc Canceled không hiển thị trên lịch nên không được kiểm tra. Hệ thống kiểm tra khi người dùng tạo sự kiện thủ công và khi sửa ngày của sự kiện.== |
 | BR-016 | Nếu người dùng chọn Không, các Slot bị ảnh hưởng chuyển sang Canceled và hệ thống gửi thông báo cho người tạo Slot visit và người tạo sự kiện. Nếu người dùng chọn Có, các Slot giữ nguyên trạng thái và lịch hiển thị cả sự kiện lẫn Slot trong cùng ngày. |
 | BR-017 | Đào tạo nội bộ là loại sự kiện dành riêng cho nhân viên. Đối tượng luôn là Chỉ nhân viên; sự kiện không xuất hiện trong Parents App và phụ huynh không nhận thông báo. Teacher không tạo được loại này (BR-008). |
+| BR-018 | ==Slot chờ khôi phục là Slot đã chuyển Canceled do chính sự kiện này (không gồm Slot hủy thủ công theo BBA-65) và nay không còn nằm trong khoảng ngày của sự kiện. Slot chỉ được khôi phục khi: giờ của Slot chưa qua; Visit Slot Schedule sinh ra Slot vẫn Active; ngày của Slot không bị Holiday hoặc sự kiện khác loại trừ; không có Slot khác trùng giờ (BBA-63). Slot không đủ điều kiện vẫn hiển thị trong danh sách, bị khóa và kèm lý do.== |
+| BR-019 | ==Khôi phục là chuyển Slot từ Canceled về Available, giữ nguyên mã Slot, ngày giờ, host và loại visit; không tạo Slot mới. Danh sách mặc định không chọn Slot nào; chỉ Slot người dùng chọn được khôi phục. Người tạo Slot visit nhận thông báo; lịch sử Slot ghi lần khôi phục và sự kiện liên quan.== |
 
 ### Validation Rules
 
@@ -223,13 +230,14 @@ Là Centre Director, tôi muốn thêm, xem, sửa và hủy các sự kiện ng
 | Huỷ sự kiện | Nút + lý do | Lý do bắt buộc | — | VAL-003 | Huỷ và thông báo phụ huynh từng thấy sự kiện. |
 | Xuất | Nút | — | — | FR-011 | Xuất các sự kiện trong khoảng thời gian đang lọc. |
 | Slot bị ảnh hưởng | Danh sách | — | Ẩn khi không có Slot | FR-015, BR-015 | Hiển thị ngày giờ, loại visit, host và trạng thái của từng Slot. |
+| ==Slot chờ khôi phục== | ==Danh sách có ô chọn== | — | ==Ẩn khi không có Slot; mặc định không chọn== | ==FR-018, BR-018== | ==Hiển thị ngày giờ, loại visit, host; Slot không đủ điều kiện bị khóa kèm lý do. Hiện khi lưu sự kiện đã sửa ngày hoặc khi hủy sự kiện.== |
 | Thông báo giữ Slot | Hộp thoại, nút Có / Không | — | — | FR-016, BR-016 | "Bạn có muốn giữ các slot visit này lại không?" Hiện khi lưu sự kiện có Slot bị ảnh hưởng. |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-003 | Lưu loại, tiêu đề, ngày giờ, brand, centre, lớp, đối tượng, mô tả, trạng thái và lý do hủy của sự kiện. Lưu người thực hiện và thời điểm của từng thao tác tạo, sửa hoặc hủy. Ghi nhận lựa chọn giữ hoặc hủy Slot khi lưu sự kiện, danh sách Slot bị hủy, người chọn và thời điểm. |
+| DATA-003 | Lưu loại, tiêu đề, ngày giờ, brand, centre, lớp, đối tượng, mô tả, trạng thái và lý do hủy của sự kiện. Lưu người thực hiện và thời điểm của từng thao tác tạo, sửa hoặc hủy. Ghi nhận lựa chọn giữ hoặc hủy Slot khi lưu sự kiện, danh sách Slot bị hủy, người chọn và thời điểm. ==Với mỗi Slot bị hủy do sự kiện, lưu sự kiện gây hủy. Ghi nhận lần khôi phục Slot: Slot, sự kiện liên quan, người chọn, thời điểm.== |
 
 ### Acceptance Criteria
 
@@ -250,6 +258,10 @@ Là Centre Director, tôi muốn thêm, xem, sửa và hủy các sự kiện ng
 | AC-029 | Lịch centre A đang lọc tháng 1, có 3 sự kiện. | Chọn Xuất. | File xuất gồm đúng 3 sự kiện tháng 1 của centre A. | FR-011 |
 | AC-030 | ==Event ngày 20/1 của centre A; centre A có 1 Slot visit Available ngày 22/1.== | ==Sửa ngày Event thành 22/1 và lưu.== | ==Danh sách hiển thị 1 Slot bị ảnh hưởng ngày 22/1; khi lưu, hệ thống hiển thị "Bạn có muốn giữ các slot visit này lại không?".== | FR-015, FR-016, BR-015 |
 | AC-031 | ==Centre A có 1 Slot visit Pending approve ngày 20/1.== | ==Tạo Event ngày 20/1 cho centre A.== | ==Slot Pending approve không có trong danh sách Slot bị ảnh hưởng.== | BR-015, BR-002 |
+| AC-032 | ==Sự kiện A từ 15/12 đến 17/12 đã làm hủy 3 Slot (ngày 15, 16, 17), các Slot còn đủ điều kiện.== | ==Sửa A thành 17/12 đến 18/12 và lưu.== | ==Danh sách Slot chờ khôi phục hiển thị Slot ngày 15 và 16, chưa chọn; Slot ngày 17 không có trong danh sách. Chọn cả hai: 2 Slot chuyển về Available, giữ nguyên mã Slot; người tạo Slot visit nhận thông báo.== | FR-018, BR-018, BR-019, DATA-003 |
+| AC-033 | ==Như AC-032, nhưng giờ của Slot ngày 15 đã qua.== | ==Sửa ngày A và lưu.== | ==Slot ngày 15 hiển thị bị khóa với lý do "Giờ của Slot đã qua"; chỉ chọn được Slot ngày 16.== | BR-018 |
+| AC-034 | ==Sự kiện B ngày 20/1 đã làm hủy 2 Slot; centre A có thêm 1 Slot ngày 20/1 bị hủy thủ công theo BBA-65.== | ==Hủy sự kiện B.== | ==Hộp thoại hủy chỉ hiển thị 2 Slot do sự kiện B làm hủy; Slot hủy thủ công không có trong danh sách.== | FR-018, BR-018 |
+| AC-035 | ==Như AC-032.== | ==Không chọn Slot nào và lưu.== | ==Sự kiện được lưu; Slot ngày 15 và 16 giữ Canceled.== | BR-019 |
 
 ## 6.3 BBA-157: US-003 - Lọc lịch theo centre, host và loại
 
@@ -325,6 +337,7 @@ Là nhân viên tuyển sinh, tôi muốn lọc lịch theo centre, người ph�
 | Khung hoạt động | Khoảng thời gian centre nhận đặt lịch. Người dùng chỉ có thể đặt lịch trong khoảng thời gian này. |
 | Đào tạo nội bộ | Loại sự kiện dành riêng cho nhân viên; phụ huynh không thấy. |
 | Slot bị ảnh hưởng | ==Slot visit đang hiển thị trên lịch, cùng centre, cùng ngày với sự kiện đang tạo hoặc sửa ngày (BR-015).== |
+| ==Slot chờ khôi phục== | ==Slot đã bị hủy do sự kiện, nay không còn trùng ngày sau khi sự kiện đổi ngày hoặc bị hủy (BR-018).== |
 | Danh mục Holiday | Danh sách ngày nghỉ lễ theo Country, Brand, Centre, mô tả trong tài liệu riêng. |
 
 # 8. Phụ lục
