@@ -559,3 +559,7 @@
 ## 15/12/2026 — BBA-53: bỏ các quy trình liên quan Withdrawal
 **Hỏi:** Bỏ luôn các quy trình liên quan đến withdrawl đi
 **Đáp:** Bỏ AP-04 (tạm nghỉ), AP-10 (miễn phí giữ chỗ khi tạm nghỉ), AP-11 (miễn phạt báo trước khi rút học) — cùng AP-01→03 đã bỏ trước. Còn 16 quy trình: AP-05→09, AP-12→22. Giữ AP-13 hoàn tiền (rút học chỉ là một nguồn tạo yêu cầu). Chưa commit HTML.
+
+## 15/12/2026 — BBA-53: rà 47 FRS tìm thêm quy trình duyệt
+**Hỏi:** Gửi 2 zip FRS (47 file). Thinking xem còn quy trình nào nữa không, không tính withdrawal.
+**Đáp:** Quy trình mới chưa có trong 16 AP: (1) Medication request — BBA-121/122; (2) Khai báo sức khoẻ của phụ huynh chờ CD duyệt — BBA-68/69 nhắc, FRS Health management chưa có; (3) Bill to — BBA-67 tab Finance; (4) Payment item — BBA-85 (repo), bản BBA-84 trong zip không nhắc duyệt. Cần sửa quy trình có sẵn theo FRS: AP-08 theo BBA-86 (duyệt khi người gắn ngoài Finance, nhiều cấp, quá Valid to → Ended); AP-15 theo BBA-77 (Void → Pending, vẫn tính, Duyệt → Voided); AP-22 theo BBA-65 (Cancel Slot chưa từng book, Pending approve → Canceled/Available, người gửi rút được). Không phải quy trình duyệt: BBA-63, 70, 74, 75, 79, 95, 118-120, GIRO 89-94 (ngân hàng duyệt), BBA-66 chỉ có trường "Approved by". BBA-73 v0.2 trong zip còn sót "send requests for approval".
