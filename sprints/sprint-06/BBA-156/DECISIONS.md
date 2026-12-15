@@ -19,3 +19,4 @@
 - [2026-12-15] Slot bị ảnh hưởng = Slot đang hiển thị trên lịch (đã duyệt); Pending approve / Canceled không kiểm tra — nguồn: user
 - [2026-12-15] Sửa ngày sự kiện cũng kiểm tra lại Slot bị ảnh hưởng như khi tạo — nguồn: user. Khôi phục Slot đã huỷ khi đổi ngày: chờ user chọn giải pháp
 - [2026-12-15] Holiday cấp Centre cùng ý nghĩa Centre closure; quản lý cấp Centre theo quy tắc cũ (BR-OPS-036). Giới hạn 1.000 dòng / 100 / 500 ký tự: OK. Không lặp hằng năm. Mã tài liệu FRS_Holiday_Country_Brand_Centre: OK — nguồn: user
+- [2026-12-15] Khôi phục Slot khi sự kiện / Holiday đổi ngày, đổi phạm vi, bị huỷ hoặc xoá: hướng C — hiển thị "Slot chờ khôi phục" (do chính sự kiện / Holiday đó huỷ, nay không còn trùng), người dùng chọn; Slot được chọn về Available, giữ mã Slot; kèm điều kiện (giờ chưa qua, schedule Active, không bị loại trừ khác, không trùng Slot) — nguồn: user chọn
