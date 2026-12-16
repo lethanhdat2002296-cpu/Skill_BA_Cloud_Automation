@@ -16,3 +16,7 @@
 - [2026-12-14] Apply New Logic: khai báo trên hệ thống (Settings › Fees), phương án liên hệ DOTB để tham khảo — nguồn: user
 - [2026-12-14] FR-005 (phạm vi centre / legal entity) user duyệt; BR-004 user OK; US-004 giữ nguyên (chỉ sửa chỗ nhắc IC che / dòng tổng cho đồng nhất)
 - [2026-12-14] Phiên bản mặc định 1.0, ngày = ngày BA bắt đầu trên Excel (FRS-S6-15: 18/12/2026) — nguồn: user
+
+## 2026-12-16 — Bỏ FRS-S6-15
+- User: tài liệu không dùng đến và không phải BA 3 làm → xoá.
+- Đã chuyển 2 file Drive vào thùng rác (bản v1.0 user đã xoá trước; bản "[FRS-S6-15] .docx" xoá 16/12), gỡ md khỏi repo, gỡ mục khỏi _drive.json.
