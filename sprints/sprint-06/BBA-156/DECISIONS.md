@@ -38,3 +38,12 @@
 - Lấy bản user sửa trên Drive làm gốc: gộp BR-015/016 (bỏ thông báo khi chọn Không), tách BR đối tượng khỏi BR sinh nhật, chỉ xét Slot còn trống.
 - User yêu cầu đánh số lại liên tục (ngoại lệ quy tắc "không tái sử dụng mã"): 11 FR · 13 BR · 2 VAL · 3 DATA · 23 AC.
 - AC kiểm tra Pending approve chuyển lên ngay sau AC sửa ngày.
+
+## 2026-12-16 — Holiday: sự kiện bị ảnh hưởng (Giữ/Dời/Hủy) + Holiday hằng năm
+- Người tạo/sửa Holiday (HQ Admin) quyết định Giữ / Dời / Hủy cho từng sự kiện trùng; có "Áp dụng cho tất cả"; phải chọn đủ mới lưu.
+- Dời: nhập ngày mới nếu biết; để trống → sự kiện "Chờ dời", CD/CA chọn ngày sau trên lịch. Tab "Sự kiện bị ảnh hưởng" trong chi tiết Holiday để theo dõi.
+- Không gửi thông báo trong phase này (bỏ thông báo Slot ở Holiday cho đồng nhất S6-06).
+- Import Holiday: tạm chưa xử lý sự kiện bị ảnh hưởng; Holiday nhập là Một lần.
+- S6-06: chặn tạo/đổi ngày sự kiện vào ngày Holiday (BR-013, VAL-003); trạng thái Chờ dời (BR-014).
+- Holiday lặp: Một lần / Hằng năm (cùng ngày-tháng, không năm kết thúc, cấm 29/02, âm lịch tạo từng năm); sửa/xoá áp từ lần lặp chưa bắt đầu kế tiếp.
+- Cả hai tài liệu đánh số lại liên tục. Sửa frs_docx: bảng > 6 cột không còn mất cột.
