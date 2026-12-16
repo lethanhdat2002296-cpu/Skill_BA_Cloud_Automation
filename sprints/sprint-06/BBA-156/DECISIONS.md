@@ -47,3 +47,14 @@
 - S6-06: chặn tạo/đổi ngày sự kiện vào ngày Holiday (BR-013, VAL-003); trạng thái Chờ dời (BR-014).
 - Holiday lặp: Một lần / Hằng năm (cùng ngày-tháng, không năm kết thúc, cấm 29/02, âm lịch tạo từng năm); sửa/xoá áp từ lần lặp chưa bắt đầu kế tiếp.
 - Cả hai tài liệu đánh số lại liên tục. Sửa frs_docx: bảng > 6 cột không còn mất cột.
+
+## 2026-12-16 — Holiday là ngày nghỉ (big update)
+- User/sếp: Holiday là ngày nghỉ, không tổ chức sự kiện nào. Slot và sự kiện bị ảnh hưởng vẫn hiển thị, không có lựa chọn, mặc định huỷ khi lưu.
+- Sự kiện nhiều ngày trùng một phần: huỷ cả sự kiện, không dời.
+- Slot Booked cũng huỷ (thường Holiday set trước nên ít gặp). Không xét Pending approve, Canceled.
+- Bỏ tab Sự kiện bị ảnh hưởng, bỏ Dời / Chờ dời (S6-06 bỏ BR Chờ dời, luồng đổi ngày Chờ dời, AC).
+- Giữ công tắc Exclude public holidays của BBA-63 (không đổi BR sinh Slot).
+- Năm sau: theo hướng B — Sao chép sang năm sau (US-003 Holiday), bỏ kiểu lặp Hằng năm. Mặc định của BA (chưa xác nhận): năm đích = năm kế tiếp; ngày 29/02 để trống, dòng lỗi tới khi nhập.
+- Nhập Excel: huỷ Slot và sự kiện như tạo thủ công (suy ra từ "không có sự kiện nào trong ngày Holiday").
+- S6-06: bỏ câu "gửi thông báo" ở tác nhân Hệ thống cho khớp BR không gửi thông báo.
+- Đánh số lại cả hai tài liệu. Holiday: 5 US · 13 FR · 18 BR · 12 VAL · 5 DATA · 37 AC. S6-06: 3 US · 11 FR · 14 BR · 3 VAL · 3 DATA · 25 AC.
