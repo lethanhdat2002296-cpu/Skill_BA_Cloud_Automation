@@ -33,3 +33,8 @@
 - Slot đã huỷ do sự kiện giữ Canceled, không khôi phục (kể cả thu hẹp ngày hoặc huỷ sự kiện) — BR-020, AC-036, AC-037. Bỏ hướng C (Slot chờ khôi phục).
 - Áp dụng đồng nhất cho danh mục Holiday (BR-015 mới, BR-009 xoá Holiday không khôi phục; AC-017, AC-027 viết lại).
 - User xoá dòng lịch sử phiên bản trên Drive → không thêm dòng lịch sử cho các lần sửa trong v0.1.
+
+## 2026-12-16 — FRS-S6-06 đánh số lại theo yêu cầu user
+- Lấy bản user sửa trên Drive làm gốc: gộp BR-015/016 (bỏ thông báo khi chọn Không), tách BR đối tượng khỏi BR sinh nhật, chỉ xét Slot còn trống.
+- User yêu cầu đánh số lại liên tục (ngoại lệ quy tắc "không tái sử dụng mã"): 11 FR · 13 BR · 2 VAL · 3 DATA · 23 AC.
+- AC kiểm tra Pending approve chuyển lên ngay sau AC sửa ngày.
