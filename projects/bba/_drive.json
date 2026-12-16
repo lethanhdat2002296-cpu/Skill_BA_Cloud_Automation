@@ -509,13 +509,13 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157": {
-      "file_id": "1sy4nTxq1hUHaY0O7-sIf0POR5NVR7xin",
-      "url": "https://drive.google.com/file/d/1sy4nTxq1hUHaY0O7-sIf0POR5NVR7xin/view",
+      "file_id": "1lwvLxCk2VvR5fAIBu3f2OpTEhoauYV0J",
+      "url": "https://drive.google.com/file/d/1lwvLxCk2VvR5fAIBu3f2OpTEhoauYV0J/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "5d70da8830c195a6e7475b7b68b7049fce8e6ac1eb360e660a6809657c5e328c",
-      "synced_at": "2026-12-16T03:38:12Z",
+      "source_sha256": "5d1f8b9f2287ae180ce553a9002f99ade4aef6118066b3ba9a324b95a9eb08ac",
+      "synced_at": "2026-12-16T10:18:12Z",
       "history": [
         {
           "at": "2026-12-15T09:30:02Z",
@@ -536,6 +536,12 @@
           "at": "2026-12-16T03:38:12Z",
           "replaced": "15Rs-_CL7sXxbuglvNq5HS4qZanob8lxS",
           "note": "chặn sự kiện vào ngày Holiday, trạng thái Chờ dời; đánh số lại"
+        },
+        {
+          "at": "2026-12-16T10:18:12Z",
+          "file_id": "1lwvLxCk2VvR5fAIBu3f2OpTEhoauYV0J",
+          "replaced": "1sy4nTxq1hUHaY0O7-sIf0POR5NVR7xin",
+          "note": "Holiday là ngày nghỉ: huỷ mặc định, bỏ Dời/Chờ dời/tab, bỏ Lặp lại, thêm Sao chép sang năm sau"
         }
       ]
     },
@@ -558,13 +564,13 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS_Danh_Muc_Holiday_Country_Brand_Centre": {
-      "file_id": "1-mgik-ZuqlcNCJV5FJNwesmU9unI2Ae9",
-      "url": "https://drive.google.com/file/d/1-mgik-ZuqlcNCJV5FJNwesmU9unI2Ae9/view",
+      "file_id": "1GC8W1v0M040XZJcBYPYXlrNPf3g1ef9l",
+      "url": "https://drive.google.com/file/d/1GC8W1v0M040XZJcBYPYXlrNPf3g1ef9l/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS] Danh mục Holiday - Country, Brand, Centre_v0.1.docx",
       "version": "",
-      "source_sha256": "b6182a514daf5b4eadc16e787d63e2e115664069be1be5e4b94c93974b51f9bd",
-      "synced_at": "2026-12-16T03:38:12Z",
+      "source_sha256": "3ca9030133fa2b4d4ecac91bf5d63875918fcb55a852e3136dd51f750dd2b3be",
+      "synced_at": "2026-12-16T10:18:12Z",
       "history": [
         {
           "at": "2026-12-15T09:38:00Z",
@@ -575,6 +581,12 @@
           "at": "2026-12-16T03:38:12Z",
           "replaced": "1_5NJt0OzzkEHDFQ208gQMm9dIks4pAEP",
           "note": "sự kiện bị ảnh hưởng Giữ/Dời/Hủy, Holiday hằng năm, bỏ thông báo; đánh số lại; sửa bảng 10 cột"
+        },
+        {
+          "at": "2026-12-16T10:18:12Z",
+          "file_id": "1GC8W1v0M040XZJcBYPYXlrNPf3g1ef9l",
+          "replaced": "1-mgik-ZuqlcNCJV5FJNwesmU9unI2Ae9",
+          "note": "Holiday là ngày nghỉ: huỷ mặc định, bỏ Dời/Chờ dời/tab, bỏ Lặp lại, thêm Sao chép sang năm sau"
         }
       ]
     },
