@@ -509,13 +509,13 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157": {
-      "file_id": "15Rs-_CL7sXxbuglvNq5HS4qZanob8lxS",
-      "url": "https://drive.google.com/file/d/15Rs-_CL7sXxbuglvNq5HS4qZanob8lxS/view",
+      "file_id": "1sy4nTxq1hUHaY0O7-sIf0POR5NVR7xin",
+      "url": "https://drive.google.com/file/d/1sy4nTxq1hUHaY0O7-sIf0POR5NVR7xin/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "cd70dd39ee3c76bb41853442029d4eda5366d9a2d741af48847627ae5429db5e",
-      "synced_at": "2026-12-16T02:28:15Z",
+      "source_sha256": "5d70da8830c195a6e7475b7b68b7049fce8e6ac1eb360e660a6809657c5e328c",
+      "synced_at": "2026-12-16T03:38:12Z",
       "history": [
         {
           "at": "2026-12-15T09:30:02Z",
@@ -531,6 +531,11 @@
           "at": "2026-12-16T02:28:15Z",
           "replaced": "17RxCwrOQrLCGn5TVhrt0xwwKCmZIw0e5",
           "note": "lấy bản user sửa trên Drive, đánh số lại FR/BR/VAL/DATA/AC"
+        },
+        {
+          "at": "2026-12-16T03:38:12Z",
+          "replaced": "15Rs-_CL7sXxbuglvNq5HS4qZanob8lxS",
+          "note": "chặn sự kiện vào ngày Holiday, trạng thái Chờ dời; đánh số lại"
         }
       ]
     },
@@ -562,18 +567,23 @@
       "synced_at": "2026-12-11 12:51"
     },
     "FSD/Sprint 6/FRS_Danh_Muc_Holiday_Country_Brand_Centre": {
-      "file_id": "1_5NJt0OzzkEHDFQ208gQMm9dIks4pAEP",
-      "url": "https://drive.google.com/file/d/1_5NJt0OzzkEHDFQ208gQMm9dIks4pAEP/view",
+      "file_id": "1-mgik-ZuqlcNCJV5FJNwesmU9unI2Ae9",
+      "url": "https://drive.google.com/file/d/1-mgik-ZuqlcNCJV5FJNwesmU9unI2Ae9/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS] Danh mục Holiday - Country, Brand, Centre_v0.1.docx",
       "version": "",
-      "source_sha256": "68f8908ead859a255feea1ff2bed2ac78f84fadecc4413c213244ab2da9bddca",
-      "synced_at": "2026-12-15T09:38:00Z",
+      "source_sha256": "b6182a514daf5b4eadc16e787d63e2e115664069be1be5e4b94c93974b51f9bd",
+      "synced_at": "2026-12-16T03:38:12Z",
       "history": [
         {
           "at": "2026-12-15T09:38:00Z",
           "replaced": "1isjluB2wwF1DrQxwfV5rGdau92uS0Ju8",
           "note": "bỏ khôi phục Slot (đồng nhất S6-06)"
+        },
+        {
+          "at": "2026-12-16T03:38:12Z",
+          "replaced": "1_5NJt0OzzkEHDFQ208gQMm9dIks4pAEP",
+          "note": "sự kiện bị ảnh hưởng Giữ/Dời/Hủy, Holiday hằng năm, bỏ thông báo; đánh số lại; sửa bảng 10 cột"
         }
       ]
     },

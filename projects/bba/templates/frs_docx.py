@@ -86,11 +86,34 @@ def cell_text(tc, text):
     fill(ps[0], text)
 
 
+def widen(t, ncol):
+    """Bảng mẫu ít cột hơn ncol: nhân bản ô cuối, chia đều độ rộng (tránh mất cột)."""
+    grid = t.find(qn("w:tblGrid"))
+    gcs = grid.findall(qn("w:gridCol"))
+    if len(gcs) >= ncol:
+        return
+    total = sum(int(g.get(qn("w:w"), "0")) for g in gcs)
+    w = str(total // ncol)
+    while len(grid.findall(qn("w:gridCol"))) < ncol:
+        grid.append(copy.deepcopy(gcs[-1]))
+    for g in grid.findall(qn("w:gridCol")):
+        g.set(qn("w:w"), w)
+    for tr in t.findall(qn("w:tr")):
+        tcs = tr.findall(qn("w:tc"))
+        while len(tr.findall(qn("w:tc"))) < ncol:
+            tr.append(copy.deepcopy(tcs[-1]))
+        for tc in tr.findall(qn("w:tc")):
+            tw = tc.find(qn("w:tcPr") + "/" + qn("w:tcW"))
+            if tw is not None:
+                tw.set(qn("w:w"), w)
+
+
 def table(rows):
     ncol = len(rows[0])
     src = next((t for k, t in tbl_special.items() if rows[0][0].startswith(k) and len(docx.table.Table(t, d._body).columns) == ncol), None)
     src = src if src is not None else tbl_by_cols.get(ncol, tbl_by_cols[min(tbl_by_cols, key=lambda c: abs(c - ncol))])
     t = copy.deepcopy(src)
+    widen(t, ncol)
     trs = t.findall(qn("w:tr"))
     head, bodyrow = trs[0], (trs[1] if len(trs) > 1 else trs[0])
     for tr in trs:
