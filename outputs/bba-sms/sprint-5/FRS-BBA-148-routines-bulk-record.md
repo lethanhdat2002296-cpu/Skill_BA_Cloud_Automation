@@ -89,6 +89,8 @@ Là giáo viên, tôi muốn biết trẻ nào đã được ghi sinh hoạt hô
 
 #### UI Reference (Tham chiếu giao diện)
 
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
+
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-148: UI-US-001 - Routines: tổng quan lớp | https://bba-teacher.lovable.app/routines |
@@ -182,6 +184,8 @@ Là giáo viên, tôi muốn nhập nội dung sinh hoạt chung một lần cho
 | VAL-006 | Ngày ghi routine sau ngày hiện tại. | Yêu cầu chọn ngày hiện tại hoặc ngày trước đó trước khi lưu. |
 
 #### UI Reference (Tham chiếu giao diện)
+
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
@@ -283,6 +287,8 @@ Là giáo viên, tôi muốn sửa hoặc xóa routine ghi nhầm để phụ hu
 | VAL-007 | Sửa routine với dữ liệu không hợp lệ. | Hệ thống áp dụng VAL-003 đến VAL-006 và giữ nguyên bản ghi nếu dữ liệu không đạt. |
 
 #### UI Reference (Tham chiếu giao diện)
+
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|

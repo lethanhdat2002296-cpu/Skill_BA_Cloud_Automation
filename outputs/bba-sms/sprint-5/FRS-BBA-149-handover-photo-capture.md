@@ -86,6 +86,8 @@ Là nhân viên tại cổng, tôi muốn chụp ảnh trẻ cùng người đư
 
 #### UI Reference (Tham chiếu giao diện)
 
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
+
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-149: UI-US-001 - Chụp ảnh bàn giao | https://bba-attendance-visitor.lovable.app/ |

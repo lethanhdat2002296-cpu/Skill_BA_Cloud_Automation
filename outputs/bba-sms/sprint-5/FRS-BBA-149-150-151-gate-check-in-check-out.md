@@ -110,6 +110,8 @@ Chụp ảnh khi check-in hoặc check-out
 
 ### UI References
 
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
+
 | Screen ID / Version | Reference / Link |
 |---|---|
 | BBA-149: UI-US-001-01 - Chụp ảnh bàn giao | https://bba-attendance-visitor.lovable.app/ |
@@ -188,6 +190,8 @@ Chọn người đón khi check-out
 
 ### UI References
 
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
+
 | Screen ID / Version | Reference / Link |
 |---|---|
 | BBA-150: UI-US-002-01 - Xác minh người đón khi check-out | https://bba-attendance-visitor.lovable.app/ |
@@ -264,6 +268,8 @@ Ghi nhiệt độ khi check-in hoặc check-out
 | VAL-004 | Giá trị nhập tay nằm ngoài khoảng 36.0–40.0°C hoặc không theo bước 0.1°C. | Hệ thống không lưu lượt điểm danh và hiển thị thông báo lỗi ở mục 8.2. |
 
 ### UI References
+
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
 
 | Screen ID / Version | Reference / Link |
 |---|---|

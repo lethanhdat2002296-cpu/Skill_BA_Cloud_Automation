@@ -72,6 +72,8 @@ Là phụ huynh có nhiều con học tại Busy Bees, tôi muốn xem danh sác
 
 #### UI Reference (Tham chiếu giao diện)
 
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
+
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-145: UI-US-001 - Danh sách trẻ để chuyển | https://bba-parents.lovable.app/children |
@@ -145,6 +147,8 @@ Là phụ huynh, tôi muốn chạm vào thẻ của trẻ khác để chuyển 
 
 #### UI Reference (Tham chiếu giao diện)
 
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
+
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-145: UI-US-002 - Chuyển sang xem trẻ khác | https://bba-parents.lovable.app/children |
@@ -207,6 +211,8 @@ Là phụ huynh, tôi muốn ứng dụng ghi nhớ trẻ đã chọn và giữ 
 | BR-005 | Nếu chưa có trẻ xem gần nhất hoặc trẻ đó không còn đủ điều kiện theo BR-001, ứng dụng chọn trẻ đầu tiên trong danh sách (Scope BA). |
 
 #### UI Reference (Tham chiếu giao diện)
+
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|

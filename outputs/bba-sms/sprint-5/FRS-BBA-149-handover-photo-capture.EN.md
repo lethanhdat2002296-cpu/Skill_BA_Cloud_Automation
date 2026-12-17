@@ -88,6 +88,8 @@ As a gate staff member, I want to take a photo of the child with the person drop
 
 #### UI Reference
 
+*Note: The current UX/UI is for reference only and has not been finalised.*
+
 | Screen code / Version | Reference / Link |
 |---|---|
 | BBA-149: UI-US-001 - Take a handover photo | https://bba-attendance-visitor.lovable.app/ |

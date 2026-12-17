@@ -74,6 +74,8 @@ As a parent with more than one child at Busy Bees, I want to see the list of my 
 
 #### UI Reference
 
+*Note: The current UX/UI is for reference only and has not been finalised.*
+
 | Screen code / Version | Reference / Link |
 |---|---|
 | BBA-145: UI-US-001 - List of children to switch between | https://bba-parents.lovable.app/children |
@@ -147,6 +149,8 @@ As a parent, I want to tap another child's card to switch to the latest informat
 
 #### UI Reference
 
+*Note: The current UX/UI is for reference only and has not been finalised.*
+
 | Screen code / Version | Reference / Link |
 |---|---|
 | BBA-145: UI-US-002 - Switch to another child | https://bba-parents.lovable.app/children |
@@ -209,6 +213,8 @@ As a parent, I want the app to remember the child I selected and keep the screen
 | BR-005 | If there is no last-viewed child, or that child no longer meets BR-001, the app selects the first child in the list (Scope BA). |
 
 #### UI Reference
+
+*Note: The current UX/UI is for reference only and has not been finalised.*
 
 | Screen code / Version | Reference / Link |
 |---|---|

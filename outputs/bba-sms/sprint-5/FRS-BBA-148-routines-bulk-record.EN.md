@@ -91,6 +91,8 @@ As a teacher, I want to know which children have had their routines recorded tod
 
 #### UI Reference
 
+*Note: The current UX/UI is for reference only and has not been finalised.*
+
 | Screen code / Version | Reference / Link |
 |---|---|
 | BBA-148: UI-US-001 - Routines: class overview | https://bba-teacher.lovable.app/routines |
@@ -184,6 +186,8 @@ As a teacher, I want to enter shared routine details once for several children i
 | VAL-006 | The routine date is after today. | Asks for today or an earlier date before saving. |
 
 #### UI Reference
+
+*Note: The current UX/UI is for reference only and has not been finalised.*
 
 | Screen code / Version | Reference / Link |
 |---|---|
@@ -285,6 +289,8 @@ As a teacher, I want to edit or delete routines recorded by mistake, so that par
 | VAL-007 | Editing a routine with invalid data. | The system applies VAL-003 to VAL-006 and keeps the record unchanged if the data fails. |
 
 #### UI Reference
+
+*Note: The current UX/UI is for reference only and has not been finalised.*
 
 | Screen code / Version | Reference / Link |
 |---|---|

@@ -86,6 +86,8 @@ Là nhân viên tại cổng, tôi muốn đối chiếu người đến đón v
 
 #### UI Reference (Tham chiếu giao diện)
 
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
+
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-150: UI-US-001 - Xác minh người đón khi check-out | https://bba-attendance-visitor.lovable.app/ |

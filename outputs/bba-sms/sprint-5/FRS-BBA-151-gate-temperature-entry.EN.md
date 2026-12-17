@@ -85,6 +85,8 @@ As a gate staff member, I want to quickly record a child's temperature on arriva
 
 #### UI Reference
 
+*Note: The current UX/UI is for reference only and has not been finalised.*
+
 | Screen code / Version | Reference / Link |
 |---|---|
 | BBA-151: UI-US-001 - Enter temperature at the gate | https://bba-attendance-visitor.lovable.app/ |

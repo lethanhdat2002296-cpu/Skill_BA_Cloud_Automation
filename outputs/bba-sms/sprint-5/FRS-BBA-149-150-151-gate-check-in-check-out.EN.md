@@ -110,6 +110,8 @@ Take a photo at check-in or check-out
 
 ### UI References
 
+*Note: The current UX/UI is for reference only and has not been finalised.*
+
 | Screen ID / Version | Reference / Link |
 |---|---|
 | BBA-149: UI-US-001-01 - Take a handover photo | https://bba-attendance-visitor.lovable.app/ |
@@ -188,6 +190,8 @@ Select the pickup person at check-out
 
 ### UI References
 
+*Note: The current UX/UI is for reference only and has not been finalised.*
+
 | Screen ID / Version | Reference / Link |
 |---|---|
 | BBA-150: UI-US-002-01 - Verify the pickup person at check-out | https://bba-attendance-visitor.lovable.app/ |
@@ -264,6 +268,8 @@ Record the temperature at check-in or check-out
 | VAL-004 | The typed value is outside 36.0–40.0°C or not in steps of 0.1°C. | The system does not save the attendance entry and shows the error message in section 8.2. |
 
 ### UI References
+
+*Note: The current UX/UI is for reference only and has not been finalised.*
 
 | Screen ID / Version | Reference / Link |
 |---|---|

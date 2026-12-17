@@ -83,6 +83,8 @@ Là nhân viên tại cổng, tôi muốn ghi nhanh nhiệt độ của trẻ kh
 
 #### UI Reference (Tham chiếu giao diện)
 
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
+
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-151: UI-US-001 - Nhập nhiệt độ tại cổng | https://bba-attendance-visitor.lovable.app/ |

@@ -691,3 +691,8 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - Claude: gộp chỉnh sửa của BA trên Drive (Người rà soát, bỏ Phụ lục B). User đưa câu chữ: Skip option = mức không chấm điểm, mặc định không tích; tách hiển thị cho phụ huynh thành 2 BR (chọn mức phụ huynh được xem; nội dung Display text, trống thì dùng tên mức).
 - User duyệt sửa thêm: bỏ BR "Chữ hiển thị" cũ trùng ý (dẫn chiếu chuyển sang BR mới), đánh số lại BR-001–011; bỏ đuôi "(+ show unrated to parents per brand)" ở tên tính năng; sửa thuật ngữ "Chi tiết thang chấm".
 - Đưa lên Drive: thay bản VI (tô vàng tích lũy), thêm bản EN vào thư mục EN; đồng bộ git (md, .EN.md, README).
+
+## Tài liệu Mobi — ghi chú UX/UI chưa chốt (17/12/2026)
+- User: thêm vào phần UX/UI của mỗi tài liệu Mobi câu "UX/UI hiện tại mang tính tham khảo chưa chốt", cả bản VI và EN.
+- Claude: tải 14 file mới nhất trên Drive (BBA-145, 146, 148, 149, 150, 151, tài liệu gộp 149/150/151; VI và EN), chèn câu ghi chú in nghiêng ngay dưới mỗi tiêu đề UI Reference (VI tô vàng; EN "Note: The current UX/UI is for reference only and has not been finalised."), giữ nguyên phần còn lại.
+- User duyệt → xóa 14 bản cũ, đưa bản mới lên cùng thư mục, cùng tên; đồng bộ git (md, .EN.md).

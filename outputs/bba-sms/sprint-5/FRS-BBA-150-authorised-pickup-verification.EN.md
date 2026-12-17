@@ -88,6 +88,8 @@ As a gate staff member, I want to check the person who has come against the appr
 
 #### UI Reference
 
+*Note: The current UX/UI is for reference only and has not been finalised.*
+
 | Screen code / Version | Reference / Link |
 |---|---|
 | BBA-150: UI-US-001 - Verify the pickup person at check-out | https://bba-attendance-visitor.lovable.app/ |

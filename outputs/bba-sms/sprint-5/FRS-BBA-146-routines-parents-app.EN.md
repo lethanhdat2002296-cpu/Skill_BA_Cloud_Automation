@@ -79,6 +79,8 @@ As a parent, I want to see my child's Routines during the day at school so that 
 
 #### UI Reference
 
+*Note: The current UX/UI is for reference only and has not been finalised.*
+
 | Screen code / Version | Reference / Link |
 |---|---|
 | BBA-146: UI-US-001 - Routines | https://bba-parents.lovable.app/routines |

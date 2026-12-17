@@ -83,6 +83,8 @@ Là phụ huynh, tôi muốn xem các Routine trong ngày của con ở trườn
 
 #### UI Reference (Tham chiếu giao diện)
 
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
+
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
 | BBA-146: UI-US-001 - Routines | https://bba-parents.lovable.app/routines |
