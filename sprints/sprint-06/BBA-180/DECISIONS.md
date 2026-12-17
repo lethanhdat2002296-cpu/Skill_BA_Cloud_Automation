@@ -6,3 +6,4 @@
 - [2026-12-14] "Các item liên quan" chỉ ghi đúng cột "Item cần rà soát trước" của tab S6 (BBA-187: BBA-84, BBA-83), không thêm item khác — nguồn: user
 - [2026-12-14] Bỏ mọi nội dung Sprint 7–10 khỏi bộ tài liệu S6; chỉ tập trung Sprint 6 — nguồn: user
 - [2026-12-14] Word xuất theo đúng file mẫu FRS S5 (header/footer DOTB, trang bìa, kiểu bảng) bằng projects/bba/templates/frs_docx.py — nguồn: user
+- [2026-12-17] Tổng hợp "media sharing rules (download allowed, watermark)" từ Drive SRS, WBS, Plane BBA-545, prototype Lovable + Vercel → TONG-HOP-MEDIA-SHARING.md (Word gửi user). Đề xuất phương án B (Country + Brand, HQ khoá ở Brand, hạn link một giá trị HQ) — chờ sếp chốt. LetQuill chưa đọc được (hết credit) — nguồn: user
