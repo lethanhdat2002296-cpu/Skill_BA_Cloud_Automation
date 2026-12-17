@@ -20,7 +20,7 @@ Tài liệu đặc tả màn hình Routines trên Parents App: phụ huynh xem R
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Xem Routine của trẻ đang chọn theo ngày: thời gian, thông tin theo từng loại Routine, ghi chú và ảnh nếu có; lọc theo loại Routine; chọn ngày trong khoảng từ ngày bắt đầu học đến hôm nay. | Ghi, sửa, xóa Routine; quản lý danh mục và thiết lập Routine (BBA-78, BBA-148); xác định lý do ngày không có Routine; thông báo về Routine và cài đặt thông báo; điểm danh, nhiệt độ, check-out; chọn trẻ (BBA-145); bình luận, thả cảm xúc, dịch tự động; trao đổi dạng chat. |
+| Xem Routine của trẻ đang chọn theo ngày: thời gian, thông tin theo từng loại Routine, ghi chú và ảnh nếu có; lọc theo loại Routine; chọn ngày trong khoảng từ ngày bắt đầu học đến hôm nay. | Ghi, sửa, xóa Routine; quản lý danh mục và thiết lập Routine (BBA-78, BBA-148); thông báo về Routine và cài đặt thông báo; điểm danh, nhiệt độ, check-out; chọn trẻ (BBA-145); bình luận, thả cảm xúc, dịch tự động; trao đổi dạng chat. |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
@@ -58,8 +58,9 @@ Là phụ huynh, tôi muốn xem các Routine trong ngày của con ở trườn
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
-1. Ngày đã chọn không có Routine: hiển thị trạng thái chưa có Routine, không nêu lý do (FR-001).
-2. Bộ lọc không có kết quả: hiển thị trạng thái không có kết quả (FR-002).
+1. Ngày đã chọn không có lịch học (public holiday, event) hoặc trẻ vắng: hiển thị thông tin tương ứng: ngày lễ, sự kiện hoặc trẻ vắng (FR-001; BR-006).
+2. Ngày đã chọn có lịch học, trẻ không vắng nhưng giáo viên hoặc nhân viên chưa nhập hoặc không nhập Routine: hiển thị trạng thái chưa có Routine, không nêu lý do (FR-001; BR-007).
+3. Bộ lọc không có kết quả: hiển thị trạng thái không có kết quả (FR-002).
 
 #### Functional Flow - Exception (Luồng ngoại lệ)
 
@@ -74,6 +75,8 @@ Là phụ huynh, tôi muốn xem các Routine trong ngày của con ở trườn
 | BR-003 | Routine đã sửa hiển thị nội dung mới nhất. Routine đã xoá không hiển thị. Hiển thị tên nhân viên tạo, sửa khi ghi nhận Routine. |
 | BR-004 | Mỗi Routine hiển thị Time it happened, tên nhân viên tạo / sửa (BR-003), Note và Photograph nếu có, cùng thông tin theo loại Routine (theo BBA-78):<br>• Meals: <br>+ Meal type (Breakfast / Morning snack / Lunch / Afternoon snack / Late snack); <br>+ Amount eaten (All / Most / Some / None);.<br>• Milk: <br>+ Milk prepared (ml); Milk consumed (ml).<br>• Sleep: <br>+ Sleep start time; Sleep end time; Sleep duration; Sleep quality (Slept well / Disrupted sleep).<br>• Toileting & nappy changes: <br>+ Toileting / nappy changes (Diaper / Potty / Accident); Contents (Wet / BM / Dry).<br>• Mood: Mood (theo danh mục tại BBA-78).<br>Trường không có dữ liệu thì không hiển thị. |
 | BR-005 | Ngày, giờ hiển thị theo múi giờ của Centre, định dạng DD/MM/YYYY và 24 giờ. |
+| BR-006 | Ngày không có lịch học hoặc trẻ vắng: nếu ngày đã chọn là public holiday, có event (không diễn ra lịch học) hoặc trẻ vắng, hệ thống hiển thị thông tin tương ứng thay cho danh sách Routine. |
+| BR-007 | Ngày chưa có Routine: ngoài các trường hợp ở BR-006, nếu giáo viên hoặc nhân viên chưa nhập hoặc không nhập Routine thì hệ thống hiển thị trạng thái chưa có Routine, không nêu lý do. |
 
 #### Validation Rules (Quy tắc kiểm tra)
 
@@ -98,7 +101,7 @@ Là phụ huynh, tôi muốn xem các Routine trong ngày của con ở trườn
 | Bộ lọc loại Routine | Chọn | Không | All | FR-002;BR-002 | Chỉ gồm các loại Routine được hiển thị cho phụ huynh. |
 | Routine | Danh sách | — | Theo thứ tự thời gian | FR-001;BR-003;BR-004 | Loại, Time it happened, thông tin theo loại (BR-004), tên nhân viên tạo / sửa, Note, Photograph nếu có. |
 | Ảnh | Ảnh | — | Ảnh thu nhỏ | FR-001 | Chạm để xem toàn màn hình. |
-| Trạng thái trống | Thông điệp | — | Ẩn | FR-001;FR-002 | Hiện khi ngày hoặc bộ lọc không có Routine; không nêu lý do. |
+| Trạng thái trống | Thông điệp | — | Ẩn | FR-001;FR-002;BR-006;BR-007 | Ngày không có lịch học hoặc trẻ vắng: hiện thông tin tương ứng (BR-006). Ngày chưa có Routine hoặc bộ lọc không có kết quả: hiện trạng thái trống, không nêu lý do (BR-007). |
 | Thử lại | Thao tác | — | Ẩn | FR-001 | Hiện khi không hiển thị được Routine. |
 
 #### Data and Audit (Dữ liệu và audit)
@@ -109,12 +112,12 @@ Là phụ huynh, tôi muốn xem các Routine trong ngày của con ở trườn
 
 #### Acceptance Criteria (Tiêu chí nghiệm thu)
 
-| AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
+| AC ID | Given (Cho trước) | When | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
 | AC-001 | Emma có hai Routine hôm nay lúc 11:45 và 12:30 | Sarah mở Routines | hiện Routine của Emma ngày hôm nay, mục 11:45 trước mục 12:30 | FR-001;BR-002 |
 | AC-002 | Emma có Routine thuộc nhiều loại hôm nay | Sarah chọn một loại Routine | chỉ hiện Routine thuộc loại đã chọn | FR-002;BR-002 |
 | AC-003 | Emma không có Routine thuộc loại đã chọn hôm nay | Sarah lọc theo loại đó | hiện trạng thái không có kết quả | FR-002 |
-| AC-004 | Emma không có Routine nào ngày 20/11/2026 | Sarah chọn ngày 20/11/2026 | hiện trạng thái chưa có Routine, không nêu lý do | FR-001;FR-002 |
+| AC-004 | Ngày 20/11/2026 là ngày học, Emma không vắng, giáo viên không ghi Routine nào cho Emma | Sarah chọn ngày 20/11/2026 | hiện trạng thái chưa có Routine, không nêu lý do | FR-001;FR-002;BR-007 |
 | AC-005 | Emma có Routine ngày hôm qua | Sarah chọn ngày hôm qua | hiện Routine của Emma ngày hôm qua | FR-002 |
 | AC-006 | Emma bắt đầu học ngày 03/11/2026; hôm nay là 30/11/2026 | Sarah mở bộ chọn ngày | không chọn được ngày trước 03/11/2026 hoặc sau 30/11/2026 | FR-002;VAL-001 |
 | AC-007 | Routine 10:00 của Emma đã bị xoá | Sarah mở Routines | không có Routine 10:00 | FR-001;BR-003 |
@@ -128,10 +131,12 @@ Là phụ huynh, tôi muốn xem các Routine trong ngày của con ở trườn
 | AC-015 | Emma có Milk: Milk prepared 150 ml, Milk consumed 120 ml | Sarah mở Routines | mục Milk hiện Milk prepared 150 ml, Milk consumed 120 ml | FR-001;BR-004 |
 | AC-016 | Emma có Toileting & nappy changes: Diaper, Contents Wet, không có Note | Sarah mở Routines | mục Toileting & nappy changes hiện Diaper, Wet; không hiện Note | FR-001;BR-004 |
 | AC-017 | Emma có Mood được ghi lúc 09:00 | Sarah mở Routines | mục Mood hiện 09:00 và Mood đã ghi | FR-001;BR-004 |
+| AC-018 | Ngày 21/11/2026 là public holiday tại Centre của Emma | Sarah chọn ngày 21/11/2026 | hiện thông tin ngày lễ, không hiện trạng thái chưa có Routine | FR-001;BR-006 |
+| AC-019 | Emma vắng ngày 24/11/2026 | Sarah chọn ngày 24/11/2026 | hiện thông tin Emma vắng ngày đó, không hiện trạng thái chưa có Routine | FR-001;BR-006 |
 
 #### Dependencies (Phụ thuộc)
 
-Trẻ đang chọn (BBA-145); Routine, thông tin theo loại Routine và các loại Routine được hiển thị cho phụ huynh (BBA-78, BBA-148); quan hệ phụ huynh – trẻ và ngày bắt đầu học (Children & Families).
+Trẻ đang chọn (BBA-145); Routine, thông tin theo loại Routine và các loại Routine được hiển thị cho phụ huynh (BBA-78, BBA-148); quan hệ phụ huynh – trẻ và ngày bắt đầu học (Children & Families); lịch nghỉ lễ, sự kiện của Centre và điểm danh của trẻ trên SMS.
 
 ## 7. Phụ lục
 
@@ -141,4 +146,4 @@ Trẻ đang chọn (BBA-145); Routine, thông tin theo loại Routine và các l
 |---|---|
 | Routine | Một hoạt động chăm sóc được ghi nhận cho trẻ ở nghiệp vụ nguồn (BBA-78, BBA-148). Loại Routine theo nghiệp vụ nguồn. |
 | Loại Routine được hiển thị cho phụ huynh | Loại Routine được thiết lập cho phụ huynh xem tại nghiệp vụ nguồn (BBA-78). |
-| Trạng thái trống | Thông điệp khi ngày hoặc bộ lọc không có Routine; không nêu lý do. |
+| Trạng thái trống | Thông điệp khi ngày có lịch học nhưng chưa có Routine (BR-007) hoặc bộ lọc không có kết quả; không nêu lý do. |

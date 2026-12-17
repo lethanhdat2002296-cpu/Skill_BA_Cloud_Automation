@@ -22,7 +22,7 @@ Danh sách chỉ hiển thị trẻ đã liên kết với tài khoản phụ hu
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Xem danh sách trẻ đủ điều kiện. Chạm vào thẻ để chuyển sang xem trẻ khác và tải thông tin mới nhất của trẻ đó trên các màn hình. Ứng dụng ghi nhớ trẻ xem gần nhất. Khi quay lại ứng dụng đang chạy nền, phụ huynh tiếp tục xem cùng trẻ trên cùng màn hình. | Xem hồ sơ con và lớp học (HISUINTERN-544). Quản lý quyền xem và quan hệ giữa phụ huynh với trẻ trên SMS (Children & Families). Đăng nhập và kích hoạt tài khoản. Nội dung riêng của từng màn hình Home, Attendance, Routines và Fees. Tự động chuyển trẻ khi mở thông báo của trẻ khác. |
+| Xem danh sách trẻ đủ điều kiện. Chạm vào thẻ để chuyển sang xem trẻ khác và tải thông tin mới nhất của trẻ đó trên các màn hình. Ứng dụng ghi nhớ trẻ xem gần nhất. Khi quay lại ứng dụng đang chạy nền, ứng dụng giữ nguyên trẻ và đưa phụ huynh về màn hình Home. | Xem hồ sơ con và lớp học (HISUINTERN-544). Quản lý quyền xem và quan hệ giữa phụ huynh với trẻ trên SMS (Children & Families). Đăng nhập và kích hoạt tài khoản. Nội dung riêng của từng màn hình Home, Attendance, Routines và Fees. Tự động chuyển trẻ khi mở thông báo của trẻ khác. |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
@@ -37,7 +37,7 @@ Danh sách chỉ hiển thị trẻ đã liên kết với tài khoản phụ hu
 |---|---|---|---|
 | Account & Home | Danh sách trẻ | Hiển thị trẻ đủ điều kiện, kể cả trẻ học ở các Centre, Brand hoặc quốc gia khác nhau. | BBA-145: US-001 |
 | Account & Home | Chuyển sang xem trẻ khác | Khi phụ huynh chọn trẻ khác, các màn hình tải thông tin mới nhất của trẻ vừa chọn. | BBA-145: US-002 |
-| Account & Home | Ghi nhớ trẻ xem gần nhất | Hiển thị trẻ xem gần nhất khi mở lại ứng dụng. Giữ màn hình đang xem khi quay lại ứng dụng đang chạy nền. | BBA-145: US-003 |
+| Account & Home | Ghi nhớ trẻ xem gần nhất | Hiển thị trẻ xem gần nhất khi mở lại ứng dụng. Về màn hình Home khi quay lại ứng dụng đang chạy nền. | BBA-145: US-003 |
 
 ## 6. Yêu cầu chức năng theo User Story
 
@@ -179,20 +179,20 @@ US-001 và các màn hình hiển thị thông tin theo từng trẻ trên Paren
 
 #### User Story
 
-Là phụ huynh, tôi muốn ứng dụng ghi nhớ trẻ đã chọn và giữ màn hình đang xem khi tôi quay lại từ ứng dụng khác.
+Là phụ huynh, tôi muốn ứng dụng ghi nhớ trẻ đã chọn và đưa tôi về màn hình Home khi tôi quay lại từ ứng dụng khác.
 
 #### Functional Requirements (Yêu cầu chức năng)
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-004 | Ứng dụng ghi nhớ trẻ xem gần nhất và hiển thị trẻ đó khi phụ huynh mở lại ứng dụng. |
-| FR-005 | Khi phụ huynh quay lại Parents App đang chạy nền, ứng dụng giữ nguyên trẻ và màn hình đang xem, đồng thời tải thông tin mới nhất cho màn hình đó. |
+| FR-005 | Khi phụ huynh quay lại Parents App đang chạy nền, ứng dụng giữ nguyên trẻ đang xem, đưa phụ huynh về màn hình Home và tải thông tin mới nhất. |
 
 #### Functional Flow - Main (Luồng chính)
 
 1. Phụ huynh đang xem Routines của trẻ B, chuyển sang ứng dụng khác (FR-005).
 2. Phụ huynh quay lại Parents App (FR-005).
-3. Ứng dụng giữ màn hình Routines của trẻ B và tải thông tin mới nhất trên màn hình đó (FR-005, BR-004).
+3. Ứng dụng mở màn hình Home của trẻ B và tải thông tin mới nhất (FR-005, BR-004).
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
@@ -228,7 +228,7 @@ Là phụ huynh, tôi muốn ứng dụng ghi nhớ trẻ đã chọn và giữ 
 
 | AC ID | Given (Cho trước) | When (Khi) | Then (Thì) | Linked Rule |
 |---|---|---|---|---|
-| AC-010 | Sarah đang xem Routines của Sophia. | Sarah chuyển sang ứng dụng khác 30 phút rồi quay lại Parents App. | Ứng dụng vẫn ở màn hình Routines của Sophia và hiển thị thông tin mới nhất. | FR-005;BR-004 |
+| AC-010 | Sarah đang xem Routines của Sophia. | Sarah chuyển sang ứng dụng khác 30 phút rồi quay lại Parents App. | Ứng dụng về màn hình Home của Sophia và hiển thị thông tin mới nhất. | FR-005;BR-004 |
 | AC-011 | Sarah xem Sophia lần cuối rồi tắt hẳn ứng dụng. | Sarah mở lại ứng dụng. | Hệ thống hiển thị thông tin của Sophia. | FR-004;BR-004;DATA-002 |
 | AC-012 | Sarah đăng nhập lần đầu. Trong danh sách, Emma đứng trước Sophia. | Sarah vào ứng dụng. | Hệ thống hiển thị thông tin của Emma. | BR-005 |
 | AC-013 | Sarah xem Sophia lần cuối, sau đó bị thu hồi quyền xem Sophia. | Sarah mở lại ứng dụng. | Ứng dụng hiển thị Emma và ẩn thông tin của Sophia. | BR-005;BR-001 |

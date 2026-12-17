@@ -696,3 +696,8 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: thêm vào phần UX/UI của mỗi tài liệu Mobi câu "UX/UI hiện tại mang tính tham khảo chưa chốt", cả bản VI và EN.
 - Claude: tải 14 file mới nhất trên Drive (BBA-145, 146, 148, 149, 150, 151, tài liệu gộp 149/150/151; VI và EN), chèn câu ghi chú in nghiêng ngay dưới mỗi tiêu đề UI Reference (VI tô vàng; EN "Note: The current UX/UI is for reference only and has not been finalised."), giữ nguyên phần còn lại.
 - User duyệt → xóa 14 bản cũ, đưa bản mới lên cùng thư mục, cùng tên; đồng bộ git (md, .EN.md).
+
+## BBA-145 về Home; BBA-146 ngày không có Routine (17/12/2026)
+- Người kiểm tra hỏi BBA-145: quay lại app từ background, FR-005 (về Home) lệch AC-010 (giữ màn). User: đã chốt về Home (file V0.1 có FR-005 về Home). Claude nhận lỗi: ngày 05/12 đã sửa FR-005 sai hướng theo AC-010. Sửa lại 6 chỗ theo về Home (phạm vi, tổng quan US-003, User Story, FR-005, luồng chính bước 3, AC-010), VI và EN.
+- User (BBA-146): ngày không có Routine có 2 trường hợp: public holiday, event (không có lịch học) hoặc trẻ vắng thì hiển thị thông tin tương ứng; giáo viên/nhân viên chưa nhập hoặc không nhập thì không nêu gì. Claude: luồng thay thế tách 2 trường hợp, thêm BR-006, BR-007; bỏ "xác định lý do ngày không có Routine" khỏi ngoài phạm vi; sửa Trạng thái trống, thuật ngữ, AC-004, thêm AC-018/019, Dependencies thêm lịch Centre và điểm danh. EN thêm AC-017 Mood còn thiếu, bỏ "(Khi)" ở tiêu đề bảng AC.
+- User duyệt → thay 4 file (145, 146; VI, EN) trên Drive, cùng tên, cùng thư mục; đồng bộ git.

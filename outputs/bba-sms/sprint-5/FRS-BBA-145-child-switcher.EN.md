@@ -24,7 +24,7 @@ The list only shows children who are linked to the parent's account on the SMS a
 
 | In scope | Out of scope |
 |---|---|
-| View the list of eligible children. Tap a card to switch to another child and load that child's latest information on every screen. The app remembers the last-viewed child. When the parent returns to the app running in the background, the parent keeps seeing the same child on the same screen. | View a child's profile and classes (HISUINTERN-544). Manage viewing permission and parent–child relationships on the SMS (Children & Families). Login and account activation. The content of each screen (Home, Attendance, Routines and Fees). Automatically switching child when a notification for another child is opened. |
+| View the list of eligible children. Tap a card to switch to another child and load that child's latest information on every screen. The app remembers the last-viewed child. When the parent returns to the app running in the background, the app keeps the same child and takes the parent to the Home screen. | View a child's profile and classes (HISUINTERN-544). Manage viewing permission and parent–child relationships on the SMS (Children & Families). Login and account activation. The content of each screen (Home, Attendance, Routines and Fees). Automatically switching child when a notification for another child is opened. |
 
 ## 4. Actors, roles and access
 
@@ -39,7 +39,7 @@ The list only shows children who are linked to the parent's account on the SMS a
 |---|---|---|---|
 | Account & Home | List of children | Shows eligible children, including children at different Centres, Brands or countries. | BBA-145: US-001 |
 | Account & Home | Switch to another child | When the parent selects another child, the screens load the latest information of the child just selected. | BBA-145: US-002 |
-| Account & Home | Remember the last-viewed child | Shows the last-viewed child when the app is reopened. Keeps the current screen when returning to the app running in the background. | BBA-145: US-003 |
+| Account & Home | Remember the last-viewed child | Shows the last-viewed child when the app is reopened. Goes to the Home screen when returning to the app running in the background. | BBA-145: US-003 |
 
 ## 6. Functional requirements by user story
 
@@ -181,20 +181,20 @@ US-001 and the screens that show information for each child on the Parents App.
 
 #### User Story
 
-As a parent, I want the app to remember the child I selected and keep the screen I was on when I come back from another app.
+As a parent, I want the app to remember the child I selected and take me to the Home screen when I come back from another app.
 
 #### Functional Requirements
 
 | FR ID | Functional requirement |
 |---|---|
 | FR-004 | The app remembers the last-viewed child and shows that child when the parent reopens the app. |
-| FR-005 | When the parent returns to the Parents App running in the background, the app keeps the same child and the screen being viewed, and loads the latest information for that screen. |
+| FR-005 | When the parent returns to the Parents App running in the background, the app keeps the same child, takes the parent to the Home screen and loads the latest information. |
 
 #### Functional Flow - Main
 
 1. The parent is viewing child B's Routines and switches to another app (FR-005).
 2. The parent comes back to the Parents App (FR-005).
-3. The app keeps child B's Routines screen and loads the latest information on that screen (FR-005, BR-004).
+3. The app opens child B's Home screen and loads the latest information (FR-005, BR-004).
 
 #### Functional Flow - Alternative
 
@@ -230,7 +230,7 @@ As a parent, I want the app to remember the child I selected and keep the screen
 
 | AC ID | Given | When (Khi) | Then | Linked Rule |
 |---|---|---|---|---|
-| AC-010 | Sarah is viewing Sophia's Routines. | Sarah switches to another app for 30 minutes, then returns to the Parents App. | The app is still on Sophia's Routines screen and shows the latest information. | FR-005;BR-004 |
+| AC-010 | Sarah is viewing Sophia's Routines. | Sarah switches to another app for 30 minutes, then returns to the Parents App. | The app goes to Sophia's Home screen and shows the latest information. | FR-005;BR-004 |
 | AC-011 | Sarah last viewed Sophia, then fully closes the app. | Sarah reopens the app. | The app shows Sophia's information. | FR-004;BR-004;DATA-002 |
 | AC-012 | Sarah logs in for the first time. In the list, Emma comes before Sophia. | Sarah enters the app. | The app shows Emma's information. | BR-005 |
 | AC-013 | Sarah last viewed Sophia, then her permission to view Sophia is withdrawn. | Sarah reopens the app. | The app shows Emma and hides Sophia's information. | BR-005;BR-001 |
