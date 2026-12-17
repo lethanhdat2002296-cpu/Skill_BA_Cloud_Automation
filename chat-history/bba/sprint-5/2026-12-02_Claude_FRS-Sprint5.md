@@ -701,3 +701,8 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - Người kiểm tra hỏi BBA-145: quay lại app từ background, FR-005 (về Home) lệch AC-010 (giữ màn). User: đã chốt về Home (file V0.1 có FR-005 về Home). Claude nhận lỗi: ngày 05/12 đã sửa FR-005 sai hướng theo AC-010. Sửa lại 6 chỗ theo về Home (phạm vi, tổng quan US-003, User Story, FR-005, luồng chính bước 3, AC-010), VI và EN.
 - User (BBA-146): ngày không có Routine có 2 trường hợp: public holiday, event (không có lịch học) hoặc trẻ vắng thì hiển thị thông tin tương ứng; giáo viên/nhân viên chưa nhập hoặc không nhập thì không nêu gì. Claude: luồng thay thế tách 2 trường hợp, thêm BR-006, BR-007; bỏ "xác định lý do ngày không có Routine" khỏi ngoài phạm vi; sửa Trạng thái trống, thuật ngữ, AC-004, thêm AC-018/019, Dependencies thêm lịch Centre và điểm danh. EN thêm AC-017 Mood còn thiếu, bỏ "(Khi)" ở tiêu đề bảng AC.
 - User duyệt → thay 4 file (145, 146; VI, EN) trên Drive, cùng tên, cùng thư mục; đồng bộ git.
+
+## BBA-115 — xóa thang, bỏ Progress Report, bỏ Skip option (17/12/2026)
+- User: (1) tích Skip option thì Repeat về 1, Printed symbol mất; (2) không đi sâu Progress Report, chỉ mô tả cấu hình và áp dụng thang chấm; (3) thêm chức năng xóa thang ở US-001. Sau đó: bỏ toàn bộ Skip option.
+- Claude: thêm FR-005 xóa thang (hỏi xác nhận), luồng thay thế, cột Actions (Sửa, Xóa), AC-009/010; BR-008 ghi lịch sử xóa thang; AC viết lại theo kết quả lưu cấu hình, bỏ AC về chấm và báo cáo; ngoài phạm vi ghi Progress Report. Bỏ Skip option (BR, field, AC, thuật ngữ); Show to parents mặc định tích cho mọi mức. Đánh số lại FR-006–008, BR-009–010, AC-011–018 (8 FR, 10 BR, 18 AC).
+- User duyệt → thay bản VI (thư mục hiện tại) và EN trên Drive; đồng bộ git (md, .EN.md, README).
