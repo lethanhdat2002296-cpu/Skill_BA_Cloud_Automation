@@ -34,7 +34,8 @@ proto = {
     "normal": copy.deepcopy(P[8]),
 }
 tbl_by_cols = {2: P[23], 3: P[64], 4: P[17], 5: P[41], 6: P[37]}
-tbl_special = {"Phiên bản": P[6], "Trong phạm vi": P[11], "Mã item": P[13], "Tác nhân": P[15]}
+tbl_special = {"Phiên bản": P[6], "Trong phạm vi": P[11], "Mã item": P[13], "Tác nhân": P[15],
+               "Version": P[6], "In Scope": P[11], "Item ID": P[13], "Actor": P[15]}
 sect = body.find(qn("w:sectPr"))
 for e in list(body.iterchildren()):
     if e is not sect:
