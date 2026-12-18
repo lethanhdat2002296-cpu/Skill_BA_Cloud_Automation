@@ -509,13 +509,13 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157": {
-      "file_id": "1dtvi7JVFOY2-LObPRFnQmoi5TK9iKlEH",
-      "url": "https://drive.google.com/file/d/1dtvi7JVFOY2-LObPRFnQmoi5TK9iKlEH/view?usp=drivesdk",
+      "file_id": "1vIulwnvr5i2vUfO1Ug4uSevvJ_gEw7So",
+      "url": "https://drive.google.com/file/d/1vIulwnvr5i2vUfO1Ug4uSevvJ_gEw7So/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "89271c228c67a8cce5008405d8a0d089fbe9d87f6fe6f0c3cf3ba3b6bbc76666",
-      "synced_at": "2026-12-18T07:36:42Z",
+      "source_sha256": "026455f2bc7acb112bb6cb49218a84504be2ecaa0abd3e8c4d3c19dedf0f25de",
+      "synced_at": "2026-12-18T07:49:22Z",
       "history": [
         {
           "at": "2026-12-15T09:30:02Z",
@@ -554,6 +554,12 @@
           "file_id": "1dtvi7JVFOY2-LObPRFnQmoi5TK9iKlEH",
           "replaced": "1vIulwnvr5i2vUfO1Ug4uSevvJ_gEw7So",
           "note": "lấy bản user sửa trên Drive (người phụ trách sự kiện, BR-010 nằm trong), đồng bộ; bản cũ user chưa cho vào thùng rác"
+        },
+        {
+          "at": "2026-12-18T07:49:22Z",
+          "file_id": "1vIulwnvr5i2vUfO1Ug4uSevvJ_gEw7So",
+          "replaced": "1dtvi7JVFOY2-LObPRFnQmoi5TK9iKlEH",
+          "note": "user giữ file đã chỉnh format (1dtvi… user cho vào thùng rác); git md kéo theo bản user 07:49"
         }
       ]
     },
@@ -617,9 +623,14 @@
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Calendar and Event Management - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "cc569f009f1d9770b029c5af7fa625f7312efa406c903e94f954e0a2081af8b3",
+      "source_sha256": "60c977b7996e15b88eac6ed216aecc31bf21931fef3ef5fc0a778e04fc1c98c7",
       "synced_at": "2026-12-18T07:39:00Z",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-18T08:10:00Z",
+          "note": "md EN đồng bộ bản VI user 07:49; Word EN trên Drive chưa cập nhật"
+        }
+      ]
     }
   },
   "folders_used": {
