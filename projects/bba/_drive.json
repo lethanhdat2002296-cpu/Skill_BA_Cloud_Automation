@@ -509,13 +509,13 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157": {
-      "file_id": "1lwvLxCk2VvR5fAIBu3f2OpTEhoauYV0J",
-      "url": "https://drive.google.com/file/d/1lwvLxCk2VvR5fAIBu3f2OpTEhoauYV0J/view?usp=drivesdk",
+      "file_id": "1vIulwnvr5i2vUfO1Ug4uSevvJ_gEw7So",
+      "url": "https://drive.google.com/file/d/1vIulwnvr5i2vUfO1Ug4uSevvJ_gEw7So/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "5d1f8b9f2287ae180ce553a9002f99ade4aef6118066b3ba9a324b95a9eb08ac",
-      "synced_at": "2026-12-16T10:18:12Z",
+      "source_sha256": "763982406cc6f682421b708e01ae1daadc0c698cfabfb4d3ec4f05ac14c5371d",
+      "synced_at": "2026-12-18T07:14:00Z",
       "history": [
         {
           "at": "2026-12-15T09:30:02Z",
@@ -542,6 +542,12 @@
           "file_id": "1lwvLxCk2VvR5fAIBu3f2OpTEhoauYV0J",
           "replaced": "1sy4nTxq1hUHaY0O7-sIf0POR5NVR7xin",
           "note": "Holiday là ngày nghỉ: huỷ mặc định, bỏ Dời/Chờ dời/tab, bỏ Lặp lại, thêm Sao chép sang năm sau"
+        },
+        {
+          "at": "2026-12-18T07:14:00Z",
+          "file_id": "1vIulwnvr5i2vUfO1Ug4uSevvJ_gEw7So",
+          "replaced": "1lwvLxCk2VvR5fAIBu3f2OpTEhoauYV0J",
+          "note": "BR-010 Slot bị ảnh hưởng theo khung giờ sự kiện"
         }
       ]
     },
