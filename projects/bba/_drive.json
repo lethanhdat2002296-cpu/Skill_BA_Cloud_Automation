@@ -582,13 +582,13 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS_Danh_Muc_Holiday_Country_Brand_Centre": {
-      "file_id": "1GC8W1v0M040XZJcBYPYXlrNPf3g1ef9l",
-      "url": "https://drive.google.com/file/d/1GC8W1v0M040XZJcBYPYXlrNPf3g1ef9l/view?usp=drivesdk",
+      "file_id": "1WTSbUlpG13lXT6nQMMtODu37A-nV6CGT",
+      "url": "https://drive.google.com/file/d/1WTSbUlpG13lXT6nQMMtODu37A-nV6CGT/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS] Danh mục Holiday - Country, Brand, Centre_v0.1.docx",
       "version": "",
-      "source_sha256": "3ca9030133fa2b4d4ecac91bf5d63875918fcb55a852e3136dd51f750dd2b3be",
-      "synced_at": "2026-12-16T10:18:12Z",
+      "source_sha256": "afd99de905c76bd1117e8c35aa157ea9191e249b28a8b2913c83ce59bcc2df1b",
+      "synced_at": "2026-12-18T09:48:21Z",
       "history": [
         {
           "at": "2026-12-15T09:38:00Z",
@@ -605,6 +605,12 @@
           "file_id": "1GC8W1v0M040XZJcBYPYXlrNPf3g1ef9l",
           "replaced": "1-mgik-ZuqlcNCJV5FJNwesmU9unI2Ae9",
           "note": "Holiday là ngày nghỉ: huỷ mặc định, bỏ Dời/Chờ dời/tab, bỏ Lặp lại, thêm Sao chép sang năm sau"
+        },
+        {
+          "at": "2026-12-18T09:48:21Z",
+          "file_id": "1WTSbUlpG13lXT6nQMMtODu37A-nV6CGT",
+          "replaced": "1GC8W1v0M040XZJcBYPYXlrNPf3g1ef9l",
+          "note": "review: bỏ Import, bỏ Parents App, chỉ HQ Admin quản lý, Visit Cancelled, Exclude public holidays, VAL-004 áp cả khi sửa"
         }
       ]
     },
