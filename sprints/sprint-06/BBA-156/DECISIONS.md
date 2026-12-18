@@ -59,3 +59,4 @@
 - S6-06: bỏ câu "gửi thông báo" ở tác nhân Hệ thống cho khớp BR không gửi thông báo.
 - Đánh số lại cả hai tài liệu. Holiday: 5 US · 13 FR · 18 BR · 12 VAL · 5 DATA · 37 AC. S6-06: 3 US · 11 FR · 14 BR · 3 VAL · 3 DATA · 25 AC.
 - [2026-12-18] BR-010: Slot bị ảnh hưởng tính theo khung giờ sự kiện (khoảng liên tục từ ngày giờ bắt đầu tới ngày giờ kết thúc; giao khi Slot bắt đầu trước giờ kết thúc sự kiện và kết thúc sau giờ bắt đầu; chạm biên không tính). Sửa giờ cũng kiểm tra lại. Cập nhật FR-008, luồng, BR-012, VAL-002, UI, thuật ngữ; thêm 2 AC (ngoài khung giờ/chạm biên, sửa giờ) — nguồn: user
+- [2026-12-18] S6-06: giữ sửa của user trên Drive (US-001 'nhân viên', FR-005 thêm người phụ trách sự kiện, BR-014 mới, BR-010 'nằm trong', bỏ 'lượt tham quan' ở BR-007); BR lọc đổi BR-015; thêm AC-010; dịch bản EN (_EN.md) — nguồn: user
