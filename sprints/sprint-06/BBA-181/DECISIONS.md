@@ -7,3 +7,6 @@
 - [2026-12-14] "Các item liên quan" chỉ ghi đúng cột "Item cần rà soát trước" của tab S6 (BBA-187: BBA-84, BBA-83), không thêm item khác — nguồn: user
 - [2026-12-14] Bỏ mọi nội dung Sprint 7–10 khỏi bộ tài liệu S6; chỉ tập trung Sprint 6 — nguồn: user
 - [2026-12-14] Word xuất theo đúng file mẫu FRS S5 (header/footer DOTB, trang bìa, kiểu bảng) bằng projects/bba/templates/frs_docx.py — nguồn: user
+- [2026-12-19] FRS-S6-05 chia Parents App (6.1–6.3) và SMS web (6.4–6.6); web: CD/School Admin thêm/sửa/xoá người đón thay phụ huynh, có log; thêm trên web bắt buộc thông tin cần thiết, ảnh bổ sung sau vẫn lưu được; app: tạo từ Requests và hồ sơ trẻ, mỗi yêu cầu một trẻ (2 trẻ thì khai 2 lần); bỏ mục OQ — nguồn: user
+- [2026-12-19] Lưu ý nội bộ (KHÔNG ghi vào tài liệu): việc tạo người đón trên web chỉ làm ở tab Pickup, không tạo ở nơi khác — nguồn: user
+- [2026-12-19] Mặc định BA chờ user xác nhận: người đón do web thêm Approved ngay; CD + School Admin được thêm/sửa/xoá; xoá = Removed; không gửi thông báo cho phụ huynh khi centre thêm/sửa/xoá; chặn trùng số giấy tờ cùng trẻ; nhãn Chưa có ảnh — nguồn: BA đề xuất
