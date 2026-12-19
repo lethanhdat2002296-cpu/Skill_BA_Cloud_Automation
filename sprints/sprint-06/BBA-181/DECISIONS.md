@@ -10,3 +10,4 @@
 - [2026-12-19] FRS-S6-05 chia Parents App (6.1–6.3) và SMS web (6.4–6.6); web: CD/School Admin thêm/sửa/xoá người đón thay phụ huynh, có log; thêm trên web bắt buộc thông tin cần thiết, ảnh bổ sung sau vẫn lưu được; app: tạo từ Requests và hồ sơ trẻ, mỗi yêu cầu một trẻ (2 trẻ thì khai 2 lần); bỏ mục OQ — nguồn: user
 - [2026-12-19] Lưu ý nội bộ (KHÔNG ghi vào tài liệu): việc tạo người đón trên web chỉ làm ở tab Pickup, không tạo ở nơi khác — nguồn: user
 - [2026-12-19] Mặc định BA chờ user xác nhận: người đón do web thêm Approved ngay; CD + School Admin được thêm/sửa/xoá; xoá = Removed; không gửi thông báo cho phụ huynh khi centre thêm/sửa/xoá; chặn trùng số giấy tờ cùng trẻ; nhãn Chưa có ảnh — nguồn: BA đề xuất
+- [2026-12-19] User duyệt cả 6 mặc định BA của FRS-S6-05 (web thêm → Approved ngay; CD + School Admin; xoá = Removed, sửa giữ trạng thái; nhãn Chưa có ảnh; không báo phụ huynh khi centre thêm/sửa/xoá; thao tác ở Children & families › Pickup) — nguồn: user
