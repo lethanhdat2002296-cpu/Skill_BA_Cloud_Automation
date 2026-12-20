@@ -65,11 +65,13 @@ Số đánh 2 chữ số, tăng dần, **không tái sử dụng** mã đã xóa
 | Có file Word đầu ra mới (xuất bản, FSD xong, test case xong) / "đẩy X lên Drive", "lấy góp ý trên Drive" | `drive-sync` — **luôn Word (.docx)**, **mỗi lần hỏi user thư mục Drive đích** (thư mục do user tạo, dán link); không tự tạo / xoá / di chuyển trên Drive | |
 | "Review tài liệu BBA-xx trước khi gửi sếp", "chốt", "checkpoint", "sang sprint mới" | `doc-review-harness` (log + trạng thái review ở branch `harness`, gắn vào `.harness/`) | `doc-review-harness` |
 | "Dự án X đang tới đâu?" | `python tools/project.py status <du-an>` — không mở tài liệu | |
+| "Ghi vào CV", "cập nhật CV", "tao đã làm được gì" — và **tự chạy** sau mỗi việc đáng kể đã xong | `cv-log` (sổ thành tích ở `.harness/career/`, dòng CV hay nhất ở `career/CV.md`) | `cv-log` |
 
 ## Chế độ tự động
 - Chỉ hai chỗ được hỏi user: `ba-intake` (khi không chạy trong pipeline) ở bước xử lý khác biệt, và `drive-sync` hỏi thư mục Drive đích — mỗi chỗ gộp trong **một** lần hỏi.
 - Các skill khác **không dừng hỏi**: thiếu thông tin → `AS-xx` + `OQ-xx` trong "Assumptions & Open Questions", làm tiếp.
 - `brainstorm` của repo này tự trả lời từ input (khác skill brainstorm phỏng vấn ở nơi khác) — luôn dùng bản của repo; chỉ viết ở bản 0.1.
+- **Ghi thành tích CV (user chốt 20/12/2026):** xong một việc đáng kể (tài liệu chính ra phiên bản, bộ sơ đồ, công cụ / skill mới, review có kết quả, chốt Q&A lớn) và đã push / đẩy Drive → ghi một mục bằng `cv-log` (`python tools/career.py add …`), không hỏi user. Báo một dòng `CV: đã ghi "…"` ở cuối câu trả lời. Dòng CV ẩn tên khách hàng, không ghi dữ liệu cá nhân (repo Public).
 
 ## Bôi vàng phần bổ sung và sửa (user chốt 01/12/2026)
 Mục đích: user review bản cập nhật nhanh, chỉ đọc chỗ vàng.
