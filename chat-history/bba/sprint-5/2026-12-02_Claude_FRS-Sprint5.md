@@ -706,3 +706,7 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - User: (1) tích Skip option thì Repeat về 1, Printed symbol mất; (2) không đi sâu Progress Report, chỉ mô tả cấu hình và áp dụng thang chấm; (3) thêm chức năng xóa thang ở US-001. Sau đó: bỏ toàn bộ Skip option.
 - Claude: thêm FR-005 xóa thang (hỏi xác nhận), luồng thay thế, cột Actions (Sửa, Xóa), AC-009/010; BR-008 ghi lịch sử xóa thang; AC viết lại theo kết quả lưu cấu hình, bỏ AC về chấm và báo cáo; ngoài phạm vi ghi Progress Report. Bỏ Skip option (BR, field, AC, thuật ngữ); Show to parents mặc định tích cho mọi mức. Đánh số lại FR-006–008, BR-009–010, AC-011–018 (8 FR, 10 BR, 18 AC).
 - User duyệt → thay bản VI (thư mục hiện tại) và EN trên Drive; đồng bộ git (md, .EN.md, README).
+
+## Trả lời Q03–Q08 theo tài liệu hiện có (20/12/2026)
+- User gửi bảng câu hỏi Q03–Q08 (BBA-114 Started Rating; BBA-115 đổi thang khi đang chấm, Show to parents hồi tố; BBA-117 đổi ngày học kỳ sau Released, xóa lịch có kỳ Released, Monthly khi chưa có Term). Claude trả lời theo câu chữ tài liệu, ghi rõ chỗ chưa quy định; đối chiếu lại với bản mới nhất trên Drive (114 V0.4, 115, 117): khớp.
+- BBA-115 trên Drive có chỉnh sửa của BA (17/12): bỏ "(quản lý ở Administration › Organisation)" ở ngoài phạm vi (VI), bỏ câu "Brand và Centre lấy từ dữ liệu có sẵn trên SMS" ở BR-004 (VI, EN). Đã đồng bộ md trên git.

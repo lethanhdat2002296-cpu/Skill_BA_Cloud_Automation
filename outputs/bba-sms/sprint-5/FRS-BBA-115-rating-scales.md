@@ -20,7 +20,7 @@ HQ Admin và HQ Curriculum quản lý danh sách thang chấm theo Brand và Cen
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Danh sách thang chấm theo Brand, Centre và bộ lọc. Thêm, xóa thang chấm cho Brand và Centre. Chi tiết thang chấm: sửa tên thang; thêm, sửa, xóa, sắp xếp mức chấm; chữ hiển thị trên báo cáo phụ huynh của từng mức; chọn mức hiển thị cho phụ huynh; xem lịch sử. Mỗi mức chấm có tên, thứ tự hiển thị và có thể có ký hiệu in kèm số lần lặp. | Thêm, sửa, xóa Brand và Centre (quản lý ở Administration › Organisation). Progress Report (chấm mục tiêu, tạo và gửi báo cáo cho phụ huynh), Checklist Template, Portfolio Layout và luồng duyệt khi thêm hoặc sửa thang chấm. |
+| Danh sách thang chấm theo Brand, Centre và bộ lọc. Thêm, xóa thang chấm cho Brand và Centre. Chi tiết thang chấm: sửa tên thang; thêm, sửa, xóa, sắp xếp mức chấm; chữ hiển thị trên báo cáo phụ huynh của từng mức; chọn mức hiển thị cho phụ huynh; xem lịch sử. Mỗi mức chấm có tên, thứ tự hiển thị và có thể có ký hiệu in kèm số lần lặp. | Thêm, sửa, xóa Brand và Centre. Progress Report (chấm mục tiêu, tạo và gửi báo cáo cho phụ huynh), Checklist Template, Portfolio Layout và luồng duyệt khi thêm hoặc sửa thang chấm. |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
@@ -79,7 +79,7 @@ Là HQ Curriculum, tôi muốn xem và lọc danh sách thang chấm theo Brand 
 | BR-001 | HQ Admin và HQ Curriculum thiết lập thang chấm. Centre Director và giáo viên không có quyền thêm, sửa, xóa thang chấm. |
 | BR-002 | Phạm vi: thang chấm áp dụng cho một Brand và một Centre của Brand đó. Để trống Centre thì thang áp dụng cho tất cả Centre của Brand và hiển thị “Tất cả”. |
 | BR-003 | Chống trùng: mỗi Centre chỉ có một thang chấm. Brand đã có thang “Tất cả” thì không thêm thang cho Centre nào của Brand đó; Brand đã có thang cho một Centre thì không thêm thang “Tất cả”. |
-| BR-004 | Sử dụng: mọi lớp của Centre dùng thang chấm của Centre đó, ở mọi Level. Brand và Centre lấy từ dữ liệu có sẵn trên SMS. |
+| BR-004 | Sử dụng: mọi lớp của Centre dùng thang chấm của Centre đó, ở mọi Level. |
 | BR-005 | Mức chấm: thang phải có ít nhất một mức, không giới hạn số mức tối đa. Tên mức là bắt buộc. |
 | BR-006 | Ký hiệu in: không bắt buộc, số lần lặp mặc định là 1. Để trống ký hiệu thì bản in dùng chữ hiển thị của mức. |
 

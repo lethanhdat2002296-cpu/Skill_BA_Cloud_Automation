@@ -81,7 +81,7 @@ As HQ Curriculum, I want to view and filter the list of rating scales by Brand a
 | BR-001 | HQ Admin and HQ Curriculum set up rating scales. Centre Directors and teachers have no right to add, edit or delete rating scales. |
 | BR-002 | Scope: a rating scale applies to one Brand and one Centre of that Brand. If Centre is left blank, the scale applies to all Centres of the Brand and shows “All”. |
 | BR-003 | No duplicates: each Centre has only one rating scale. If a Brand already has an “All” scale, no scale can be added for any Centre of that Brand; if a Brand already has a scale for a Centre, no “All” scale can be added. |
-| BR-004 | Usage: every class of a Centre uses that Centre's rating scale, at every Level. Brands and Centres come from existing SMS data. |
+| BR-004 | Usage: every class of a Centre uses that Centre's rating scale, at every Level. |
 | BR-005 | Levels: a scale must have at least one level, with no maximum number of levels. The level name is required. |
 | BR-006 | Printed symbol: optional, with a default repeat count of 1. If the symbol is blank, the printout uses the level's display text. |
 
