@@ -1,0 +1,117 @@
+# Sổ thành tích (sinh tự động bởi `tools/career.py render`, không sửa tay)
+
+Cập nhật: 2026-12-20 · 11 mục. Nguồn: `career/achievements.jsonl`.
+
+## 2026-12
+
+### Skill cv-log — sổ thành tích cho CV  (★★)
+
+- **Ngày:** 2026-12-20 · **Nhóm:** Tự động hoá công việc BA · **Dự án:** —
+- **Đã làm:** Skill tự ghi thành tích sau mỗi việc đáng kể, chấm điểm, chọn dòng CV hay nhất (VI + EN), chặn dữ liệu cá nhân vì repo public.
+- **Kỹ năng / công cụ:** Claude Code, Python
+- **Bằng chứng:** `.claude/skills/cv-log/`, `tools/career.py`
+- **CV (VI):** Tự động hoá việc ghi nhận thành tích công việc thành dòng CV song ngữ, chấm điểm và chọn lọc theo nhóm năng lực.
+- **CV (EN):** Automated capture of work achievements into ranked, bilingual CV bullet points grouped by competency.
+
+### Bôi vàng thay đổi, giữ qua Markdown ↔ Word  (★★★)
+
+- **Ngày:** 2026-12-01 · **Nhóm:** Tự động hoá công việc BA · **Dự án:** bba
+- **Đã làm:** Quy tắc và công cụ đánh dấu phần sửa: ==…== trong Markdown thành highlight vàng trong Word / Google Docs, bản Word user sửa kéo về lại thành ==…==, bản sạch gửi khách bằng --clean.
+- **Kỹ năng / công cụ:** Pandoc, Python, Change tracking
+- **Bằng chứng:** `tools/marks.py`, `tools/docx2md_fsd.py`
+- **CV (VI):** Chuẩn hoá đánh dấu thay đổi tài liệu: phần sửa tự bôi vàng và giữ nguyên khi chuyển Markdown ↔ Word / Google Docs, người review chỉ cần đọc phần thay đổi.
+- **CV (EN):** Standardised change tracking: edits are auto-highlighted and preserved across Markdown ↔ Word/Google Docs round trips, so reviewers read only what changed.
+
+### 5 FRS Sprint 6 — qua kiểm tra cấu trúc tự động  (★★★★)
+
+- **Ngày:** 2026-12 · **Nhóm:** Đặc tả yêu cầu · **Dự án:** bba · **Task:** BBA-181, BBA-156, BBA-180, BBA-187, BBA-67
+- **Đã làm:** Viết 5 FRS v0.1: ủy quyền đón trẻ, lịch và sự kiện, cài đặt trao đổi, engine báo cáo tài chính, các tab tra cứu hồ sơ trẻ; check_fsd PASS cả 5, đã đẩy Drive.
+- **Con số:** 22 US, 90 FR, 83 BR, 19 VAL, 132 AC; 5/5 check_fsd PASS
+- **Kỹ năng / công cụ:** FRS, Business Rules, Acceptance Criteria
+- **Bằng chứng:** `projects/bba/Document/FSD/Sprint 6/`
+- **CV (VI):** Viết 5 tài liệu FRS Sprint 6 (đón trẻ ủy quyền, lịch sự kiện, cài đặt trao đổi, báo cáo tài chính, hồ sơ trẻ) gồm 22 user story, 90 yêu cầu chức năng, 132 tiêu chí nghiệm thu; cả 5 qua kiểm tra cấu trúc tự động.
+- **CV (EN):** Delivered 5 Sprint 6 FRS documents (authorised pickup, calendar, communication settings, finance reporting, child records) covering 22 user stories, 90 functional requirements and 132 acceptance criteria, all passing automated structure checks.
+
+### Chốt phạm vi Child switcher (Parents App)  (★★)
+
+- **Ngày:** 2026-12 · **Nhóm:** Phân tích & làm rõ nghiệp vụ · **Dự án:** bba · **Task:** BBA-145
+- **Đã làm:** Viết SCOPE: 7 mục trong phạm vi, 6 mục ngoài phạm vi, 4 quyết định cần khách chốt.
+- **Con số:** 7 in, 6 out, 4 quyết định
+- **Kỹ năng / công cụ:** Scope definition
+- **Bằng chứng:** `BBA-145`
+- **CV (VI):** Xác định phạm vi tính năng chuyển hồ sơ trẻ trên app phụ huynh: 7 mục trong, 6 mục ngoài phạm vi, 4 quyết định đưa khách chốt.
+- **CV (EN):** Defined scope for a Parents App child-switcher feature: 7 in-scope, 6 out-of-scope items and 4 decisions escalated to the client.
+
+### FRS Sprint 5 Mobile — Teacher / Parents App  (★★★★)
+
+- **Ngày:** 2026-12 · **Nhóm:** Đặc tả yêu cầu · **Dự án:** bba · **Task:** BBA-114, BBA-115, BBA-116, BBA-117, BBA-146, BBA-148, BBA-149, BBA-150, BBA-151
+- **Đã làm:** Viết FRS cho ứng dụng di động: routines, check-in / check-out cổng kèm đo nhiệt độ, cài đặt báo cáo cho phụ huynh, mẫu bố cục theo thương hiệu; nhiều vòng review với BA, đồng bộ bản Drive, bản tiếng Anh.
+- **Con số:** 9 ticket, 7 bản tiếng Anh
+- **Kỹ năng / công cụ:** FRS, Mobile app, User Story, Song ngữ VI/EN
+- **Bằng chứng:** `BBA-114`, `BBA-151`
+- **CV (VI):** Viết đặc tả FRS cho 9 tính năng ứng dụng di động giáo viên và phụ huynh (điểm danh cổng, đo nhiệt độ, nhật ký sinh hoạt, báo cáo phụ huynh), song ngữ Việt – Anh, chốt qua nhiều vòng review.
+- **CV (EN):** Specified 9 Teacher and Parents mobile app features (gate check-in/out, temperature screening, daily routines, parent reports) in bilingual VI/EN FRS documents, signed off over multiple review rounds.
+
+### Review FRS Routines — bulk record  (★★★)
+
+- **Ngày:** 2026-12 · **Nhóm:** Review & kiểm soát chất lượng · **Dự án:** bba · **Task:** BBA-148
+- **Đã làm:** Review bản FRS BBA-148, đối chiếu BBA-78 và BBA-146, tổng hợp EDIT_BRIEF cho người viết.
+- **Con số:** 23 phát hiện: 1 Blocker, 12 Major, 10 Minor
+- **Kỹ năng / công cụ:** Document review, Traceability
+- **Bằng chứng:** `BBA-148`
+- **CV (VI):** Review đặc tả tính năng ghi nhận hàng loạt, phát hiện 23 lỗi (1 blocker, 12 major) nhờ đối chiếu chéo với các đặc tả liên quan, trước khi gửi khách.
+- **CV (EN):** Reviewed a bulk-recording spec and raised 23 issues (1 blocker, 12 major) through cross-spec traceability checks before client delivery.
+
+## 2026-11
+
+### 22 quy trình phê duyệt — BPMN 2.0 + UML Activity song ngữ  (★★★★★)
+
+- **Ngày:** 2026-11 · **Nhóm:** Mô hình hoá quy trình · **Dự án:** bba · **Task:** BBA-49, BBA-53, BBA-524
+- **Đã làm:** Vẽ 22 luồng phê duyệt (AP-01 → AP-22) bằng BPMN 2.0 và UML Activity, bản Việt và Anh, trang HTML có tab và nút đổi ngôn ngữ, chú giải thuật ngữ từng luồng; tự viết trình vẽ Python tự đi đường nối; áp dụng góp ý reviewer: người duyệt định tuyến theo loại yêu cầu + quốc gia + thương hiệu, HQ Admin đổi người duyệt không cần code; làm đầu vào cho Camunda.
+- **Con số:** 22 quy trình, 88 sơ đồ (2 loại × 2 ngôn ngữ), ~150 cơ sở
+- **Kỹ năng / công cụ:** BPMN 2.0, UML Activity, Camunda, Workflow design, Python
+- **Bằng chứng:** `BBA-49`, `BBA-53`, `BBA-524`
+- **CV (VI):** Mô hình hoá 22 quy trình phê duyệt (rút học, miễn phí, hoàn tiền, giảm giá…) bằng BPMN 2.0 và UML Activity, 88 sơ đồ song ngữ làm đầu vào cho Camunda; người duyệt định tuyến theo loại yêu cầu, quốc gia, thương hiệu cho ~150 cơ sở.
+- **CV (EN):** Modelled 22 approval workflows (withdrawal, fee waiver, refund, discount…) in BPMN 2.0 and UML Activity — 88 bilingual diagrams feeding Camunda, with approvers routed by request type, country and brand across ~150 centres.
+
+### Chốt 105 câu hỏi nghiệp vụ Sprint 4 với khách  (★★★★)
+
+- **Ngày:** 2026-11 · **Nhóm:** Phân tích & làm rõ nghiệp vụ · **Dự án:** bba · **Task:** BBA-66, BBA-79
+- **Đã làm:** Tổng hợp file Q&A 105 câu cho BBA-66 → BBA-79, đối chiếu với FRD nháp và Plane, cập nhật FRD v0.2 theo câu trả lời của khách (BBA-69, 70, 71, 72, 73, 74).
+- **Con số:** 105 câu hỏi, 14 user story
+- **Kỹ năng / công cụ:** Requirements elicitation, Q&A log, Gap analysis
+- **Bằng chứng:** `projects/bba/Document/FSD/Sprint 4/`
+- **CV (VI):** Tổng hợp và chốt 105 câu hỏi nghiệp vụ với khách hàng cho 14 user story, đối chiếu bản nháp đặc tả và cập nhật lên phiên bản 0.2.
+- **CV (EN):** Consolidated and closed 105 business questions with the client across 14 user stories, reconciling them with draft specs and releasing v0.2.
+
+### FRD Sprint 4 — 31 user story hệ thống quản lý trường mầm non  (★★★★)
+
+- **Ngày:** 2026-11 · **Nhóm:** Đặc tả yêu cầu · **Dự án:** bba · **Task:** BBA-66, BBA-97
+- **Đã làm:** Viết FRD cho BBA-66 → BBA-97: hồ sơ trẻ, y tế (dị ứng, tăng trưởng), consent, lên lớp hàng loạt, vận hành hằng ngày (bàn giao, nhiệt độ), lịch thu học phí, khoản thu, GIRO, trợ cấp; kèm wireframe từng ticket, định dạng theo mẫu FRS của khách, bản tiếng Anh cho một số ticket.
+- **Con số:** 31 ticket, 50 file FRD trong Sprint 4
+- **Kỹ năng / công cụ:** FRD, User Story, Acceptance Criteria, Wireframe, Song ngữ VI/EN
+- **Bằng chứng:** `projects/bba/Document/FSD/Sprint 4/`
+- **CV (VI):** Viết đặc tả chức năng (FRD) cho 31 user story Sprint 4 của hệ thống quản lý trường mầm non đa quốc gia (hồ sơ trẻ, y tế, consent, vận hành hằng ngày, học phí, GIRO), kèm wireframe và bản song ngữ Việt – Anh.
+- **CV (EN):** Authored functional specifications for 31 Sprint 4 user stories of a multi-country preschool management system (child records, health, consent, daily operations, billing, GIRO), with wireframes and bilingual VI/EN versions.
+
+### Quy trình review tài liệu theo sprint có harness trên Git  (★★★★)
+
+- **Ngày:** 2026-11 · **Nhóm:** Phối hợp & quy trình làm việc · **Dự án:** bba
+- **Đã làm:** Thiết kế skill doc-review-harness: trạng thái review (STATE, SPRINT, HANDOFF, DECISIONS) lưu trên branch riêng, 4 hook tự xuất log hội thoại và đẩy lên, lấy dữ liệu task từ Plane; mở phiên mới hoặc đổi công cụ AI vẫn tiếp tục được.
+- **Con số:** 4 hook, 2 sprint, 8 task đang theo dõi
+- **Kỹ năng / công cụ:** Claude Code hooks, Git, Plane, Sprint workflow
+- **Bằng chứng:** `.claude/skills/doc-review-harness/`
+- **CV (VI):** Thiết kế quy trình review tài liệu theo sprint, trạng thái lưu trên Git và log hội thoại tự ghi (4 hook), giúp đổi phiên làm việc hoặc công cụ AI mà không mất ngữ cảnh.
+- **CV (EN):** Designed a sprint-based document review workflow with Git-backed state and automatic session logs (4 hooks), so work carries across sessions and AI tools without losing context.
+
+## 2026-10
+
+### Bộ skill tự động hoá tài liệu BA trên Claude Code  (★★★★★)
+
+- **Ngày:** 2026-10 · **Nhóm:** Tự động hoá công việc BA · **Dự án:** —
+- **Đã làm:** Dựng chuỗi skill từ biên bản khảo sát → brainstorm → URD → Use Case → SRS → backlog → wireframe HTML → PNG → Word → Google Drive; cấu trúc nhiều dự án giống nhau trên Git và Drive; script kiểm tra FSD, chuyển Markdown ↔ Word, bôi vàng thay đổi.
+- **Con số:** 17 skill, 10 script Python, dùng cho 2 dự án
+- **Kỹ năng / công cụ:** Claude Code, Python, Git, Pandoc, Playwright, Google Drive
+- **Bằng chứng:** `.claude/skills/`, `tools/`
+- **CV (VI):** Xây dựng bộ công cụ tự động hoá tài liệu BA trên Claude Code (17 skill, 10 script Python): từ biên bản khảo sát sinh URD, Use Case, SRS, backlog, wireframe và Word, đồng bộ Google Drive.
+- **CV (EN):** Built a Claude Code automation toolkit (17 skills, 10 Python scripts) that turns workshop notes into URD, use cases, SRS, backlog, wireframes and Word documents synced to Google Drive.
