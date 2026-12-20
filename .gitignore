@@ -6,6 +6,7 @@ node_modules/
 Thumbs.db
 ~$*.docx
 projects/**/.tmp/
+/.tmp/
 .intake/
 
 # Git chỉ lưu Markdown trong Document/: file xuất ra (.output/) và file gốc của khách (_goc/, docx/pdf/ảnh…) ở Drive
