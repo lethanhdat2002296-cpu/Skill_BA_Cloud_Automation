@@ -6,7 +6,7 @@ Tính năng: Danh mục Public holiday: Create / Edit / Copy to next year / Dele
 
 Mã tài liệu: FRS_Public_Holiday
 
-Phiên bản: 0.1     Trạng thái: Chờ xác nhận     Ngày: 15/12/2026
+Phiên bản: 0.1     Trạng thái: Chờ xác nhận     Ngày: 17/12/2026
 
 Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nhận: BBA
 
@@ -14,17 +14,17 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
-| 0.1 | 15/12/2026 | Business Analysis | Tạo tài liệu theo trao đổi nội bộ ngày 15/12/2026: tách cấu hình Holiday khỏi lịch thành danh mục riêng. | Chờ xác nhận |
+| 0.1 | 17/12/2026 | Business Analysis | Tạo tài liệu theo trao đổi nội bộ ngày 15/12/2026: tách cấu hình Holiday khỏi lịch thành danh mục riêng. | Chờ xác nhận |
 
 # 2. Mục tiêu và bối cảnh
 
-Public holiday là ngày nghỉ lễ quốc gia (ví dụ Tết Dương lịch, Tết Nguyên đán), do HQ Admin quản lý trong một danh mục riêng và áp cho một hoặc nhiều country. Danh mục là nguồn ngày nghỉ lễ trên Visit calendar (FRS-S6-06) và là ngày loại trừ Slot khi Visit Slot Schedule bật Exclude public holidays (BBA-63). Khi lưu Public holiday, Slot visit trong những ngày đó bị huỷ, sự kiện giữ nguyên. Ngày nghỉ riêng của brand hoặc centre (ví dụ 20/11) tạo thành sự kiện trên lịch, không khai báo ở đây.
+Public holiday là ngày nghỉ lễ quốc gia, do HQ Admin quản lý trong một danh mục riêng và áp cho một hoặc nhiều country. Danh mục là nguồn ngày nghỉ lễ trên Visit calendar (FRS-S6-06) và là ngày loại trừ Slot khi Visit Slot Schedule bật Exclude public holidays (BBA-63). Khi lưu Public holiday, Slot visit trong những ngày đó bị huỷ, sự kiện giữ nguyên. Ngày nghỉ riêng của brand hoặc centre (ví dụ 20/11) tạo thành sự kiện trên lịch, không khai báo ở đây.
 
 # 3. Phạm vi
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Xem danh sách, chi tiết và lịch sử tạo Public holiday; lọc theo năm, country. Tạo, sửa, xoá Public holiday áp cho một hoặc nhiều country. Sao chép Public holiday sang năm sau, sửa ngày trước khi lưu. Hiển thị Slot visit và sự kiện trùng ngày khi tạo, sửa, sao chép Public holiday; khi lưu, huỷ các Slot này và Visit đã đặt trên Slot bị huỷ; sự kiện giữ nguyên. | Hiển thị Public holiday trên Visit calendar (FRS-S6-06). Cấu hình Visit Slot Schedule và tuỳ chọn Exclude public holidays (BBA-63). Huỷ Slot thủ công (BBA-65). Tạo, sửa, huỷ sự kiện của centre, gồm ngày nghỉ riêng của brand, centre (FRS-S6-06). Ngày nghỉ cấp Brand, Centre. Xuất danh mục. Public holiday tự lặp lại hằng năm. Thông báo cho người tạo Slot visit và người đặt visit bị huỷ. Nhập Public holiday từ Excel. Hiển thị Public holiday trên Parents App. |
+| Xem danh sách, chi tiết và lịch sử tạo Public holiday; lọc theo năm, country. Tạo, sửa, xóa Public holiday áp cho một hoặc nhiều country. Sao chép Public holiday sang năm sau, sửa ngày trước khi lưu. Hiển thị Slot visit và sự kiện trùng ngày khi tạo, sửa, sao chép Public holiday; khi lưu, huỷ các Slot này và Visit đã đặt trên Slot bị huỷ; sự kiện giữ nguyên. | Hiển thị Public holiday trên Visit calendar (FRS-S6-06). Cấu hình Visit Slot Schedule và tuỳ chọn Exclude public holidays (BBA-63). Huỷ Slot thủ công (BBA-65). Tạo, sửa, huỷ sự kiện của centre, gồm ngày nghỉ riêng của brand, centre (FRS-S6-06). Ngày nghỉ cấp Brand, Centre. Xuất danh mục. Public holiday tự lặp lại hằng năm. Thông báo cho người tạo Slot visit và người đặt visit bị huỷ. Nhập Public holiday từ Excel. Hiển thị Public holiday trên Parents App. |
 
 ## Các item liên quan
 
@@ -38,7 +38,7 @@ Public holiday là ngày nghỉ lễ quốc gia (ví dụ Tết Dương lịch, 
 
 | Tác nhân | Phạm vi | Quyền / Trách nhiệm |
 |---|---|---|
-| HQ Admin | Mọi country. | Xem, tạo, sửa, sao chép, xoá Public holiday. |
+| HQ Admin | Mọi country. | Xem, tạo, sửa, sao chép, xóa Public holiday. |
 | Centre Director, Centre Admin | Centre của mình. | Xem Public holiday của country chứa centre của mình. |
 | Người dùng có quyền xem lịch | Centre được phân quyền. | Xem Public holiday của các country chứa centre trong phạm vi. |
 | Hệ thống | Danh mục Public holiday, Slot visit, sự kiện, lịch. | Kiểm tra dữ liệu; tìm Slot và sự kiện trùng ngày; huỷ Slot và Visit đã đặt trên Slot đó khi lưu Public holiday; ghi lịch sử. |
@@ -50,7 +50,7 @@ Public holiday là ngày nghỉ lễ quốc gia (ví dụ Tết Dương lịch, 
 | **Public holiday** | Xem danh mục | Danh sách, bộ lọc, chi tiết, lịch sử. | US-001 |
 | Public holiday | Tạo và sửa Public holiday | Nhập thông tin và các country áp dụng; cảnh báo trùng ngày; huỷ Slot bị ảnh hưởng; hiển thị sự kiện trùng ngày. | US-002 |
 | Public holiday | Sao chép sang năm sau | Chọn Public holiday, xem trước và sửa ngày năm sau, lưu. | US-003 |
-| Public holiday | Xoá Public holiday | Xoá Public holiday chưa diễn ra, có xác nhận. | US-004 |
+| Public holiday | Xóa Public holiday | Xóa Public holiday chưa diễn ra, có xác nhận. | US-004 |
 
 # 6. Yêu cầu chức năng theo User Story
 
@@ -110,7 +110,7 @@ Là HQ Admin hoặc Centre Director, tôi muốn xem danh sách Public holiday t
 | Country | Chọn nhiều | — | Tất cả trong phạm vi | BR-001, BR-002 | Lọc Public holiday áp cho country đã chọn. |
 | Tìm theo tên | Ô tìm kiếm | — | Trống | FR-002 | Tìm gần đúng, không phân biệt hoa thường. |
 | Bảng Public holiday | Bảng | — | Sắp theo từ ngày tăng dần | FR-001 | Cột: Chọn, Tên, Từ ngày, Đến ngày, Số ngày, Country áp dụng, Cập nhật cuối, Thao tác. |
-| Thao tác | Nút | — | Theo quyền | BR-003 | Xem; Sửa, Xoá chỉ có với HQ Admin. |
+| Thao tác | Nút | — | Theo quyền | BR-003 | Xem; Sửa, Xóa chỉ có với HQ Admin. |
 | Tạo mới / Sao chép sang năm sau | Nút | — | Chỉ hiện với HQ Admin | BR-003 | Mở US-002, US-003. |
 
 ### Data and Audit
@@ -152,7 +152,7 @@ Là HQ Admin, tôi muốn tạo và sửa Public holiday cho một hoặc nhiề
 
 ### Functional Flow - Alternative
 
-1\. Sửa Public holiday chưa diễn ra. Người dùng mở Public holiday, sửa trường cần đổi. ==Nếu đổi ngày hoặc country áp dụng, hệ thống kiểm tra lại Slot và sự kiện theo bước 3, 4 (FR-005, FR-006, BR-009).== Slot đã huỷ trước đó giữ trạng thái huỷ (BR-008).
+1\. Sửa Public holiday chưa diễn ra. Người dùng mở Public holiday, sửa trường cần đổi. Nếu đổi ngày hoặc country áp dụng, hệ thống kiểm tra lại Slot và sự kiện theo bước 3, 4 (FR-005, FR-006, BR-009). Slot đã huỷ trước đó giữ trạng thái huỷ (BR-008).
 2\. Sửa Public holiday đã hoặc đang diễn ra. Hệ thống khoá các trường ngày và country áp dụng; chỉ cho sửa tên, ghi chú (FR-005, BR-005).
 3\. Đã có Public holiday khác trong cùng khoảng ngày, có chung ít nhất một country. Hệ thống hiển thị cảnh báo kèm tên Public holiday đó; người dùng vẫn lưu được (BR-004).
 4\. Sự kiện nhiều ngày chỉ trùng một phần với Public holiday. Sự kiện có trong danh sách sự kiện trùng ngày và được giữ nguyên khi lưu (BR-009).
@@ -167,11 +167,11 @@ Là HQ Admin, tôi muốn tạo và sửa Public holiday cho một hoặc nhiề
 |---|---|
 | BR-003 | Chỉ HQ Admin được tạo, sửa, sao chép và xóa Public holiday. Centre Director, Centre Admin và người dùng khác chỉ xem Public holiday theo BR-001. |
 | BR-004 | Khi tạo hoặc sửa, nếu đã có Public holiday khác trong cùng khoảng ngày và có chung ít nhất một country, hệ thống hiển thị cảnh báo kèm tên Public holiday đó. Người dùng vẫn lưu được. |
-| BR-005 | ==Public holiday chưa tới ngày thì sửa được mọi thông tin; đã hoặc đang diễn ra thì chỉ sửa được tên và ghi chú.== |
+| BR-005 | Public holiday chưa tới ngày thì sửa được mọi thông tin; đã hoặc đang diễn ra thì chỉ sửa được tên và ghi chú. |
 | BR-006 | Slot bị ảnh hưởng là Slot visit Available hoặc Booked của các centre thuộc country áp dụng (BR-002), có ngày trong khoảng Public holiday (không xét Slot Pending approve, Canceled). Khi lưu Public holiday, các Slot này chuyển Canceled; Visit đã đặt trên Slot Booked bị huỷ chuyển Cancelled. Người dùng không có lựa chọn giữ Slot. Không gửi thông báo cho người tạo Slot hoặc người đặt visit trong phase này. |
 | BR-007 | Public holiday hiển thị trên lịch của các centre thuộc country áp dụng. Visit Slot Schedule bật Exclude public holidays không sinh Slot vào ngày Public holiday; Schedule tắt Exclude public holidays sinh Slot bình thường, kể cả vào ngày Public holiday (BBA-63). Khi lưu Public holiday, Slot đã sinh trong khoảng Public holiday bị huỷ theo BR-006, không phụ thuộc tùy chọn Exclude public holidays. |
 | BR-008 | Slot và Visit đã huỷ do Public holiday không được khôi phục, kể cả khi Public holiday đổi ngày, đổi country áp dụng hoặc bị xóa. |
-| BR-009 | ==Khi tạo Public holiday, hoặc khi sửa ngày hay country của Public holiday, hệ thống liệt kê các sự kiện nằm trong thời gian diễn ra của Public holiday đó để HQ Admin biết. Lưu Public holiday không làm thay đổi sự kiện: không huỷ, không dời. Người dùng vẫn tạo được sự kiện vào ngày Public holiday (FRS-S6-06).== |
+| BR-009 | Khi tạo Public holiday, hoặc khi sửa ngày hay country của Public holiday, hệ thống liệt kê các sự kiện nằm trong thời gian diễn ra của Public holiday đó để HQ Admin biết. Lưu Public holiday không làm thay đổi sự kiện: không huỷ, không dời. Người dùng vẫn tạo được sự kiện vào ngày Public holiday (FRS-S6-06). |
 
 ### Validation Rules
 
@@ -262,7 +262,7 @@ Là HQ Admin, tôi muốn sao chép các Public holiday đã có sang năm sau v
 |---|---|
 | BR-010 | Chỉ HQ Admin sao chép Public holiday; chọn được mọi Public holiday, kể cả Public holiday đã qua. |
 | BR-011 | Public holiday sao chép giữ tên, các country áp dụng, ghi chú của Public holiday nguồn. Từ ngày, đến ngày mới là cùng ngày, tháng của năm kế tiếp; ngày 29/02 để trống. Public holiday sao chép là Public holiday mới, độc lập với Public holiday nguồn. |
-| BR-012 | ==Mỗi dòng được kiểm tra như khi tạo thủ công (BR-003, BR-005, VAL-002 đến VAL-004).== Dòng có Public holiday khác trong cùng khoảng ngày và cùng country hiển thị cảnh báo theo BR-004 nhưng vẫn hợp lệ. Dòng lỗi hoặc bỏ chọn không được tạo; các dòng hợp lệ đang chọn vẫn được tạo. Slot bị ảnh hưởng và sự kiện trùng ngày xử lý như khi tạo thủ công (BR-006, BR-009). |
+| BR-012 | Mỗi dòng được kiểm tra như khi tạo thủ công (BR-003, BR-005, VAL-002 đến VAL-004). Dòng có Public holiday khác trong cùng khoảng ngày và cùng country hiển thị cảnh báo theo BR-004 nhưng vẫn hợp lệ. Dòng lỗi hoặc bỏ chọn không được tạo; các dòng hợp lệ đang chọn vẫn được tạo. Slot bị ảnh hưởng và sự kiện trùng ngày xử lý như khi tạo thủ công (BR-006, BR-009). |
 
 ### Validation Rules
 
@@ -307,11 +307,11 @@ Là HQ Admin, tôi muốn sao chép các Public holiday đã có sang năm sau v
 | AC-026 | Như AC-020; centre Small Wonder Tampines có 1 Slot Available và 1 Event ngày 25/12/2027. | Sao chép, rồi lưu. | Xem trước hiển thị Slot 25/12/2027 bị ảnh hưởng và Event 25/12/2027 trùng ngày; sau khi lưu, Slot chuyển Canceled, Event giữ nguyên. | BR-012, BR-006, BR-009 |
 | AC-027 | HQ Admin mở danh mục, chưa chọn Public holiday nào. | Xem nút "Sao chép sang năm sau". | Nút bị khoá; chọn 1 Public holiday thì nút mở. | FR-008, VAL-005 |
 
-## 6.4 Public holiday: US-004 - Xoá Public holiday
+## 6.4 Public holiday: US-004 - Xóa Public holiday
 
 ### User Story
 
-Là HQ Admin, tôi muốn xoá Public holiday tạo nhầm khi chưa tới ngày, để lịch không hiển thị ngày nghỉ sai.
+Là HQ Admin, tôi muốn xóa Public holiday tạo nhầm khi chưa tới ngày, để lịch không hiển thị ngày nghỉ sai.
 
 ### Functional Requirements
 
@@ -321,8 +321,8 @@ Là HQ Admin, tôi muốn xoá Public holiday tạo nhầm khi chưa tới ngày
 
 ### Functional Flow - Main
 
-1\. Người dùng chọn Xoá ở một Public holiday chưa diễn ra. Hệ thống hiển thị "Bạn có chắc muốn xóa Public holiday <tên>?" (FR-010, BR-013).
-2\. +Người dùng xác nhận. Hệ thống xoá Public holiday khỏi danh mục và khỏi lịch các centre thuộc country áp dụng và ghi lịch sử. Slot đã huỷ do Public holiday giữ trạng thái huỷ (BR-013, BR-014, DATA-004).
+1\. Người dùng chọn Xóa ở một Public holiday chưa diễn ra. Hệ thống hiển thị "Bạn có chắc muốn xóa Public holiday <tên>?" (FR-010, BR-013).
+2\. +Người dùng xác nhận. Hệ thống xóa Public holiday khỏi danh mục và khỏi lịch các centre thuộc country áp dụng và ghi lịch sử. Slot đã huỷ do Public holiday giữ trạng thái huỷ (BR-013, BR-014, DATA-004).
 
 ### Functional Flow - Alternative
 
@@ -330,33 +330,33 @@ Là HQ Admin, tôi muốn xoá Public holiday tạo nhầm khi chưa tới ngày
 
 ### Functional Flow - Exceptions
 
-1\. Public holiday đã hoặc đang diễn ra. Hệ thống không hiển thị nút Xoá (VAL-007).
+1\. Public holiday đã hoặc đang diễn ra. Hệ thống không hiển thị nút Xóa (VAL-007).
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-013 | Public holiday chỉ xoá khi có từ ngày sau ngày hiện tại. Quyền xoá theo BR-003. Public holiday bị xoá không còn trên danh mục và lịch, vẫn còn trong lịch sử. |
-| BR-014 | Khi xoá Public holiday, Slot và Visit đã huỷ do Public holiday giữ trạng thái huỷ, không được khôi phục (BR-008). |
+| BR-013 | Public holiday chỉ xóa khi có từ ngày sau ngày hiện tại. Quyền xóa theo BR-003. Public holiday bị xóa không còn trên danh mục và lịch, vẫn còn trong lịch sử. |
+| BR-014 | Khi xóa Public holiday, Slot và Visit đã huỷ do Public holiday giữ trạng thái huỷ, không được khôi phục (BR-008). |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-007 | Public holiday có từ ngày bằng hoặc trước ngày hiện tại. | Không hiển thị nút Xoá. |
+| VAL-007 | Public holiday có từ ngày bằng hoặc trước ngày hiện tại. | Không hiển thị nút Xóa. |
 
 ### UI References
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| Public holiday: UI-US-004-01 - Xác nhận xoá Public holiday | Chưa có prototype. |
+| Public holiday: UI-US-004-01 - Xác nhận xóa Public holiday | Chưa có prototype. |
 
 ### UI Components / Field Specification
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Xoá | Nút | — | Ẩn với Public holiday đã hoặc đang diễn ra | BR-013, VAL-007 | Mở hộp thoại xác nhận. |
-| Xác nhận xoá | Hộp thoại, nút Xoá / Huỷ | — | — | FR-010 | "Bạn có chắc muốn xoá Public holiday <tên>?" |
+| Xác nhận xoá | Hộp thoại, nút Xóa / Huỷ | — | — | FR-010 | "Bạn có chắc muốn xóa Public holiday <tên>?" |
 
 ### Data and Audit
 
@@ -370,7 +370,7 @@ Là HQ Admin, tôi muốn xoá Public holiday tạo nhầm khi chưa tới ngày
 |---|---|---|---|---|
 | AC-028 | Public holiday 10/4 chưa diễn ra. | HQ Admin chọn Xoá, xác nhận. | Public holiday không còn trên danh mục và lịch; lịch sử ghi lần xoá. | FR-010, BR-013, DATA-004 |
 | AC-029 | Public holiday 01/1 đã qua. | Mở danh mục. | Public holiday 01/1 không có nút Xoá. | BR-013, VAL-007 |
-| AC-030 | Public holiday 10/4 đã làm 2 Slot chuyển Canceled. | Xoá Public holiday 10/4, xác nhận. | Public holiday bị xoá; hộp thoại không hiển thị lựa chọn khôi phục; 2 Slot giữ Canceled. | FR-010, BR-014, BR-008 |
+| AC-030 | Public holiday 10/4 đã làm 2 Slot chuyển Canceled. | Xóa Public holiday 10/4, xác nhận. | Public holiday bị xoá; hộp thoại không hiển thị lựa chọn khôi phục; 2 Slot giữ Canceled. | FR-010, BR-014, BR-008 |
 
 # 7. Thuật ngữ
 
@@ -390,5 +390,5 @@ Là HQ Admin, tôi muốn xoá Public holiday tạo nhầm khi chưa tới ngày
 |---|---|
 | Thiếu Từ ngày | Từ ngày mới trống (ví dụ Public holiday nguồn ngày 29/02). |
 | Sai định dạng ngày | Từ ngày mới hoặc Đến ngày mới không theo DD/MM/YYYY. |
-| Đến ngày trước Từ ngày | ==Vi phạm VAL-003.== |
+| Đến ngày trước Từ ngày | Vi phạm VAL-003. |
 | Ngày đã qua | Từ ngày mới trước ngày hiện tại. |

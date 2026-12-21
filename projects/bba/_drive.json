@@ -571,13 +571,13 @@
       ]
     },
     "FSD/Sprint 6/FRS_Danh_Muc_Public_Holiday": {
-      "file_id": "1vwGibrIHYUl2L3DxW3NanxcxlSjKnFP2",
-      "url": "https://drive.google.com/file/d/1vwGibrIHYUl2L3DxW3NanxcxlSjKnFP2/view?usp=drivesdk",
+      "file_id": "1PDH18kZzvRexYJv-ktfdQ3x5dvadEuQi",
+      "url": "https://drive.google.com/file/d/1PDH18kZzvRexYJv-ktfdQ3x5dvadEuQi/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[S6-FRS] Danh mục Public holiday_v0.1.docx",
       "version": "",
-      "source_sha256": "fadce4f9ccd87d731b09d9b8e6710ddc3be7782969e3c40216b05dd22c75e9d8",
-      "synced_at": "2026-12-21T02:55:00Z",
+      "source_sha256": "9c23e7b0e65cc2c195518dd5f07e356bf76878a9f2c1989edfc14f60ad89370e",
+      "synced_at": "2026-12-21T03:07:00Z",
       "history": [
         {
           "at": "2026-12-15T09:38:00Z",
@@ -624,6 +624,12 @@
           "file_id": "1vwGibrIHYUl2L3DxW3NanxcxlSjKnFP2",
           "replaced": "1ShQCWPQo1v_pJzqQfga2JL6ByDat3Isv (thùng rác)",
           "note": "BR-005, BR-009 theo câu chữ của user; bỏ tham chiếu BR-005 ở luồng và AC chỉ còn VAL; bỏ \"chỉ hiển thị mới bị trùng\""
+        },
+        {
+          "at": "2026-12-21T03:07:00Z",
+          "file_id": "1PDH18kZzvRexYJv-ktfdQ3x5dvadEuQi",
+          "replaced": "1vwGibrIHYUl2L3DxW3NanxcxlSjKnFP2 (thùng rác)",
+          "note": "giữ sửa của user 03:01 (ngày 17/12, bỏ ví dụ mục 2, xoá→xóa); sửa chữ dính sau xóa"
         }
       ]
     },
@@ -691,6 +697,22 @@
           "file_id": "1HpI2TYYliRK1Be3mpzDbpjqrVVunV5sr",
           "replaced": "1sKQbl24CLAfe2k6cmhD73YKjzvXQcOup (thùng rác)",
           "note": "giữ sửa của user 02:12 (gỡ bôi vàng, BR-012); viết lại BR-013 cho dễ hiểu, sửa trên Word của user"
+        }
+      ]
+    },
+    "FSD/Sprint 6/FRS_Public_Holiday_List_EN": {
+      "file_id": "1YQudXuqVB2LXLhtpYYseadHSDHpNOVVf",
+      "url": "https://drive.google.com/file/d/1YQudXuqVB2LXLhtpYYseadHSDHpNOVVf/view?usp=drivesdk",
+      "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
+      "title": "[S6-FRS] Public Holiday List_v0.1.docx",
+      "version": "",
+      "source_sha256": "8fa43d52120d20c89d47766c98b84ac05050f244f216e2418fcd7a1387522761",
+      "synced_at": "2026-12-21T03:07:00Z",
+      "history": [
+        {
+          "at": "2026-12-21T03:07:00Z",
+          "file_id": "1YQudXuqVB2LXLhtpYYseadHSDHpNOVVf",
+          "note": "bản dịch tiếng Anh, dịch trên Word VI của user (giữ định dạng)"
         }
       ]
     }
@@ -1031,6 +1053,7 @@
     "2026-12-21 02:01: thay S6-05, Holiday→Public holiday (bản cũ vào thùng rác); S6-06 bản mới sửa trên Word của user, bản cũ user còn giữ",
     "2026-12-21: bỏ bản S6-06 cũ 1vIul… vào thùng rác theo yêu cầu user",
     "2026-12-21 02:23: thay bản EN S6-06 (16h_eq… vào thùng rác)",
-    "2026-12-21 02:48: thay FRS Public holiday (18eCH… vào thùng rác), sửa trên Word của user"
+    "2026-12-21 02:48: thay FRS Public holiday (18eCH… vào thùng rác), sửa trên Word của user",
+    "2026-12-21 03:07: thêm Public Holiday EN; thay VI (1vwGi… vào thùng rác)"
   ]
 }
