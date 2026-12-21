@@ -24,3 +24,4 @@
 - Không có module Pickup: chỉ có Children, Contact, Relationship. Bỏ màn Children & families › Pickup (danh sách, tìm, lọc, xuất theo lớp).
 - Tab Relationship của hồ sơ trẻ là màn hình dùng chung cho mọi quan hệ: danh sách quan hệ với vai trò và trạng thái duyệt nếu có; dòng chờ duyệt thì duyệt được; không có lịch sử trong tab.
 - Trên web chỉ còn tab Relationship và My Approvals.
+- [2026-12-21] Giữ thêm, sửa, xóa người đón thay phụ huynh trên tab Relationship (user xác nhận).
