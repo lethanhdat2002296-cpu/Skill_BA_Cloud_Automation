@@ -14,3 +14,8 @@
 - [2026-12-21] Màn Authorised pickup (Children & families › Pickup) chỉ thêm/sửa/xoá; duyệt ở My Approvals — nguồn: user
 - [2026-12-21] Hồ sơ trẻ › tab Relationship: duyệt và thêm/sửa/xoá người đón (bổ sung, màn Pickup vẫn giữ); chưa có ticket riêng, gắn BBA-169 — nguồn: user
 - [2026-12-21] Xoá người đón trên EMS (nhân viên) cần phụ huynh xác nhận mới xoá; phụ huynh gỡ trên mobile giữ nguyên (hiệu lực ngay) — nguồn: user
+
+## 2026-12-21 04:30 — FRS-S6-05 (user)
+- US-001: danh sách người đón hiển thị ở hai nơi trên Parents App: Requests và Profile của trẻ.
+- Xác nhận / từ chối yêu cầu xóa của centre thuộc phần web: bỏ FR khỏi US-003, gộp vào FR xóa của US-005; AC chuyển về US-005; đánh lại số FR/AC.
+- Bỏ mọi tham chiếu tài liệu tham khảo (SRS, BR-CHF/ATT/TCH/GEN, BBA-544, BBA-512, link prototype) — áp dụng cho các lần sửa sau.
