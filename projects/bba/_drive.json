@@ -642,13 +642,13 @@
       ]
     },
     "FSD/Sprint 6/FRS_Danh_Muc_Public_Holiday": {
-      "file_id": "1PDH18kZzvRexYJv-ktfdQ3x5dvadEuQi",
-      "url": "https://drive.google.com/file/d/1PDH18kZzvRexYJv-ktfdQ3x5dvadEuQi/view?usp=drivesdk",
+      "file_id": "1-EZHLgdMQmH5qTBzO9G8Qr12ablkLu2R",
+      "url": "https://drive.google.com/file/d/1-EZHLgdMQmH5qTBzO9G8Qr12ablkLu2R/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[S6-FRS] Danh mục Public holiday_v0.1.docx",
       "version": "",
-      "source_sha256": "9c23e7b0e65cc2c195518dd5f07e356bf76878a9f2c1989edfc14f60ad89370e",
-      "synced_at": "2026-12-21T03:07:00Z",
+      "source_sha256": "ccc4469c5eabb0fd70f72dc73eaa977ef28cd68daba1be041181e41e1b7544a4",
+      "synced_at": "2026-12-21T10:49:21Z",
       "history": [
         {
           "at": "2026-12-15T09:38:00Z",
@@ -701,6 +701,11 @@
           "file_id": "1PDH18kZzvRexYJv-ktfdQ3x5dvadEuQi",
           "replaced": "1vwGibrIHYUl2L3DxW3NanxcxlSjKnFP2 (thùng rác)",
           "note": "giữ sửa của user 03:01 (ngày 17/12, bỏ ví dụ mục 2, xoá→xóa); sửa chữ dính sau xóa"
+        },
+        {
+          "at": "2026-12-21T10:49:21Z",
+          "file_id": "1-EZHLgdMQmH5qTBzO9G8Qr12ablkLu2R",
+          "note": "Lựa chọn giữ/huỷ Slot khi lưu; thay 1PDH18 (đã trash)"
         }
       ]
     },
@@ -777,18 +782,23 @@
       ]
     },
     "FSD/Sprint 6/FRS_Public_Holiday_List_EN": {
-      "file_id": "1YQudXuqVB2LXLhtpYYseadHSDHpNOVVf",
-      "url": "https://drive.google.com/file/d/1YQudXuqVB2LXLhtpYYseadHSDHpNOVVf/view?usp=drivesdk",
+      "file_id": "1UeGEiEt6w9BofMsWDVWmJ1nBkkduksy6",
+      "url": "https://drive.google.com/file/d/1UeGEiEt6w9BofMsWDVWmJ1nBkkduksy6/view",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[S6-FRS] Public Holiday List_v0.1.docx",
       "version": "",
-      "source_sha256": "8fa43d52120d20c89d47766c98b84ac05050f244f216e2418fcd7a1387522761",
-      "synced_at": "2026-12-21T03:07:00Z",
+      "source_sha256": "b1c1acd2331a1a5ec7c8a85670e077b15243203ab1c75f2e8142828e288f59e5",
+      "synced_at": "2026-12-21T10:49:21Z",
       "history": [
         {
           "at": "2026-12-21T03:07:00Z",
           "file_id": "1YQudXuqVB2LXLhtpYYseadHSDHpNOVVf",
           "note": "bản dịch tiếng Anh, dịch trên Word VI của user (giữ định dạng)"
+        },
+        {
+          "at": "2026-12-21T10:49:21Z",
+          "file_id": "1UeGEiEt6w9BofMsWDVWmJ1nBkkduksy6",
+          "note": "Keep/cancel Slots choice on save; thay 1YQudX (đã trash)"
         }
       ]
     },
@@ -1256,6 +1266,16 @@
       "at": "2026-12-21T10:46:58Z",
       "file": "FSD/Sprint 6/FRS-S6-06_Calendar_And_Event_Management_BBA-156_BBA-157_EN",
       "note": "Event management moved to separate doc"
+    },
+    {
+      "at": "2026-12-21T10:49:21Z",
+      "file": "FSD/Sprint 6/FRS_Danh_Muc_Public_Holiday",
+      "note": "Lựa chọn giữ/huỷ Slot khi lưu"
+    },
+    {
+      "at": "2026-12-21T10:49:21Z",
+      "file": "FSD/Sprint 6/FRS_Public_Holiday_List_EN",
+      "note": "Keep/cancel Slots choice on save"
     }
   ]
 }
