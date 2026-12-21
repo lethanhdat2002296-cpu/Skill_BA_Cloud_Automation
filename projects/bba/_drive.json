@@ -853,15 +853,20 @@
       ]
     },
     "FSD/Sprint 6/FRS_Quan_Ly_Su_Kien": {
-      "file_id": "1GT95lJCxU4G9rOvfszC7YmrubVMHyw8e",
-      "url": "https://drive.google.com/file/d/1GT95lJCxU4G9rOvfszC7YmrubVMHyw8e/view",
-      "source_sha256": "5b2738e6ef80cf0263dcad59df2452226c94d80f04a8fdbf27dc56dbbd2f5b14",
-      "synced_at": "2026-12-21T10:43:30Z",
+      "file_id": "1-Nk1cEryczk-8gn2KndGeLg4D70Om4W-",
+      "url": "https://drive.google.com/file/d/1-Nk1cEryczk-8gn2KndGeLg4D70Om4W-/view",
+      "source_sha256": "f9e3653b7865d13a43a8efd3db1f5e960c20218ed91e944b5bae866c635be6ba",
+      "synced_at": "2026-12-21T12:50:28Z",
       "history": [
         {
           "at": "2026-12-21T10:43:30Z",
           "file_id": "1GT95lJCxU4G9rOvfszC7YmrubVMHyw8e",
           "note": "Tạo: tách quản lý sự kiện khỏi FRS-S6-06"
+        },
+        {
+          "at": "2026-12-21T12:50:28Z",
+          "file_id": "1-Nk1cEryczk-8gn2KndGeLg4D70Om4W-",
+          "note": "Theo bản user; sự kiện tạo trong Danh mục sự kiện riêng, thêm US-001 xem danh mục; thay 1GT95l (đã trash)"
         }
       ]
     },
@@ -1306,6 +1311,11 @@
       "at": "2026-12-21T10:54:11Z",
       "file": "FSD/Sprint 6/FRS_API_Dat_Lich_Tham_Quan_BBA-167",
       "note": "Tạo: API 2 luồng EMS ↔ web tự đặt lịch"
+    },
+    {
+      "at": "2026-12-21T12:50:28Z",
+      "file": "FSD/Sprint 6/FRS_Quan_Ly_Su_Kien",
+      "note": "Theo bản user; sự kiện tạo trong Danh mục sự kiện riêng, thêm US-001 xem danh mục"
     }
   ]
 }
