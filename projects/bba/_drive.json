@@ -571,13 +571,13 @@
       ]
     },
     "FSD/Sprint 6/FRS_Danh_Muc_Public_Holiday": {
-      "file_id": "1x8cieiJ8bHLTqFV83wpThvCY2R-CiV_3",
-      "url": "https://drive.google.com/file/d/1x8cieiJ8bHLTqFV83wpThvCY2R-CiV_3/view?usp=drivesdk",
+      "file_id": "1ShQCWPQo1v_pJzqQfga2JL6ByDat3Isv",
+      "url": "https://drive.google.com/file/d/1ShQCWPQo1v_pJzqQfga2JL6ByDat3Isv/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[S6-FRS] Danh mục Public holiday_v0.1.docx",
       "version": "",
-      "source_sha256": "b6f5e8aa7cf27f59f54efe493c19abf3c9feaf7fee5277c959bc3c935e62928a",
-      "synced_at": "2026-12-21T02:48:00Z",
+      "source_sha256": "f9c259ddae7bc3005405da9b94875bce1cfd3cfd41b71ed539d3b645c136fa3c",
+      "synced_at": "2026-12-21T02:50:00Z",
       "history": [
         {
           "at": "2026-12-15T09:38:00Z",
@@ -612,6 +612,12 @@
           "file_id": "1x8cieiJ8bHLTqFV83wpThvCY2R-CiV_3",
           "replaced": "18eCHNqc3XpMWxE9vXRDCZXDWi0IdkZ6f (thùng rác)",
           "note": "giữ sửa + định dạng của user 02:45; viết gọn mục 2; BR-004 chỉ cảnh báo trùng ngày theo country (bỏ VAL trùng); viết lại BR-005, BR-009; thêm AC cho VAL-003"
+        },
+        {
+          "at": "2026-12-21T02:50:00Z",
+          "file_id": "1ShQCWPQo1v_pJzqQfga2JL6ByDat3Isv",
+          "replaced": "1x8cieiJ8bHLTqFV83wpThvCY2R-CiV_3 (thùng rác)",
+          "note": "gom mục 2 thành một đoạn; xoá bôi vàng lần trước"
         }
       ]
     },
