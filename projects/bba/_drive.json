@@ -562,13 +562,13 @@
       "synced_at": "2026-12-15 07:54"
     },
     "FSD/Sprint 6/FRS-S6-06_Calendar_And_Event_Management_BBA-156_BBA-157_EN": {
-      "file_id": "1gli9qGZdO6AZwMqsHRI481QEN1nzY1Ra",
-      "url": "https://drive.google.com/file/d/1gli9qGZdO6AZwMqsHRI481QEN1nzY1Ra/view",
+      "file_id": "1RYWvtfnBxg3iFBS_eb2AKzvJVZj7p7UU",
+      "url": "https://drive.google.com/file/d/1RYWvtfnBxg3iFBS_eb2AKzvJVZj7p7UU/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Calendar and Event Management - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "0efae672a8c0c4045b56aefb4cca1cf74f1069e738e9fdea9896d623305b6f2b",
-      "synced_at": "2026-12-21T10:46:58Z",
+      "source_sha256": "86ba8dc39a95374ed12b1294288eb530e777252bb892c419109eb3a7f783eaa0",
+      "synced_at": "2026-12-21T13:45:33Z",
       "history": [
         {
           "at": "2026-12-18T08:10:00Z",
@@ -584,6 +584,11 @@
           "at": "2026-12-21T10:46:58Z",
           "file_id": "1gli9qGZdO6AZwMqsHRI481QEN1nzY1Ra",
           "note": "Event management moved to separate doc; thay 1NmnYg (đã trash)"
+        },
+        {
+          "at": "2026-12-21T13:45:33Z",
+          "file_id": "1RYWvtfnBxg3iFBS_eb2AKzvJVZj7p7UU",
+          "note": "EN — dịch bản gộp Lịch + Quản lý sự kiện; thay 1gli9q (đã trash)"
         }
       ]
     },
@@ -1326,6 +1331,11 @@
       "at": "2026-12-21T13:39:14Z",
       "file": "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157",
       "note": "Gộp Quản lý sự kiện vào S6-06 (US-003..US-006); bản cũ 1xe_Ux… chưa trash (user giữ)"
+    },
+    {
+      "at": "2026-12-21T13:45:33Z",
+      "file": "FSD/Sprint 6/FRS-S6-06_Calendar_And_Event_Management_BBA-156_BBA-157_EN",
+      "note": "EN — dịch bản gộp Lịch + Quản lý sự kiện"
     }
   ]
 }
