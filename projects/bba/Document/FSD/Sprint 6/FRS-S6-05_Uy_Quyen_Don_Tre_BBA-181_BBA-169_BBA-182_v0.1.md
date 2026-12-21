@@ -4,7 +4,7 @@ Dự án: Busy Bees Asia SMS     Module: Parents App › Requests, hồ sơ tr�
 Tính năng: BBA-181 · 4.1.4.01 Authorised pickup – create request; BBA-169 · 3.1.2.01 Authorised pickup – approve / reject parent request; BBA-182 · 4.1.4.02 Authorised pickup – revoke
 
 Mã tài liệu: FRS-S6-05_BBA-181_BBA-169_BBA-182
-Phiên bản: 0.1     Trạng thái: Chờ xác nhận     Ngày: 14/12/2026
+Phiên bản: 0.1     Trạng thái: Chờ xác nhận     Ngày: 1/12/2026
 
 Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nhận: BBA
 
@@ -12,11 +12,11 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
-| 0.1 | 14/12/2026 | Business Analysis | Tạo tài liệu. | Chờ xác nhận |
+| 0.1 | 20/12/2026 | Business Analysis | Tạo tài liệu. | Chờ xác nhận |
 
 # 2. Mục tiêu và bối cảnh
 
-==Phụ huynh thêm người đón trên Parents App, từ Requests hoặc Profile của trẻ, mỗi yêu cầu cho một trẻ. Centre Director hoặc School Admin duyệt trên SMS web, trong My Approvals hoặc trên tab Relationship của hồ sơ trẻ; chỉ người đã duyệt được đón trẻ. Khi phụ huynh không tự thêm được, centre thêm, sửa, xóa người đón trên SMS web thay phụ huynh; xóa chỉ có hiệu lực khi phụ huynh xác nhận. Phụ huynh gỡ người đón bất cứ lúc nào, có hiệu lực ngay. Ủy quyền không có ngày hiệu lực và không có người đón một lần.==
+Phụ huynh thêm người đón trên Parents App, từ Requests hoặc Profile của trẻ, mỗi yêu cầu cho một trẻ. Centre Director hoặc School Admin duyệt trên SMS web, trong My Approvals hoặc trên tab Relationship của hồ sơ trẻ; chỉ người đã duyệt được đón trẻ. Khi phụ huynh không tự thêm được, centre thêm, sửa, xóa người đón trên SMS web thay phụ huynh; xóa chỉ có hiệu lực khi phụ huynh xác nhận. Phụ huynh gỡ người đón bất cứ lúc nào, có hiệu lực ngay. Ủy quyền không có ngày hiệu lực và không có người đón một lần.
 
 Tài liệu chia hai phần: Parents App (mục 6.1 đến 6.3) và SMS web (mục 6.4 đến 6.6).
 
@@ -48,7 +48,7 @@ Tài liệu chia hai phần: Parents App (mục 6.1 đến 6.3) và SMS web (m�
 |---|---|---|---|
 | **Parents App** | Xem danh sách người đón | Người đã duyệt và đang chờ, trạng thái, kết quả. | US-001 · BBA-181 |
 | **Parents App** | Gửi yêu cầu thêm người đón | Từ Requests hoặc hồ sơ trẻ; ảnh, họ tên, quan hệ, NRIC/FIN, điện thoại, đồng ý điều khoản. | US-002 · BBA-181 |
-| **Parents App** | Thu hồi người đón | ==Gỡ có xác nhận, hiệu lực ngay, báo centre.== | US-003 · BBA-182 |
+| **Parents App** | Thu hồi người đón | Gỡ có xác nhận, hiệu lực ngay, báo centre. | US-003 · BBA-182 |
 | **SMS web** | Duyệt / từ chối yêu cầu | Trong My Approvals và tab Relationship của hồ sơ trẻ: duyệt, từ chối có lý do, duyệt hàng loạt. | US-004 · BBA-169 |
 | **SMS web** | Thêm, sửa, xóa người đón thay phụ huynh | Trên màn hình Children & families › Pickup và tab Relationship: danh sách, thêm người đón có trạng thái Approved, bổ sung ảnh sau, sửa, xóa khi phụ huynh xác nhận; ghi lịch sử. | US-005 · BBA-169 |
 | **SMS web** | Danh sách người đón, lịch sử, xuất | Người đã duyệt trên tab Relationship của hồ sơ trẻ; lịch sử; xuất theo lớp. | US-006 · BBA-169 |
@@ -65,18 +65,18 @@ Là phụ huynh, tôi muốn xem ai đang được đón con tôi và yêu cầu
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-001 | ==Hệ thống phải hiển thị danh sách người đón đã duyệt và đang chờ của trẻ, kèm trạng thái, ở hai nơi: Requests và Profile của trẻ.== |
+| FR-001 | Hệ thống phải hiển thị danh sách người đón đã duyệt và đang chờ của trẻ, kèm trạng thái, ở hai nơi: Requests và Profile của trẻ. |
 | FR-002 | Hệ thống phải hiển thị kết quả yêu cầu: Approved, hoặc Rejected kèm lý do. |
 | FR-003 | Hệ thống phải hiển thị yêu cầu người đón trong danh sách yêu cầu của phụ huynh, lọc được theo loại Pickup. |
 
 ### Functional Flow - Main
 
-1\. ==Phụ huynh mở Profile của trẻ › Authorised pickup. Hệ thống hiển thị== người đón Approved và Pending với ảnh, họ tên, quan hệ, trạng thái (FR-001, BR-001).
+1\. Phụ huynh mở Profile của trẻ › Authorised pickup. Hệ thống hiển thị người đón Approved và Pending với ảnh, họ tên, quan hệ, trạng thái (FR-001, BR-001).
 2\. Phụ huynh mở một yêu cầu. Hệ thống hiển thị trạng thái, người quyết định, thời điểm, lý do nếu bị từ chối (FR-002).
 
 ### Functional Flow - Alternative
 
-1\. ==Từ Requests. Phụ huynh mở Requests, lọc loại Pickup; hệ thống liệt kê người đón và yêu cầu người đón với trạng thái Pending, Approved, Rejected (FR-001, FR-003).==
+1\. Từ Requests. Phụ huynh mở Requests, lọc loại Pickup; hệ thống liệt kê người đón và yêu cầu người đón với trạng thái Pending, Approved, Rejected (FR-001, FR-003).
 
 ### Functional Flow - Exceptions
 
@@ -98,7 +98,7 @@ Là phụ huynh, tôi muốn xem ai đang được đón con tôi và yêu cầu
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Danh sách người đón | Danh sách thẻ | — | Approved và Pending | FR-001, BR-001 | ==Hiển thị ở Requests và Profile của trẻ.== Ảnh, họ tên, quan hệ, trạng thái. |
+| Danh sách người đón | Danh sách thẻ | — | Approved và Pending | FR-001, BR-001 | Hiển thị ở Requests và Profile của trẻ. Ảnh, họ tên, quan hệ, trạng thái. |
 | Chi tiết yêu cầu | Màn chi tiết | — | — | FR-002 | Trạng thái, người quyết định, thời điểm, lý do từ chối. |
 | Lọc loại yêu cầu | Chọn | — | Tất cả | FR-003 | Leave, Pickup. |
 
@@ -358,7 +358,7 @@ Là Centre Director hoặc School Admin, tôi muốn thêm, sửa và xóa ngư�
 | FR-014 | Hệ thống phải cho thêm, sửa, xóa người đón trên màn hình Children & families › Pickup và trên tab Relationship của hồ sơ trẻ. |
 | FR-015 | Hệ thống phải cho thêm người đón cho một trẻ với họ tên, quan hệ, số giấy tờ, số điện thoại và ảnh. |
 | FR-016 | Hệ thống phải cho sửa thông tin người đón, gồm bổ sung ảnh. |
-| FR-017 | ==Hệ thống phải gửi yêu cầu xóa người đón tới phụ huynh trên Parents App, cho phụ huynh xác nhận hoặc từ chối, và chỉ xóa khi phụ huynh xác nhận.== |
+| FR-017 | Hệ thống phải gửi yêu cầu xóa người đón tới phụ huynh trên Parents App, cho phụ huynh xác nhận hoặc từ chối, và chỉ xóa khi phụ huynh xác nhận. |
 
 ### Functional Flow - Main
 
@@ -418,7 +418,7 @@ Là Centre Director hoặc School Admin, tôi muốn thêm, sửa và xóa ngư�
 | Lưu | Nút | — | — | BR-015, VAL-003 | Thêm mới: lưu Approved. Sửa: giữ trạng thái. |
 | Sửa | Nút | — | Hiện với Pending và Approved | FR-016 | Mở form với thông tin hiện tại. |
 | Xóa | Nút + hộp xác nhận | — | Hiện với Pending và Approved chưa có yêu cầu xóa đang chờ | FR-017, BR-018 | "Bạn có chắc muốn xóa người đón <tên>? Người đón chỉ bị xóa khi phụ huynh xác nhận." Xóa / Huỷ. |
-| ==Yêu cầu xóa từ centre (Parents App)== | Nhãn + nút Xác nhận / Từ chối | — | Hiện khi centre có yêu cầu xóa người đón đang chờ | FR-017, BR-018 | Xác nhận: người đón sang Removed. Từ chối: giữ nguyên. |
+| Yêu cầu xóa từ centre (Parents App) | Nhãn + nút Xác nhận / Từ chối | — | Hiện khi centre có yêu cầu xóa người đón đang chờ | FR-017, BR-018 | Xác nhận: người đón sang Removed. Từ chối: giữ nguyên. |
 
 ### Data and Audit
 

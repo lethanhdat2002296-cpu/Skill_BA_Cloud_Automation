@@ -553,8 +553,8 @@
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-05] Ủy quyền đón trẻ - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
-      "source_sha256": "7e33f4b113e91f439941301fae31e296232a43e37a161e69472565676ad4b60c",
-      "synced_at": "2026-12-21T04:30:00Z",
+      "source_sha256": "353a347360dfb0d7f6b0acc09c1354b32f5a852c9e07eb8b827d72df5286f3b2",
+      "synced_at": "2026-12-21T04:38:13Z",
       "history": [
         {
           "at": "2026-12-19T03:30:12Z",
@@ -573,6 +573,11 @@
           "file_id": "1EdDejk8-K10xuArysHkYdtv1IdkejxPb",
           "replaced": "1x4BVy-p4yUJoEDKhHJFf5kwR9KfJt4oU (thùng rác)",
           "note": "mục 2 gọn; US-001 hiển thị ở Requests và Profile; FR xóa của centre chuyển sang web (US-005), đánh lại số; bỏ tham chiếu tài liệu tham khảo; sửa trên Word của user (04:25)"
+        },
+        {
+          "at": "2026-12-21T04:38:13Z",
+          "file_id": "1EdDejk8-K10xuArysHkYdtv1IdkejxPb",
+          "note": "user sửa trên Drive (ngày, bỏ bôi vàng) — md đồng bộ theo"
         }
       ]
     },
@@ -719,6 +724,22 @@
           "at": "2026-12-21T03:07:00Z",
           "file_id": "1YQudXuqVB2LXLhtpYYseadHSDHpNOVVf",
           "note": "bản dịch tiếng Anh, dịch trên Word VI của user (giữ định dạng)"
+        }
+      ]
+    },
+    "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN": {
+      "file_id": "1SvXGClMbVmU2bYAvNEAZBeHZzm7EHWgk",
+      "url": "https://drive.google.com/file/d/1SvXGClMbVmU2bYAvNEAZBeHZzm7EHWgk/view?usp=drivesdk",
+      "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
+      "title": "[FRS-S6-05] Authorised Pickup - BBA-181_BBA-169_BBA-182_v0.1.docx",
+      "version": "",
+      "source_sha256": "9f2b7bbbd9fabfc48521db01ac66e1e41c058a43ed28069c2a12bfacbd720183",
+      "synced_at": "2026-12-21T04:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-21T04:40:56Z",
+          "file_id": "1SvXGClMbVmU2bYAvNEAZBeHZzm7EHWgk",
+          "note": "bản dịch tiếng Anh, dịch trên Word VI của user (04:38, giữ định dạng)"
         }
       ]
     }
@@ -1061,6 +1082,7 @@
     "2026-12-21 02:23: thay bản EN S6-06 (16h_eq… vào thùng rác)",
     "2026-12-21 02:48: thay FRS Public holiday (18eCH… vào thùng rác), sửa trên Word của user",
     "2026-12-21 03:07: thêm Public Holiday EN; thay VI (1vwGi… vào thùng rác)",
-    "2026-12-21 04:30: thay S6-05 (1x4BVy… vào thùng rác), sửa trên Word của user"
+    "2026-12-21 04:30: thay S6-05 (1x4BVy… vào thùng rác), sửa trên Word của user",
+    "2026-12-21 04:40: thêm S6-05 EN; đồng bộ VI theo bản user sửa 04:38"
   ]
 }
