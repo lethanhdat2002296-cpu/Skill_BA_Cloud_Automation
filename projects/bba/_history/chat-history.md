@@ -599,3 +599,7 @@
 ## 21/12/2026 — BBA-67 còn nhớ không
 **Hỏi:** Tài liệu BBA-67 mày còn nhớ không ?
 **Đáp:** Còn — FRS BBA-67 Child Record Tabs v0.1, 5 tab / 5 US: Enrolment (FR-001→003), Enrichment (FR-004), Attendance (FR-005/006, chỉ xem), Finance (FR-007/008, chỉ Bill to được thêm / sửa / xoá và phải duyệt), Communication (FR-009/010, chỉ xem cuộc trò chuyện lớp). Bản mới nhất (áp review, AC-023→029, OQ-01 Centre cũ, OQ-02 + Phụ lục C) nằm ở nhánh docs/bba-67-review (9562b67), trên Drive là file 1d7dFYx… trong thư mục 1vqr-4orV…; nhánh session vẫn giữ bản trước (b86de78), chưa gộp. Liên quan BBA-53: Bill to là quy trình AP-25.
+
+## 21/12/2026 — BBA-67: tóm tắt chuyển sang Sprint 6
+**Hỏi:** Sum giúp tao thông tin tóm tắt để tao đưa qua Print 6 làm.
+**Đáp:** Tóm tắt BBA-67 (bản review trên Drive, nhánh docs/bba-67-review): mục đích, 5 tab / 5 US / FR-001→010 / BR-001→021, việc đã xong, việc còn mở cho Sprint 6 (OQ-01, OQ-02 + Phụ lục C, người duyệt Bill to = AP-25 BBA-53, BR-007 còn nhắc "bổ sung trên SMS chỉ hiển thị sau khi được duyệt" trong khi BBA-73 đã bỏ duyệt, lỗi "\1," ở mục Ngoài phạm vi, gộp nhánh review, bản EN chưa có), phụ thuộc BBA-66/73/74/52/53/Joining & leaving/Learning.
