@@ -509,19 +509,24 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "1xM08--xAS3LmOtzYjFQTB5bYGvW3_IHa",
-      "url": "https://drive.google.com/file/d/1xM08--xAS3LmOtzYjFQTB5bYGvW3_IHa/view?usp=drivesdk",
+      "file_id": "1afoiCBVihl1Pd1ES9tpI9zN3aIlvCTPM",
+      "url": "https://drive.google.com/file/d/1afoiCBVihl1Pd1ES9tpI9zN3aIlvCTPM/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "645036d8ab2b2073d528cdff605248f8fe30f45c67aae3f2d72bd887a011fc48",
-      "synced_at": "2026-12-21T05:16:50Z",
+      "source_sha256": "9454c2ad0130410ba9285438122c292189b0e38c8f28187abd5da2184343f8e3",
+      "synced_at": "2026-12-21T07:22:48Z",
       "history": [
         {
           "at": "2026-12-21T05:16:50Z",
           "file_id": "1xM08--xAS3LmOtzYjFQTB5bYGvW3_IHa",
           "replaced": "1hD22TvRPtphrORSATdgic-jX05ZMjA4c (thùng rác)",
           "note": "Enrolment = lịch sử ghi danh; Enrichment bỏ phí; Attendance bổ sung đón muộn, Round nhiệt độ, Pending void, cảnh báo trợ cấp; Finance chỉ xem + cảnh báo trợ cấp; bỏ tham chiếu nguồn; sửa trên Word của user"
+        },
+        {
+          "at": "2026-12-21T07:22:48Z",
+          "file_id": "1afoiCBVihl1Pd1ES9tpI9zN3aIlvCTPM",
+          "note": "Sửa US-002/003 tách FR/BR, US-004 viết lại FR và bổ sung BR; giữ bản user sửa 07:15/07:20; thay 1xM08 (đã trash)"
         }
       ]
     },
@@ -1118,6 +1123,11 @@
     "2026-12-21 04:40: thêm S6-05 EN; đồng bộ VI theo bản user sửa 04:38",
     "2026-12-21 04:42: thay S6-05 VI + EN (bản cũ vào thùng rác) — ngày 20/12/2026",
     "2026-12-21 05:16: thay S6-12 (1hD22… vào thùng rác); bỏ bản trùng cũ [FRS-S6-67] BBA-67 Child Record Tabs (1d7dF… vào thùng rác)",
-    "2026-12-21 06:51: thay S6-05 VI + EN (bản cũ vào thùng rác) — bỏ màn Pickup trên web"
+    "2026-12-21 06:51: thay S6-05 VI + EN (bản cũ vào thùng rác) — bỏ màn Pickup trên web",
+    {
+      "at": "2026-12-21T07:22:48Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
+      "note": "Sửa US-002/003 tách FR/BR, US-004 viết lại FR và bổ sung BR; giữ bản user sửa 07:15/07:20; thay 1xM08 (đã trash)"
+    }
   ]
 }
