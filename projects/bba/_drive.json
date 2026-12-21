@@ -509,13 +509,13 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "1afoiCBVihl1Pd1ES9tpI9zN3aIlvCTPM",
-      "url": "https://drive.google.com/file/d/1afoiCBVihl1Pd1ES9tpI9zN3aIlvCTPM/view",
+      "file_id": "1jOw7MKpbm48GNeVJinkS0ygsu7yG2jVv",
+      "url": "https://drive.google.com/file/d/1jOw7MKpbm48GNeVJinkS0ygsu7yG2jVv/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "9454c2ad0130410ba9285438122c292189b0e38c8f28187abd5da2184343f8e3",
-      "synced_at": "2026-12-21T07:22:48Z",
+      "source_sha256": "86a27fdff9f9030b367a0913daa03ed777095d03e4bfa8a6df360a76a5e04482",
+      "synced_at": "2026-12-21T08:10:17Z",
       "history": [
         {
           "at": "2026-12-21T05:16:50Z",
@@ -527,6 +527,11 @@
           "at": "2026-12-21T07:22:48Z",
           "file_id": "1afoiCBVihl1Pd1ES9tpI9zN3aIlvCTPM",
           "note": "Sửa US-002/003 tách FR/BR, US-004 viết lại FR và bổ sung BR; giữ bản user sửa 07:15/07:20; thay 1xM08 (đã trash)"
+        },
+        {
+          "at": "2026-12-21T08:10:17Z",
+          "file_id": "1jOw7MKpbm48GNeVJinkS0ygsu7yG2jVv",
+          "note": "Rút gọn US-001/002/003 cho giáo viên xem nhanh, ghi nguồn dữ liệu, thêm item liên quan; giữ bản user sửa 07:52; thay 1afoiC (đã trash)"
         }
       ]
     },
@@ -1168,6 +1173,11 @@
       "at": "2026-12-21T07:36:38Z",
       "file": "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN",
       "note": "User khôi phục bản cũ 1sgRgb, bỏ bản gộp US-006 (1aSfGM đã trash); git về theo bản cũ"
+    },
+    {
+      "at": "2026-12-21T08:10:17Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
+      "note": "Rút gọn US-001/002/003 cho giáo viên xem nhanh, ghi nguồn dữ liệu, thêm item liên quan; giữ bản user sửa 07:52; thay 1afoiC (đã trash)"
     }
   ]
 }
