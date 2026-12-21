@@ -604,13 +604,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157": {
-      "file_id": "1sKQbl24CLAfe2k6cmhD73YKjzvXQcOup",
-      "url": "https://drive.google.com/file/d/1sKQbl24CLAfe2k6cmhD73YKjzvXQcOup/view?usp=drivesdk",
+      "file_id": "1HpI2TYYliRK1Be3mpzDbpjqrVVunV5sr",
+      "url": "https://drive.google.com/file/d/1HpI2TYYliRK1Be3mpzDbpjqrVVunV5sr/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "a67ca12877810806e7b2150acf9113c452fcf7170ad251df5527e09664120f15",
-      "synced_at": "2026-12-21T02:01:00Z",
+      "source_sha256": "a94291f5f9b05ec6217ccd4349586650f40bcc18fddd9dc950262463c8012849",
+      "synced_at": "2026-12-21T02:15:00Z",
       "history": [
         {
           "at": "2026-12-15T09:30:02Z",
@@ -661,6 +661,12 @@
           "file_id": "1sKQbl24CLAfe2k6cmhD73YKjzvXQcOup",
           "replaced": "1vIulwnvr5i2vUfO1Ug4uSevvJ_gEw7So (thùng rác, user đồng ý)",
           "note": "sửa trực tiếp trên Word của user (giữ định dạng): cho sự kiện trùng nhau và trùng Public holiday; đổi tên Public holiday"
+        },
+        {
+          "at": "2026-12-21T02:15:00Z",
+          "file_id": "1HpI2TYYliRK1Be3mpzDbpjqrVVunV5sr",
+          "replaced": "1sKQbl24CLAfe2k6cmhD73YKjzvXQcOup (thùng rác)",
+          "note": "giữ sửa của user 02:12 (gỡ bôi vàng, BR-012); viết lại BR-013 cho dễ hiểu, sửa trên Word của user"
         }
       ]
     }
