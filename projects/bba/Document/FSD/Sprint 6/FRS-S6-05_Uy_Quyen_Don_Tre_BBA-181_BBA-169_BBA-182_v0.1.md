@@ -4,7 +4,7 @@ Dự án: Busy Bees Asia SMS     Module: Parents App › Requests, hồ sơ tr�
 Tính năng: BBA-181 · 4.1.4.01 Authorised pickup – create request; BBA-169 · 3.1.2.01 Authorised pickup – approve / reject parent request; BBA-182 · 4.1.4.02 Authorised pickup – revoke
 
 Mã tài liệu: FRS-S6-05_BBA-181_BBA-169_BBA-182
-Phiên bản: 0.1     Trạng thái: Chờ xác nhận     Ngày: 1/12/2026
+Phiên bản: 0.1     Trạng thái: Chờ xác nhận     Ngày: 20/12/2026
 
 Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nhận: BBA
 
