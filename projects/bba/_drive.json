@@ -571,13 +571,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182": {
-      "file_id": "1-C5acOMqWAkARCbfg5c1Aa_jmzWBeWWm",
-      "url": "https://drive.google.com/file/d/1-C5acOMqWAkARCbfg5c1Aa_jmzWBeWWm/view?usp=drivesdk",
+      "file_id": "1hoQ7YNQ0P6crWV7xh6sQBtLnIPKC0Ljf",
+      "url": "https://drive.google.com/file/d/1hoQ7YNQ0P6crWV7xh6sQBtLnIPKC0Ljf/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-05] Ủy quyền đón trẻ - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
-      "source_sha256": "3a1e6396ab91d42fcbed9e2866846023f710f5d57485000fd4001a6e522eb3da",
-      "synced_at": "2026-12-21T07:36:38Z",
+      "source_sha256": "7ca0b574ef86c6243f5146638fffb2f9bb5a93443e2f3d8f6c809fb657d4a61f",
+      "synced_at": "2026-12-21T10:33:47Z",
       "history": [
         {
           "at": "2026-12-19T03:30:12Z",
@@ -623,6 +623,11 @@
           "at": "2026-12-21T07:36:38Z",
           "file_id": "1-C5acOMqWAkARCbfg5c1Aa_jmzWBeWWm",
           "note": "User khôi phục bản cũ 1-C5ac, bỏ bản gộp US-006 (1MqkUF đã trash); git về theo bản cũ"
+        },
+        {
+          "at": "2026-12-21T10:33:47Z",
+          "file_id": "1hoQ7YNQ0P6crWV7xh6sQBtLnIPKC0Ljf",
+          "note": "Thêm loại quan hệ khi tạo người đón trên web; mobile cố định Authorised pickup; thay 1-C5ac (đã trash)"
         }
       ]
     },
@@ -773,13 +778,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN": {
-      "file_id": "1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8",
-      "url": "https://drive.google.com/file/d/1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8/view?usp=drivesdk",
+      "file_id": "1cqoG7SZDMT28ro7be2smN61jnwAzf5b0",
+      "url": "https://drive.google.com/file/d/1cqoG7SZDMT28ro7be2smN61jnwAzf5b0/view",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[FRS-S6-05] Authorised Pickup - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
-      "source_sha256": "41f595208218278cab120d30bc237c6ea881352a2699e99c53652b22c3a904d4",
-      "synced_at": "2026-12-21T07:36:38Z",
+      "source_sha256": "f55aefe0a8b27b37c31593eeaab9d1277a669ea068444f3211e5cb23e10a52dc",
+      "synced_at": "2026-12-21T10:33:47Z",
       "history": [
         {
           "at": "2026-12-21T04:40:56Z",
@@ -807,6 +812,11 @@
           "at": "2026-12-21T07:36:38Z",
           "file_id": "1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8",
           "note": "User khôi phục bản cũ 1sgRgb, bỏ bản gộp US-006 (1aSfGM đã trash); git về theo bản cũ"
+        },
+        {
+          "at": "2026-12-21T10:33:47Z",
+          "file_id": "1cqoG7SZDMT28ro7be2smN61jnwAzf5b0",
+          "note": "Relationship type when adding pickup persons on web; mobile fixed Authorised pickup; thay 1sgRgb (đã trash)"
         }
       ]
     }
@@ -1188,6 +1198,16 @@
       "at": "2026-12-21T08:24:14Z",
       "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
       "note": "US-003 chỉ còn điểm danh: chuyển cảnh báo trợ cấp sang US-004; giữ bản user sửa 08:19; thay 1jOw7M (đã trash)"
+    },
+    {
+      "at": "2026-12-21T10:33:47Z",
+      "file": "FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182",
+      "note": "Thêm loại quan hệ khi tạo người đón trên web; mobile cố định Authorised pickup"
+    },
+    {
+      "at": "2026-12-21T10:33:47Z",
+      "file": "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN",
+      "note": "Relationship type when adding pickup persons on web; mobile fixed Authorised pickup"
     }
   ]
 }

@@ -134,12 +134,12 @@ Là phụ huynh, tôi muốn thêm người được đón con tôi kèm ảnh v
 ### Functional Flow - Main
 
 1\. Phụ huynh chọn thêm người đón từ Requests và chọn một trẻ, hoặc từ hồ sơ trẻ (trẻ được chọn sẵn) (FR-004, BR-002).
-2\. Phụ huynh chụp hoặc chọn ảnh, nhập họ tên, quan hệ, số giấy tờ, số điện thoại và tick đồng ý điều khoản (FR-005, BR-003, BR-004).
-3\. Phụ huynh gửi. Hệ thống kiểm tra dữ liệu, lưu yêu cầu Pending, hiển thị trong danh sách và gửi thông báo in-app (web) tới Centre Director và School Admin của centre (FR-006, BR-005, BR-007, VAL-001).
+2\. Phụ huynh chụp hoặc chọn ảnh, nhập họ tên, quan hệ, số giấy tờ, số điện thoại và tick đồng ý điều khoản (FR-005, BR-003, BR-005).
+3\. Phụ huynh gửi. Hệ thống kiểm tra dữ liệu, lưu yêu cầu Pending, hiển thị trong danh sách và gửi thông báo in-app (web) tới Centre Director và School Admin của centre (FR-006, BR-006, BR-008, VAL-001).
 
 ### Functional Flow - Alternative
 
-1\. Thêm lại người cũ. Phụ huynh chọn một người đã gỡ hoặc bị từ chối trong danh sách gợi ý; hệ thống điền sẵn thông tin; phụ huynh sửa nếu cần và gửi thành yêu cầu mới (FR-007, BR-006).
+1\. Thêm lại người cũ. Phụ huynh chọn một người đã gỡ hoặc bị từ chối trong danh sách gợi ý; hệ thống điền sẵn thông tin; phụ huynh sửa nếu cần và gửi thành yêu cầu mới (FR-007, BR-007).
 2\. Cùng người đón cho nhiều trẻ. Phụ huynh có hai trẻ muốn bà Lim đón cả hai. Phụ huynh gửi một yêu cầu cho trẻ thứ nhất, rồi gửi một yêu cầu khác cho trẻ thứ hai (BR-002).
 
 ### Functional Flow - Exceptions
@@ -152,16 +152,17 @@ Là phụ huynh, tôi muốn thêm người được đón con tôi kèm ảnh v
 |---|---|
 | BR-002 | Mỗi yêu cầu người đón gắn với một trẻ. Phụ huynh có nhiều trẻ dùng chung một người đón phải gửi yêu cầu riêng cho từng trẻ. Thêm từ hồ sơ trẻ thì trẻ đó được chọn sẵn; thêm từ Requests thì phụ huynh chọn một trẻ. |
 | BR-003 | Thông tin người đón: ảnh, họ tên, quan hệ, số NRIC/FIN (Singapore) hoặc MyKad (Malaysia), số điện thoại. Phụ huynh tick đồng ý điều khoản, không ký. Số giấy tờ lưu đầy đủ, hiển thị che còn 4 ký tự cuối. |
-| BR-004 | Không giới hạn số người đón. Ủy quyền không có ngày hiệu lực, kéo dài tới khi gỡ. Không có người đón một lần. |
-| BR-005 | Mỗi người đón mới do phụ huynh gửi cần Centre Director hoặc School Admin duyệt. Người Pending chưa xuất hiện trong danh sách giáo viên dùng và danh sách chọn khi check-out. |
-| BR-006 | Người đã gỡ hoặc bị từ chối được thêm lại bằng một yêu cầu mới. |
-| BR-007 | Một trẻ không có hai người đón Pending hoặc Approved cùng số giấy tờ. Quy tắc áp dụng cho cả Parents App và SMS web. |
+| BR-004 | ==Người đón do phụ huynh thêm trên Parents App luôn có loại quan hệ Authorised pickup; phụ huynh không chọn loại, chỉ chọn mối quan hệ trong danh mục của Authorised pickup: Grandparent, Sibling, Uncle, Aunt, Cousin, Helper, Others.== |
+| BR-005 | Không giới hạn số người đón. Ủy quyền không có ngày hiệu lực, kéo dài tới khi gỡ. Không có người đón một lần. |
+| BR-006 | Mỗi người đón mới do phụ huynh gửi cần Centre Director hoặc School Admin duyệt. Người Pending chưa xuất hiện trong danh sách giáo viên dùng và danh sách chọn khi check-out. |
+| BR-007 | Người đã gỡ hoặc bị từ chối được thêm lại bằng một yêu cầu mới. |
+| BR-008 | Một trẻ không có hai người đón Pending hoặc Approved cùng số giấy tờ. Quy tắc áp dụng cho cả Parents App và SMS web. |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-001 | Chưa chọn trẻ; thiếu ảnh, họ tên, quan hệ, số giấy tờ hoặc số điện thoại; số giấy tờ hoặc số điện thoại sai định dạng; chưa tick điều khoản; số giấy tờ trùng người đón Pending hoặc Approved của trẻ (BR-007). | Không gửi. Hiển thị lỗi dưới trường cần sửa; với số giấy tờ trùng, hiển thị "Người này đã có trong danh sách người đón của trẻ." |
+| VAL-001 | Chưa chọn trẻ; thiếu ảnh, họ tên, quan hệ, số giấy tờ hoặc số điện thoại; số giấy tờ hoặc số điện thoại sai định dạng; chưa tick điều khoản; số giấy tờ trùng người đón Pending hoặc Approved của trẻ (BR-008). | Không gửi. Hiển thị lỗi dưới trường cần sửa; với số giấy tờ trùng, hiển thị "Người này đã có trong danh sách người đón của trẻ." |
 
 ### UI References
 
@@ -177,8 +178,8 @@ Là phụ huynh, tôi muốn thêm người được đón con tôi kèm ảnh v
 | Trẻ | Chọn một | Có | Trẻ đang xem khi mở từ hồ sơ trẻ; trống khi mở từ Requests | BR-002, VAL-001 | Chỉ trẻ phụ huynh được cấp quyền. |
 | Ảnh | Chụp / chọn ảnh | Có | Trống | VAL-001 | Ảnh khuôn mặt người đón. |
 | Họ tên | Văn bản | Có | Trống | VAL-001 | — |
-| Quan hệ | Chọn | Có | — | VAL-001 | Danh sách quan hệ (Shared lists). |
-| Số giấy tờ | Văn bản | Có | Trống | VAL-001, BR-003, BR-007 | NRIC/FIN (SG), MyKad (MY). |
+| ==Mối quan hệ== | Chọn | Có | — | ==VAL-001, BR-004== | ==Danh mục của Authorised pickup; loại quan hệ không hiển thị, hệ thống tự gán Authorised pickup.== |
+| Số giấy tờ | Văn bản | Có | Trống | VAL-001, BR-003, BR-008 | NRIC/FIN (SG), MyKad (MY). |
 | Số điện thoại | Điện thoại | Có | Trống | VAL-001 | — |
 | Đồng ý điều khoản | Checkbox | Có | Chưa tick | VAL-001 | Hiển thị nội dung điều khoản; phụ huynh tick để đồng ý. |
 | Người đã gỡ / bị từ chối | Danh sách gợi ý | — | — | FR-007 | Chọn để điền sẵn. |
@@ -188,20 +189,21 @@ Là phụ huynh, tôi muốn thêm người được đón con tôi kèm ảnh v
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-002 | Lưu yêu cầu: trẻ, phụ huynh gửi, ảnh, họ tên, quan hệ, loại và số giấy tờ (đầy đủ), số điện thoại, đồng ý điều khoản, thời điểm gửi, trạng thái Pending, yêu cầu gốc nếu là thêm lại, nguồn tạo Parents App. |
+| DATA-002 | ==Lưu yêu cầu: trẻ, phụ huynh gửi, ảnh, họ tên, loại quan hệ Authorised pickup, mối quan hệ, loại và số giấy tờ (đầy đủ), số điện thoại, đồng ý điều khoản, thời điểm gửi, trạng thái Pending, yêu cầu gốc nếu là thêm lại, nguồn tạo Parents App.== |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-004 | Phụ huynh của Emma, centre Singapore. | Nhập đủ ảnh, họ tên, quan hệ, NRIC, điện thoại, tick điều khoản và gửi. | Yêu cầu Pending hiển thị trong danh sách; Centre Director và School Admin nhận thông báo in-app trên web. | FR-005, FR-006, BR-003, DATA-002 |
-| AC-005 | Như AC-004. | Gửi mà chưa tick điều khoản. | Không gửi; lỗi hiển thị dưới ô điều khoản. | VAL-001 |
-| AC-006 | Emma đã có 5 người Approved. | Gửi người thứ 6. | Yêu cầu được nhận, không có giới hạn số người. | BR-004 |
-| AC-007 | Ông Tan bị từ chối. | Chọn ông Tan trong danh sách gợi ý và gửi lại. | Một yêu cầu mới Pending được tạo; yêu cầu cũ giữ trạng thái Rejected. | FR-007, BR-006 |
-| AC-008 | Ông Tan đang Pending. | Giáo viên mở danh sách người đón của Emma. | Ông Tan không có trong danh sách. | BR-005 |
-| AC-009 | Phụ huynh đang xem hồ sơ của Emma. | Chọn Thêm người đón. | Form mở với Trẻ là Emma. | FR-004, BR-002 |
-| AC-010 | Phụ huynh có hai trẻ Emma và Liam. | Từ Requests thêm bà Lim, chọn trẻ Emma và gửi. | Chỉ Emma có yêu cầu bà Lim Pending; danh sách người đón của Liam không có bà Lim. Muốn bà Lim đón Liam, phụ huynh gửi thêm một yêu cầu cho Liam. | FR-004, BR-002 |
-| AC-011 | Bà Lim (NRIC S1234567A) đang Approved cho Emma. | Phụ huynh gửi yêu cầu mới cho Emma với NRIC S1234567A. | Không gửi; hiển thị "Người này đã có trong danh sách người đón của trẻ." | BR-007, VAL-001 |
+| AC-005 | ==Phụ huynh của Emma mở form thêm người đón.== | ==Chọn mối quan hệ và gửi yêu cầu.== | ==Danh sách mối quan hệ chỉ gồm Grandparent, Sibling, Uncle, Aunt, Cousin, Helper, Others; yêu cầu lưu với loại quan hệ Authorised pickup.== | ==BR-004, DATA-002== |
+| AC-006 | Như AC-004. | Gửi mà chưa tick điều khoản. | Không gửi; lỗi hiển thị dưới ô điều khoản. | VAL-001 |
+| AC-007 | Emma đã có 5 người Approved. | Gửi người thứ 6. | Yêu cầu được nhận, không có giới hạn số người. | BR-005 |
+| AC-008 | Ông Tan bị từ chối. | Chọn ông Tan trong danh sách gợi ý và gửi lại. | Một yêu cầu mới Pending được tạo; yêu cầu cũ giữ trạng thái Rejected. | FR-007, BR-007 |
+| AC-009 | Ông Tan đang Pending. | Giáo viên mở danh sách người đón của Emma. | Ông Tan không có trong danh sách. | BR-006 |
+| AC-010 | Phụ huynh đang xem hồ sơ của Emma. | Chọn Thêm người đón. | Form mở với Trẻ là Emma. | FR-004, BR-002 |
+| AC-011 | Phụ huynh có hai trẻ Emma và Liam. | Từ Requests thêm bà Lim, chọn trẻ Emma và gửi. | Chỉ Emma có yêu cầu bà Lim Pending; danh sách người đón của Liam không có bà Lim. Muốn bà Lim đón Liam, phụ huynh gửi thêm một yêu cầu cho Liam. | FR-004, BR-002 |
+| AC-012 | Bà Lim (NRIC S1234567A) đang Approved cho Emma. | Phụ huynh gửi yêu cầu mới cho Emma với NRIC S1234567A. | Không gửi; hiển thị "Người này đã có trong danh sách người đón của trẻ." | BR-008, VAL-001 |
 
 ## 6.3 BBA-182: US-003 - Parents App: Thu hồi người đón
 
@@ -220,11 +222,11 @@ Là phụ huynh, tôi muốn gỡ một người khỏi danh sách đón ngay l�
 
 1\. Phụ huynh mở Authorised pickup, chọn người đón và chọn gỡ (FR-008).
 2\. Hệ thống hỏi xác nhận. Phụ huynh xác nhận (FR-008).
-3\. Hệ thống chuyển người đón sang Removed, gỡ khỏi danh sách giáo viên và danh sách chọn khi check-out ngay, gửi thông báo in-app (web) tới Centre Director và School Admin (FR-009, BR-008).
+3\. Hệ thống chuyển người đón sang Removed, gỡ khỏi danh sách giáo viên và danh sách chọn khi check-out ngay, gửi thông báo in-app (web) tới Centre Director và School Admin (FR-009, BR-009).
 
 ### Functional Flow - Alternative
 
-1\. Gỡ yêu cầu đang Pending. Phụ huynh gỡ một người đang Pending; hệ thống chuyển yêu cầu sang Removed và centre không còn thấy yêu cầu chờ duyệt (FR-008, BR-008).
+1\. Gỡ yêu cầu đang Pending. Phụ huynh gỡ một người đang Pending; hệ thống chuyển yêu cầu sang Removed và centre không còn thấy yêu cầu chờ duyệt (FR-008, BR-009).
 
 ### Functional Flow - Exceptions
 
@@ -234,7 +236,7 @@ Là phụ huynh, tôi muốn gỡ một người khỏi danh sách đón ngay l�
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-008 | Phụ huynh gỡ người đón bất cứ lúc nào, không cần duyệt, hiệu lực ngay; centre được thông báo. Người đã gỡ được thêm lại bằng yêu cầu mới (BR-006). Phụ huynh gỡ được cả người đón do centre thêm trên SMS web. |
+| BR-009 | Phụ huynh gỡ người đón bất cứ lúc nào, không cần duyệt, hiệu lực ngay; centre được thông báo. Người đã gỡ được thêm lại bằng yêu cầu mới (BR-007). Phụ huynh gỡ được cả người đón do centre thêm trên SMS web. |
 
 ### UI References
 
@@ -259,9 +261,9 @@ Là phụ huynh, tôi muốn gỡ một người khỏi danh sách đón ngay l�
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-012 | Bà Lim Approved cho Emma. | Phụ huynh gỡ bà Lim và xác nhận. | Bà Lim rời danh sách ngay; khi check-out không chọn được bà Lim; Centre Director và School Admin nhận thông báo. | FR-008, FR-009, BR-008, DATA-003 |
-| AC-013 | Như AC-012. | Phụ huynh chọn Huỷ ở hộp xác nhận. | Bà Lim vẫn Approved. | FR-008 |
-| AC-014 | Ông Tan Pending. | Phụ huynh gỡ ông Tan. | Yêu cầu chuyển Removed và không còn trong danh sách chờ duyệt của centre. | FR-008, BR-008 |
+| AC-013 | Bà Lim Approved cho Emma. | Phụ huynh gỡ bà Lim và xác nhận. | Bà Lim rời danh sách ngay; khi check-out không chọn được bà Lim; Centre Director và School Admin nhận thông báo. | FR-008, FR-009, BR-009, DATA-003 |
+| AC-014 | Như AC-013. | Phụ huynh chọn Huỷ ở hộp xác nhận. | Bà Lim vẫn Approved. | FR-008 |
+| AC-015 | Ông Tan Pending. | Phụ huynh gỡ ông Tan. | Yêu cầu chuyển Removed và không còn trong danh sách chờ duyệt của centre. | FR-008, BR-009 |
 
 ## 6.4 BBA-169: US-004 - SMS web: Duyệt hoặc từ chối yêu cầu người đón
 
@@ -279,15 +281,15 @@ Là Centre Director hoặc School Admin, tôi muốn xem các yêu cầu ngườ
 
 ### Functional Flow - Main
 
-1\. Centre Director mở thông báo yêu cầu mới hoặc mở My Approvals. Hệ thống liệt kê yêu cầu người đón Pending của trẻ thuộc centre trong phạm vi người dùng (FR-010, BR-009).
+1\. Centre Director mở thông báo yêu cầu mới hoặc mở My Approvals. Hệ thống liệt kê yêu cầu người đón Pending của trẻ thuộc centre trong phạm vi người dùng (FR-010, BR-010).
 2\. Centre Director mở yêu cầu, xem ảnh, họ tên, quan hệ, giấy tờ, điện thoại, trẻ và phụ huynh gửi (FR-010).
-3\. Centre Director chọn Approve. Hệ thống chuyển người đón sang Approved, thêm vào danh sách dùng khi check-out và danh sách giáo viên, thông báo phụ huynh (FR-011, FR-012, BR-010).
+3\. Centre Director chọn Approve. Hệ thống chuyển người đón sang Approved, thêm vào danh sách dùng khi check-out và danh sách giáo viên, thông báo phụ huynh (FR-011, FR-012, BR-011).
 
 ### Functional Flow - Alternative
 
-1\. Duyệt theo trẻ. Centre Director mở hồ sơ trẻ › Relationship. Tab hiển thị các mối quan hệ của trẻ, gồm người đón và yêu cầu Pending; Centre Director duyệt hoặc từ chối yêu cầu tại đây như trong My Approvals (FR-010, FR-011, BR-012).
-2\. Từ chối. Centre Director chọn Reject, nhập lý do. Hệ thống chuyển sang Rejected và thông báo phụ huynh kèm lý do (FR-011, FR-012, BR-011).
-3\. Duyệt hàng loạt. Centre Director chọn nhiều yêu cầu Pending và Approve. Hệ thống duyệt từng yêu cầu và thông báo từng phụ huynh (FR-011, BR-010).
+1\. Duyệt theo trẻ. Centre Director mở hồ sơ trẻ › Relationship. Tab hiển thị các mối quan hệ của trẻ, gồm người đón và yêu cầu Pending; Centre Director duyệt hoặc từ chối yêu cầu tại đây như trong My Approvals (FR-010, FR-011, BR-013).
+2\. Từ chối. Centre Director chọn Reject, nhập lý do. Hệ thống chuyển sang Rejected và thông báo phụ huynh kèm lý do (FR-011, FR-012, BR-012).
+3\. Duyệt hàng loạt. Centre Director chọn nhiều yêu cầu Pending và Approve. Hệ thống duyệt từng yêu cầu và thông báo từng phụ huynh (FR-011, BR-011).
 
 ### Functional Flow - Exceptions
 
@@ -297,10 +299,10 @@ Là Centre Director hoặc School Admin, tôi muốn xem các yêu cầu ngườ
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-009 | Centre Director và School Admin của centre nhận thông báo in-app (web) khi phụ huynh thêm người đón. My Approvals chỉ gồm yêu cầu của trẻ thuộc centre trong phạm vi người dùng, sắp xếp cũ nhất trước. |
-| BR-010 | Centre Director hoặc School Admin của centre duyệt. Duyệt xong, người đón có hiệu lực đón ngay. |
-| BR-011 | Từ chối bắt buộc có lý do. Phụ huynh thêm lại được bằng yêu cầu mới. |
-| BR-012 | Duyệt và từ chối thực hiện trong My Approvals hoặc trên tab Relationship của hồ sơ trẻ; quyết định ở một nơi cập nhật ngay ở nơi còn lại. SMS web không có màn hình danh sách người đón riêng. |
+| BR-010 | Centre Director và School Admin của centre nhận thông báo in-app (web) khi phụ huynh thêm người đón. My Approvals chỉ gồm yêu cầu của trẻ thuộc centre trong phạm vi người dùng, sắp xếp cũ nhất trước. |
+| BR-011 | Centre Director hoặc School Admin của centre duyệt. Duyệt xong, người đón có hiệu lực đón ngay. |
+| BR-012 | Từ chối bắt buộc có lý do. Phụ huynh thêm lại được bằng yêu cầu mới. |
+| BR-013 | Duyệt và từ chối thực hiện trong My Approvals hoặc trên tab Relationship của hồ sơ trẻ; quyết định ở một nơi cập nhật ngay ở nơi còn lại. SMS web không có màn hình danh sách người đón riêng. |
 
 ### Validation Rules
 
@@ -319,9 +321,9 @@ Là Centre Director hoặc School Admin, tôi muốn xem các yêu cầu ngườ
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Yêu cầu người đón | Danh sách trong My Approvals và trên tab Relationship | — | Pending; cũ nhất trước | FR-010, BR-009 | Trẻ, ảnh, họ tên, quan hệ, điện thoại, phụ huynh gửi, thời điểm gửi. |
-| Approve | Nút | — | Chỉ với Pending | BR-010 | Duyệt một yêu cầu. |
-| Reject | Nút + lý do | Lý do bắt buộc | Chỉ với Pending | VAL-002, BR-011 | — |
+| Yêu cầu người đón | Danh sách trong My Approvals và trên tab Relationship | — | Pending; cũ nhất trước | FR-010, BR-010 | Trẻ, ảnh, họ tên, quan hệ, điện thoại, phụ huynh gửi, thời điểm gửi. |
+| Approve | Nút | — | Chỉ với Pending | BR-011 | Duyệt một yêu cầu. |
+| Reject | Nút + lý do | Lý do bắt buộc | Chỉ với Pending | VAL-002, BR-012 | — |
 | Bulk approve | Chọn nhiều + nút | — | Chỉ chọn được Pending | FR-011 | Duyệt nhiều yêu cầu. |
 
 ### Data and Audit
@@ -334,14 +336,14 @@ Là Centre Director hoặc School Admin, tôi muốn xem các yêu cầu ngườ
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-015 | Bà Lim là yêu cầu Pending của Emma. | School Admin chọn Approve. | Bà Lim chuyển Approved; giáo viên thấy bà Lim kèm ảnh trên danh sách người đón; phụ huynh nhận push và in-app. | FR-011, FR-012, BR-010, DATA-004 |
-| AC-016 | Ông Tan Pending. | Centre Director chọn Reject không nhập lý do. | Không lưu; lỗi yêu cầu nhập lý do. | VAL-002, BR-011 |
-| AC-017 | Ông Tan Pending. | Centre Director Reject với lý do "Ảnh không rõ mặt". | Ông Tan chuyển Rejected; phụ huynh nhận thông báo kèm lý do. | FR-011, FR-012, BR-011 |
-| AC-018 | Có 3 yêu cầu Pending ở centre A. | Chọn cả 3 và Bulk approve. | Cả 3 chuyển Approved; mỗi phụ huynh nhận thông báo. | FR-011 |
-| AC-019 | Danh sách có yêu cầu gửi ngày 01/1, 03/1, 02/1. | Mở My Approvals. | Thứ tự 01/1, 02/1, 03/1. | FR-010, BR-009 |
-| AC-020 | Phụ huynh gỡ yêu cầu ông Tan khi Centre Director đang mở. | Centre Director chọn Approve. | Không lưu; trạng thái hiện tại (Removed) hiển thị. | VAL-002 |
-| AC-021 | Phụ huynh thêm người đón ở centre A. | Hệ thống xử lý yêu cầu. | Centre Director và School Admin centre A nhận thông báo in-app; người dùng centre B không thấy yêu cầu. | BR-009 |
-| AC-022 | Emma có yêu cầu ông Tan Pending. | Centre Director mở hồ sơ Emma › Relationship và chọn Approve ở ông Tan. | Ông Tan chuyển Approved; yêu cầu không còn trong My Approvals; phụ huynh nhận thông báo. | FR-010, FR-011, BR-012 |
+| AC-016 | Bà Lim là yêu cầu Pending của Emma. | School Admin chọn Approve. | Bà Lim chuyển Approved; giáo viên thấy bà Lim kèm ảnh trên danh sách người đón; phụ huynh nhận push và in-app. | FR-011, FR-012, BR-011, DATA-004 |
+| AC-017 | Ông Tan Pending. | Centre Director chọn Reject không nhập lý do. | Không lưu; lỗi yêu cầu nhập lý do. | VAL-002, BR-012 |
+| AC-018 | Ông Tan Pending. | Centre Director Reject với lý do "Ảnh không rõ mặt". | Ông Tan chuyển Rejected; phụ huynh nhận thông báo kèm lý do. | FR-011, FR-012, BR-012 |
+| AC-019 | Có 3 yêu cầu Pending ở centre A. | Chọn cả 3 và Bulk approve. | Cả 3 chuyển Approved; mỗi phụ huynh nhận thông báo. | FR-011 |
+| AC-020 | Danh sách có yêu cầu gửi ngày 01/1, 03/1, 02/1. | Mở My Approvals. | Thứ tự 01/1, 02/1, 03/1. | FR-010, BR-010 |
+| AC-021 | Phụ huynh gỡ yêu cầu ông Tan khi Centre Director đang mở. | Centre Director chọn Approve. | Không lưu; trạng thái hiện tại (Removed) hiển thị. | VAL-002 |
+| AC-022 | Phụ huynh thêm người đón ở centre A. | Hệ thống xử lý yêu cầu. | Centre Director và School Admin centre A nhận thông báo in-app; người dùng centre B không thấy yêu cầu. | BR-010 |
+| AC-023 | Emma có yêu cầu ông Tan Pending. | Centre Director mở hồ sơ Emma › Relationship và chọn Approve ở ông Tan. | Ông Tan chuyển Approved; yêu cầu không còn trong My Approvals; phụ huynh nhận thông báo. | FR-010, FR-011, BR-013 |
 
 ## 6.5 BBA-169: US-005 - SMS web: Thêm, sửa, xóa người đón thay phụ huynh trên tab Relationship
 
@@ -354,21 +356,21 @@ Là Centre Director hoặc School Admin, tôi muốn thêm, sửa và xóa ngư�
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-013 | Hệ thống phải cho thêm, sửa, xóa người đón trên tab Relationship của hồ sơ trẻ. |
-| FR-014 | Hệ thống phải cho thêm người đón cho một trẻ với họ tên, quan hệ, số giấy tờ, số điện thoại và ảnh. |
+| FR-014 | ==Hệ thống phải cho thêm người đón cho một trẻ với loại quan hệ, mối quan hệ, họ tên, số giấy tờ, số điện thoại và ảnh.== |
 | FR-015 | Hệ thống phải cho sửa thông tin người đón, gồm bổ sung ảnh. |
 | FR-016 | Hệ thống phải gửi yêu cầu xóa người đón tới phụ huynh trên Parents App, cho phụ huynh xác nhận hoặc từ chối, và chỉ xóa khi phụ huynh xác nhận. |
 
 ### Functional Flow - Main
 
 1\. Centre Director mở hồ sơ trẻ › Relationship và chọn Thêm người đón (FR-014, FR-013).
-2\. Trẻ đang xem được chọn sẵn; Centre Director nhập họ tên, quan hệ, số giấy tờ, số điện thoại; tải ảnh nếu có (FR-014, BR-013, BR-015).
-3\. Centre Director lưu. Hệ thống kiểm tra dữ liệu, lưu người đón ở trạng thái Approved, thêm vào danh sách giáo viên dùng và danh sách chọn khi check-out, ghi lịch sử với nguồn SMS web (FR-014, BR-013, BR-014, BR-007, VAL-003).
+2\. ==Trẻ đang xem được chọn sẵn; Centre Director chọn loại quan hệ và mối quan hệ, nhập họ tên, số giấy tờ, số điện thoại; tải ảnh nếu có (FR-014, BR-014, BR-016, BR-017).==
+3\. Centre Director lưu. Hệ thống kiểm tra dữ liệu, lưu người đón ở trạng thái Approved, thêm vào danh sách giáo viên dùng và danh sách chọn khi check-out, ghi lịch sử với nguồn SMS web (FR-014, BR-014, BR-015, BR-008, VAL-003).
 
 ### Functional Flow - Alternative
 
-1\. Bổ sung ảnh sau. Centre Director mở người đón chưa có ảnh, chọn Sửa, tải ảnh và lưu. Hệ thống lưu ảnh và ghi lịch sử (FR-015, BR-015, BR-016).
-2\. Sửa thông tin. Centre Director chọn Sửa ở người đón Pending hoặc Approved, đổi thông tin và lưu. Trạng thái giữ nguyên; lịch sử ghi giá trị cũ và mới (FR-015, BR-013, BR-016).
-3\. Xóa. Centre Director chọn Xóa ở người đón Pending hoặc Approved và xác nhận. Hệ thống ghi yêu cầu xóa, gửi thông báo tới phụ huynh và hiển thị nhãn chờ phụ huynh xác nhận; người đón giữ trạng thái hiện tại tới khi phụ huynh quyết định. Phụ huynh xác nhận thì người đón chuyển Removed và rời danh sách giáo viên và danh sách chọn khi check-out ngay; phụ huynh từ chối thì người đón giữ nguyên (FR-016, BR-013, BR-017).
+1\. Bổ sung ảnh sau. Centre Director mở người đón chưa có ảnh, chọn Sửa, tải ảnh và lưu. Hệ thống lưu ảnh và ghi lịch sử (FR-015, BR-016, BR-018).
+2\. Sửa thông tin. Centre Director chọn Sửa ở người đón Pending hoặc Approved, đổi thông tin và lưu. Trạng thái giữ nguyên; lịch sử ghi giá trị cũ và mới (FR-015, BR-014, BR-018).
+3\. Xóa. Centre Director chọn Xóa ở người đón Pending hoặc Approved và xác nhận. Hệ thống ghi yêu cầu xóa, gửi thông báo tới phụ huynh và hiển thị nhãn chờ phụ huynh xác nhận; người đón giữ trạng thái hiện tại tới khi phụ huynh quyết định. Phụ huynh xác nhận thì người đón chuyển Removed và rời danh sách giáo viên và danh sách chọn khi check-out ngay; phụ huynh từ chối thì người đón giữ nguyên (FR-016, BR-014, BR-019).
 
 ### Functional Flow - Exceptions
 
@@ -379,17 +381,18 @@ Là Centre Director hoặc School Admin, tôi muốn thêm, sửa và xóa ngư�
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-013 | Centre Director và School Admin của centre thêm, sửa, xóa người đón thay phụ huynh khi phụ huynh không tự thực hiện được trên Parents App. Mọi thao tác được ghi lịch sử: thao tác, người thực hiện, thời điểm, nguồn SMS web; thao tác sửa ghi thêm giá trị cũ và mới. |
-| BR-014 | Người đón do Centre Director hoặc School Admin thêm có trạng thái Approved ngay, không qua bước duyệt, và xuất hiện trong danh sách giáo viên dùng và danh sách chọn khi check-out (BR-018). Không yêu cầu tick đồng ý điều khoản. |
-| BR-015 | Thêm trên SMS web bắt buộc trẻ, họ tên, quan hệ, số giấy tờ và số điện thoại. Ảnh không bắt buộc; người dùng bổ sung ảnh sau bằng chức năng sửa. Người đón chưa có ảnh hiển thị nhãn "Chưa có ảnh" trên danh sách người đón và màn đón của giáo viên. |
-| BR-016 | Sửa không đổi trạng thái người đón. Người đã xóa được thêm lại bằng thao tác thêm mới. |
-| BR-017 | Xóa người đón trên SMS web do Centre Director hoặc School Admin thực hiện cần phụ huynh xác nhận trên Parents App. Khi chưa có xác nhận, người đón giữ trạng thái hiện tại; người đang Approved vẫn được chọn khi check-out. Phụ huynh xác nhận thì người đón chuyển Removed; phụ huynh từ chối thì người đón giữ nguyên. Centre Director và School Admin được thông báo kết quả. |
+| BR-014 | Centre Director và School Admin của centre thêm, sửa, xóa người đón thay phụ huynh khi phụ huynh không tự thực hiện được trên Parents App. Mọi thao tác được ghi lịch sử: thao tác, người thực hiện, thời điểm, nguồn SMS web; thao tác sửa ghi thêm giá trị cũ và mới. |
+| BR-015 | Người đón do Centre Director hoặc School Admin thêm có trạng thái Approved ngay, không qua bước duyệt, và xuất hiện trong danh sách giáo viên dùng và danh sách chọn khi check-out (BR-020). Không yêu cầu tick đồng ý điều khoản. |
+| BR-016 | ==Thêm trên SMS web bắt buộc trẻ, loại quan hệ, mối quan hệ, họ tên, số giấy tờ và số điện thoại. Ảnh không bắt buộc; người dùng bổ sung ảnh sau bằng chức năng sửa. Người đón chưa có ảnh hiển thị nhãn "Chưa có ảnh" trên danh sách người đón và màn đón của giáo viên.== |
+| BR-017 | ==Loại quan hệ khi thêm trên SMS web là Parent/guardian hoặc Authorised pickup. Mối quan hệ chọn theo loại: Parent/guardian gồm Mother, Father, Legal Guardian, MSF Foster Parent, Head, Children Home, Any Other Caregiver; Authorised pickup gồm Grandparent, Sibling, Uncle, Aunt, Cousin, Helper, Others. Loại Parent/guardian có thêm nhóm Vai trò (Primary contact, Emergency contact, Billing contact, Pickup), chọn được nhiều vai trò, mặc định chọn Emergency contact và Pickup; Parent/guardian được đón trẻ khi có vai trò Pickup. Loại Authorised pickup không có Vai trò.== |
+| BR-018 | Sửa không đổi trạng thái người đón. Người đã xóa được thêm lại bằng thao tác thêm mới. |
+| BR-019 | Xóa người đón trên SMS web do Centre Director hoặc School Admin thực hiện cần phụ huynh xác nhận trên Parents App. Khi chưa có xác nhận, người đón giữ trạng thái hiện tại; người đang Approved vẫn được chọn khi check-out. Phụ huynh xác nhận thì người đón chuyển Removed; phụ huynh từ chối thì người đón giữ nguyên. Centre Director và School Admin được thông báo kết quả. |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-003 | Thiếu họ tên, quan hệ, số giấy tờ hoặc số điện thoại; số giấy tờ hoặc số điện thoại sai định dạng; số giấy tờ trùng người đón Pending hoặc Approved của trẻ (BR-007); người dùng không có quyền ở centre của trẻ. | Không lưu. Hiển thị lỗi dưới trường cần sửa; với số giấy tờ trùng, hiển thị "Người này đã có trong danh sách người đón của trẻ." |
+| VAL-003 | ==Thiếu loại quan hệ, mối quan hệ, họ tên, số giấy tờ hoặc số điện thoại;== số giấy tờ hoặc số điện thoại sai định dạng; số giấy tờ trùng người đón Pending hoặc Approved của trẻ (BR-008); người dùng không có quyền ở centre của trẻ. | Không lưu. Hiển thị lỗi dưới trường cần sửa; với số giấy tờ trùng, hiển thị "Người này đã có trong danh sách người đón của trẻ." |
 
 ### UI References
 
@@ -403,35 +406,38 @@ Là Centre Director hoặc School Admin, tôi muốn thêm, sửa và xóa ngư�
 |---|---|---|---|---|---|
 | Thêm người đón | Nút | — | — | FR-014 | Mở form thêm người đón. |
 | Trẻ | Hiển thị | Có | Trẻ đang xem | — | Trẻ của hồ sơ đang mở. |
-| Ảnh | Tải ảnh | Không | Trống | BR-015 | Ảnh khuôn mặt người đón; để trống thì hiển thị nhãn "Chưa có ảnh". |
+| Loại quan hệ | ==Chọn== | ==Có== | ==Trống== | ==VAL-003, BR-017== | ==Parent/guardian hoặc Authorised pickup; đổi loại thì danh mục Mối quan hệ đổi theo.== |
+| Ảnh | Tải ảnh | Không | Trống | BR-016 | Ảnh khuôn mặt người đón; để trống thì hiển thị nhãn "Chưa có ảnh". |
 | Họ tên | Văn bản | Có | Trống | VAL-003 | — |
-| Quan hệ | Chọn | Có | — | VAL-003 | Danh sách quan hệ (Shared lists). |
-| Số giấy tờ | Văn bản | Có | Trống | VAL-003, BR-003, BR-007 | NRIC/FIN (SG), MyKad (MY). |
+| ==Mối quan hệ== | Chọn | Có | — | ==VAL-003, BR-017== | ==Danh mục theo loại quan hệ đã chọn.== |
+| Vai trò | ==Nhóm checkbox== | ==Không== | ==Emergency contact, Pickup== | ==BR-017== | ==Chỉ hiện khi loại quan hệ là Parent/guardian: Primary contact, Emergency contact, Billing contact, Pickup.== |
+| Số giấy tờ | Văn bản | Có | Trống | VAL-003, BR-003, BR-008 | NRIC/FIN (SG), MyKad (MY). |
 | Số điện thoại | Điện thoại | Có | Trống | VAL-003 | — |
-| Lưu | Nút | — | — | BR-014, VAL-003 | Thêm mới: lưu Approved. Sửa: giữ trạng thái. |
+| Lưu | Nút | — | — | BR-015, VAL-003 | Thêm mới: lưu Approved. Sửa: giữ trạng thái. |
 | Sửa | Nút | — | Hiện với Pending và Approved | FR-015 | Mở form với thông tin hiện tại. |
-| Xóa | Nút + hộp xác nhận | — | Hiện với Pending và Approved chưa có yêu cầu xóa đang chờ | FR-016, BR-017 | "Bạn có chắc muốn xóa người đón <tên>? Người đón chỉ bị xóa khi phụ huynh xác nhận." Xóa / Huỷ. |
-| Yêu cầu xóa từ centre (Parents App) | Nhãn + nút Xác nhận / Từ chối | — | Hiện khi centre có yêu cầu xóa người đón đang chờ | FR-016, BR-017 | Xác nhận: người đón sang Removed. Từ chối: giữ nguyên. |
+| Xóa | Nút + hộp xác nhận | — | Hiện với Pending và Approved chưa có yêu cầu xóa đang chờ | FR-016, BR-019 | "Bạn có chắc muốn xóa người đón <tên>? Người đón chỉ bị xóa khi phụ huynh xác nhận." Xóa / Huỷ. |
+| Yêu cầu xóa từ centre (Parents App) | Nhãn + nút Xác nhận / Từ chối | — | Hiện khi centre có yêu cầu xóa người đón đang chờ | FR-016, BR-019 | Xác nhận: người đón sang Removed. Từ chối: giữ nguyên. |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-005 | Lưu người đón thêm trên SMS web: trẻ, ảnh nếu có, họ tên, quan hệ, loại và số giấy tờ (đầy đủ), số điện thoại, trạng thái Approved, nguồn tạo SMS web, người tạo, thời điểm. Ghi lịch sử mỗi lần thêm, sửa (giá trị cũ và mới), gửi yêu cầu xóa và kết quả xác nhận của phụ huynh theo DATA-006. |
+| DATA-005 | ==Lưu người đón thêm trên SMS web: trẻ, ảnh nếu có, loại quan hệ, mối quan hệ, vai trò (với Parent/guardian), họ tên, loại và số giấy tờ (đầy đủ), số điện thoại, trạng thái Approved, nguồn tạo SMS web, người tạo, thời điểm. Ghi lịch sử mỗi lần thêm, sửa (giá trị cũ và mới), gửi yêu cầu xóa và kết quả xác nhận của phụ huynh theo DATA-006.== |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-023 | Phụ huynh của Emma gọi tới centre nhờ thêm bà Lim. | Centre Director thêm bà Lim cho Emma với đủ ảnh, họ tên, quan hệ, NRIC, điện thoại và lưu. | Bà Lim có trạng thái Approved; giáo viên thấy bà Lim trên danh sách người đón; phụ huynh thấy bà Lim Approved trong Parents App; lịch sử ghi thao tác thêm, nguồn SMS web, người thực hiện, thời điểm. | FR-014, BR-013, BR-014, DATA-005 |
-| AC-024 | Như AC-023 nhưng chưa có ảnh của bà Lim. | Centre Director để trống Ảnh và lưu; hôm sau mở Sửa, tải ảnh và lưu. | Lần đầu: bà Lim được lưu Approved với nhãn "Chưa có ảnh". Lần sau: ảnh hiển thị, nhãn mất; lịch sử ghi thao tác sửa. | FR-015, BR-015, BR-016 |
-| AC-025 | Centre Director đang thêm người đón cho Emma. | Để trống Số điện thoại và lưu. | Không lưu; lỗi hiển thị dưới Số điện thoại. | VAL-003 |
-| AC-026 | Bà Lim Approved, số điện thoại 91234567. | School Admin sửa số điện thoại thành 98765432 và lưu. | Bà Lim giữ Approved với số mới; hệ thống lưu giá trị cũ 91234567, giá trị mới 98765432, người sửa, thời điểm. | FR-015, BR-013, BR-016 |
-| AC-027 | Bà Lim Approved cho Emma. | Centre Director chọn xóa bà Lim và xác nhận. | Bà Lim vẫn Approved với nhãn chờ phụ huynh xác nhận xóa và vẫn được chọn khi check-out; phụ huynh nhận thông báo yêu cầu xóa; lịch sử ghi yêu cầu xóa. | FR-016, BR-017, DATA-005 |
-| AC-028 | Bà Lim (NRIC S1234567A) đang Approved cho Emma. | Centre Director thêm người đón mới cho Emma với NRIC S1234567A. | Không lưu; hiển thị "Người này đã có trong danh sách người đón của trẻ." | BR-007, VAL-003 |
-| AC-029 | Centre Director mở hồ sơ Emma › Relationship. | Chọn Thêm người đón, nhập đủ thông tin và lưu. | Trẻ là Emma được chọn sẵn; người đón lưu Approved và hiển thị trên tab Relationship của Emma. | FR-013, BR-014 |
-| AC-030 | Centre Director gửi yêu cầu xóa bà Lim (Approved) của Emma. | Phụ huynh mở thông báo và chọn Xác nhận. | Bà Lim chuyển Removed; khi check-out không chọn được bà Lim; Centre Director và School Admin nhận thông báo. | FR-016, BR-017, DATA-005 |
-| AC-031 | Như AC-030. | Phụ huynh chọn Từ chối. | Bà Lim giữ Approved và vẫn được chọn khi check-out; Centre Director và School Admin nhận thông báo phụ huynh từ chối. | FR-016, BR-017 |
+| AC-024 | Phụ huynh của Emma gọi tới centre nhờ thêm bà Lim. | ==Centre Director thêm bà Lim cho Emma với loại quan hệ Authorised pickup, mối quan hệ Grandparent, đủ ảnh, họ tên, NRIC, điện thoại và lưu.== | Bà Lim có trạng thái Approved; giáo viên thấy bà Lim trên danh sách người đón; phụ huynh thấy bà Lim Approved trong Parents App; lịch sử ghi thao tác thêm, nguồn SMS web, người thực hiện, thời điểm. | FR-014, BR-014, BR-015, DATA-005 |
+| AC-025 | Như AC-024 nhưng chưa có ảnh của bà Lim. | Centre Director để trống Ảnh và lưu; hôm sau mở Sửa, tải ảnh và lưu. | Lần đầu: bà Lim được lưu Approved với nhãn "Chưa có ảnh". Lần sau: ảnh hiển thị, nhãn mất; lịch sử ghi thao tác sửa. | FR-015, BR-016, BR-018 |
+| AC-026 | Centre Director đang thêm người đón cho Emma. | Để trống Số điện thoại và lưu. | Không lưu; lỗi hiển thị dưới Số điện thoại. | VAL-003 |
+| AC-027 | ==Centre Director đang thêm người đón cho Emma.== | ==Chọn loại quan hệ Parent/guardian, rồi đổi sang Authorised pickup.== | ==Với Parent/guardian: danh mục Mối quan hệ gồm Mother, Father, Legal Guardian, MSF Foster Parent, Head, Children Home, Any Other Caregiver; nhóm Vai trò hiện, Emergency contact và Pickup được chọn sẵn. Với Authorised pickup: danh mục gồm Grandparent, Sibling, Uncle, Aunt, Cousin, Helper, Others; không có nhóm Vai trò.== | ==FR-014, BR-017== |
+| AC-028 | Bà Lim Approved, số điện thoại 91234567. | School Admin sửa số điện thoại thành 98765432 và lưu. | Bà Lim giữ Approved với số mới; hệ thống lưu giá trị cũ 91234567, giá trị mới 98765432, người sửa, thời điểm. | FR-015, BR-014, BR-018 |
+| AC-029 | Bà Lim Approved cho Emma. | Centre Director chọn xóa bà Lim và xác nhận. | Bà Lim vẫn Approved với nhãn chờ phụ huynh xác nhận xóa và vẫn được chọn khi check-out; phụ huynh nhận thông báo yêu cầu xóa; lịch sử ghi yêu cầu xóa. | FR-016, BR-019, DATA-005 |
+| AC-030 | Bà Lim (NRIC S1234567A) đang Approved cho Emma. | Centre Director thêm người đón mới cho Emma với NRIC S1234567A. | Không lưu; hiển thị "Người này đã có trong danh sách người đón của trẻ." | BR-008, VAL-003 |
+| AC-031 | Centre Director mở hồ sơ Emma › Relationship. | Chọn Thêm người đón, nhập đủ thông tin và lưu. | Trẻ là Emma được chọn sẵn; người đón lưu Approved và hiển thị trên tab Relationship của Emma. | FR-013, BR-015 |
+| AC-032 | Centre Director gửi yêu cầu xóa bà Lim (Approved) của Emma. | Phụ huynh mở thông báo và chọn Xác nhận. | Bà Lim chuyển Removed; khi check-out không chọn được bà Lim; Centre Director và School Admin nhận thông báo. | FR-016, BR-019, DATA-005 |
+| AC-033 | Như AC-032. | Phụ huynh chọn Từ chối. | Bà Lim giữ Approved và vẫn được chọn khi check-out; Centre Director và School Admin nhận thông báo phụ huynh từ chối. | FR-016, BR-019 |
 
 ## 6.6 BBA-169: US-006 - SMS web: Tab Relationship của hồ sơ trẻ
 
@@ -448,7 +454,7 @@ Là Centre Director, tôi muốn xem trên tab Relationship của hồ sơ trẻ
 
 ### Functional Flow - Main
 
-1\. Người dùng mở hồ sơ trẻ › Relationship. Hệ thống hiển thị các mối quan hệ của trẻ với họ tên, vai trò, trạng thái duyệt; người đón có ảnh (FR-017, BR-019).
+1\. Người dùng mở hồ sơ trẻ › Relationship. Hệ thống hiển thị các mối quan hệ của trẻ với họ tên, vai trò, trạng thái duyệt; người đón có ảnh (FR-017, BR-021).
 
 
 ### Functional Flow - Alternative
@@ -463,8 +469,8 @@ Là Centre Director, tôi muốn xem trên tab Relationship của hồ sơ trẻ
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-018 | Chỉ người Approved xuất hiện trong danh sách giáo viên dùng; Pending và Removed không bao giờ hiển thị cho giáo viên. Check-out chỉ chọn người trong danh sách Approved. |
-| BR-019 | Tab Relationship là màn hình dùng chung cho mọi mối quan hệ của trẻ; người đón là một loại quan hệ. Tab chỉ hiển thị vai trò và trạng thái duyệt nếu có, không có lịch sử thay đổi; lịch sử vẫn được hệ thống lưu (DATA-006). |
+| BR-020 | Chỉ người Approved xuất hiện trong danh sách giáo viên dùng; Pending và Removed không bao giờ hiển thị cho giáo viên. Check-out chỉ chọn người trong danh sách Approved. |
+| BR-021 | Tab Relationship là màn hình dùng chung cho mọi mối quan hệ của trẻ; người đón là một loại quan hệ. Tab chỉ hiển thị vai trò và trạng thái duyệt nếu có, không có lịch sử thay đổi; lịch sử vẫn được hệ thống lưu (DATA-006). |
 
 ### UI References
 
@@ -476,7 +482,7 @@ Là Centre Director, tôi muốn xem trên tab Relationship của hồ sơ trẻ
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Danh sách mối quan hệ | Bảng | — | Mọi mối quan hệ của trẻ | FR-017, BR-019 | Họ tên, vai trò, trạng thái duyệt nếu có, ảnh người đón, nhãn chờ phụ huynh xác nhận xóa; dòng Pending có Approve / Reject. Teacher chỉ thấy người đón Approved (BR-018). |
+| Danh sách mối quan hệ | Bảng | — | Mọi mối quan hệ của trẻ | FR-017, BR-021 | Họ tên, vai trò, trạng thái duyệt nếu có, ảnh người đón, nhãn chờ phụ huynh xác nhận xóa; dòng Pending có Approve / Reject. Teacher chỉ thấy người đón Approved (BR-020). |
 
 ### Data and Audit
 
@@ -488,9 +494,9 @@ Là Centre Director, tôi muốn xem trên tab Relationship của hồ sơ trẻ
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-032 | Emma có bà Lim Approved, ông Tan Pending. | Giáo viên mở hồ sơ Emma › Relationship. | Chỉ bà Lim hiển thị kèm ảnh. | FR-017, BR-018 |
-| AC-033 | Emma có bố (phụ huynh), bà Lim (người đón, Approved), ông Tan (người đón, Pending). | Centre Director mở hồ sơ Emma › Relationship. | 3 dòng với vai trò và trạng thái duyệt; dòng ông Tan có Approve / Reject; tab không có lịch sử thay đổi. | FR-017, BR-019 |
-| AC-034 | Emma có bà Lim Approved, ông Tan Pending. | Giáo viên mở màn đón của Emma khi check-out. | Chỉ bà Lim hiển thị kèm ảnh và được chọn. | FR-018, BR-018 |
+| AC-034 | Emma có bà Lim Approved, ông Tan Pending. | Giáo viên mở hồ sơ Emma › Relationship. | Chỉ bà Lim hiển thị kèm ảnh. | FR-017, BR-020 |
+| AC-035 | Emma có bố (phụ huynh), bà Lim (người đón, Approved), ông Tan (người đón, Pending). | Centre Director mở hồ sơ Emma › Relationship. | 3 dòng với vai trò và trạng thái duyệt; dòng ông Tan có Approve / Reject; tab không có lịch sử thay đổi. | FR-017, BR-021 |
+| AC-036 | Emma có bà Lim Approved, ông Tan Pending. | Giáo viên mở màn đón của Emma khi check-out. | Chỉ bà Lim hiển thị kèm ảnh và được chọn. | FR-018, BR-020 |
 
 # 7. Thuật ngữ
 
@@ -500,11 +506,11 @@ Là Centre Director, tôi muốn xem trên tab Relationship của hồ sơ trẻ
 | Pending / Approved / Rejected / Removed | Chờ duyệt / Đã duyệt / Bị từ chối / Đã gỡ. |
 | Duyệt hàng loạt | Duyệt nhiều yêu cầu Pending trong một thao tác. |
 | NRIC/FIN, MyKad | Giấy tờ tuỳ thân Singapore, Malaysia; hiển thị che còn 4 ký tự cuối. |
-| Thêm thay phụ huynh | Centre Director hoặc School Admin thêm, sửa, xóa người đón trên SMS web khi phụ huynh không tự làm được trên Parents App (BR-013). |
+| Thêm thay phụ huynh | Centre Director hoặc School Admin thêm, sửa, xóa người đón trên SMS web khi phụ huynh không tự làm được trên Parents App (BR-014). |
 | Nguồn tạo | Nơi tạo người đón: Parents App hoặc SMS web; ghi trong lịch sử. |
 | My Approvals | Màn hình duyệt trên SMS web; yêu cầu người đón Pending được duyệt hoặc từ chối tại đây. |
 | Tab Relationship | Tab trên hồ sơ trẻ, dùng chung cho mọi mối quan hệ của trẻ (gồm người đón): hiển thị vai trò và trạng thái duyệt; cho duyệt yêu cầu và thêm, sửa, xóa người đón; không có lịch sử. |
-| Yêu cầu xóa | Yêu cầu Centre Director hoặc School Admin tạo khi xóa người đón trên SMS web; chỉ có hiệu lực khi phụ huynh xác nhận (BR-017). |
+| Yêu cầu xóa | Yêu cầu Centre Director hoặc School Admin tạo khi xóa người đón trên SMS web; chỉ có hiệu lực khi phụ huynh xác nhận (BR-019). |
 
 # 8. Phụ lục
 
