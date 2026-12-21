@@ -500,13 +500,13 @@
       "synced_at": "2026-11-11 07:40"
     },
     "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
-      "file_id": "1KsuaCgYbYOuClvmVCYLqKtS_Re4uxx4u",
-      "url": "https://drive.google.com/file/d/1KsuaCgYbYOuClvmVCYLqKtS_Re4uxx4u/view",
+      "file_id": "1sBlkukLA9h1Yg2-mWjKwB6lFzN9hFwk7",
+      "url": "https://drive.google.com/file/d/1sBlkukLA9h1Yg2-mWjKwB6lFzN9hFwk7/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "e750ed06c6efd3ab7b82528622214d3922ad2143b9f2a5ac3bd40a6812cb8d6b",
-      "synced_at": "2026-12-21T15:19:42Z",
+      "source_sha256": "ac79c0627d6bbc1cefeb2177441d8cec8ebdeb157f34249a073c75b7edb4c576",
+      "synced_at": "2026-12-21T16:07:48Z",
       "history": [
         {
           "at": "2026-12-21T10:52:09Z",
@@ -517,6 +517,11 @@
           "at": "2026-12-21T15:19:42Z",
           "file_id": "1KsuaCgYbYOuClvmVCYLqKtS_Re4uxx4u",
           "note": "Tách 6 US: tải ảnh, thích bài, thời hạn link (web, country/centre); hình ảnh trẻ, nhận thông báo, khoảng thời gian (Parents App); sửa trên Word của user; thay 1BNLPT (đã trash)"
+        },
+        {
+          "at": "2026-12-21T16:07:48Z",
+          "file_id": "1sBlkukLA9h1Yg2-mWjKwB6lFzN9hFwk7",
+          "note": "Thêm xoá cài đặt web (một/nhiều centre, về giá trị mặc định); sửa trên Word của user 15:30; thay 1KsuaC (đã trash)"
         }
       ]
     },
@@ -1356,6 +1361,11 @@
       "at": "2026-12-21T15:19:42Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
       "note": "Tách 6 US: tải ảnh, thích bài, thời hạn link (web, country/centre); hình ảnh trẻ, nhận thông báo, khoảng thời gian (Parents App); sửa trên Word của user"
+    },
+    {
+      "at": "2026-12-21T16:07:48Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
+      "note": "Thêm xoá cài đặt web (một/nhiều centre, về giá trị mặc định); sửa trên Word của user 15:30"
     }
   ]
 }
