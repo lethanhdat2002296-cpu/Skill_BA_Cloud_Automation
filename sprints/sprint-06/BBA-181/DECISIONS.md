@@ -19,3 +19,8 @@
 - US-001: danh sách người đón hiển thị ở hai nơi trên Parents App: Requests và Profile của trẻ.
 - Xác nhận / từ chối yêu cầu xóa của centre thuộc phần web: bỏ FR khỏi US-003, gộp vào FR xóa của US-005; AC chuyển về US-005; đánh lại số FR/AC.
 - Bỏ mọi tham chiếu tài liệu tham khảo (SRS, BR-CHF/ATT/TCH/GEN, BBA-544, BBA-512, link prototype) — áp dụng cho các lần sửa sau.
+
+## 2026-12-21 06:50 — FRS-S6-05 (sếp Hải, qua user)
+- Không có module Pickup: chỉ có Children, Contact, Relationship. Bỏ màn Children & families › Pickup (danh sách, tìm, lọc, xuất theo lớp).
+- Tab Relationship của hồ sơ trẻ là màn hình dùng chung cho mọi quan hệ: danh sách quan hệ với vai trò và trạng thái duyệt nếu có; dòng chờ duyệt thì duyệt được; không có lịch sử trong tab.
+- Trên web chỉ còn tab Relationship và My Approvals.
