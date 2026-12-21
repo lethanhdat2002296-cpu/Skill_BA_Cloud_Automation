@@ -561,13 +561,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182": {
-      "file_id": "1-C5acOMqWAkARCbfg5c1Aa_jmzWBeWWm",
-      "url": "https://drive.google.com/file/d/1-C5acOMqWAkARCbfg5c1Aa_jmzWBeWWm/view?usp=drivesdk",
+      "file_id": "1MqkUFFAaqzBQ3LABhiHdtJp4xV_vJo9Z",
+      "url": "https://drive.google.com/file/d/1MqkUFFAaqzBQ3LABhiHdtJp4xV_vJo9Z/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-05] Ủy quyền đón trẻ - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
-      "source_sha256": "b17166b15f94b5af385484b4048019897974a16e4e7270cacacf5d669f6ddc75",
-      "synced_at": "2026-12-21T06:51:56Z",
+      "source_sha256": "f276b63cb9a7c48b82070e2ceeb2df93df58924d9d9dea8deaf22660b7fee339",
+      "synced_at": "2026-12-21T07:28:18Z",
       "history": [
         {
           "at": "2026-12-19T03:30:12Z",
@@ -603,6 +603,11 @@
           "file_id": "1-C5acOMqWAkARCbfg5c1Aa_jmzWBeWWm",
           "replaced": "1h-U2KtMgKrloPQLbylMHEVmSY2jDNEFB (thùng rác)",
           "note": "theo sếp: bỏ màn Children & families › Pickup; web chỉ còn tab Relationship (dùng chung, vai trò + trạng thái duyệt, không lịch sử) và My Approvals; bỏ xuất theo lớp"
+        },
+        {
+          "at": "2026-12-21T07:28:18Z",
+          "file_id": "1MqkUFFAaqzBQ3LABhiHdtJp4xV_vJo9Z",
+          "note": "Gộp US-006 vào US-004 (tab Relationship + duyệt yêu cầu); thay 1-C5ac (đã trash)"
         }
       ]
     },
@@ -753,13 +758,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN": {
-      "file_id": "1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8",
-      "url": "https://drive.google.com/file/d/1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8/view?usp=drivesdk",
+      "file_id": "1aSfGMsbA1S9bfB1_opCv3L6YmOW5i-6t",
+      "url": "https://drive.google.com/file/d/1aSfGMsbA1S9bfB1_opCv3L6YmOW5i-6t/view",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[FRS-S6-05] Authorised Pickup - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
-      "source_sha256": "41f595208218278cab120d30bc237c6ea881352a2699e99c53652b22c3a904d4",
-      "synced_at": "2026-12-21T06:51:56Z",
+      "source_sha256": "6699919c284ba0dc5a44c25ed8a1bb7d6457b5b297aaf531a8727c4876682fa6",
+      "synced_at": "2026-12-21T07:28:18Z",
       "history": [
         {
           "at": "2026-12-21T04:40:56Z",
@@ -777,6 +782,11 @@
           "file_id": "1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8",
           "replaced": "1sEV2YDqgkDFhQN_PShWyqju5kdYnscM4 (thùng rác)",
           "note": "theo sếp: bỏ màn Children & families › Pickup; web chỉ còn tab Relationship (dùng chung, vai trò + trạng thái duyệt, không lịch sử) và My Approvals; bỏ xuất theo lớp"
+        },
+        {
+          "at": "2026-12-21T07:28:18Z",
+          "file_id": "1aSfGMsbA1S9bfB1_opCv3L6YmOW5i-6t",
+          "note": "Gộp US-006 vào US-004 (tab Relationship + duyệt yêu cầu); thay 1sgRgb (đã trash)"
         }
       ]
     }
@@ -1128,6 +1138,16 @@
       "at": "2026-12-21T07:22:48Z",
       "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
       "note": "Sửa US-002/003 tách FR/BR, US-004 viết lại FR và bổ sung BR; giữ bản user sửa 07:15/07:20; thay 1xM08 (đã trash)"
+    },
+    {
+      "at": "2026-12-21T07:28:18Z",
+      "file": "FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182",
+      "note": "Gộp US-006 vào US-004 (tab Relationship + duyệt yêu cầu); thay 1-C5ac (đã trash)"
+    },
+    {
+      "at": "2026-12-21T07:28:18Z",
+      "file": "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN",
+      "note": "Gộp US-006 vào US-004 (tab Relationship + duyệt yêu cầu); thay 1sgRgb (đã trash)"
     }
   ]
 }
