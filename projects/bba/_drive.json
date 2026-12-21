@@ -500,13 +500,20 @@
       "synced_at": "2026-11-11 07:40"
     },
     "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
-      "file_id": "13SlN4d_SuH5lYGzmCAdtMAxe5he4DdKD",
-      "url": "https://drive.google.com/file/d/13SlN4d_SuH5lYGzmCAdtMAxe5he4DdKD/view?usp=drivesdk",
+      "file_id": "1BNLPTXdSb9dCDI7wmaXe0TkS6Os84iC2",
+      "url": "https://drive.google.com/file/d/1BNLPTXdSb9dCDI7wmaXe0TkS6Os84iC2/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "91c41bf869bb2f648952237610196e2f303a36fec54a25942b3c0fef875279b3",
-      "synced_at": "2026-12-11 13:01"
+      "source_sha256": "f3f79246d065d028e9cdefe959db281d89e58fd1697c57c448d824c121dd8f3b",
+      "synced_at": "2026-12-21T10:52:09Z",
+      "history": [
+        {
+          "at": "2026-12-21T10:52:09Z",
+          "file_id": "1BNLPTXdSb9dCDI7wmaXe0TkS6Os84iC2",
+          "note": "Viết lại: cài đặt web (tải ảnh, chia sẻ link, thích bài) + Parents App; thay 13SlN4 (đã trash)"
+        }
+      ]
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
       "file_id": "1m9kcOI12d90I9HM0vdNFhHBFRbHKktHr",
@@ -1276,6 +1283,11 @@
       "at": "2026-12-21T10:49:21Z",
       "file": "FSD/Sprint 6/FRS_Public_Holiday_List_EN",
       "note": "Keep/cancel Slots choice on save"
+    },
+    {
+      "at": "2026-12-21T10:52:09Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
+      "note": "Viết lại: cài đặt web (tải ảnh, chia sẻ link, thích bài) + Parents App"
     }
   ]
 }
