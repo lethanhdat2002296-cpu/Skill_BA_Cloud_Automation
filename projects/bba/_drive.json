@@ -509,13 +509,21 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "1hD22TvRPtphrORSATdgic-jX05ZMjA4c",
-      "url": "https://drive.google.com/file/d/1hD22TvRPtphrORSATdgic-jX05ZMjA4c/view?usp=drivesdk",
+      "file_id": "1xM08--xAS3LmOtzYjFQTB5bYGvW3_IHa",
+      "url": "https://drive.google.com/file/d/1xM08--xAS3LmOtzYjFQTB5bYGvW3_IHa/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "58b140b9a325f68d26edfafee4509ef25e69a53072a856a0b1e348883893d8e1",
-      "synced_at": "2026-12-11 13:01"
+      "source_sha256": "645036d8ab2b2073d528cdff605248f8fe30f45c67aae3f2d72bd887a011fc48",
+      "synced_at": "2026-12-21T05:16:50Z",
+      "history": [
+        {
+          "at": "2026-12-21T05:16:50Z",
+          "file_id": "1xM08--xAS3LmOtzYjFQTB5bYGvW3_IHa",
+          "replaced": "1hD22TvRPtphrORSATdgic-jX05ZMjA4c (thùng rác)",
+          "note": "Enrolment = lịch sử ghi danh; Enrichment bỏ phí; Attendance bổ sung đón muộn, Round nhiệt độ, Pending void, cảnh báo trợ cấp; Finance chỉ xem + cảnh báo trợ cấp; bỏ tham chiếu nguồn; sửa trên Word của user"
+        }
+      ]
     },
     "FSD/Sprint 6/Mau_Nhap_Holiday.xlsx": {
       "file_id": "129Lts6pGNBlTmG9L-i92pNScNbaXgaH6",
@@ -1096,6 +1104,7 @@
     "2026-12-21 03:07: thêm Public Holiday EN; thay VI (1vwGi… vào thùng rác)",
     "2026-12-21 04:30: thay S6-05 (1x4BVy… vào thùng rác), sửa trên Word của user",
     "2026-12-21 04:40: thêm S6-05 EN; đồng bộ VI theo bản user sửa 04:38",
-    "2026-12-21 04:42: thay S6-05 VI + EN (bản cũ vào thùng rác) — ngày 20/12/2026"
+    "2026-12-21 04:42: thay S6-05 VI + EN (bản cũ vào thùng rác) — ngày 20/12/2026",
+    "2026-12-21 05:16: thay S6-12 (1hD22… vào thùng rác); bỏ bản trùng cũ [FRS-S6-67] BBA-67 Child Record Tabs (1d7dF… vào thùng rác)"
   ]
 }
