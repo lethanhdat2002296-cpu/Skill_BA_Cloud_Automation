@@ -659,7 +659,7 @@
         {
           "at": "2026-12-21T02:01:00Z",
           "file_id": "1sKQbl24CLAfe2k6cmhD73YKjzvXQcOup",
-          "replaced": "1vIulwnvr5i2vUfO1Ug4uSevvJ_gEw7So (bản user, chưa xoá — chờ user)",
+          "replaced": "1vIulwnvr5i2vUfO1Ug4uSevvJ_gEw7So (thùng rác, user đồng ý)",
           "note": "sửa trực tiếp trên Word của user (giữ định dạng): cho sự kiện trùng nhau và trùng Public holiday; đổi tên Public holiday"
         }
       ]
@@ -998,6 +998,7 @@
     },
     "2026-12-15: FRS-S6-06 thay bản 1x86O3X… (bỏ vào thùng rác) bằng 1GA1ibx…; thêm FRS Danh mục Holiday và Mau_Nhap_Holiday.xlsx",
     "2026-12-15 08:20: thay FRS-S6-06 (1GA1ibx… vào thùng rác) và FRS Holiday (10cuDW0… vào thùng rác) — thêm khôi phục Slot (hướng C)",
-    "2026-12-21 02:01: thay S6-05, Holiday→Public holiday (bản cũ vào thùng rác); S6-06 bản mới sửa trên Word của user, bản cũ user còn giữ"
+    "2026-12-21 02:01: thay S6-05, Holiday→Public holiday (bản cũ vào thùng rác); S6-06 bản mới sửa trên Word của user, bản cũ user còn giữ",
+    "2026-12-21: bỏ bản S6-06 cũ 1vIul… vào thùng rác theo yêu cầu user"
   ]
 }
