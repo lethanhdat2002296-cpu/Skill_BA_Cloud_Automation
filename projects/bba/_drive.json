@@ -509,13 +509,13 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "1sTypdvSEobuJTdB8BGdM8qroatBZqG46",
-      "url": "https://drive.google.com/file/d/1sTypdvSEobuJTdB8BGdM8qroatBZqG46/view",
+      "file_id": "1m9kcOI12d90I9HM0vdNFhHBFRbHKktHr",
+      "url": "https://drive.google.com/file/d/1m9kcOI12d90I9HM0vdNFhHBFRbHKktHr/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "dde5cf4663febd91671c74d437516b9dddedce1285fb631e14b26a5d22e8396e",
-      "synced_at": "2026-12-21T08:24:14Z",
+      "source_sha256": "1da4a22f7e07f3a810b5cc07e9dca61d870090ba552ce7d4ef51a70c15779608",
+      "synced_at": "2026-12-21T10:39:21Z",
       "history": [
         {
           "at": "2026-12-21T05:16:50Z",
@@ -537,6 +537,11 @@
           "at": "2026-12-21T08:24:14Z",
           "file_id": "1sTypdvSEobuJTdB8BGdM8qroatBZqG46",
           "note": "US-003 chỉ còn điểm danh: chuyển cảnh báo trợ cấp sang US-004; giữ bản user sửa 08:19; thay 1jOw7M (đã trash)"
+        },
+        {
+          "at": "2026-12-21T10:39:21Z",
+          "file_id": "1m9kcOI12d90I9HM0vdNFhHBFRbHKktHr",
+          "note": "Bỏ lịch sử ở mọi tab; Enrolment gộp thành Thông tin ghi danh; Attendance theo cột mới + Leave, Temp-Out; thay 1sTypd (đã trash)"
         }
       ]
     },
@@ -1208,6 +1213,11 @@
       "at": "2026-12-21T10:33:47Z",
       "file": "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN",
       "note": "Relationship type when adding pickup persons on web; mobile fixed Authorised pickup"
+    },
+    {
+      "at": "2026-12-21T10:39:21Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
+      "note": "Bỏ lịch sử ở mọi tab; Enrolment gộp thành Thông tin ghi danh; Attendance theo cột mới + Leave, Temp-Out"
     }
   ]
 }
