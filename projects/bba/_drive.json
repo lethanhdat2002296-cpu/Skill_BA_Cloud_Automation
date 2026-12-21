@@ -864,6 +864,19 @@
           "note": "Tạo: tách quản lý sự kiện khỏi FRS-S6-06"
         }
       ]
+    },
+    "FSD/Sprint 6/FRS_API_Dat_Lich_Tham_Quan_BBA-167": {
+      "file_id": "15_tB9eAjeVwrEgH_ClDz_xr50b5gVBD5",
+      "url": "https://drive.google.com/file/d/15_tB9eAjeVwrEgH_ClDz_xr50b5gVBD5/view",
+      "source_sha256": "91a84cdb506443fb741d9b6b41aef1cbaab3fe1df17250ab815490f6b4375571",
+      "synced_at": "2026-12-21T10:54:11Z",
+      "history": [
+        {
+          "at": "2026-12-21T10:54:11Z",
+          "file_id": "15_tB9eAjeVwrEgH_ClDz_xr50b5gVBD5",
+          "note": "Tạo: API 2 luồng EMS ↔ web tự đặt lịch"
+        }
+      ]
     }
   },
   "folders_used": {
@@ -1288,6 +1301,11 @@
       "at": "2026-12-21T10:52:09Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
       "note": "Viết lại: cài đặt web (tải ảnh, chia sẻ link, thích bài) + Parents App"
+    },
+    {
+      "at": "2026-12-21T10:54:11Z",
+      "file": "FSD/Sprint 6/FRS_API_Dat_Lich_Tham_Quan_BBA-167",
+      "note": "Tạo: API 2 luồng EMS ↔ web tự đặt lịch"
     }
   ]
 }
