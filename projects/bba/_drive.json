@@ -571,13 +571,13 @@
       ]
     },
     "FSD/Sprint 6/FRS_Danh_Muc_Public_Holiday": {
-      "file_id": "18eCHNqc3XpMWxE9vXRDCZXDWi0IdkZ6f",
-      "url": "https://drive.google.com/file/d/18eCHNqc3XpMWxE9vXRDCZXDWi0IdkZ6f/view?usp=drivesdk",
+      "file_id": "1x8cieiJ8bHLTqFV83wpThvCY2R-CiV_3",
+      "url": "https://drive.google.com/file/d/1x8cieiJ8bHLTqFV83wpThvCY2R-CiV_3/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
-      "title": "[FRS] Danh mục Public holiday_v0.1.docx",
+      "title": "[S6-FRS] Danh mục Public holiday_v0.1.docx",
       "version": "",
-      "source_sha256": "64b255b0b56196a53e6ee30bb3c9ef5cb4abbe98321878007d30bdb83166fd51",
-      "synced_at": "2026-12-21T02:01:00Z",
+      "source_sha256": "b6f5e8aa7cf27f59f54efe493c19abf3c9feaf7fee5277c959bc3c935e62928a",
+      "synced_at": "2026-12-21T02:48:00Z",
       "history": [
         {
           "at": "2026-12-15T09:38:00Z",
@@ -606,6 +606,12 @@
           "file_id": "18eCHNqc3XpMWxE9vXRDCZXDWi0IdkZ6f",
           "replaced": "1WTSbUlpG13lXT6nQMMtODu37A-nV6CGT (thùng rác)",
           "note": "đổi tên Public holiday, chỉ cấp Country (nhiều country), sự kiện trùng ngày chỉ hiển thị không huỷ"
+        },
+        {
+          "at": "2026-12-21T02:48:00Z",
+          "file_id": "1x8cieiJ8bHLTqFV83wpThvCY2R-CiV_3",
+          "replaced": "18eCHNqc3XpMWxE9vXRDCZXDWi0IdkZ6f (thùng rác)",
+          "note": "giữ sửa + định dạng của user 02:45; viết gọn mục 2; BR-004 chỉ cảnh báo trùng ngày theo country (bỏ VAL trùng); viết lại BR-005, BR-009; thêm AC cho VAL-003"
         }
       ]
     },
@@ -1012,6 +1018,7 @@
     "2026-12-15 08:20: thay FRS-S6-06 (1GA1ibx… vào thùng rác) và FRS Holiday (10cuDW0… vào thùng rác) — thêm khôi phục Slot (hướng C)",
     "2026-12-21 02:01: thay S6-05, Holiday→Public holiday (bản cũ vào thùng rác); S6-06 bản mới sửa trên Word của user, bản cũ user còn giữ",
     "2026-12-21: bỏ bản S6-06 cũ 1vIul… vào thùng rác theo yêu cầu user",
-    "2026-12-21 02:23: thay bản EN S6-06 (16h_eq… vào thùng rác)"
+    "2026-12-21 02:23: thay bản EN S6-06 (16h_eq… vào thùng rác)",
+    "2026-12-21 02:48: thay FRS Public holiday (18eCH… vào thùng rác), sửa trên Word của user"
   ]
 }
