@@ -63,3 +63,7 @@
 - [2026-12-18] Khi user đã chỉnh format Word trên Drive: KHÔNG build lại Word từ md đè lên. Báo danh sách thay đổi (vị trí → chữ mới) để user tự chép, hoặc sửa thẳng vào chính file docx của user để giữ format — nguồn: user
 - [2026-12-18] S6-06: Git lấy đúng bản user 07:49 trên Drive (bỏ trường UI người phụ trách, bỏ AC người phụ trách, AC-011 giữ 10:30–11:30, thuật ngữ 'giao với', mục 4 giữ 'lượt tham quan'); bản EN đồng bộ theo — nguồn: user
 - [2026-12-18] FRS Holiday: Exclude bật → không sinh Slot ngày Holiday, tắt → sinh bình thường; lưu Holiday luôn huỷ Slot trong khoảng; bỏ Parents App; chỉ HQ Admin quản lý Holiday; Visit trên Slot Booked bị huỷ → Cancelled; VAL-004 áp cả khi sửa; sao chép sang năm kế tiếp của nguồn; 29/02 báo lỗi; bỏ chức năng Import — nguồn: user
+- [2026-12-21] Holiday đổi tên Public holiday, chỉ cấu hình cấp Country, một Public holiday áp cho nhiều country; ngày nghỉ riêng của centre (vd 20/11) là Event — nguồn: user (theo comment sếp Hải)
+- [2026-12-21] Cho tạo sự kiện trùng nhau và trùng ngày Public holiday; lưu Public holiday vẫn huỷ Slot visit, không huỷ sự kiện (sự kiện trùng ngày chỉ hiển thị trong FRS Public holiday) — nguồn: user
+- [2026-12-21] Panel visit chờ confirm / reschedule trên lịch: tạm Pending — nguồn: user
+- [2026-12-21] S6-06 do user định dạng: sửa trực tiếp trên Word của user, không build lại từ md — nguồn: user
