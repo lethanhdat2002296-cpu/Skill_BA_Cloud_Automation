@@ -509,13 +509,13 @@
       "synced_at": "2026-12-11 13:01"
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "1jOw7MKpbm48GNeVJinkS0ygsu7yG2jVv",
-      "url": "https://drive.google.com/file/d/1jOw7MKpbm48GNeVJinkS0ygsu7yG2jVv/view",
+      "file_id": "1sTypdvSEobuJTdB8BGdM8qroatBZqG46",
+      "url": "https://drive.google.com/file/d/1sTypdvSEobuJTdB8BGdM8qroatBZqG46/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "86a27fdff9f9030b367a0913daa03ed777095d03e4bfa8a6df360a76a5e04482",
-      "synced_at": "2026-12-21T08:10:17Z",
+      "source_sha256": "dde5cf4663febd91671c74d437516b9dddedce1285fb631e14b26a5d22e8396e",
+      "synced_at": "2026-12-21T08:24:14Z",
       "history": [
         {
           "at": "2026-12-21T05:16:50Z",
@@ -532,6 +532,11 @@
           "at": "2026-12-21T08:10:17Z",
           "file_id": "1jOw7MKpbm48GNeVJinkS0ygsu7yG2jVv",
           "note": "Rút gọn US-001/002/003 cho giáo viên xem nhanh, ghi nguồn dữ liệu, thêm item liên quan; giữ bản user sửa 07:52; thay 1afoiC (đã trash)"
+        },
+        {
+          "at": "2026-12-21T08:24:14Z",
+          "file_id": "1sTypdvSEobuJTdB8BGdM8qroatBZqG46",
+          "note": "US-003 chỉ còn điểm danh: chuyển cảnh báo trợ cấp sang US-004; giữ bản user sửa 08:19; thay 1jOw7M (đã trash)"
         }
       ]
     },
@@ -1178,6 +1183,11 @@
       "at": "2026-12-21T08:10:17Z",
       "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
       "note": "Rút gọn US-001/002/003 cho giáo viên xem nhanh, ghi nguồn dữ liệu, thêm item liên quan; giữ bản user sửa 07:52; thay 1afoiC (đã trash)"
+    },
+    {
+      "at": "2026-12-21T08:24:14Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
+      "note": "US-003 chỉ còn điểm danh: chuyển cảnh báo trợ cấp sang US-004; giữ bản user sửa 08:19; thay 1jOw7M (đã trash)"
     }
   ]
 }
