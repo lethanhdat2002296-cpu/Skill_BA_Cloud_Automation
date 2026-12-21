@@ -820,13 +820,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN": {
-      "file_id": "1cqoG7SZDMT28ro7be2smN61jnwAzf5b0",
-      "url": "https://drive.google.com/file/d/1cqoG7SZDMT28ro7be2smN61jnwAzf5b0/view",
+      "file_id": "18brPcW3Le1v2eMBLQrLMrAtLb_P8Elwz",
+      "url": "https://drive.google.com/file/d/18brPcW3Le1v2eMBLQrLMrAtLb_P8Elwz/view",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[FRS-S6-05] Authorised Pickup - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
-      "source_sha256": "f55aefe0a8b27b37c31593eeaab9d1277a669ea068444f3211e5cb23e10a52dc",
-      "synced_at": "2026-12-21T10:33:47Z",
+      "source_sha256": "b5063a5a975f86b577c488f5e8683842e9daa0071c07d7d8b9a404bcf8ed4f19",
+      "synced_at": "2026-12-21T13:55:09Z",
       "history": [
         {
           "at": "2026-12-21T04:40:56Z",
@@ -859,6 +859,11 @@
           "at": "2026-12-21T10:33:47Z",
           "file_id": "1cqoG7SZDMT28ro7be2smN61jnwAzf5b0",
           "note": "Relationship type when adding pickup persons on web; mobile fixed Authorised pickup; thay 1sgRgb (đã trash)"
+        },
+        {
+          "at": "2026-12-21T13:55:09Z",
+          "file_id": "18brPcW3Le1v2eMBLQrLMrAtLb_P8Elwz",
+          "note": "EN theo bản VI user sửa 13:01: bỏ bôi vàng, tách BR-017 thành dòng; thay 1cqoG7 (đã trash)"
         }
       ]
     },
@@ -1336,6 +1341,11 @@
       "at": "2026-12-21T13:45:33Z",
       "file": "FSD/Sprint 6/FRS-S6-06_Calendar_And_Event_Management_BBA-156_BBA-157_EN",
       "note": "EN — dịch bản gộp Lịch + Quản lý sự kiện"
+    },
+    {
+      "at": "2026-12-21T13:55:09Z",
+      "file": "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN",
+      "note": "EN theo bản VI user sửa 13:01: bỏ bôi vàng, tách BR-017 thành dòng"
     }
   ]
 }
