@@ -717,13 +717,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157": {
-      "file_id": "1xe_UxpRTo1sRHulbQemk8Q95DbF_EZKg",
-      "url": "https://drive.google.com/file/d/1xe_UxpRTo1sRHulbQemk8Q95DbF_EZKg/view",
+      "file_id": "1X1dveHGdpGt7S5FID_4w6wklF9upHbi3",
+      "url": "https://drive.google.com/file/d/1X1dveHGdpGt7S5FID_4w6wklF9upHbi3/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "d55f5b9f6c0018bb51a21bdd0c24e8e0b5e2de57d338e7f9bc952c59c05b29c5",
-      "synced_at": "2026-12-21T10:46:58Z",
+      "source_sha256": "1dc1309f24bbc3927aa240c09163eb8c42b745288f19d1dd3215abdc574666d6",
+      "synced_at": "2026-12-21T13:39:14Z",
       "history": [
         {
           "at": "2026-12-15T09:30:02Z",
@@ -785,6 +785,11 @@
           "at": "2026-12-21T10:46:58Z",
           "file_id": "1xe_UxpRTo1sRHulbQemk8Q95DbF_EZKg",
           "note": "Tách quản lý sự kiện ra tài liệu riêng; còn Xem lịch + Lọc; thay 1HpI2T (đã trash)"
+        },
+        {
+          "at": "2026-12-21T13:39:14Z",
+          "file_id": "1X1dveHGdpGt7S5FID_4w6wklF9upHbi3",
+          "note": "Gộp Quản lý sự kiện vào S6-06 (US-003..US-006); bản cũ 1xe_Ux… chưa trash (user giữ)"
         }
       ]
     },
@@ -1316,6 +1321,11 @@
       "at": "2026-12-21T12:50:28Z",
       "file": "FSD/Sprint 6/FRS_Quan_Ly_Su_Kien",
       "note": "Theo bản user; sự kiện tạo trong Danh mục sự kiện riêng, thêm US-001 xem danh mục"
+    },
+    {
+      "at": "2026-12-21T13:39:14Z",
+      "file": "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157",
+      "note": "Gộp Quản lý sự kiện vào S6-06 (US-003..US-006); bản cũ 1xe_Ux… chưa trash (user giữ)"
     }
   ]
 }

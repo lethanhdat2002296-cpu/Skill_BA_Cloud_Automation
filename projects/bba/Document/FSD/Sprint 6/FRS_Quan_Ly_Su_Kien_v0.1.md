@@ -1,6 +1,6 @@
 **[FRS] Quản lý sự kiện**
 
-Dự án: Busy Bees Asia CRM / SMS     ==Module: Visits, Open Days & Trials › Danh mục sự kiện==
+Dự án: Busy Bees Asia CRM / SMS     ==Module: Administration › Danh mục sự kiện==
 
 Tính năng: Sự kiện của centre: Create / Edit / View / Cancel / Export (thuộc BBA-156 · 2.4.1.01 Calendar views)
 
@@ -18,19 +18,19 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 
 # 2. Mục tiêu và bối cảnh
 
-==Centre Director, Centre Admin và Teacher tạo, xem, sửa, huỷ và xuất sự kiện của centre (Event, PTC, Learning journey, Staff training, Other) trong Danh mục sự kiện, một màn riêng; không tạo sự kiện trên Visit calendar.== Sự kiện như Staff training và Learning journey có thể trùng khung giờ tham quan: khi tạo sự kiện hoặc đổi ngày, giờ của sự kiện, hệ thống liệt kê các Slot visit còn trống bị ảnh hưởng để người tạo chọn giữ hoặc huỷ. Sự kiện được tạo trùng thời gian với sự kiện khác và trùng ngày Public holiday. ==Sự kiện đã lưu hiển thị trên Visit calendar; việc hiển thị sự kiện trên lịch và bộ lọc lịch mô tả trong FRS-S6-06.==
+Centre Director, Centre Admin và Teacher tạo, xem, sửa, huỷ và xuất sự kiện của centre (Event, PTC, Learning journey, Staff training, Other) trong Danh mục sự kiện. Sự kiện như Staff training và Learning journey có thể trùng khung giờ tham quan: khi tạo sự kiện hoặc đổi ngày, giờ của sự kiện, hệ thống liệt kê các Slot visit còn trống bị ảnh hưởng để người tạo chọn giữ hoặc huỷ. Sự kiện được tạo trùng thời gian với sự kiện khác và trùng ngày Public holiday. Sự kiện đã lưu hiển thị trên Visit calendar; việc hiển thị sự kiện trên lịch và bộ lọc lịch mô tả trong FRS-S6-06.
 
 # 3. Phạm vi
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| ==Xem, lọc Danh mục sự kiện. Tạo, xem, sửa sự kiện của centre trong Danh mục sự kiện, gồm Staff training.== Kiểm tra Slot visit còn trống bị ảnh hưởng khi tạo sự kiện hoặc đổi ngày, giờ; chọn giữ hoặc huỷ các Slot này khi lưu. Huỷ sự kiện có lý do. Xuất sự kiện theo khoảng thời gian đang lọc. | ==Xem lịch theo Day, Week, Month, Agenda và lọc lịch (FRS-S6-06). Tạo sự kiện trực tiếp trên Visit calendar.== Danh mục Public holiday (tài liệu riêng). Đặt, sửa, huỷ, dời lượt tham quan. Cấu hình Visit Slot Schedule và huỷ Slot thủ công (BBA-63, BBA-65). Nhập sự kiện từ Excel. Parents App và thông báo trên ứng dụng di động. |
+| Xem, lọc Danh mục sự kiện. Tạo, xem, sửa sự kiện của centre trong Danh mục sự kiện, gồm Staff training. Kiểm tra Slot visit còn trống bị ảnh hưởng khi tạo sự kiện hoặc đổi ngày, giờ; chọn giữ hoặc huỷ các Slot này khi lưu. Huỷ sự kiện có lý do. Xuất sự kiện theo khoảng thời gian đang lọc. | Xem lịch theo Day, Week, Month, Agenda và lọc lịch (FRS-S6-06). Tạo sự kiện trực tiếp trên Visit calendar. Danh mục Public holiday (tài liệu riêng). Đặt, sửa, huỷ, dời lượt tham quan. Cấu hình Visit Slot Schedule và huỷ Slot thủ công (BBA-63, BBA-65). Nhập sự kiện từ Excel. Parents App và thông báo trên ứng dụng di động. |
 
 ## Các item liên quan
 
 | Mã item / Tính năng | Tên yêu cầu | Liên quan tới Quản lý sự kiện |
 |---|---|---|
-| BBA-156 · 2.4.1.01 | Calendar views (Day/Week/Month/Agenda) | ==Sự kiện tạo trong Danh mục sự kiện và hiển thị trên Visit calendar với màu theo loại; lịch và bộ lọc mô tả trong FRS-S6-06.== |
+| BBA-156 · 2.4.1.01 | Calendar views (Day/Week/Month/Agenda) | Sự kiện tạo trong Danh mục sự kiện và hiển thị trên Visit calendar với màu theo loại; lịch và bộ lọc mô tả trong FRS-S6-06. |
 | BBA-63 · 2.8.2.01 | Slot schedules (Visit slot setting) – CRUD | Slot visit được sinh từ Visit Slot Schedule. Slot còn trống có khung giờ nằm trong thời gian sự kiện là Slot bị ảnh hưởng. |
 | BBA-65 · 2.8.2.03 | Cancel a generated slot | Slot ở trạng thái Pending approve hoặc Canceled không được xét là Slot bị ảnh hưởng. |
 
@@ -47,72 +47,72 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
-| **Sự kiện** | ==Xem Danh mục sự kiện== | ==Danh sách sự kiện của centre trong phạm vi; lọc, tìm; mở chi tiết.== | US-001 |
-| **Sự kiện** | ==Tạo và sửa sự kiện== | ==Nhập thông tin sự kiện; kiểm tra Slot bị ảnh hưởng; chọn giữ hoặc huỷ Slot khi lưu; xem và sửa sự kiện.== | ==US-002== |
-| **Sự kiện** | Huỷ sự kiện | Huỷ sự kiện có lý do; Slot đã huỷ do sự kiện không được khôi phục. | ==US-003== |
-| **Sự kiện** | Xuất sự kiện | Xuất các sự kiện theo khoảng thời gian đang lọc. | ==US-004== |
+| **Sự kiện** | Xem Danh mục sự kiện | Danh sách sự kiện của centre trong phạm vi; lọc, tìm; mở chi tiết. | US-001 |
+| **Sự kiện** | Tạo và sửa sự kiện | Nhập thông tin sự kiện; kiểm tra Slot bị ảnh hưởng; chọn giữ hoặc huỷ Slot khi lưu; xem và sửa sự kiện. | US-002 |
+| **Sự kiện** | Huỷ sự kiện | Huỷ sự kiện có lý do; Slot đã huỷ do sự kiện không được khôi phục. | US-003 |
+| **Sự kiện** | Xuất sự kiện | Xuất các sự kiện theo khoảng thời gian đang lọc. | US-004 |
 
 # 6. Yêu cầu chức năng theo User Story
 
-## 6.1 Sự kiện: US-001 - ==Xem Danh mục sự kiện==
+## 6.1 Sự kiện: US-001 - Xem Danh mục sự kiện
 
 ### User Story
 
-==Là Centre Director, tôi muốn xem danh sách sự kiện của centre trong một màn riêng, lọc và mở từng sự kiện, để quản lý sự kiện tách khỏi lịch tham quan.==
+Là Centre Director, tôi muốn xem danh sách sự kiện của centre trong một màn riêng, lọc và mở từng sự kiện, để quản lý sự kiện tách khỏi lịch tham quan.
 
 ### Functional Requirements
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-001 | ==Hệ thống phải hiển thị Danh mục sự kiện gồm loại, tiêu đề, ngày giờ, centre, đối tượng, người phụ trách và trạng thái của từng sự kiện.== |
-| FR-002 | ==Hệ thống phải cho lọc Danh mục sự kiện theo centre, loại, khoảng thời gian, trạng thái và tìm theo tiêu đề.== |
+| FR-001 | Hệ thống phải hiển thị Danh mục sự kiện gồm loại, tiêu đề, ngày giờ, centre, đối tượng, người phụ trách và trạng thái của từng sự kiện. |
+| FR-002 | Hệ thống phải cho lọc Danh mục sự kiện theo centre, loại, khoảng thời gian, trạng thái và tìm theo tiêu đề. |
 
 ### Functional Flow - Main
 
-1\. ==Người dùng mở Danh mục sự kiện. Hệ thống hiển thị sự kiện của các centre trong phạm vi người dùng, sắp theo ngày giờ bắt đầu (FR-001, BR-001).==
-2\. ==Người dùng chọn bộ lọc hoặc nhập tiêu đề. Hệ thống tải lại danh sách theo bộ lọc (FR-002).==
-3\. ==Người dùng chọn một sự kiện. Hệ thống mở chi tiết sự kiện (FR-001).==
+1. Người dùng mở Danh mục sự kiện. Hệ thống hiển thị sự kiện của các centre trong phạm vi người dùng, sắp theo ngày giờ bắt đầu (FR-001, BR-001).
+2. Người dùng chọn bộ lọc hoặc nhập tiêu đề. Hệ thống tải lại danh sách theo bộ lọc (FR-002).
+3. Người dùng chọn một sự kiện. Hệ thống mở chi tiết sự kiện (FR-001).
 
 ### Functional Flow - Alternative
 
-1\. ==Không có sự kiện khớp bộ lọc. Hệ thống hiển thị danh sách trống (FR-002).==
+1. Không có sự kiện khớp bộ lọc. Hệ thống hiển thị danh sách trống (FR-002).
 
 ### Functional Flow - Exceptions
 
-1\. ==Không có.==
+1. Không có.
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-001 | ==Danh mục chỉ hiển thị sự kiện của centre trong phạm vi người dùng, gồm cả sự kiện Đã hủy. Sự kiện chỉ được tạo, sửa, huỷ trong Danh mục sự kiện; Visit calendar chỉ hiển thị sự kiện, không có thao tác tạo sự kiện.== |
+| BR-001 | Danh mục chỉ hiển thị sự kiện của centre trong phạm vi người dùng, gồm cả sự kiện Đã hủy. Sự kiện chỉ được tạo, sửa, huỷ trong Danh mục sự kiện; Visit calendar chỉ hiển thị sự kiện, không có thao tác tạo sự kiện. |
 
 ### UI References
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| Sự kiện: UI-US-001-01 - ==Danh mục sự kiện== |  |
+| Sự kiện: UI-US-001-01 - Danh mục sự kiện |  |
 
 ### UI Components / Field Specification
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| ==Danh sách sự kiện== | ==Bảng== | — | ==Sắp theo ngày giờ bắt đầu== | ==FR-001; BR-001== | ==Loại, tiêu đề, ngày giờ, centre, đối tượng, người phụ trách, trạng thái; chọn một dòng mở chi tiết.== |
-| ==Bộ lọc== | ==Chọn / tìm kiếm== | ==Không== | ==Tất cả== | ==FR-002== | ==Centre, loại, khoảng thời gian, trạng thái; tìm theo tiêu đề.== |
-| ==Tạo mới== | ==Nút== | — | — | ==BR-001== | ==Mở màn tạo sự kiện (US-002).== |
+| Danh sách sự kiện | Bảng | — | Sắp theo ngày giờ bắt đầu | FR-001; BR-001 | Loại, tiêu đề, ngày giờ, centre, đối tượng, người phụ trách, trạng thái; chọn một dòng mở chi tiết. |
+| Bộ lọc | Chọn / tìm kiếm | Không | Tất cả | FR-002 | Centre, loại, khoảng thời gian, trạng thái; tìm theo tiêu đề. |
+| Tạo mới | Nút | — | — | BR-001 | Mở màn tạo sự kiện (US-002). |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-001 | ==Danh mục chỉ đọc dữ liệu sự kiện: loại, tiêu đề, ngày giờ, centre, đối tượng, người phụ trách, trạng thái.== |
+| DATA-001 | Danh mục chỉ đọc dữ liệu sự kiện: loại, tiêu đề, ngày giờ, centre, đối tượng, người phụ trách, trạng thái. |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-001 | ==Centre A có 3 sự kiện tháng 1, trong đó 1 sự kiện Đã hủy. Người dùng có quyền centre A.== | ==Mở Danh mục sự kiện, lọc tháng 1.== | ==Danh sách hiển thị 3 sự kiện với loại, tiêu đề, ngày giờ, centre, đối tượng, người phụ trách và trạng thái.== | ==FR-001; FR-002; BR-001; DATA-001== |
-| AC-002 | ==Người dùng có quyền tạo sự kiện.== | ==Mở Visit calendar.== | ==Lịch hiển thị sự kiện, không có thao tác tạo sự kiện; sự kiện chỉ tạo được từ Danh mục sự kiện.== | ==BR-001== |
+| AC-001 | Centre A có 3 sự kiện tháng 1, trong đó 1 sự kiện Đã hủy. Người dùng có quyền centre A. | Mở Danh mục sự kiện, lọc tháng 1. | Danh sách hiển thị 3 sự kiện với loại, tiêu đề, ngày giờ, centre, đối tượng, người phụ trách và trạng thái. | FR-001; FR-002; BR-001; DATA-001 |
+| AC-002 | Người dùng có quyền tạo sự kiện. | Mở Visit calendar. | Lịch hiển thị sự kiện, không có thao tác tạo sự kiện; sự kiện chỉ tạo được từ Danh mục sự kiện. | BR-001 |
 
 ## 6.2 Sự kiện: US-002 - Tạo và sửa sự kiện
 
@@ -131,10 +131,10 @@ Là Centre Director, tôi muốn thêm, xem và sửa các sự kiện. Nhờ đ
 
 ### Functional Flow - Main
 
-1. ==Centre Director mở Danh mục sự kiện, chọn Tạo mới, chọn loại== (Event, PTC, Learning journey, Staff training, Other), nhập tiêu đề, ngày giờ, brand, centre, đối tượng và mô tả (FR-003, BR-002, BR-003).
+1. Centre Director mở Danh mục sự kiện, chọn Tạo mới, chọn loại (Event, PTC, Learning journey, Staff training, Other), nhập tiêu đề, ngày giờ, brand, centre, đối tượng và mô tả (FR-003, BR-002, BR-003).
 2. Hệ thống kiểm tra các Slot visit còn trống của centre đã chọn có khung giờ nằm trong thời gian diễn ra sự kiện (từ ngày giờ bắt đầu tới ngày giờ kết thúc). Nếu có, hệ thống hiển thị danh sách Slot còn trống bị ảnh hưởng gồm ngày giờ, loại visit, host và trạng thái. Nếu không có, hệ thống không hiển thị danh sách (FR-005, BR-005).
 3. Centre Director lưu sự kiện. Nếu có Slot còn trống bị ảnh hưởng, hệ thống hiển thị thông báo “Bạn có muốn giữ các slot visit này lại không?” (FR-006, BR-005).
-4. ==Hệ thống lưu sự kiện, hiển thị sự kiện trong Danh mục sự kiện và trên Visit calendar (FR-003).==
+4. Hệ thống lưu sự kiện, hiển thị sự kiện trong Danh mục sự kiện và trên Visit calendar (FR-003).
 5. Centre Director mở sự kiện để xem hoặc sửa trước ngày diễn ra (FR-004, BR-004).
 
 ### Functional Flow - Alternative
@@ -153,7 +153,7 @@ Là Centre Director, tôi muốn thêm, xem và sửa các sự kiện. Nhờ đ
 | BR ID | Quy tắc |
 |---|---|
 | BR-002 | Loại sự kiện gồm Event, PTC, Learning journey, Staff training và Other. Teacher tạo được Event, Learning journey và Other. Centre Director và Centre Admin tạo được mọi loại sự kiện cho centre của mình. |
-| BR-003 | Trước khi lưu sự kiện, người dùng phải chọn đối tượng gồm Chỉ nhân viên hoặc Nhân viên và phụ huynh. |
+| BR-003 | Trước khi lưu sự kiện, người dùng phải chọn đối tượng gồm “Chỉ nhân viên” hoặc “Nhân viên và phụ huynh”. |
 | BR-004 | Người dùng sửa được mọi trường của sự kiện tới ngày diễn ra. |
 | BR-005 | Khi tạo sự kiện hoặc sửa ngày, giờ của sự kiện, Slot visit còn trống của centre có khung thời gian nằm trong thời gian sự kiện là Slot bị ảnh hưởng. Không xét Slot Pending approve, Canceled. Khi lưu, hệ thống hỏi “Bạn có muốn giữ các slot visit này lại không?”. Chọn Có thì giữ nguyên Slot, chọn Không thì Slot chuyển Canceled. |
 | BR-006 | Staff training (đào tạo nội bộ) là loại sự kiện dành riêng cho nhân viên. Đối tượng luôn là Chỉ nhân viên và không đổi được. Teacher không tạo được loại này (BR-002). |
@@ -292,7 +292,7 @@ Là Centre Director, tôi muốn xuất các sự kiện trong khoảng thời g
 
 ### Functional Flow - Main
 
-1. ==Centre Director lọc Danh mục sự kiện theo centre và khoảng thời gian, rồi chọn Xuất (FR-008).==
+1. Centre Director lọc Danh mục sự kiện theo centre và khoảng thời gian, rồi chọn Xuất (FR-008).
 2. Hệ thống xuất file gồm các sự kiện khớp bộ lọc đang lọc (FR-008, BR-011).
 
 ### Functional Flow - Alternative
@@ -307,7 +307,7 @@ Là Centre Director, tôi muốn xuất các sự kiện trong khoảng thời g
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-011 | File xuất chỉ gồm sự kiện của centre trong phạm vi người dùng và ==khớp bộ lọc đang lọc trên Danh mục sự kiện.== |
+| BR-011 | File xuất chỉ gồm sự kiện của centre trong phạm vi người dùng và khớp bộ lọc đang lọc trên Danh mục sự kiện. |
 
 ### UI References
 
@@ -331,7 +331,7 @@ Là Centre Director, tôi muốn xuất các sự kiện trong khoảng thời g
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-022 | ==Danh mục sự kiện của centre A đang lọc tháng 1, có 3 sự kiện.== | Chọn Xuất. | File xuất gồm đúng 3 sự kiện tháng 1 của centre A. | FR-008; BR-011; DATA-004 |
+| AC-022 | Danh mục sự kiện của centre A đang lọc tháng 1, có 3 sự kiện. | Chọn Xuất. | File xuất gồm đúng 3 sự kiện tháng 1 của centre A. | FR-008; BR-011; DATA-004 |
 
 # 7. Thuật ngữ
 
@@ -340,7 +340,7 @@ Là Centre Director, tôi muốn xuất các sự kiện trong khoảng thời g
 | Slot | Khung giờ tham quan do hệ thống tạo từ Visit Slot Schedule (BBA-63). |
 | Staff training | Đào tạo nội bộ; loại sự kiện dành riêng cho nhân viên, đối tượng luôn là Chỉ nhân viên (BR-006). |
 | Slot bị ảnh hưởng | Slot visit còn trống, cùng centre, có khung giờ giao với thời gian của sự kiện đang tạo hoặc sửa ngày, giờ (BR-005). |
-| ==Danh mục sự kiện== | ==Màn riêng để xem, tạo, sửa, huỷ và xuất sự kiện của centre; Visit calendar chỉ hiển thị sự kiện.== |
+| Danh mục sự kiện | Màn riêng để xem, tạo, sửa, huỷ và xuất sự kiện của centre; Visit calendar chỉ hiển thị sự kiện. |
 
 # 8. Phụ lục
 
