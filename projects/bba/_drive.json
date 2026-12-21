@@ -824,6 +824,19 @@
           "note": "Relationship type when adding pickup persons on web; mobile fixed Authorised pickup; thay 1sgRgb (đã trash)"
         }
       ]
+    },
+    "FSD/Sprint 6/FRS_Quan_Ly_Su_Kien": {
+      "file_id": "1GT95lJCxU4G9rOvfszC7YmrubVMHyw8e",
+      "url": "https://drive.google.com/file/d/1GT95lJCxU4G9rOvfszC7YmrubVMHyw8e/view",
+      "source_sha256": "5b2738e6ef80cf0263dcad59df2452226c94d80f04a8fdbf27dc56dbbd2f5b14",
+      "synced_at": "2026-12-21T10:43:30Z",
+      "history": [
+        {
+          "at": "2026-12-21T10:43:30Z",
+          "file_id": "1GT95lJCxU4G9rOvfszC7YmrubVMHyw8e",
+          "note": "Tạo: tách quản lý sự kiện khỏi FRS-S6-06"
+        }
+      ]
     }
   },
   "folders_used": {
@@ -1218,6 +1231,11 @@
       "at": "2026-12-21T10:39:21Z",
       "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
       "note": "Bỏ lịch sử ở mọi tab; Enrolment gộp thành Thông tin ghi danh; Attendance theo cột mới + Leave, Temp-Out"
+    },
+    {
+      "at": "2026-12-21T10:43:30Z",
+      "file": "FSD/Sprint 6/FRS_Quan_Ly_Su_Kien",
+      "note": "Tạo: tách quản lý sự kiện khỏi FRS-S6-06"
     }
   ]
 }
