@@ -561,13 +561,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182": {
-      "file_id": "1MqkUFFAaqzBQ3LABhiHdtJp4xV_vJo9Z",
-      "url": "https://drive.google.com/file/d/1MqkUFFAaqzBQ3LABhiHdtJp4xV_vJo9Z/view",
+      "file_id": "1-C5acOMqWAkARCbfg5c1Aa_jmzWBeWWm",
+      "url": "https://drive.google.com/file/d/1-C5acOMqWAkARCbfg5c1Aa_jmzWBeWWm/view?usp=drivesdk",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-05] Ủy quyền đón trẻ - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
-      "source_sha256": "f276b63cb9a7c48b82070e2ceeb2df93df58924d9d9dea8deaf22660b7fee339",
-      "synced_at": "2026-12-21T07:28:18Z",
+      "source_sha256": "3a1e6396ab91d42fcbed9e2866846023f710f5d57485000fd4001a6e522eb3da",
+      "synced_at": "2026-12-21T07:36:38Z",
       "history": [
         {
           "at": "2026-12-19T03:30:12Z",
@@ -608,6 +608,11 @@
           "at": "2026-12-21T07:28:18Z",
           "file_id": "1MqkUFFAaqzBQ3LABhiHdtJp4xV_vJo9Z",
           "note": "Gộp US-006 vào US-004 (tab Relationship + duyệt yêu cầu); thay 1-C5ac (đã trash)"
+        },
+        {
+          "at": "2026-12-21T07:36:38Z",
+          "file_id": "1-C5acOMqWAkARCbfg5c1Aa_jmzWBeWWm",
+          "note": "User khôi phục bản cũ 1-C5ac, bỏ bản gộp US-006 (1MqkUF đã trash); git về theo bản cũ"
         }
       ]
     },
@@ -758,13 +763,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN": {
-      "file_id": "1aSfGMsbA1S9bfB1_opCv3L6YmOW5i-6t",
-      "url": "https://drive.google.com/file/d/1aSfGMsbA1S9bfB1_opCv3L6YmOW5i-6t/view",
+      "file_id": "1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8",
+      "url": "https://drive.google.com/file/d/1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8/view?usp=drivesdk",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[FRS-S6-05] Authorised Pickup - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
-      "source_sha256": "6699919c284ba0dc5a44c25ed8a1bb7d6457b5b297aaf531a8727c4876682fa6",
-      "synced_at": "2026-12-21T07:28:18Z",
+      "source_sha256": "41f595208218278cab120d30bc237c6ea881352a2699e99c53652b22c3a904d4",
+      "synced_at": "2026-12-21T07:36:38Z",
       "history": [
         {
           "at": "2026-12-21T04:40:56Z",
@@ -787,6 +792,11 @@
           "at": "2026-12-21T07:28:18Z",
           "file_id": "1aSfGMsbA1S9bfB1_opCv3L6YmOW5i-6t",
           "note": "Gộp US-006 vào US-004 (tab Relationship + duyệt yêu cầu); thay 1sgRgb (đã trash)"
+        },
+        {
+          "at": "2026-12-21T07:36:38Z",
+          "file_id": "1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8",
+          "note": "User khôi phục bản cũ 1sgRgb, bỏ bản gộp US-006 (1aSfGM đã trash); git về theo bản cũ"
         }
       ]
     }
@@ -1148,6 +1158,16 @@
       "at": "2026-12-21T07:28:18Z",
       "file": "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN",
       "note": "Gộp US-006 vào US-004 (tab Relationship + duyệt yêu cầu); thay 1sgRgb (đã trash)"
+    },
+    {
+      "at": "2026-12-21T07:36:38Z",
+      "file": "FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182",
+      "note": "User khôi phục bản cũ 1-C5ac, bỏ bản gộp US-006 (1MqkUF đã trash); git về theo bản cũ"
+    },
+    {
+      "at": "2026-12-21T07:36:38Z",
+      "file": "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN",
+      "note": "User khôi phục bản cũ 1sgRgb, bỏ bản gộp US-006 (1aSfGM đã trash); git về theo bản cũ"
     }
   ]
 }
