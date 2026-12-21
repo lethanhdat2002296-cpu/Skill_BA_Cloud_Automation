@@ -595,3 +595,7 @@
 ## 21/12/2026 — BBA-64 còn nhớ không
 **Hỏi:** Tài liệu BBA-64 mày còn nhớ không ?
 **Đáp:** Còn — bản FRS trong zip (BBA-64-2.8.2.02 View Generated Visit Slots v0.1, Signed-off 15/11/2026; không có trên Git / _drive.json). 2 US: xem danh sách Slot đã sinh (FR-001→004, BR-001/002: Action theo trạng thái Available → Cancel Slot, Unavailable → không, Booked → Open Visit, Pending approve → Cancel request, Canceled → không) và xem chi tiết Slot (FR-005/006, BR-003/004). Liên quan AP-22 (BBA-65).
+
+## 21/12/2026 — BBA-67 còn nhớ không
+**Hỏi:** Tài liệu BBA-67 mày còn nhớ không ?
+**Đáp:** Còn — FRS BBA-67 Child Record Tabs v0.1, 5 tab / 5 US: Enrolment (FR-001→003), Enrichment (FR-004), Attendance (FR-005/006, chỉ xem), Finance (FR-007/008, chỉ Bill to được thêm / sửa / xoá và phải duyệt), Communication (FR-009/010, chỉ xem cuộc trò chuyện lớp). Bản mới nhất (áp review, AC-023→029, OQ-01 Centre cũ, OQ-02 + Phụ lục C) nằm ở nhánh docs/bba-67-review (9562b67), trên Drive là file 1d7dFYx… trong thư mục 1vqr-4orV…; nhánh session vẫn giữ bản trước (b86de78), chưa gộp. Liên quan BBA-53: Bill to là quy trình AP-25.
