@@ -500,13 +500,13 @@
       "synced_at": "2026-11-11 07:40"
     },
     "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
-      "file_id": "1sBlkukLA9h1Yg2-mWjKwB6lFzN9hFwk7",
-      "url": "https://drive.google.com/file/d/1sBlkukLA9h1Yg2-mWjKwB6lFzN9hFwk7/view",
+      "file_id": "1hWUZbiiBWPkJcjJRdKgTUUWms7CUDCoX",
+      "url": "https://drive.google.com/file/d/1hWUZbiiBWPkJcjJRdKgTUUWms7CUDCoX/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "ac79c0627d6bbc1cefeb2177441d8cec8ebdeb157f34249a073c75b7edb4c576",
-      "synced_at": "2026-12-21T16:07:48Z",
+      "source_sha256": "79c2c1752ebfb1479cf656bd7d3917c55294114199b1dd8038b019994e3e7128",
+      "synced_at": "2026-12-22T03:09:45Z",
       "history": [
         {
           "at": "2026-12-21T10:52:09Z",
@@ -522,6 +522,11 @@
           "at": "2026-12-21T16:07:48Z",
           "file_id": "1sBlkukLA9h1Yg2-mWjKwB6lFzN9hFwk7",
           "note": "Thêm xoá cài đặt web (một/nhiều centre, về giá trị mặc định); sửa trên Word của user 15:30; thay 1KsuaC (đã trash)"
+        },
+        {
+          "at": "2026-12-22T03:09:45Z",
+          "file_id": "1hWUZbiiBWPkJcjJRdKgTUUWms7CUDCoX",
+          "note": "S6-08: BR chống trùng phạm vi; thay 1sBlku (đã trash)"
         }
       ]
     },
@@ -1366,6 +1371,11 @@
       "at": "2026-12-21T16:07:48Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
       "note": "Thêm xoá cài đặt web (một/nhiều centre, về giá trị mặc định); sửa trên Word của user 15:30"
+    },
+    {
+      "at": "2026-12-22T03:09:45Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
+      "note": "S6-08: BR chống trùng phạm vi"
     }
   ]
 }
