@@ -22,7 +22,7 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| **- Tab Enrolment:** thông tin ghi danh của trẻ: mỗi lần ghi danh và mỗi thay đổi sau ghi danh (tạm nghỉ, thôi học, chuyển Centre, chuyển lớp, tốt nghiệp) là một dòng, mới nhất trước; chỉ xem. **- Tab Enrichment:** các lớp enrichment của trẻ, gồm lớp đang học và đã kết thúc (tên lớp, chương trình, lịch học, trainer, ngày bắt đầu, ngày kết thúc, trạng thái); chỉ xem, muốn thay đổi thì vào Learning › Enrichment. **- Tab Attendance:** thông tin điểm danh của trẻ theo từng ngày — Present / Absent / On leave, giờ check-in, giờ check-out, nhiệt độ, Temperature alert trong ngày, loại nghỉ phép; chỉ xem, muốn sửa hoặc void thì vào Daily Operations › Child attendance. **- Tab Finance:** tóm tắt cách trả phí, việc cần xử lý, payment, công nợ, lịch thanh toán, tài khoản GIRO / CDA, trợ cấp và cảnh báo trợ cấp, giảm giá, đặt cọc; chỉ xem. **- Tab Communication:** Announcements, Messages, Inquiries, Surveys & consents và Notifications (phụ huynh thấy gì, việc còn phải làm). Liên kết sang màn module, quyền xem, trạng thái rỗng. | Các thao tác sửa, tạo, gửi (thuộc module sở hữu). Header và tab Overview Tab Guardians, Health, Documents, History Xem dưới góc nhìn phụ huynh Báo cáo và xuất dữ liệu của từng module. |
+| ==**- Tab Enrolment:** thông tin ghi danh của trẻ: mỗi lần ghi danh và mỗi thay đổi sau ghi danh (tạm nghỉ, thôi học, chuyển Centre, chuyển lớp, tốt nghiệp) là một dòng, mới nhất trước; chỉ xem. **- Tab Enrichment:** các lớp enrichment của trẻ, gồm lớp đang học và đã kết thúc (tên lớp, chương trình, lịch học, trainer, ngày bắt đầu, ngày kết thúc, trạng thái); chỉ xem, muốn thay đổi thì vào Learning › Enrichment. **- Tab Attendance:** thông tin điểm danh của trẻ theo từng ngày — Present / Absent / On leave, giờ check-in, giờ check-out, nhiệt độ, Temperature alert trong ngày, loại nghỉ phép; chỉ xem, muốn sửa hoặc void thì vào Daily Operations › Child attendance. **- Tab Finance:** tóm tắt cách trả phí, việc cần xử lý, payment, công nợ, lịch thanh toán, tài khoản GIRO / CDA, trợ cấp và cảnh báo trợ cấp, giảm giá, đặt cọc; chỉ xem. Liên kết sang màn module, quyền xem, trạng thái rỗng.== | Các thao tác sửa, tạo, gửi (thuộc module sở hữu). Header và tab Overview Tab Guardians, Health, Documents, History Xem dưới góc nhìn phụ huynh Báo cáo và xuất dữ liệu của từng module.  |
 
 ## Các item liên quan
 
@@ -44,13 +44,13 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 
 # 4. Tác nhân, vai trò và quyền truy cập
 
-| Tác nhân | Phạm vi | 5 tab |
+| Tác nhân | Phạm vi | ==4 tab== |
 |---|---|---|
-| HQ Admin | Mọi Centre. | Thấy đủ 5 tab, mọi dữ liệu. |
-| HQ Enrolment | Mọi Centre. | Enrolment, Enrichment, Attendance, Communication; Finance theo quyền |
-| HQ Finance | Mọi Centre. | Thấy đủ 5 tab; trọng tâm Finance. |
-| Centre Director, School Admin | Centre của mình. | Thấy đủ 5 tab. |
-| Teacher | Lớp của mình. | Enrolment, Enrichment, Attendance, Communication (Class thread lớp mình, Group chat mình tham gia, inquiry được giao; không thấy Private chat Centre Director – phụ huynh); không thấy Finance |
+| HQ Admin | Mọi Centre. | ==Thấy đủ 4 tab, mọi dữ liệu.== |
+| HQ Enrolment | Mọi Centre. | ==Enrolment, Enrichment, Attendance; Finance theo quyền== |
+| HQ Finance | Mọi Centre. | ==Thấy đủ 4 tab; trọng tâm Finance.== |
+| Centre Director, School Admin | Centre của mình. | ==Thấy đủ 4 tab.== |
+| Teacher | Lớp của mình. | ==Enrolment, Enrichment, Attendance; không thấy Finance== |
 | Enrichment Trainer | Lớp enrichment của mình. | Chỉ Enrichment |
 | System | Toàn hệ thống. | Đọc dữ liệu module, tính tóm tắt, áp quyền, ẩn hoặc che trường được bảo vệ. |
 
@@ -64,7 +64,6 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 | **Enrichment** | Các lớp enrichment của trẻ: lớp, lịch học, trainer, ngày bắt đầu, ngày kết thúc, trạng thái; chỉ xem. | Learning › Enrichment | US-002 |
 | **Attendance** | Thông tin điểm danh theo ngày: Present / Absent / On leave, giờ check-in, giờ check-out, nhiệt độ, Temperature alert, loại nghỉ phép; chỉ xem. | Daily Operations › Child attendance | US-003 |
 | **Finance** | Tóm tắt, việc cần xử lý, payment, công nợ, lịch thanh toán, GIRO / CDA, trợ cấp và cảnh báo trợ cấp, giảm giá, đặt cọc; chỉ xem. | Fees & Payments | US-004 |
-| **Communication** | Announcements, Messages, Inquiries, Surveys & consents, Notifications. | Communication | US-005 |
 
 # 6. Yêu cầu chức năng theo User Story
 
@@ -315,24 +314,24 @@ Là HQ Finance, tôi muốn xem trên hồ sơ trẻ cách gia đình trả phí
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-018 | ==Khối "How this family pays" gồm: - Payment method; - Bill to kèm tên người có vai trò Billing contact, chưa có thì hiển thị "No billing contact selected."; - Deposit held kèm pháp nhân giữ cọc; - Outstanding (tổng còn nợ).== |
-| FR-019 | ==Khi có việc cần xử lý, đầu tab hiển thị thanh "Action needed" kèm số việc. Chọn View mở danh sách "What needs doing"; từ mỗi việc mở được payment hoặc màn xử lý tương ứng ở Fees & Payments.== |
-| FR-020 | ==Khi trẻ chưa đủ số ngày đi học tối thiểu trong tháng để giữ trợ cấp, đầu tab hiển thị cảnh báo trợ cấp kèm số ngày đã đi học, số ngày tối thiểu và số ngày còn lại trong tháng.== |
-| FR-021 | ==Bảng "Payments" liệt kê payment của trẻ, mới nhất trước, lọc được All / Outstanding. Cột: Payment No., Type, Payer, No. of invoices, Total payable, Collected, Outstanding, Status. Chọn một dòng thì mở màn chi tiết payment.== |
-| FR-022 | ==Payment schedule: số tiền từng tháng (Month, Fee, Discount, To pay); có liên kết sang Fees & Payments.== |
-| FR-023 | ==GIRO and CDA accounts: tài khoản GIRO của trẻ (Type, Bank · account, DDA reference, Submitted as, Status, Pays by GIRO); có liên kết sang Fees & Payments.== |
-| FR-024 | ==Subsidies: trợ cấp của trẻ (Subsidy, Per month, Expires, ECDA form, Reference).== |
-| FR-025 | ==Discounts: giảm giá đã gán cho trẻ (Discount, Rate, Period, From → to, Added by, Applied).== |
-| FR-026 | ==Deposit: tiền đặt cọc (Received, Reference, Amount, Remaining); có liên kết sang Fees & Payments.== |
-| FR-027 | ==Tiền đặt cọc hiển thị đầy đủ hoặc che theo vai trò người xem.== |
-| FR-028 | ==Trẻ chưa có dữ liệu thanh toán: hiển thị "No billing yet for this child."== |
-| FR-029 | ==Tab chỉ xem, không có thao tác thêm, sửa, xóa; thay đổi thực hiện ở Fees & Payments.== |
+| FR-018 | Khối "How this family pays" gồm: - Payment method; - Bill to kèm tên người có vai trò Billing contact, chưa có thì hiển thị "No billing contact selected."; - Deposit held kèm pháp nhân giữ cọc; - Outstanding (tổng còn nợ). |
+| FR-019 | Khi có việc cần xử lý, đầu tab hiển thị thanh "Action needed" kèm số việc. Chọn View mở danh sách "What needs doing"; từ mỗi việc mở được payment hoặc màn xử lý tương ứng ở Fees & Payments. |
+| FR-020 | Khi trẻ chưa đủ số ngày đi học tối thiểu trong tháng để giữ trợ cấp, đầu tab hiển thị cảnh báo trợ cấp kèm số ngày đã đi học, số ngày tối thiểu và số ngày còn lại trong tháng. |
+| FR-021 | Bảng "Payments" liệt kê payment của trẻ, mới nhất trước, lọc được All / Outstanding. Cột: Payment No., Type, Payer, No. of invoices, Total payable, Collected, Outstanding, Status. Chọn một dòng thì mở màn chi tiết payment. |
+| FR-022 | Payment schedule: số tiền từng tháng (Month, Fee, Discount, To pay); có liên kết sang Fees & Payments. |
+| FR-023 | GIRO and CDA accounts: tài khoản GIRO của trẻ (Type, Bank · account, DDA reference, Submitted as, Status, Pays by GIRO); có liên kết sang Fees & Payments. |
+| FR-024 | Subsidies: trợ cấp của trẻ (Subsidy, Per month, Expires, ECDA form, Reference). |
+| FR-025 | Discounts: giảm giá đã gán cho trẻ (Discount, Rate, Period, From → to, Added by, Applied). |
+| FR-026 | Deposit: tiền đặt cọc (Received, Reference, Amount, Remaining); có liên kết sang Fees & Payments. |
+| FR-027 | Tiền đặt cọc hiển thị đầy đủ hoặc che theo vai trò người xem. |
+| FR-028 | Trẻ chưa có dữ liệu thanh toán: hiển thị "No billing yet for this child." |
+| FR-029 | Tab chỉ xem, không có thao tác thêm, sửa, xóa; thay đổi thực hiện ở Fees & Payments. |
 
 ### Functional Flow - Main
 
-1\. ==HQ Finance chọn tab Finance; hệ thống hiển thị Action needed (khi có việc), cảnh báo trợ cấp (khi đủ điều kiện), How this family pays, bảng Payments và các khối Payment schedule, GIRO and CDA accounts, Subsidies, Discounts, Deposit (FR-018 đến FR-021, FR-022 đến FR-026).==
+1\. HQ Finance chọn tab Finance; hệ thống hiển thị Action needed (khi có việc), cảnh báo trợ cấp (khi đủ điều kiện), How this family pays, bảng Payments và các khối Payment schedule, GIRO and CDA accounts, Subsidies, Discounts, Deposit (FR-018 đến FR-021, FR-022 đến FR-026).
 2\. HQ Finance chọn một payment; hệ thống mở màn chi tiết payment (FR-021).
-3\. ==HQ Finance chọn liên kết ở Payment schedule, GIRO and CDA accounts hoặc Deposit để mở màn của Fees & Payments (FR-022, FR-023, FR-026).==
+3\. HQ Finance chọn liên kết ở Payment schedule, GIRO and CDA accounts hoặc Deposit để mở màn của Fees & Payments (FR-022, FR-023, FR-026).
 4\. Tab không có thao tác thêm, sửa, xóa; muốn thay đổi, HQ Finance mở màn của Fees & Payments (FR-029).
 
 ### Functional Flow - Alternative
@@ -406,118 +405,11 @@ Là HQ Finance, tôi muốn xem trên hồ sơ trẻ cách gia đình trả phí
 | AC-034 | Ethan là công dân Singapore ở Centre Singapore; cài đặt Subsidy compliance alert: ngày cảnh báo 18, tối thiểu 4 ngày; ngày 20/10/2026 Ethan mới đi học 2 ngày trong tháng | HQ Finance mở tab Finance | đầu tab hiển thị cảnh báo trợ cấp với Days attended 2, Minimum days 4, Days left this month 12; trợ cấp và hoá đơn của Ethan không đổi | FR-020; BR-025 |
 | AC-035 | Ethan ở Centre Singapore có Staff child discount 50% và Second child discount 5%, cùng áp cho học phí | người dùng chọn nhóm Discounts | Staff child discount hiển thị Applied; Second child discount hiển thị Not applied kèm lý do "Only one discount applies to an invoice; the higher one is used." | FR-025; BR-027 |
 | AC-036 | cọc của Ethan là trường che với School Admin | School Admin mở tab Finance và chọn nhóm Deposit | Deposit held, Amount, Remaining hiển thị "SGD •••••" | FR-026; FR-027 |
-| AC-037 | payment schedule năm 2026 của Ethan có Fee 1.710,80 SGD và Discount 855,40 SGD mỗi tháng | HQ Finance mở tab Finance | ==Payment schedule hiển thị mỗi tháng từ Jan 2026 tới Dec 2026 một dòng, To pay "SGD 855.40"== | FR-022  |
+| AC-037 | payment schedule năm 2026 của Ethan có Fee 1.710,80 SGD và Discount 855,40 SGD mỗi tháng | HQ Finance mở tab Finance | Payment schedule hiển thị mỗi tháng từ Jan 2026 tới Dec 2026 một dòng, To pay "SGD 855.40" | FR-022 |
 | AC-038 | Adam thuộc Centre Malaysia, payment method Bank transfer | HQ Finance mở tab Finance | số tiền hiển thị bằng MYR; không có nhóm GIRO and CDA accounts và Subsidies | VAL-003; BR-017; BR-019 |
 | AC-039 | Chloe đã ghi danh, chưa có dữ liệu thanh toán | HQ Finance mở tab Finance của Chloe | hiển thị "No billing yet for this child." | FR-028 |
 | AC-040 | Teacher không có quyền xem Fees & Payments | Teacher mở hồ sơ Ethan | không có tab Finance | VAL-004 |
 | AC-041 | HQ Finance có quyền sửa trong Fees & Payments | HQ Finance mở tab Finance của Ethan | không có nút thêm, sửa, xóa ở mọi khối, kể cả Bill to, payment method, Subsidies | FR-029 |
-
-## 6.5 BBA-67: US-005 - Tab Communication: thông báo, chat, inquiry, khảo sát, thông báo tới phụ huynh
-
-### User Story
-
-Là Centre Director, tôi muốn xem trên hồ sơ trẻ mọi thông báo, cuộc chat, inquiry, khảo sát và giấy đồng ý liên quan đến trẻ, và thấy được phụ huynh đang thấy gì và còn phải làm gì, để biết gia đình đã được báo gì, đang chờ trả lời gì trước khi gọi cho họ.
-
-### Functional Requirements
-
-| FR ID | Yêu cầu chức năng |
-|---|---|
-| FR-030 | Tab Communication có 5 phần chọn bằng segmented control, mỗi phần ghi số mục: Announcements, Messages, Inquiries, Surveys & consents, Notifications. Mặc định mở Messages. |
-| FR-031 | **Announcements** (thông báo chung, một chiều): liệt kê thông báo đã gửi tới phụ huynh của trẻ — tiêu đề, phạm vi gửi (HQ, brand, Centre, lớp, hoặc level ở mọi Centre, vd. "Every K1 parent in every centre"), người gửi (HQ hoặc Centre Director), ngày đăng hoặc ngày hẹn đăng, status (Scheduled, Sent, Recalled), biểu tượng có tệp đính kèm, nhãn "Also sent by email" khi bật gửi kèm email, phụ huynh đã đọc hay chưa; mới nhất trước. Không có ô trả lời hay bình luận. |
-| FR-032 | **Messages** (chat hằng ngày): liệt kê các cuộc chat có phụ huynh của trẻ, nhóm theo loại: (1) Class thread của lớp hiện tại — có sẵn cho mỗi trẻ, gồm phụ huynh, mọi giáo viên lớp và Centre Director; (2) Class thread của lớp cũ — nhãn "Previous class · read only", giữ tới khi trẻ rời trường; (3) Group chat — gắn theo người, không theo lớp (vd. cho sự kiện); (4) Private chat Centre Director – phụ huynh. Mỗi dòng: tên, loại, người tham gia, tin gần nhất (người, thời điểm, đoạn đầu), "Waiting on a reply · <n> days" khi tin cuối là của phụ huynh. |
-| FR-033 | **Inquiries** (ticket cần văn phòng xử lý hoặc form cần điền): tiêu đề, loại (vd. Fees, Birthday, General), người nhận theo quy tắc chia, người đang phụ trách (kể cả khi được Centre Director chuyển cho giáo viên), status (Open, In progress, Closed), thời gian chờ; mặc định chờ lâu nhất trước. |
-| FR-034 | Chọn một thông báo, cuộc chat, inquiry, khảo sát hoặc giấy đồng ý mở màn tương ứng trong Communication; tab không có ô trả lời, không tạo tin nhắn. |
-| FR-035 | Teacher chỉ thấy Class thread và Group chat mình tham gia, và inquiry được giao cho mình; Teacher không thấy Private chat Centre Director – phụ huynh. Centre Director và School Admin thấy mọi cuộc chat giữa giáo viên và phụ huynh của Centre và mọi inquiry. |
-| FR-036 | **Surveys & consents**: liệt kê khảo sát và giấy đồng ý gửi tới phụ huynh của trẻ — tên, loại (Survey / Consent), phiên bản, status (Not sent, Sent awaiting parent, Answered / Agreed, Declined), ngày trả lời, câu trả lời của trẻ này (vd. "Going" / "Not going" cho khảo sát dã ngoại), biểu tượng tệp đính kèm, liên kết tới announcement đi kèm khảo sát. |
-| FR-037 | **Notifications** — màn mô phỏng phụ huynh thấy gì: tiêu đề "What one guardian sees", ô chọn "Viewing as guardian" liệt kê các guardian có tài khoản Parents App của trẻ, mặc định primary contact. Màn hiển thị thông báo, chat, inquiry, khảo sát của guardian đó như trong Parents App, chỉ đọc. |
-| FR-038 | Khối **"Needs you"** đầu màn Notifications: việc guardian phải làm — trả hoá đơn, ký consent, trả lời khảo sát, điền form inquiry — mỗi việc có hạn và liên kết sang màn module. Việc chỉ biến mất khi đã làm xong (đã trả, đã ký, đã trả lời), không biến mất khi guardian chỉ đọc. |
-| FR-039 | Mỗi tin nhắn gửi theo trẻ hiển thị người nhận thực tế: mặc định cả bố và mẹ; khi một guardian bị bỏ chọn (vd. ly hôn), dòng chat ghi "Sent to <tên> only". |
-
-### Functional Flow - Main
-
-1\. Người dùng chọn tab Communication; hệ thống mở phần Messages với số mục của 5 phần (FR-030, FR-032).
-2\. Người dùng chọn Announcements, Inquiries hoặc Surveys & consents (FR-031, FR-033, FR-036).
-3\. Người dùng chọn Notifications, chọn guardian ở "Viewing as guardian" để xem phụ huynh đó thấy gì và còn việc gì trong "Needs you" (FR-037, FR-038).
-4\. Người dùng chọn một mục để mở màn Communication và xử lý ở đó (FR-034).
-
-### Functional Flow - Alternative
-
-1\. Phần không có mục: hiện "No <announcements / messages / inquiries / surveys or consents> for this child."
-2\. Teacher mở tab: chỉ thấy chat và inquiry của mình, không có Private chat Centre Director – phụ huynh (FR-035).
-3\. Trẻ đã lên lớp: Class thread lớp mới ở đầu, thread lớp cũ có nhãn "Previous class · read only" (FR-032).
-4\. Inquiry đã được Centre Director chuyển cho giáo viên: dòng hiện người đang phụ trách là giáo viên, Centre Director vẫn thấy (FR-033; BR-033).
-
-### Functional Flow - Exceptions
-
-1\. Thông báo đã thu hồi (Recalled): vẫn hiển thị với nhãn Recalled, mở chi tiết chỉ đọc (VAL-005).
-2\. Guardian chưa kích hoạt Parents App: không có trong "Viewing as guardian" (VAL-006).
-
-### Business Rules
-
-| BR ID | Quy tắc |
-|---|---|
-| BR-028 | Announcement là một chiều: không trả lời, không bình luận; phụ huynh muốn hỏi thì dùng chat hoặc inquiry. Người gửi là HQ hoặc Centre Director (quyền cấu hình được), Teacher chỉ xem. Không có bước duyệt; có hẹn giờ đăng; mọi announcement đính kèm được tệp, chèn ảnh vào thân bài và có lựa chọn gửi kèm email. Thông báo thu hồi bị gỡ khỏi Parents App nhưng bản ghi được giữ với status Recalled. |
-| BR-029 | Inquiry đi qua Open → In progress → Closed; mỗi lần trả lời và đổi status, phụ huynh được thông báo. |
-| BR-030 | Mỗi trẻ có sẵn một Class thread cho lớp hiện tại; phụ huynh không tự tạo cuộc chat. Trẻ lên lớp thì có thread mới; thread cũ chỉ đọc và được giữ tới khi trẻ rời trường. |
-| BR-031 | Private chat Centre Director – phụ huynh dành cho việc nhạy cảm, chỉ Centre Director khởi tạo, giáo viên không thấy. Không có chat Centre Director – giáo viên trong module này, không có chat nhiều phụ huynh của nhiều lớp. Centre Director xem được mọi cuộc chat giữa giáo viên và phụ huynh. |
-| BR-032 | Ở Malaysia, School Admin được báo mỗi khi giáo viên nhắn phụ huynh, để kiểm tra tiếng Anh. |
-| BR-033 | Phụ huynh không tự chọn người nhận inquiry; hệ thống chia theo loại: Fees → School Admin hoặc Centre Director; Birthday form → giáo viên chủ nhiệm; loại khác → Centre Director và School Admin. Centre Director và School Admin luôn thấy mọi inquiry; Centre Director chuyển được inquiry cho giáo viên và vẫn theo dõi được. |
-| BR-034 | Survey đính kèm được tệp; tạo survey thì có announcement kèm liên kết tới survey (vd. thông báo đi dã ngoại, rồi survey hỏi bé nào đi). |
-| BR-035 | Việc trong "Needs you" chỉ biến mất khi guardian đã làm xong, không biến mất khi đã đọc. |
-| BR-036 | Trẻ chuyển centre: nhân viên centre mới xem được tin nhắn và inquiry trước đó với centre cũ, theo phân công centre và quyền của nhân viên. |
-
-### Validation Rules
-
-| VAL ID | Điều kiện | Phản hồi của hệ thống |
-|---|---|---|
-| VAL-005 | Thông báo có status Recalled. | Hiển thị nhãn "Recalled"; chi tiết mở ở chế độ chỉ đọc. |
-| VAL-006 | Guardian chưa có tài khoản Parents App đã kích hoạt. | Không có trong ô "Viewing as guardian"; dưới ô ghi "<tên> has not activated the Parents App." |
-
-### UI References
-
-| Mã màn hình / Phiên bản | Tham chiếu / Link |
-|---|---|
-| BBA-67: UI-US-005-01 - Tab Communication |  |
-
-### UI Components / Field Specification
-
-| Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
-|---|---|---|---|---|---|
-| Announcements (n) / Messages (n) / Inquiries (n) / Surveys & consents (n) / Notifications | Segmented | Có | Messages | — | FR-030. |
-| Danh sách thông báo | Table | Có | Mới nhất trước | VAL-005. | FR-031; biểu tượng tệp, nhãn "Also sent by email". |
-| Danh sách chat | Grouped list | Có | Class thread hiện tại ở đầu | — | FR-032; FR-039. |
-| Danh sách inquiry | Table | Có | Chờ lâu nhất trước | — | FR-033. |
-| Danh sách khảo sát và giấy đồng ý | Table | Có | Mới nhất trước | — | FR-036. |
-| Viewing as guardian | Select | Có | Primary contact | VAL-006. | FR-037. |
-| Needs you | Card list | Có | Việc chưa xong | — | FR-038; mỗi việc là liên kết. |
-| Open in Communication | Link | Có | Mỗi mục | — | FR-034. |
-
-### Data and Audit
-
-| ID | Yêu cầu |
-|---|---|
-| DATA-005 | Tab đọc từ Communication: announcement (title, audience scope, sender, scheduled / sent date, status, attachments, email flag, read by guardian), thread (type: class / previous class / group / private CD, participants, recipients per child, last message, waiting time, read-only flag), inquiry (subject, category, routed to, current assignee, status, waiting time), survey / consent (name, type, version, status, answer for this child, answered date, linked announcement, attachments), guardian feed và danh sách "Needs you" (task type, due date, done flag). |
-
-### Acceptance Criteria
-
-| AC ID | Given | When | Then | Quy tắc liên quan |
-|---|---|---|---|---|
-| AC-042 | phụ huynh Ethan có 3 thông báo, 5 cuộc chat, 1 inquiry, 4 khảo sát / giấy đồng ý | Centre Director mở tab Communication | segmented hiện "Announcements (3)", "Messages (5)", "Inquiries (1)", "Surveys & consents (4)", "Notifications"; phần Messages được chọn | FR-030 |
-| AC-043 | Serena Lim gửi tin cuối trong class thread Sunbeams 51 ngày trước | Centre Director xem Messages | dòng Sunbeams (N2) ở đầu, loại "Class thread", người tham gia gồm phụ huynh, mọi giáo viên lớp và Centre Director, "Waiting on a reply · 51 days" | FR-032; BR-030; DATA-005 |
-| AC-044 | Ethan lên lớp từ Bumblebees sang Sunbeams | người dùng xem Messages | thread Bumblebees có nhãn "Previous class · read only" | FR-032; BR-030 |
-| AC-045 | thông báo "Field trip to the zoo" gửi tới mọi phụ huynh K1 ở mọi Centre, có tệp đính kèm, bật gửi kèm email | người dùng chọn Announcements | dòng hiện phạm vi "Every K1 parent in every centre", người gửi, biểu tượng tệp, nhãn "Also sent by email"; không có ô trả lời | FR-031; BR-028 |
-| AC-046 | thông báo "Sports day" đã bị thu hồi | người dùng xem Announcements | dòng có nhãn "Recalled"; mở chi tiết ở chế độ chỉ đọc | VAL-005; BR-028 |
-| AC-047 | inquiry Birthday của Ethan được chia cho giáo viên chủ nhiệm Aisyah Rahman | người dùng chọn Inquiries | dòng hiện loại Birthday, người nhận "Homeroom teacher", người phụ trách Aisyah Rahman, status, thời gian chờ | FR-033; BR-029; BR-033 |
-| AC-048 | người dùng đang xem Messages | người dùng chọn hội thoại "Ethan Lim · both parents" | màn hội thoại trong Communication mở; tab không có ô trả lời | FR-034 |
-| AC-049 | Grace Tan (Centre Director) có Private chat với Serena Lim | Teacher Aisyah mở tab Communication | Messages không có Private chat đó; Grace Tan mở tab thì thấy | FR-035; BR-031 |
-| AC-050 | survey "Zoo trip — is your child going?" đi kèm announcement, Serena trả lời "Going" | người dùng chọn Surveys & consents | dòng hiện loại Survey, status Answered, câu trả lời "Going", ngày trả lời, liên kết tới announcement | FR-036; BR-034 |
-| AC-051 | Ethan có hoá đơn tháng 11 chưa trả và consent "Outings and excursions" chưa ký | người dùng chọn Notifications, Viewing as guardian = Serena Lim | tiêu đề "What one guardian sees"; khối "Needs you" có 2 việc: trả hoá đơn, ký consent | FR-037; FR-038 |
-| AC-052 | Serena đã đọc nhưng chưa ký consent "Outings and excursions" | người dùng mở Notifications của Serena | consent vẫn nằm trong "Needs you" | FR-038; BR-035 |
-| AC-053 | Auntie Rosnah chưa kích hoạt Parents App | người dùng mở ô "Viewing as guardian" | danh sách không có Auntie Rosnah; dưới ô ghi "Auntie Rosnah has not activated the Parents App." | VAL-006 |
-| AC-054 | Centre Director bỏ chọn Daniel Ng khi nhắn tin về Ethan | người dùng xem Messages | tin nhắn đó ghi "Sent to Serena Lim only" | FR-039 |
-| AC-055 | Centre Malaysia, giáo viên nhắn phụ huynh Iman | School Admin xem Communication của Iman | cuộc chat hiển thị bình thường; School Admin đã nhận thông báo trong Communication (quy tắc của module) | BR-032 |
-| AC-056 | Ethan chuyển từ centre A sang centre B thuộc pháp nhân khác; phụ huynh chưa đăng ký GIRO mới | School Admin centre B mở tab Finance | khối GIRO không có tài khoản GIRO đang hiệu lực với pháp nhân của centre B | BR-024 |
-| AC-057 | Ethan chuyển từ centre A sang centre B; có class thread và inquiry với centre A trước ngày chuyển | Centre Director centre B mở tab Communication | Messages và Inquiries có các mục trước ngày chuyển, trong phạm vi quyền của Centre Director | BR-036 |
 
 # 7. Thuật ngữ
 
@@ -531,9 +423,4 @@ Là Centre Director, tôi muốn xem trên hồ sơ trẻ mọi thông báo, cu�
 | Payment | Một lần thu tiền của trẻ, gồm một hoặc nhiều hoá đơn; payment Ad hoc thu khoản phí lẻ, không có hoá đơn. |
 | GIRO / CDA | Ghi nợ tự động từ tài khoản ngân hàng / Child Development Account (Singapore). |
 | DDA reference | Số tham chiếu uỷ quyền ghi nợ trực tiếp với ngân hàng. |
-| Inquiry | "Ticket" cần văn phòng trả lời hoặc form cần điền, theo loại (vd. Fees, Birthday); có status Open, In progress, Closed. |
-| Announcement | Thông báo chung một chiều từ HQ hoặc Centre Director; không trả lời, không bình luận. |
-| Class thread | Cuộc chat có sẵn của lớp hiện tại của trẻ: phụ huynh, mọi giáo viên lớp, Centre Director. |
-| Private chat | Chat Centre Director – phụ huynh cho việc nhạy cảm; giáo viên không thấy. |
-| Needs you | Việc phụ huynh còn phải làm (trả tiền, ký consent…); chỉ biến mất khi đã làm xong. |
 | GIRO CDA / non-CDA | Hai tài khoản GIRO của trẻ: từ Child Development Account và từ tài khoản ngân hàng thường; xuất hoá đơn riêng. |

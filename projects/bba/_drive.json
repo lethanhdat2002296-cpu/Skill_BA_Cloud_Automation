@@ -556,13 +556,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "1hWR1RfDlfVL5rjPL9yS9w9qvEsvZ51TW",
-      "url": "https://drive.google.com/file/d/1hWR1RfDlfVL5rjPL9yS9w9qvEsvZ51TW/view",
+      "file_id": "1QY0diZFphVaRbOzH61zoElv1m6wYwSoh",
+      "url": "https://drive.google.com/file/d/1QY0diZFphVaRbOzH61zoElv1m6wYwSoh/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "6ff33a5828a603e52e37054808ba61736f4a22c8b126f22945ce38bf978f1299",
-      "synced_at": "2026-12-22T04:47:10Z",
+      "source_sha256": "68a2276ecc804b5140d8c9b7833c626aefa2e2764c2f5bc6ffdcfd45b3121e94",
+      "synced_at": "2026-12-22T05:01:17Z",
       "history": [
         {
           "at": "2026-12-21T05:16:50Z",
@@ -604,6 +604,11 @@
           "at": "2026-12-22T04:47:10Z",
           "file_id": "1hWR1RfDlfVL5rjPL9yS9w9qvEsvZ51TW",
           "note": "S6-12: US-004 FR gọn, bỏ FR user xoá; thay 1lClAX (đã trash)"
+        },
+        {
+          "at": "2026-12-22T05:01:17Z",
+          "file_id": "1QY0diZFphVaRbOzH61zoElv1m6wYwSoh",
+          "note": "Bỏ phần còn sót của US-005; thay 1hWR1R (đã trash)"
         }
       ]
     },
@@ -966,6 +971,22 @@
           "at": "2026-12-22T03:50:01Z",
           "file_id": "12RjssDqPGfXwG9sreJi4ymFdSfp9x20R",
           "note": "bản dịch tiếng Anh, dịch trên Word VI của user (03:46)"
+        }
+      ]
+    },
+    "FSD/Sprint 6/FRS-S6-12_Child_Record_Lookup_Tabs_BBA-67_EN": {
+      "file_id": "1Ta-eHAOkjsZGt74SEx0XhS6zV3KWjEuo",
+      "url": "https://drive.google.com/file/d/1Ta-eHAOkjsZGt74SEx0XhS6zV3KWjEuo/view",
+      "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
+      "title": "[FRS-S6-12] Child Record Lookup Tabs - BBA-67_v0.1.docx",
+      "version": "",
+      "source_sha256": "9de03159de7676b1c5111d87f4c8dc25e8d2e46dc8deab9db635fe874997e4f2",
+      "synced_at": "2026-12-22T05:01:27Z",
+      "history": [
+        {
+          "at": "2026-12-22T05:01:27Z",
+          "file_id": "1Ta-eHAOkjsZGt74SEx0XhS6zV3KWjEuo",
+          "note": "Bản dịch tiếng Anh"
         }
       ]
     }
@@ -1472,6 +1493,11 @@
       "at": "2026-12-22T04:47:10Z",
       "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
       "note": "S6-12: US-004 FR gọn, bỏ FR user xoá"
+    },
+    {
+      "at": "2026-12-22T05:01:17Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
+      "note": "Bỏ phần còn sót của US-005"
     }
   ]
 }
