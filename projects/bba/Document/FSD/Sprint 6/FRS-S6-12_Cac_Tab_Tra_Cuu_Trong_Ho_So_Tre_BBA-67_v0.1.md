@@ -22,7 +22,7 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| ==**- Tab Enrolment:** thông tin ghi danh của trẻ: mỗi lần ghi danh và mỗi thay đổi sau ghi danh (tạm nghỉ, thôi học, chuyển Centre, chuyển lớp, tốt nghiệp) là một dòng, mới nhất trước; chỉ xem. **- Tab Enrichment:** các lớp enrichment của trẻ, gồm lớp đang học và đã kết thúc (tên lớp, chương trình, lịch học, trainer, ngày bắt đầu, ngày kết thúc, trạng thái); chỉ xem, muốn thay đổi thì vào Learning › Enrichment. **- Tab Attendance:** thông tin điểm danh của trẻ theo từng ngày — Present / Absent / On leave, giờ check-in, giờ check-out, nhiệt độ, Temperature alert trong ngày, loại nghỉ phép; chỉ xem, muốn sửa hoặc void thì vào Daily Operations › Child attendance. **- Tab Finance:** tóm tắt cách trả phí, việc cần xử lý, payment, công nợ, lịch thanh toán, tài khoản GIRO / CDA, trợ cấp và cảnh báo trợ cấp, giảm giá, đặt cọc; chỉ xem. Liên kết sang màn module, quyền xem, trạng thái rỗng.== | Các thao tác sửa, tạo, gửi (thuộc module sở hữu). Header và tab Overview Tab Guardians, Health, Documents, History Xem dưới góc nhìn phụ huynh Báo cáo và xuất dữ liệu của từng module.  |
+| **- Tab Enrolment:** thông tin ghi danh của trẻ: mỗi lần ghi danh và mỗi thay đổi sau ghi danh (tạm nghỉ, thôi học, chuyển Centre, chuyển lớp, tốt nghiệp) là một dòng, mới nhất trước; chỉ xem. **- Tab Enrichment:** các lớp enrichment của trẻ, gồm lớp đang học và đã kết thúc (tên lớp, chương trình, lịch học, trainer, ngày bắt đầu, ngày kết thúc, trạng thái); chỉ xem, muốn thay đổi thì vào Learning › Enrichment. **- Tab Attendance:** thông tin điểm danh của trẻ theo từng ngày — Present / Absent / On leave, giờ check-in, giờ check-out, nhiệt độ, Temperature alert trong ngày, loại nghỉ phép; chỉ xem, muốn sửa hoặc void thì vào Daily Operations › Child attendance. **- Tab Finance:** tóm tắt cách trả phí, việc cần xử lý, payment, công nợ, lịch thanh toán, tài khoản GIRO / CDA, trợ cấp và cảnh báo trợ cấp, giảm giá, đặt cọc; chỉ xem. Liên kết sang màn module, quyền xem, trạng thái rỗng. | Các thao tác sửa, tạo, gửi (thuộc module sở hữu). Header và tab Overview Tab Guardians, Health, Documents, History Xem dưới góc nhìn phụ huynh Báo cáo và xuất dữ liệu của từng module.  |
 
 ## Các item liên quan
 
@@ -31,7 +31,7 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 | BBA-66 · 3.1.1.01 | Child record – Overview | Khung hồ sơ trẻ, header, tab Overview, quyền mở hồ sơ. |
 | BBA-142 · 3.7.2.01 | Temporary withdrawal | Ghi nhận tạm nghỉ của trẻ. Tab Enrolment hiển thị trạng thái Temporary withdrawal và dòng tạm nghỉ; tab Attendance không có dòng cho các ngày trẻ tạm nghỉ. |
 | BBA-137 – BBA-141 · 3.7.1.01 – 3.7.1.06 | Withdrawal | Ghi nhận thôi học: ngày học cuối, lý do rời. Tab Enrolment hiển thị trạng thái Withdrawn và dòng thôi học; lớp enrichment của trẻ kết thúc vào ngày học cuối. |
-| BBA-143 · 3.7.2.03 | Graduation – mass mode | Ghi nhận tốt nghiệp. Tab Enrolment hiển thị trạng thái Graduated và dòng tốt nghiệp. |
+| BBA-143 · 3.7.2.03 | Graduation – mass mode | Ghi nhận tốt nghiệp. ==Tab Enrolment hiển thị trạng thái Finished và dòng tốt nghiệp.== |
 | BBA-74 · 3.2.1.02 | Temperature readings | Ghi nhận các lần đo nhiệt độ trong ngày và ngưỡng sốt. Tab Attendance hiển thị nhiệt độ và Temperature alert. |
 | BBA-149, BBA-150, BBA-151 · 4.4.1.03 – 4.4.1.05 | Handover photo, pickup verification, gate temperature entry | Check-in, check-out tại cổng trên Attendance App: ảnh bàn giao, chọn người đón đã duyệt, nhập nhiệt độ khi check-in và check-out. Tab Attendance hiển thị giờ check-in, giờ check-out và nhiệt độ. |
 | BBA-77 · 3.2.1.07 | Attendance correction with reason | Sửa và void bản ghi điểm danh có lý do. Tab Attendance hiển thị dữ liệu sau khi sửa; bản ghi đã void không hiển thị và không tính là ngày đi học. |
@@ -44,13 +44,13 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 
 # 4. Tác nhân, vai trò và quyền truy cập
 
-| Tác nhân | Phạm vi | ==4 tab== |
+| Tác nhân | Phạm vi | 4 tab |
 |---|---|---|
-| HQ Admin | Mọi Centre. | ==Thấy đủ 4 tab, mọi dữ liệu.== |
-| HQ Enrolment | Mọi Centre. | ==Enrolment, Enrichment, Attendance; Finance theo quyền== |
-| HQ Finance | Mọi Centre. | ==Thấy đủ 4 tab; trọng tâm Finance.== |
-| Centre Director, School Admin | Centre của mình. | ==Thấy đủ 4 tab.== |
-| Teacher | Lớp của mình. | ==Enrolment, Enrichment, Attendance; không thấy Finance== |
+| HQ Admin | Mọi Centre. | Thấy đủ 4 tab, mọi dữ liệu. |
+| HQ Enrolment | Mọi Centre. | Enrolment, Enrichment, Attendance; Finance theo quyền |
+| HQ Finance | Mọi Centre. | Thấy đủ 4 tab; trọng tâm Finance. |
+| Centre Director, School Admin | Centre của mình. | Thấy đủ 4 tab. |
+| Teacher | Lớp của mình. | Enrolment, Enrichment, Attendance; không thấy Finance |
 | Enrichment Trainer | Lớp enrichment của mình. | Chỉ Enrichment |
 | System | Toàn hệ thống. | Đọc dữ liệu module, tính tóm tắt, áp quyền, ẩn hoặc che trường được bảo vệ. |
 
@@ -60,7 +60,7 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 
 | **Tab** | **Chức năng** | **Module sở hữu** | **User Story** |
 |---|---|---|---|
-| **Enrolment** | Thông tin ghi danh: mỗi lần ghi danh và mỗi thay đổi một dòng, trạng thái Đang học / Nghỉ học; chỉ xem. | Enrolment; Joining & Leaving | US-001 |
+| **Enrolment** | Thông tin ghi danh: mỗi lần ghi danh và mỗi thay đổi một dòng, ==trạng thái Not start / In process / Withdrawn / Temporary withdrawal / Finished==; chỉ xem. | Enrolment; Joining & Leaving | US-001 |
 | **Enrichment** | Các lớp enrichment của trẻ: lớp, lịch học, trainer, ngày bắt đầu, ngày kết thúc, trạng thái; chỉ xem. | Learning › Enrichment | US-002 |
 | **Attendance** | Thông tin điểm danh theo ngày: Present / Absent / On leave, giờ check-in, giờ check-out, nhiệt độ, Temperature alert, loại nghỉ phép; chỉ xem. | Daily Operations › Child attendance | US-003 |
 | **Finance** | Tóm tắt, việc cần xử lý, payment, công nợ, lịch thanh toán, GIRO / CDA, trợ cấp và cảnh báo trợ cấp, giảm giá, đặt cọc; chỉ xem. | Fees & Payments | US-004 |
@@ -90,9 +90,9 @@ Là Teacher, tôi muốn xem nhanh trẻ đã ghi danh ở Centre, lớp, chươ
 
 ### Functional Flow - Alternative
 
-1\. Trẻ đã ghi danh nhưng chưa tới ngày bắt đầu học: trạng thái Đang học kèm ngày bắt đầu học (FR-002; BR-001).
+1\. ==Trẻ đã ghi danh nhưng chưa tới ngày bắt đầu học: trạng thái Not start kèm ngày bắt đầu học (FR-002; BR-001).==
 2\. Trẻ chưa sinh: dòng ghi danh có ngày dự sinh (FR-003).
-3\. Trẻ đã thôi học hoặc tốt nghiệp: tab vẫn hiển thị đủ các dòng; dòng mới nhất có trạng thái Nghỉ học (FR-002; BR-003; BR-004).
+3\. Trẻ đã thôi học hoặc tốt nghiệp: tab vẫn hiển thị đủ các dòng; ==dòng mới nhất có trạng thái Withdrawn hoặc Finished (FR-002; BR-003; BR-004).==
 4\. Trẻ ghi danh lại sau khi thôi học, chuyển Centre hoặc chuyển lớp: bảng có thêm một dòng mới ở trên cùng; dòng cũ giữ nguyên (FR-002; BR-003).
 
 ### Functional Flow - Exceptions
@@ -103,10 +103,10 @@ Là Teacher, tôi muốn xem nhanh trẻ đã ghi danh ở Centre, lớp, chươ
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-001 | Trẻ có trạng thái Đang học ngay khi ghi danh được xác nhận, kể cả khi chưa tới ngày bắt đầu học; ngày bắt đầu học vẫn hiển thị. |
+| BR-001 | ==Ghi danh đã được xác nhận nhưng chưa tới ngày bắt đầu học thì trẻ có trạng thái Not start; ngày bắt đầu học vẫn hiển thị.== |
 | BR-002 | Mọi thay đổi sau ghi danh (tạm nghỉ, thôi học, chuyển Centre, tốt nghiệp) thuộc Joining & leaving; chuyển lớp thuộc Classes; tab Enrolment chỉ hiển thị. |
 | BR-003 | Mỗi lần ghi danh và mỗi thay đổi sau ghi danh là một dòng riêng; ghi danh lại, chuyển Centre, chuyển lớp tạo dòng mới, dòng cũ không bị ghi đè hay xóa; trẻ đã thôi học, tốt nghiệp vẫn xem được. |
-| BR-004 | Trạng thái của dòng: Đang học khi trẻ đang ghi danh và học tại Centre (kể cả trước ngày bắt đầu học); Nghỉ học khi trẻ tạm nghỉ, thôi học hoặc tốt nghiệp. |
+| BR-004 | ==Trạng thái trẻ trong lớp gồm: Not start (đã ghi danh, chưa tới ngày bắt đầu học); In process (đang học); Withdrawn (thôi học); Temporary withdrawal (tạm nghỉ); Finished (tốt nghiệp).== |
 
 ### UI References
 
@@ -130,14 +130,16 @@ Là Teacher, tôi muốn xem nhanh trẻ đã ghi danh ở Centre, lớp, chươ
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-001 | Ethan được ghi danh ở Small Wonder Tampines ngày 2025-11-24, bắt đầu học 2026-01-05, N2 · Sunbeams, Full day | Teacher mở tab Enrolment | Thông tin ghi danh có 1 dòng với đủ Centre, level, lớp, programme, 2 ngày, ngày học cuối "—" và trạng thái Đang học; không có nút sửa hay bắt đầu case | FR-001; FR-002; DATA-001 |
-| AC-002 | ghi danh của Chloe được xác nhận ngày 2026-11-11, ngày bắt đầu học 2027-01-04 | Teacher mở tab Enrolment ngày 2026-11-12 | trạng thái Đang học, ngày bắt đầu học 2027-01-04 | FR-002; BR-001 |
+| AC-001 | Ethan được ghi danh ở Small Wonder Tampines ngày 2025-11-24, bắt đầu học 2026-01-05, N2 · Sunbeams, Full day | Teacher mở tab Enrolment | Thông tin ghi danh có 1 dòng với đủ Centre, level, lớp, programme, 2 ngày, ==ngày học cuối "—" và trạng thái In process; không có nút sửa hay bắt đầu case== | FR-001; FR-002; DATA-001 |
+| AC-002 | ghi danh của Chloe được xác nhận ngày 2026-11-11, ngày bắt đầu học 2027-01-04 | Teacher mở tab Enrolment ngày 2026-11-12 | ==trạng thái Not start, ngày bắt đầu học 2027-01-04== | FR-002; BR-001 |
 | AC-003 | trẻ chưa sinh, ngày dự sinh 2027-01-15, đã ghi danh infant care | Teacher mở tab Enrolment | dòng ghi danh có ngày dự sinh 2027-01-15 | FR-003 |
-| AC-004 | Mia Wong thôi học, ngày học cuối 2026-06-30 | Teacher mở tab Enrolment của Mia | dòng thôi học ở trên cùng với ngày học cuối 2026-06-30, lý do rời trường và trạng thái Nghỉ học | FR-002; BR-003; BR-004 |
-| AC-005 | Ethan có trạng thái Đang học | Teacher mở tab Enrolment | không có thao tác đổi trạng thái hay bắt đầu case trên tab | BR-002 |
+| AC-004 | Mia Wong thôi học, ngày học cuối 2026-06-30 | Teacher mở tab Enrolment của Mia | dòng thôi học ở trên cùng với ngày học cuối 2026-06-30, ==lý do rời trường và trạng thái Withdrawn== | FR-002; BR-003; BR-004 |
+| AC-005 | ==Ethan có trạng thái In process== | Teacher mở tab Enrolment | không có thao tác đổi trạng thái hay bắt đầu case trên tab | BR-002 |
 | AC-006 | Mia có dòng thôi học | người dùng chọn dòng đó | màn tương ứng của Joining & leaving mở | FR-004 |
-| AC-007 | Mia thôi học ở Small Wonder Tampines, ngày học cuối 2026-06-30, rồi ghi danh lại ở Small Wonder Punggol, bắt đầu học 2026-09-01 | Teacher mở tab Enrolment của Mia | Thông tin ghi danh có dòng Punggol ở trên cùng với trạng thái Đang học; dòng thôi học ở Tampines giữ ngày học cuối 2026-06-30, lý do rời trường và trạng thái Nghỉ học | FR-002; BR-003 |
-| AC-008 | Ethan được chuyển từ lớp N2 · Sunbeams sang K1 · Sunflowers, ngày hiệu lực 2027-01-04 | Teacher mở tab Enrolment | Thông tin ghi danh có dòng mới ở trên cùng với lớp K1 · Sunflowers, ngày bắt đầu 2027-01-04, trạng thái Đang học; dòng N2 · Sunbeams giữ nguyên | FR-002; BR-002; BR-003 |
+| AC-007 | Mia thôi học ở Small Wonder Tampines, ngày học cuối 2026-06-30, rồi ghi danh lại ở Small Wonder Punggol, bắt đầu học 2026-09-01 | Teacher mở tab Enrolment của Mia | ==Thông tin ghi danh có dòng Punggol ở trên cùng với trạng thái In process; dòng thôi học ở Tampines giữ ngày học cuối 2026-06-30, lý do rời trường và trạng thái Withdrawn== | FR-002; BR-003 |
+| AC-008 | Ethan được chuyển từ lớp N2 · Sunbeams sang K1 · Sunflowers, ngày hiệu lực 2027-01-04 | Teacher mở tab Enrolment | ==Thông tin ghi danh có dòng mới ở trên cùng với lớp K1 · Sunflowers, ngày bắt đầu 2027-01-04, trạng thái In process; dòng N2 · Sunbeams giữ nguyên== | FR-002; BR-002; BR-003 |
+| AC-009 | ==Mia tạm nghỉ từ 2026-11-02 đến 2026-11-13== | ==Teacher mở tab Enrolment của Mia ngày 2026-11-05== | ==dòng tạm nghỉ ở trên cùng với ngày bắt đầu 2026-11-02 và trạng thái Temporary withdrawal== | ==FR-002; BR-004== |
+| AC-010 | ==Sophie Tan tốt nghiệp, ngày học cuối 2026-11-27== | ==Teacher mở tab Enrolment của Sophie== | ==dòng tốt nghiệp ở trên cùng với ngày học cuối 2026-11-27 và trạng thái Finished== | ==FR-002; BR-004== |
 
 ## 6.2 BBA-67: US-002 - Tab Enrichment: các lớp enrichment của trẻ
 
@@ -215,14 +217,14 @@ Là Teacher, tôi muốn xem nhanh trẻ đã và đang học lớp enrichment n
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-009 | Ethan học Mandarin Explorers (thứ Ba 15:30–16:15) và Speech & Drama (thứ Năm 15:30–16:30) từ 2026-07-01 | Teacher mở tab Enrichment | có 2 dòng, mỗi dòng có Class name, Programme, Schedule, Trainer, Start date 2026-07-01, End date "—", Status Active | FR-006; FR-007; FR-008; DATA-002 |
-| AC-010 | Ethan học 2 lớp enrichment | Teacher xem tab Enrichment | không có nút thêm, sửa hay gỡ trẻ khỏi lớp | FR-005; BR-006; BR-007 |
-| AC-011 | Enrichment team gỡ Ethan khỏi Little Chefs, End date 2026-06-30 | Teacher chọn Past | Little Chefs hiện Status Left, End date 2026-06-30, "Removed from the class" | FR-007; FR-009; BR-008 |
-| AC-012 | lớp Art Explorers bị đóng ngày 2026-12-18 khi Ethan đang học | Teacher chọn Past | Art Explorers hiện Status Left, End date 2026-12-18, "Class closed" | FR-009; BR-010 |
-| AC-013 | Lucas thôi học ở Centre, ngày học cuối 2026-10-31, đang học Speech & Drama | Teacher mở tab Enrichment sau 2026-10-31 | Speech & Drama ở Past với End date 2026-10-31 và "Left the school" | FR-009; BR-009 |
-| AC-014 | Teacher đang xem tab Enrichment | chọn "Mandarin Explorers" | màn chi tiết lớp Mandarin Explorers trong Learning › Enrichment mở | FR-010 |
-| AC-015 | Adam chưa học enrichment | Teacher mở tab Enrichment | hiện "No enrichment programme for this child." | FR-011 |
-| AC-016 | Enrichment Trainer dạy Speech & Drama, Adam không học lớp này | trainer tìm Adam | không mở được hồ sơ Adam | VAL-001; BR-005 |
+| AC-011 | Ethan học Mandarin Explorers (thứ Ba 15:30–16:15) và Speech & Drama (thứ Năm 15:30–16:30) từ 2026-07-01 | Teacher mở tab Enrichment | có 2 dòng, mỗi dòng có Class name, Programme, Schedule, Trainer, Start date 2026-07-01, End date "—", Status Active | FR-006; FR-007; FR-008; DATA-002 |
+| AC-012 | Ethan học 2 lớp enrichment | Teacher xem tab Enrichment | không có nút thêm, sửa hay gỡ trẻ khỏi lớp | FR-005; BR-006; BR-007 |
+| AC-013 | Enrichment team gỡ Ethan khỏi Little Chefs, End date 2026-06-30 | Teacher chọn Past | Little Chefs hiện Status Left, End date 2026-06-30, "Removed from the class" | FR-007; FR-009; BR-008 |
+| AC-014 | lớp Art Explorers bị đóng ngày 2026-12-18 khi Ethan đang học | Teacher chọn Past | Art Explorers hiện Status Left, End date 2026-12-18, "Class closed" | FR-009; BR-010 |
+| AC-015 | Lucas thôi học ở Centre, ngày học cuối 2026-10-31, đang học Speech & Drama | Teacher mở tab Enrichment sau 2026-10-31 | Speech & Drama ở Past với End date 2026-10-31 và "Left the school" | FR-009; BR-009 |
+| AC-016 | Teacher đang xem tab Enrichment | chọn "Mandarin Explorers" | màn chi tiết lớp Mandarin Explorers trong Learning › Enrichment mở | FR-010 |
+| AC-017 | Adam chưa học enrichment | Teacher mở tab Enrichment | hiện "No enrichment programme for this child." | FR-011 |
+| AC-018 | Enrichment Trainer dạy Speech & Drama, Adam không học lớp này | trainer tìm Adam | không mở được hồ sơ Adam | VAL-001; BR-005 |
 
 ## 6.3 BBA-67: US-003 - Tab Attendance: thông tin điểm danh của trẻ
 
@@ -294,15 +296,15 @@ Là Teacher, tôi muốn xem nhanh thông tin điểm danh của trẻ theo từ
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-017 | Ethan có mặt ngày 29/11/2026: check-in 08:12, nhiệt độ 36,5 °C; check-out 17:20, nhiệt độ 36,7 °C | Teacher mở tab Attendance của Ethan | dòng 29/11/2026 có Status Present, Check-in 08:12, Temp-In 36,5 °C, Check-out 17:20, Temp-Out 36,7 °C, Leave "—"; không có cột Child, Class, Centre | FR-013; BR-011; DATA-003 |
-| AC-018 | hôm nay Ethan check-in lúc 08:05 với nhiệt độ 37,9 °C, chưa check-out; ngưỡng sốt 37,5 °C | Teacher mở tab Attendance | đầu tab hiển thị Temperature alert với ngày hôm nay | FR-015; BR-012 |
-| AC-019 | hôm nay Ethan check-in với nhiệt độ 36,6 °C; hôm qua có lần đo 37,8 °C | Teacher mở tab Attendance | không có Temperature alert | FR-015; BR-012 |
-| AC-020 | Mia nghỉ phép Medical ngày 20 và 21/10/2026, đơn đã duyệt | Teacher mở tab Attendance | hai ngày có Status On leave, cột Leave hiển thị Medical, các cột giờ và nhiệt độ hiển thị "—" | FR-014; BR-013 |
-| AC-021 | bản ghi ngày 14/10/2026 của Ethan bị void vì check-in nhầm trẻ, sau đó được tạo lại với check-in 10:25 | Teacher mở tab Attendance | chỉ có một dòng 14/10/2026, Check-in 10:25 | BR-014 |
-| AC-022 | Centre Director đang xem tab Attendance của Ethan | Centre Director xem bảng Attendance | không có nút sửa hay void trên tab | FR-012; BR-014 |
-| AC-023 | Mia học lớp enrichment Art Explorers và được điểm danh có mặt ở lớp đó ngày 14/10/2026 | Teacher mở tab Attendance | không có buổi Art Explorers trong bảng | FR-016; BR-015 |
-| AC-024 | Mia tạm nghỉ từ 02/11/2026 đến 13/11/2026 | Teacher mở tab Attendance của Mia | không có dòng nào từ 02/11/2026 đến 13/11/2026 | BR-016 |
-| AC-025 | Chloe đã ghi danh, ngày bắt đầu học 04/01/2027, chưa có bản ghi điểm danh | Teacher mở tab Attendance của Chloe | hiển thị "No attendance recorded yet." | FR-017; VAL-002 |
+| AC-019 | Ethan có mặt ngày 29/11/2026: check-in 08:12, nhiệt độ 36,5 °C; check-out 17:20, nhiệt độ 36,7 °C | Teacher mở tab Attendance của Ethan | dòng 29/11/2026 có Status Present, Check-in 08:12, Temp-In 36,5 °C, Check-out 17:20, Temp-Out 36,7 °C, Leave "—"; không có cột Child, Class, Centre | FR-013; BR-011; DATA-003 |
+| AC-020 | hôm nay Ethan check-in lúc 08:05 với nhiệt độ 37,9 °C, chưa check-out; ngưỡng sốt 37,5 °C | Teacher mở tab Attendance | đầu tab hiển thị Temperature alert với ngày hôm nay | FR-015; BR-012 |
+| AC-021 | hôm nay Ethan check-in với nhiệt độ 36,6 °C; hôm qua có lần đo 37,8 °C | Teacher mở tab Attendance | không có Temperature alert | FR-015; BR-012 |
+| AC-022 | Mia nghỉ phép Medical ngày 20 và 21/10/2026, đơn đã duyệt | Teacher mở tab Attendance | hai ngày có Status On leave, cột Leave hiển thị Medical, các cột giờ và nhiệt độ hiển thị "—" | FR-014; BR-013 |
+| AC-023 | bản ghi ngày 14/10/2026 của Ethan bị void vì check-in nhầm trẻ, sau đó được tạo lại với check-in 10:25 | Teacher mở tab Attendance | chỉ có một dòng 14/10/2026, Check-in 10:25 | BR-014 |
+| AC-024 | Centre Director đang xem tab Attendance của Ethan | Centre Director xem bảng Attendance | không có nút sửa hay void trên tab | FR-012; BR-014 |
+| AC-025 | Mia học lớp enrichment Art Explorers và được điểm danh có mặt ở lớp đó ngày 14/10/2026 | Teacher mở tab Attendance | không có buổi Art Explorers trong bảng | FR-016; BR-015 |
+| AC-026 | Mia tạm nghỉ từ 02/11/2026 đến 13/11/2026 | Teacher mở tab Attendance của Mia | không có dòng nào từ 02/11/2026 đến 13/11/2026 | BR-016 |
+| AC-027 | Chloe đã ghi danh, ngày bắt đầu học 04/01/2027, chưa có bản ghi điểm danh | Teacher mở tab Attendance của Chloe | hiển thị "No attendance recorded yet." | FR-017; VAL-002 |
 
 ## 6.4 BBA-67: US-004 - Tab Finance: payment, công nợ, GIRO
 
@@ -394,22 +396,22 @@ Là HQ Finance, tôi muốn xem trên hồ sơ trẻ cách gia đình trả phí
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-026 | Ethan có payment method GIRO, Bill to Parent, Billing contact là Serena Lim (mẹ), cọc 1.180 SGD ở Small Wonder Preschools Pte Ltd, tổng còn nợ 992,98 SGD | HQ Finance mở tab Finance | How this family pays hiển thị GIRO; Parent kèm Serena Lim và quan hệ; "SGD 1,180.00" kèm Small Wonder Preschools Pte Ltd; Outstanding "SGD 992.98" | FR-018; BR-020; BR-022; DATA-004 |
-| AC-027 | Ethan có 7 payment, 3 payment còn nợ: PAY-00118 (655,40 SGD), PAY-00104 (200,00 SGD), PAY-00091 (137,58 SGD) | HQ Finance chọn bộ lọc Outstanding | bộ lọc hiển thị All (7) và Outstanding (3); bảng chỉ còn PAY-00118, PAY-00104, PAY-00091 | FR-021; BR-020 |
-| AC-028 | PAY-00104 gồm hoá đơn SW-TAM-2026-11-0071 (200,00 SGD, chưa thu) và SW-TAM-2026-11-0072 (655,40 SGD, đã thu đủ); hạn thanh toán của cả hai đã qua 12 ngày | HQ Finance xem dòng PAY-00104 | Total payable "SGD 855.40", Collected "SGD 655.40", Outstanding "SGD 200.00", Status Partially paid, "12 days overdue" | FR-021; BR-020 |
-| AC-029 | ADH-00019 là payment Ad hoc đã void | HQ Finance xem bảng Payments | dòng ADH-00019 có Type Ad hoc, Status Voided, Total payable "SGD 0.00" | FR-021; BR-020 |
-| AC-030 | Ethan có việc Refund failed (RF-0032, 45,00 SGD), GIRO deduction rejected (SW-TAM-2026-11-0071, 200,00 SGD, "OCBC · Insufficient funds") và 2 payment quá hạn PAY-00104, PAY-00091 | HQ Finance mở tab Finance và chọn View | thanh Action needed hiển thị "4 items to resolve"; hộp What needs doing có 4 việc theo ngày, mới nhất trước; Payment overdue có nút "View payment", Refund failed có nút "Open in Refunds", GIRO deduction rejected có nút "Open in GIRO accounts" | FR-019; BR-021 |
-| AC-031 | như AC-030 | HQ Finance chọn "View payment" ở việc Payment overdue của PAY-00091 | màn chi tiết PAY-00091 mở | FR-019 |
-| AC-032 | Ethan có tài khoản GIRO CDA OCBC 501-882-7788 (e-GIRO) và GIRO DBS 072-311-4021 (Paper form), cả hai Active | School Admin chọn nhóm GIRO and CDA accounts | nhóm hiển thị "GIRO and CDA accounts (2)"; dòng "OCBC · •••7788", CDA-2026-0144, e-GIRO, Active, Yes và dòng "DBS · •••4021", DDA-2025-0981, Paper form, Active, Yes | FR-023; BR-018; BR-023 |
-| AC-033 | Basic subsidy của Ethan hết hạn 30/06/2027; Additional subsidy hết hạn sau 18 ngày | người dùng chọn nhóm Subsidies | Additional subsidy có nhãn "Expires soon"; Basic subsidy không có nhãn | FR-024; BR-026 |
-| AC-034 | Ethan là công dân Singapore ở Centre Singapore; cài đặt Subsidy compliance alert: ngày cảnh báo 18, tối thiểu 4 ngày; ngày 20/10/2026 Ethan mới đi học 2 ngày trong tháng | HQ Finance mở tab Finance | đầu tab hiển thị cảnh báo trợ cấp với Days attended 2, Minimum days 4, Days left this month 12; trợ cấp và hoá đơn của Ethan không đổi | FR-020; BR-025 |
-| AC-035 | Ethan ở Centre Singapore có Staff child discount 50% và Second child discount 5%, cùng áp cho học phí | người dùng chọn nhóm Discounts | Staff child discount hiển thị Applied; Second child discount hiển thị Not applied kèm lý do "Only one discount applies to an invoice; the higher one is used." | FR-025; BR-027 |
-| AC-036 | cọc của Ethan là trường che với School Admin | School Admin mở tab Finance và chọn nhóm Deposit | Deposit held, Amount, Remaining hiển thị "SGD •••••" | FR-026; FR-027 |
-| AC-037 | payment schedule năm 2026 của Ethan có Fee 1.710,80 SGD và Discount 855,40 SGD mỗi tháng | HQ Finance mở tab Finance | Payment schedule hiển thị mỗi tháng từ Jan 2026 tới Dec 2026 một dòng, To pay "SGD 855.40" | FR-022 |
-| AC-038 | Adam thuộc Centre Malaysia, payment method Bank transfer | HQ Finance mở tab Finance | số tiền hiển thị bằng MYR; không có nhóm GIRO and CDA accounts và Subsidies | VAL-003; BR-017; BR-019 |
-| AC-039 | Chloe đã ghi danh, chưa có dữ liệu thanh toán | HQ Finance mở tab Finance của Chloe | hiển thị "No billing yet for this child." | FR-028 |
-| AC-040 | Teacher không có quyền xem Fees & Payments | Teacher mở hồ sơ Ethan | không có tab Finance | VAL-004 |
-| AC-041 | HQ Finance có quyền sửa trong Fees & Payments | HQ Finance mở tab Finance của Ethan | không có nút thêm, sửa, xóa ở mọi khối, kể cả Bill to, payment method, Subsidies | FR-029 |
+| AC-028 | Ethan có payment method GIRO, Bill to Parent, Billing contact là Serena Lim (mẹ), cọc 1.180 SGD ở Small Wonder Preschools Pte Ltd, tổng còn nợ 992,98 SGD | HQ Finance mở tab Finance | How this family pays hiển thị GIRO; Parent kèm Serena Lim và quan hệ; "SGD 1,180.00" kèm Small Wonder Preschools Pte Ltd; Outstanding "SGD 992.98" | FR-018; BR-020; BR-022; DATA-004 |
+| AC-029 | Ethan có 7 payment, 3 payment còn nợ: PAY-00118 (655,40 SGD), PAY-00104 (200,00 SGD), PAY-00091 (137,58 SGD) | HQ Finance chọn bộ lọc Outstanding | bộ lọc hiển thị All (7) và Outstanding (3); bảng chỉ còn PAY-00118, PAY-00104, PAY-00091 | FR-021; BR-020 |
+| AC-030 | PAY-00104 gồm hoá đơn SW-TAM-2026-11-0071 (200,00 SGD, chưa thu) và SW-TAM-2026-11-0072 (655,40 SGD, đã thu đủ); hạn thanh toán của cả hai đã qua 12 ngày | HQ Finance xem dòng PAY-00104 | Total payable "SGD 855.40", Collected "SGD 655.40", Outstanding "SGD 200.00", Status Partially paid, "12 days overdue" | FR-021; BR-020 |
+| AC-031 | ADH-00019 là payment Ad hoc đã void | HQ Finance xem bảng Payments | dòng ADH-00019 có Type Ad hoc, Status Voided, Total payable "SGD 0.00" | FR-021; BR-020 |
+| AC-032 | Ethan có việc Refund failed (RF-0032, 45,00 SGD), GIRO deduction rejected (SW-TAM-2026-11-0071, 200,00 SGD, "OCBC · Insufficient funds") và 2 payment quá hạn PAY-00104, PAY-00091 | HQ Finance mở tab Finance và chọn View | thanh Action needed hiển thị "4 items to resolve"; hộp What needs doing có 4 việc theo ngày, mới nhất trước; Payment overdue có nút "View payment", Refund failed có nút "Open in Refunds", GIRO deduction rejected có nút "Open in GIRO accounts" | FR-019; BR-021 |
+| AC-033 | như AC-032 | HQ Finance chọn "View payment" ở việc Payment overdue của PAY-00091 | màn chi tiết PAY-00091 mở | FR-019 |
+| AC-034 | Ethan có tài khoản GIRO CDA OCBC 501-882-7788 (e-GIRO) và GIRO DBS 072-311-4021 (Paper form), cả hai Active | School Admin chọn nhóm GIRO and CDA accounts | nhóm hiển thị "GIRO and CDA accounts (2)"; dòng "OCBC · •••7788", CDA-2026-0144, e-GIRO, Active, Yes và dòng "DBS · •••4021", DDA-2025-0981, Paper form, Active, Yes | FR-023; BR-018; BR-023 |
+| AC-035 | Basic subsidy của Ethan hết hạn 30/06/2027; Additional subsidy hết hạn sau 18 ngày | người dùng chọn nhóm Subsidies | Additional subsidy có nhãn "Expires soon"; Basic subsidy không có nhãn | FR-024; BR-026 |
+| AC-036 | Ethan là công dân Singapore ở Centre Singapore; cài đặt Subsidy compliance alert: ngày cảnh báo 18, tối thiểu 4 ngày; ngày 20/10/2026 Ethan mới đi học 2 ngày trong tháng | HQ Finance mở tab Finance | đầu tab hiển thị cảnh báo trợ cấp với Days attended 2, Minimum days 4, Days left this month 12; trợ cấp và hoá đơn của Ethan không đổi | FR-020; BR-025 |
+| AC-037 | Ethan ở Centre Singapore có Staff child discount 50% và Second child discount 5%, cùng áp cho học phí | người dùng chọn nhóm Discounts | Staff child discount hiển thị Applied; Second child discount hiển thị Not applied kèm lý do "Only one discount applies to an invoice; the higher one is used." | FR-025; BR-027 |
+| AC-038 | cọc của Ethan là trường che với School Admin | School Admin mở tab Finance và chọn nhóm Deposit | Deposit held, Amount, Remaining hiển thị "SGD •••••" | FR-026; FR-027 |
+| AC-039 | payment schedule năm 2026 của Ethan có Fee 1.710,80 SGD và Discount 855,40 SGD mỗi tháng | HQ Finance mở tab Finance | Payment schedule hiển thị mỗi tháng từ Jan 2026 tới Dec 2026 một dòng, To pay "SGD 855.40" | FR-022 |
+| AC-040 | Adam thuộc Centre Malaysia, payment method Bank transfer | HQ Finance mở tab Finance | số tiền hiển thị bằng MYR; không có nhóm GIRO and CDA accounts và Subsidies | VAL-003; BR-017; BR-019 |
+| AC-041 | Chloe đã ghi danh, chưa có dữ liệu thanh toán | HQ Finance mở tab Finance của Chloe | hiển thị "No billing yet for this child." | FR-028 |
+| AC-042 | Teacher không có quyền xem Fees & Payments | Teacher mở hồ sơ Ethan | không có tab Finance | VAL-004 |
+| AC-043 | HQ Finance có quyền sửa trong Fees & Payments | HQ Finance mở tab Finance của Ethan | không có nút thêm, sửa, xóa ở mọi khối, kể cả Bill to, payment method, Subsidies | FR-029 |
 
 # 7. Thuật ngữ
 

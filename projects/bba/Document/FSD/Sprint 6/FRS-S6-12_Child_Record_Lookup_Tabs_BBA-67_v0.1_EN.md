@@ -31,7 +31,7 @@ The child record brings together what other modules record about a child, so tha
 | BBA-66 · 3.1.1.01 | Child record – Overview | Child record frame, header, Overview tab, permission to open the record. |
 | BBA-142 · 3.7.2.01 | Temporary withdrawal | Records the child's temporary withdrawal. The Enrolment tab shows the Temporary withdrawal status and the temporary withdrawal row; the Attendance tab has no rows for the days the child is temporarily withdrawn. |
 | BBA-137 – BBA-141 · 3.7.1.01 – 3.7.1.06 | Withdrawal | Records the withdrawal: last day, reason for leaving. The Enrolment tab shows the Withdrawn status and the withdrawal row; the child's enrichment classes end on the last day. |
-| BBA-143 · 3.7.2.03 | Graduation – mass mode | Records graduation. The Enrolment tab shows the Graduated status and the graduation row. |
+| BBA-143 · 3.7.2.03 | Graduation – mass mode | Records graduation. ==The Enrolment tab shows the Finished status and the graduation row.== |
 | BBA-74 · 3.2.1.02 | Temperature readings | Records the temperature readings of the day and the fever threshold. The Attendance tab shows the temperatures and the Temperature alert. |
 | BBA-149, BBA-150, BBA-151 · 4.4.1.03 – 4.4.1.05 | Handover photo, pickup verification, gate temperature entry | Check-in and check-out at the gate in the Attendance App: handover photo, choosing an approved pickup person, entering the temperature at check-in and check-out. The Attendance tab shows the check-in time, check-out time and temperature. |
 | BBA-77 · 3.2.1.07 | Attendance correction with reason | Edits and voids attendance records with a reason. The Attendance tab shows the data after the edit; voided records are not shown and do not count as attendance days. |
@@ -60,7 +60,7 @@ The child record brings together what other modules record about a child, so tha
 
 | **Tab** | **Function** | **Owning Module** | **User Story** |
 |---|---|---|---|
-| **Enrolment** | Enrolment information: one row per enrolment and per change, status Attending / Not attending; view only. | Enrolment; Joining & Leaving | US-001 |
+| **Enrolment** | Enrolment information: one row per enrolment and per change, ==status Not start / In process / Withdrawn / Temporary withdrawal / Finished==; view only. | Enrolment; Joining & Leaving | US-001 |
 | **Enrichment** | The child's enrichment classes: class, schedule, trainer, start date, end date, status; view only. | Learning › Enrichment | US-002 |
 | **Attendance** | Daily attendance: Present / Absent / On leave, check-in time, check-out time, temperature, Temperature alert, leave type; view only. | Daily Operations › Child attendance | US-003 |
 | **Finance** | Summary, items to resolve, payments, amount owed, payment schedule, GIRO / CDA, subsidies and subsidy alert, discounts, deposit; view only. | Fees & Payments | US-004 |
@@ -90,9 +90,9 @@ As a Teacher, I want to quickly see which Centre, class and programme the child 
 
 ### Functional Flow - Alternative
 
-1\. The child is enrolled but has not reached the start date: status Attending with the start date (FR-002; BR-001).
+1\. ==The child is enrolled but has not reached the start date: status Not start with the start date (FR-002; BR-001).==
 2\. Unborn child: the enrolment row shows the expected date of birth (FR-003).
-3\. The child has withdrawn or graduated: the tab still shows all rows; the newest row has the status Not attending (FR-002; BR-003; BR-004).
+3\. The child has withdrawn or graduated: the tab still shows all rows; ==the newest row has the status Withdrawn or Finished (FR-002; BR-003; BR-004).==
 4\. The child re-enrols after a withdrawal, Centre transfer or class transfer: the table gets a new row at the top; the old row stays unchanged (FR-002; BR-003).
 
 ### Functional Flow - Exceptions
@@ -103,10 +103,10 @@ As a Teacher, I want to quickly see which Centre, class and programme the child 
 
 | BR ID | Rule |
 |---|---|
-| BR-001 | The child has the status Attending as soon as the enrolment is confirmed, even before the start date; the start date is still shown. |
+| BR-001 | ==When the enrolment is confirmed but the start date has not been reached, the child has the status Not start; the start date is still shown.== |
 | BR-002 | Every change after enrolment (temporary withdrawal, withdrawal, Centre transfer, graduation) belongs to Joining & leaving; class transfers belong to Classes; the Enrolment tab only displays them. |
 | BR-003 | Each enrolment and each change after enrolment is a separate row; re-enrolment, Centre transfer and class transfer create a new row, the old row is not overwritten or deleted; withdrawn and graduated children remain viewable. |
-| BR-004 | Row status: Attending when the child is enrolled and attending the Centre (including before the start date); Not attending when the child is temporarily withdrawn, withdrawn or graduated. |
+| BR-004 | ==The child's status in the class is one of: Not start (enrolled, start date not reached); In process (attending); Withdrawn (withdrew); Temporary withdrawal (temporarily withdrawn); Finished (graduated).== |
 
 ### UI References
 
@@ -130,14 +130,16 @@ As a Teacher, I want to quickly see which Centre, class and programme the child 
 
 | AC ID | Given | When | Then | Related Rules |
 |---|---|---|---|---|
-| AC-001 | Ethan was enrolled at Small Wonder Tampines on 2025-11-24, start date 2026-01-05, N2 · Sunbeams, Full day | The Teacher opens the Enrolment tab | Enrolment information has 1 row with Centre, level, class, programme, the 2 dates, last day "—" and status Attending; no edit or start-case button | FR-001; FR-002; DATA-001 |
-| AC-002 | Chloe's enrolment was confirmed on 2026-11-11, start date 2027-01-04 | The Teacher opens the Enrolment tab on 2026-11-12 | Status Attending, start date 2027-01-04 | FR-002; BR-001 |
+| AC-001 | Ethan was enrolled at Small Wonder Tampines on 2025-11-24, start date 2026-01-05, N2 · Sunbeams, Full day | The Teacher opens the Enrolment tab | Enrolment information has 1 row with Centre, level, class, programme, the 2 dates, ==last day "—" and status In process; no edit or start-case button== | FR-001; FR-002; DATA-001 |
+| AC-002 | Chloe's enrolment was confirmed on 2026-11-11, start date 2027-01-04 | The Teacher opens the Enrolment tab on 2026-11-12 | ==Status Not start, start date 2027-01-04== | FR-002; BR-001 |
 | AC-003 | An unborn child, expected date of birth 2027-01-15, enrolled in infant care | The Teacher opens the Enrolment tab | The enrolment row shows the expected date of birth 2027-01-15 | FR-003 |
-| AC-004 | Mia Wong withdrew, last day 2026-06-30 | The Teacher opens Mia's Enrolment tab | The withdrawal row is at the top with last day 2026-06-30, the reason for leaving and status Not attending | FR-002; BR-003; BR-004 |
-| AC-005 | Ethan has the status Attending | The Teacher opens the Enrolment tab | No action to change the status or start a case on the tab | BR-002 |
+| AC-004 | Mia Wong withdrew, last day 2026-06-30 | The Teacher opens Mia's Enrolment tab | The withdrawal row is at the top with last day 2026-06-30, ==the reason for leaving and status Withdrawn== | FR-002; BR-003; BR-004 |
+| AC-005 | ==Ethan has the status In process== | The Teacher opens the Enrolment tab | No action to change the status or start a case on the tab | BR-002 |
 | AC-006 | Mia has a withdrawal row | The user selects that row | The related Joining & leaving screen opens | FR-004 |
-| AC-007 | Mia withdrew from Small Wonder Tampines, last day 2026-06-30, then re-enrolled at Small Wonder Punggol, start date 2026-09-01 | The Teacher opens Mia's Enrolment tab | Enrolment information has the Punggol row at the top with status Attending; the Tampines withdrawal row keeps last day 2026-06-30, the reason for leaving and status Not attending | FR-002; BR-003 |
-| AC-008 | Ethan is transferred from class N2 · Sunbeams to K1 · Sunflowers, effective date 2027-01-04 | The Teacher opens the Enrolment tab | Enrolment information has a new row at the top with class K1 · Sunflowers, start date 2027-01-04, status Attending; the N2 · Sunbeams row stays unchanged | FR-002; BR-002; BR-003 |
+| AC-007 | Mia withdrew from Small Wonder Tampines, last day 2026-06-30, then re-enrolled at Small Wonder Punggol, start date 2026-09-01 | The Teacher opens Mia's Enrolment tab | ==Enrolment information has the Punggol row at the top with status In process; the Tampines withdrawal row keeps last day 2026-06-30, the reason for leaving and status Withdrawn== | FR-002; BR-003 |
+| AC-008 | Ethan is transferred from class N2 · Sunbeams to K1 · Sunflowers, effective date 2027-01-04 | The Teacher opens the Enrolment tab | ==Enrolment information has a new row at the top with class K1 · Sunflowers, start date 2027-01-04, status In process; the N2 · Sunbeams row stays unchanged== | FR-002; BR-002; BR-003 |
+| AC-009 | ==Mia is temporarily withdrawn from 2026-11-02 to 2026-11-13== | ==The Teacher opens Mia's Enrolment tab on 2026-11-05== | ==The temporary withdrawal row is at the top with start date 2026-11-02 and status Temporary withdrawal== | ==FR-002; BR-004== |
+| AC-010 | ==Sophie Tan graduated, last day 2026-11-27== | ==The Teacher opens Sophie's Enrolment tab== | ==The graduation row is at the top with last day 2026-11-27 and status Finished== | ==FR-002; BR-004== |
 
 ## 6.2 BBA-67: US-002 - Enrichment tab: the child's enrichment classes
 
@@ -215,14 +217,14 @@ As a Teacher, I want to quickly see which enrichment classes the child has taken
 
 | AC ID | Given | When | Then | Related Rules |
 |---|---|---|---|---|
-| AC-009 | Ethan takes Mandarin Explorers (Tuesday 15:30–16:15) and Speech & Drama (Thursday 15:30–16:30) from 2026-07-01 | The Teacher opens the Enrichment tab | There are 2 rows, each with Class name, Programme, Schedule, Trainer, Start date 2026-07-01, End date "—", Status Active | FR-006; FR-007; FR-008; DATA-002 |
-| AC-010 | Ethan takes 2 enrichment classes | The Teacher views the Enrichment tab | No button to add, edit or remove the child from a class | FR-005; BR-006; BR-007 |
-| AC-011 | The Enrichment team removes Ethan from Little Chefs, End date 2026-06-30 | The Teacher selects Past | Little Chefs shows Status Left, End date 2026-06-30, "Removed from the class" | FR-007; FR-009; BR-008 |
-| AC-012 | The Art Explorers class is closed on 2026-12-18 while Ethan is taking it | The Teacher selects Past | Art Explorers shows Status Left, End date 2026-12-18, "Class closed" | FR-009; BR-010 |
-| AC-013 | Lucas withdraws from the Centre, last day 2026-10-31, while taking Speech & Drama | The Teacher opens the Enrichment tab after 2026-10-31 | Speech & Drama is under Past with End date 2026-10-31 and "Left the school" | FR-009; BR-009 |
-| AC-014 | The Teacher is viewing the Enrichment tab | Selects "Mandarin Explorers" | The Mandarin Explorers class details screen in Learning › Enrichment opens | FR-010 |
-| AC-015 | Adam has no enrichment | The Teacher opens the Enrichment tab | Shows "No enrichment programme for this child." | FR-011 |
-| AC-016 | An Enrichment Trainer teaches Speech & Drama; Adam is not in this class | The trainer searches for Adam | Adam's record cannot be opened | VAL-001; BR-005 |
+| AC-011 | Ethan takes Mandarin Explorers (Tuesday 15:30–16:15) and Speech & Drama (Thursday 15:30–16:30) from 2026-07-01 | The Teacher opens the Enrichment tab | There are 2 rows, each with Class name, Programme, Schedule, Trainer, Start date 2026-07-01, End date "—", Status Active | FR-006; FR-007; FR-008; DATA-002 |
+| AC-012 | Ethan takes 2 enrichment classes | The Teacher views the Enrichment tab | No button to add, edit or remove the child from a class | FR-005; BR-006; BR-007 |
+| AC-013 | The Enrichment team removes Ethan from Little Chefs, End date 2026-06-30 | The Teacher selects Past | Little Chefs shows Status Left, End date 2026-06-30, "Removed from the class" | FR-007; FR-009; BR-008 |
+| AC-014 | The Art Explorers class is closed on 2026-12-18 while Ethan is taking it | The Teacher selects Past | Art Explorers shows Status Left, End date 2026-12-18, "Class closed" | FR-009; BR-010 |
+| AC-015 | Lucas withdraws from the Centre, last day 2026-10-31, while taking Speech & Drama | The Teacher opens the Enrichment tab after 2026-10-31 | Speech & Drama is under Past with End date 2026-10-31 and "Left the school" | FR-009; BR-009 |
+| AC-016 | The Teacher is viewing the Enrichment tab | Selects "Mandarin Explorers" | The Mandarin Explorers class details screen in Learning › Enrichment opens | FR-010 |
+| AC-017 | Adam has no enrichment | The Teacher opens the Enrichment tab | Shows "No enrichment programme for this child." | FR-011 |
+| AC-018 | An Enrichment Trainer teaches Speech & Drama; Adam is not in this class | The trainer searches for Adam | Adam's record cannot be opened | VAL-001; BR-005 |
 
 ## 6.3 BBA-67: US-003 - Attendance tab: the child's attendance information
 
@@ -294,15 +296,15 @@ As a Teacher, I want to quickly see the child's attendance by day (present, abse
 
 | AC ID | Given | When | Then | Related Rules |
 |---|---|---|---|---|
-| AC-017 | Ethan was present on 29/11/2026: check-in 08:12, temperature 36.5 °C; check-out 17:20, temperature 36.7 °C | The Teacher opens Ethan's Attendance tab | The 29/11/2026 row has Status Present, Check-in 08:12, Temp-In 36.5 °C, Check-out 17:20, Temp-Out 36.7 °C, Leave "—"; no Child, Class or Centre columns | FR-013; BR-011; DATA-003 |
-| AC-018 | Today Ethan checked in at 08:05 with a temperature of 37.9 °C and has not checked out; fever threshold 37.5 °C | The Teacher opens the Attendance tab | The top of the tab shows the Temperature alert with today's date | FR-015; BR-012 |
-| AC-019 | Today Ethan checked in with a temperature of 36.6 °C; yesterday had a reading of 37.8 °C | The Teacher opens the Attendance tab | No Temperature alert | FR-015; BR-012 |
-| AC-020 | Mia is on Medical leave on 20 and 21/10/2026, request approved | The Teacher opens the Attendance tab | Both days have Status On leave, the Leave column shows Medical, the time and temperature columns show "—" | FR-014; BR-013 |
-| AC-021 | Ethan's 14/10/2026 record was voided because the wrong child was checked in, then re-created with check-in 10:25 | The Teacher opens the Attendance tab | There is only one 14/10/2026 row, Check-in 10:25 | BR-014 |
-| AC-022 | The Centre Director is viewing Ethan's Attendance tab | The Centre Director views the Attendance table | No edit or void button on the tab | FR-012; BR-014 |
-| AC-023 | Mia takes the enrichment class Art Explorers and was marked present in that class on 14/10/2026 | The Teacher opens the Attendance tab | No Art Explorers session in the table | FR-016; BR-015 |
-| AC-024 | Mia is temporarily withdrawn from 02/11/2026 to 13/11/2026 | The Teacher opens Mia's Attendance tab | No rows from 02/11/2026 to 13/11/2026 | BR-016 |
-| AC-025 | Chloe is enrolled, start date 04/01/2027, with no attendance record yet | The Teacher opens Chloe's Attendance tab | Shows "No attendance recorded yet." | FR-017; VAL-002 |
+| AC-019 | Ethan was present on 29/11/2026: check-in 08:12, temperature 36.5 °C; check-out 17:20, temperature 36.7 °C | The Teacher opens Ethan's Attendance tab | The 29/11/2026 row has Status Present, Check-in 08:12, Temp-In 36.5 °C, Check-out 17:20, Temp-Out 36.7 °C, Leave "—"; no Child, Class or Centre columns | FR-013; BR-011; DATA-003 |
+| AC-020 | Today Ethan checked in at 08:05 with a temperature of 37.9 °C and has not checked out; fever threshold 37.5 °C | The Teacher opens the Attendance tab | The top of the tab shows the Temperature alert with today's date | FR-015; BR-012 |
+| AC-021 | Today Ethan checked in with a temperature of 36.6 °C; yesterday had a reading of 37.8 °C | The Teacher opens the Attendance tab | No Temperature alert | FR-015; BR-012 |
+| AC-022 | Mia is on Medical leave on 20 and 21/10/2026, request approved | The Teacher opens the Attendance tab | Both days have Status On leave, the Leave column shows Medical, the time and temperature columns show "—" | FR-014; BR-013 |
+| AC-023 | Ethan's 14/10/2026 record was voided because the wrong child was checked in, then re-created with check-in 10:25 | The Teacher opens the Attendance tab | There is only one 14/10/2026 row, Check-in 10:25 | BR-014 |
+| AC-024 | The Centre Director is viewing Ethan's Attendance tab | The Centre Director views the Attendance table | No edit or void button on the tab | FR-012; BR-014 |
+| AC-025 | Mia takes the enrichment class Art Explorers and was marked present in that class on 14/10/2026 | The Teacher opens the Attendance tab | No Art Explorers session in the table | FR-016; BR-015 |
+| AC-026 | Mia is temporarily withdrawn from 02/11/2026 to 13/11/2026 | The Teacher opens Mia's Attendance tab | No rows from 02/11/2026 to 13/11/2026 | BR-016 |
+| AC-027 | Chloe is enrolled, start date 04/01/2027, with no attendance record yet | The Teacher opens Chloe's Attendance tab | Shows "No attendance recorded yet." | FR-017; VAL-002 |
 
 ## 6.4 BBA-67: US-004 - Finance tab: payments, amount owed, GIRO
 
@@ -394,22 +396,22 @@ As an HQ Finance user, I want to see in the child record how the family pays, th
 
 | AC ID | Given | When | Then | Related Rules |
 |---|---|---|---|---|
-| AC-026 | Ethan has payment method GIRO, Bill to Parent, Billing contact Serena Lim (mother), a deposit of SGD 1,180 with Small Wonder Preschools Pte Ltd, total owed SGD 992.98 | HQ Finance opens the Finance tab | How this family pays shows GIRO; Parent with Serena Lim and the relationship; "SGD 1,180.00" with Small Wonder Preschools Pte Ltd; Outstanding "SGD 992.98" | FR-018; BR-020; BR-022; DATA-004 |
-| AC-027 | Ethan has 7 payments, 3 with an amount owed: PAY-00118 (SGD 655.40), PAY-00104 (SGD 200.00), PAY-00091 (SGD 137.58) | HQ Finance selects the Outstanding filter | The filter shows All (7) and Outstanding (3); the table only keeps PAY-00118, PAY-00104, PAY-00091 | FR-021; BR-020 |
-| AC-028 | PAY-00104 contains invoice SW-TAM-2026-11-0071 (SGD 200.00, not collected) and SW-TAM-2026-11-0072 (SGD 655.40, fully collected); both are 12 days past the due date | HQ Finance views the PAY-00104 row | Total payable "SGD 855.40", Collected "SGD 655.40", Outstanding "SGD 200.00", Status Partially paid, "12 days overdue" | FR-021; BR-020 |
-| AC-029 | ADH-00019 is a voided Ad hoc payment | HQ Finance views the Payments table | The ADH-00019 row has Type Ad hoc, Status Voided, Total payable "SGD 0.00" | FR-021; BR-020 |
-| AC-030 | Ethan has the items Refund failed (RF-0032, SGD 45.00), GIRO deduction rejected (SW-TAM-2026-11-0071, SGD 200.00, "OCBC · Insufficient funds") and 2 overdue payments PAY-00104, PAY-00091 | HQ Finance opens the Finance tab and selects View | The Action needed bar shows "4 items to resolve"; the What needs doing dialog has 4 items by date, newest first; Payment overdue has the "View payment" button, Refund failed has the "Open in Refunds" button, GIRO deduction rejected has the "Open in GIRO accounts" button | FR-019; BR-021 |
-| AC-031 | As AC-030 | HQ Finance selects "View payment" on the Payment overdue item of PAY-00091 | The PAY-00091 details screen opens | FR-019 |
-| AC-032 | Ethan has a GIRO CDA account OCBC 501-882-7788 (e-GIRO) and a GIRO account DBS 072-311-4021 (Paper form), both Active | The School Admin selects the GIRO and CDA accounts group | The group shows "GIRO and CDA accounts (2)"; a row "OCBC · •••7788", CDA-2026-0144, e-GIRO, Active, Yes and a row "DBS · •••4021", DDA-2025-0981, Paper form, Active, Yes | FR-023; BR-018; BR-023 |
-| AC-033 | Ethan's Basic subsidy expires on 30/06/2027; the Additional subsidy expires in 18 days | The user selects the Subsidies group | The Additional subsidy has the "Expires soon" label; the Basic subsidy has no label | FR-024; BR-026 |
-| AC-034 | Ethan is a Singapore citizen at a Singapore Centre; Subsidy compliance alert settings: alert day 18, minimum 4 days; on 20/10/2026 Ethan has attended only 2 days in the month | HQ Finance opens the Finance tab | The top of the tab shows the subsidy alert with Days attended 2, Minimum days 4, Days left this month 12; Ethan's subsidies and invoices do not change | FR-020; BR-025 |
-| AC-035 | Ethan at a Singapore Centre has Staff child discount 50% and Second child discount 5%, both applying to school fees | The user selects the Discounts group | Staff child discount shows Applied; Second child discount shows Not applied with the reason "Only one discount applies to an invoice; the higher one is used." | FR-025; BR-027 |
-| AC-036 | Ethan's deposit is a masked field for the School Admin | The School Admin opens the Finance tab and selects the Deposit group | Deposit held, Amount, Remaining show "SGD •••••" | FR-026; FR-027 |
-| AC-037 | Ethan's 2026 payment schedule has Fee SGD 1,710.80 and Discount SGD 855.40 each month | HQ Finance opens the Finance tab | The Payment schedule shows one row per month from Jan 2026 to Dec 2026, To pay "SGD 855.40" | FR-022 |
-| AC-038 | Adam belongs to a Malaysia Centre, payment method Bank transfer | HQ Finance opens the Finance tab | Amounts are shown in MYR; no GIRO and CDA accounts or Subsidies groups | VAL-003; BR-017; BR-019 |
-| AC-039 | Chloe is enrolled with no billing data yet | HQ Finance opens Chloe's Finance tab | Shows "No billing yet for this child." | FR-028 |
-| AC-040 | The Teacher has no permission to view Fees & Payments | The Teacher opens Ethan's record | No Finance tab | VAL-004 |
-| AC-041 | HQ Finance has edit permission in Fees & Payments | HQ Finance opens Ethan's Finance tab | No add, edit or delete button in any block, including Bill to, payment method, Subsidies | FR-029 |
+| AC-028 | Ethan has payment method GIRO, Bill to Parent, Billing contact Serena Lim (mother), a deposit of SGD 1,180 with Small Wonder Preschools Pte Ltd, total owed SGD 992.98 | HQ Finance opens the Finance tab | How this family pays shows GIRO; Parent with Serena Lim and the relationship; "SGD 1,180.00" with Small Wonder Preschools Pte Ltd; Outstanding "SGD 992.98" | FR-018; BR-020; BR-022; DATA-004 |
+| AC-029 | Ethan has 7 payments, 3 with an amount owed: PAY-00118 (SGD 655.40), PAY-00104 (SGD 200.00), PAY-00091 (SGD 137.58) | HQ Finance selects the Outstanding filter | The filter shows All (7) and Outstanding (3); the table only keeps PAY-00118, PAY-00104, PAY-00091 | FR-021; BR-020 |
+| AC-030 | PAY-00104 contains invoice SW-TAM-2026-11-0071 (SGD 200.00, not collected) and SW-TAM-2026-11-0072 (SGD 655.40, fully collected); both are 12 days past the due date | HQ Finance views the PAY-00104 row | Total payable "SGD 855.40", Collected "SGD 655.40", Outstanding "SGD 200.00", Status Partially paid, "12 days overdue" | FR-021; BR-020 |
+| AC-031 | ADH-00019 is a voided Ad hoc payment | HQ Finance views the Payments table | The ADH-00019 row has Type Ad hoc, Status Voided, Total payable "SGD 0.00" | FR-021; BR-020 |
+| AC-032 | Ethan has the items Refund failed (RF-0032, SGD 45.00), GIRO deduction rejected (SW-TAM-2026-11-0071, SGD 200.00, "OCBC · Insufficient funds") and 2 overdue payments PAY-00104, PAY-00091 | HQ Finance opens the Finance tab and selects View | The Action needed bar shows "4 items to resolve"; the What needs doing dialog has 4 items by date, newest first; Payment overdue has the "View payment" button, Refund failed has the "Open in Refunds" button, GIRO deduction rejected has the "Open in GIRO accounts" button | FR-019; BR-021 |
+| AC-033 | As AC-032 | HQ Finance selects "View payment" on the Payment overdue item of PAY-00091 | The PAY-00091 details screen opens | FR-019 |
+| AC-034 | Ethan has a GIRO CDA account OCBC 501-882-7788 (e-GIRO) and a GIRO account DBS 072-311-4021 (Paper form), both Active | The School Admin selects the GIRO and CDA accounts group | The group shows "GIRO and CDA accounts (2)"; a row "OCBC · •••7788", CDA-2026-0144, e-GIRO, Active, Yes and a row "DBS · •••4021", DDA-2025-0981, Paper form, Active, Yes | FR-023; BR-018; BR-023 |
+| AC-035 | Ethan's Basic subsidy expires on 30/06/2027; the Additional subsidy expires in 18 days | The user selects the Subsidies group | The Additional subsidy has the "Expires soon" label; the Basic subsidy has no label | FR-024; BR-026 |
+| AC-036 | Ethan is a Singapore citizen at a Singapore Centre; Subsidy compliance alert settings: alert day 18, minimum 4 days; on 20/10/2026 Ethan has attended only 2 days in the month | HQ Finance opens the Finance tab | The top of the tab shows the subsidy alert with Days attended 2, Minimum days 4, Days left this month 12; Ethan's subsidies and invoices do not change | FR-020; BR-025 |
+| AC-037 | Ethan at a Singapore Centre has Staff child discount 50% and Second child discount 5%, both applying to school fees | The user selects the Discounts group | Staff child discount shows Applied; Second child discount shows Not applied with the reason "Only one discount applies to an invoice; the higher one is used." | FR-025; BR-027 |
+| AC-038 | Ethan's deposit is a masked field for the School Admin | The School Admin opens the Finance tab and selects the Deposit group | Deposit held, Amount, Remaining show "SGD •••••" | FR-026; FR-027 |
+| AC-039 | Ethan's 2026 payment schedule has Fee SGD 1,710.80 and Discount SGD 855.40 each month | HQ Finance opens the Finance tab | The Payment schedule shows one row per month from Jan 2026 to Dec 2026, To pay "SGD 855.40" | FR-022 |
+| AC-040 | Adam belongs to a Malaysia Centre, payment method Bank transfer | HQ Finance opens the Finance tab | Amounts are shown in MYR; no GIRO and CDA accounts or Subsidies groups | VAL-003; BR-017; BR-019 |
+| AC-041 | Chloe is enrolled with no billing data yet | HQ Finance opens Chloe's Finance tab | Shows "No billing yet for this child." | FR-028 |
+| AC-042 | The Teacher has no permission to view Fees & Payments | The Teacher opens Ethan's record | No Finance tab | VAL-004 |
+| AC-043 | HQ Finance has edit permission in Fees & Payments | HQ Finance opens Ethan's Finance tab | No add, edit or delete button in any block, including Bill to, payment method, Subsidies | FR-029 |
 
 # 7. Glossary
 

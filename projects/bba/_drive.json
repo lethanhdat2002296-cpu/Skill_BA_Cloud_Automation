@@ -556,13 +556,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "1QY0diZFphVaRbOzH61zoElv1m6wYwSoh",
-      "url": "https://drive.google.com/file/d/1QY0diZFphVaRbOzH61zoElv1m6wYwSoh/view",
+      "file_id": "17mE_bok9BOwc91qps1sKakNNiiQdNrmU",
+      "url": "https://drive.google.com/file/d/17mE_bok9BOwc91qps1sKakNNiiQdNrmU/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "68a2276ecc804b5140d8c9b7833c626aefa2e2764c2f5bc6ffdcfd45b3121e94",
-      "synced_at": "2026-12-22T05:01:17Z",
+      "source_sha256": "93fe7aa9dd04c1b52a6125d13e9de06559704bc1305eae34ccca1d1b3c3228c3",
+      "synced_at": "2026-12-22T05:07:03Z",
       "history": [
         {
           "at": "2026-12-21T05:16:50Z",
@@ -609,6 +609,11 @@
           "at": "2026-12-22T05:01:17Z",
           "file_id": "1QY0diZFphVaRbOzH61zoElv1m6wYwSoh",
           "note": "Bỏ phần còn sót của US-005; thay 1hWR1R (đã trash)"
+        },
+        {
+          "at": "2026-12-22T05:07:03Z",
+          "file_id": "17mE_bok9BOwc91qps1sKakNNiiQdNrmU",
+          "note": "US-001: 5 trạng thái trẻ trong lớp; thay 1QY0di (đã trash)"
         }
       ]
     },
@@ -975,18 +980,23 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-12_Child_Record_Lookup_Tabs_BBA-67_EN": {
-      "file_id": "1Ta-eHAOkjsZGt74SEx0XhS6zV3KWjEuo",
-      "url": "https://drive.google.com/file/d/1Ta-eHAOkjsZGt74SEx0XhS6zV3KWjEuo/view",
+      "file_id": "1UmTzm-a9o0hs3q5oVruDQWi7t85MWd_S",
+      "url": "https://drive.google.com/file/d/1UmTzm-a9o0hs3q5oVruDQWi7t85MWd_S/view",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[FRS-S6-12] Child Record Lookup Tabs - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "9de03159de7676b1c5111d87f4c8dc25e8d2e46dc8deab9db635fe874997e4f2",
-      "synced_at": "2026-12-22T05:01:27Z",
+      "source_sha256": "484ba37f88cef7ccef773eee298b59c5797e03e2783159c5962e0afc9a8b3bef",
+      "synced_at": "2026-12-22T05:07:03Z",
       "history": [
         {
           "at": "2026-12-22T05:01:27Z",
           "file_id": "1Ta-eHAOkjsZGt74SEx0XhS6zV3KWjEuo",
           "note": "Bản dịch tiếng Anh"
+        },
+        {
+          "at": "2026-12-22T05:07:03Z",
+          "file_id": "1UmTzm-a9o0hs3q5oVruDQWi7t85MWd_S",
+          "note": "US-001: 5 statuses; thay 1Ta-eH (đã trash)"
         }
       ]
     }
@@ -1498,6 +1508,16 @@
       "at": "2026-12-22T05:01:17Z",
       "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
       "note": "Bỏ phần còn sót của US-005"
+    },
+    {
+      "at": "2026-12-22T05:07:03Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
+      "note": "US-001: 5 trạng thái trẻ trong lớp"
+    },
+    {
+      "at": "2026-12-22T05:07:03Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Child_Record_Lookup_Tabs_BBA-67_EN",
+      "note": "US-001: 5 statuses"
     }
   ]
 }
