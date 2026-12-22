@@ -710,3 +710,11 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 ## Trả lời Q03–Q08 theo tài liệu hiện có (20/12/2026)
 - User gửi bảng câu hỏi Q03–Q08 (BBA-114 Started Rating; BBA-115 đổi thang khi đang chấm, Show to parents hồi tố; BBA-117 đổi ngày học kỳ sau Released, xóa lịch có kỳ Released, Monthly khi chưa có Term). Claude trả lời theo câu chữ tài liệu, ghi rõ chỗ chưa quy định; đối chiếu lại với bản mới nhất trên Drive (114 V0.4, 115, 117): khớp.
 - BBA-115 trên Drive có chỉnh sửa của BA (17/12): bỏ "(quản lý ở Administration › Organisation)" ở ngoài phạm vi (VI), bỏ câu "Brand và Centre lấy từ dữ liệu có sẵn trên SMS" ở BR-004 (VI, EN). Đã đồng bộ md trên git.
+
+## 22/12/2026 — BBA-149: lưu tên tài khoản user đang đăng nhập
+
+- Yêu cầu từ sếp: thay "tên nhân viên" bằng thông tin user đang đăng nhập thực hiện check-in/out, vì Attendance App có thể chỉ dùng một tài khoản chung. Chỉ sửa phần US của BBA-149.
+- Đã sửa (VI highlight, EN không highlight): BR-002, DATA-001, AC-005. Theo yêu cầu BA, ghi rõ "tên tài khoản user đang đăng nhập".
+- Chưa sửa: bản gộp Gate (BBA-149/150/151) còn nội dung cũ ở BR-002, DATA-001, AC-005.
+- Đã kiểm (không sửa): BBA-148 hiện chỉ gửi thông báo khi tạo mới, sửa không gửi (ngược yêu cầu sếp); chưa tìm thấy mẫu thông báo BBA-78. "Ghi chú từ nhà" nằm ở HISUINTERN-570 (Teacher App, khối "From the family").
+- Drive: thay bản VI và EN BBA-149 (xoá bản cũ, up bản mới cùng tên, cùng thư mục).

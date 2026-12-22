@@ -76,7 +76,7 @@ As a gate staff member, I want to take a photo of the child with the person drop
 | BR ID | Rule |
 |---|---|
 | BR-001 | Each check-in or check-out stores one handover photo and the time it was done. |
-| BR-002 | The name of the staff member who did it is not shown on the Parents App. The system still stores who recorded it in the attendance record. |
+| BR-002 | The system stores the account name of the logged-in user who performs the check-in or check-out in the attendance record, not the staff member's name, because the Attendance App may use only one shared account. The Parents App does not show who performed it. |
 | BR-003 | Parents can only see the handover photos of their own children. |
 | BR-004 | Once saved, the staff member cannot edit or delete the attendance record or its photo. If a record needs to be cancelled, the staff member sends a cancellation request with a reason through the attendance void function. |
 
@@ -105,7 +105,7 @@ As a gate staff member, I want to take a photo of the child with the person drop
 
 | ID | Requirement |
 |---|---|
-| DATA-001 | The system saves the handover photo with the matching attendance record. The record includes the child, date, attendance type (check-in or check-out), time and who did it. How long photos are kept is still to be confirmed under OQ-01. |
+| DATA-001 | The system saves the handover photo with the matching attendance record. The record includes the child, date, attendance type (check-in or check-out), time and the account name of the logged-in user who performed the check-in or check-out. How long photos are kept is still to be confirmed under OQ-01. |
 
 #### Acceptance Criteria
 
@@ -115,7 +115,7 @@ As a gate staff member, I want to take a photo of the child with the person drop
 | AC-002 | The staff member has taken a photo but it is blurred. | The staff member retakes the photo and saves. | The check-in record stores the new photo. | FR-002;BR-001 |
 | AC-003 | Emma was checked out at 17:30 with a handover photo. | Emma's mother opens Attendance on the Parents App. | Emma's mother sees Emma's check-out handover photo. Parents can only see photos of their own children. | FR-003;FR-004;BR-003;DATA-001 |
 | AC-004 | Emma's check-in record has been saved. | The staff member wants to replace the handover photo. | The saved photo and record cannot be edited or deleted. The staff member sends a cancellation request with a reason. | BR-004 |
-| AC-005 | The staff member has checked Emma in. | Emma's mother views the check-in on the Parents App. | The Parents App does not show the name of the staff member who did it. The attendance record in the system still stores who did it. | BR-002 |
+| AC-005 | The staff member checks Emma in using the Centre's shared account. | Emma's mother views the check-in on the Parents App. | The Parents App does not show who performed it. The attendance record stores the name of the shared account that was logged in at check-in. | BR-002 |
 
 ## 7. Appendices
 
