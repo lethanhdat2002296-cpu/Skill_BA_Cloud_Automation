@@ -90,7 +90,7 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh tải ảnh của bà
 |---|---|
 | BR-001 | Cài đặt web chỉ đặt ở cấp country hoặc centre. Lưu khi chỉ chọn country: giá trị áp cho mọi centre của country đó. Lưu khi chọn centre: giá trị chỉ áp cho các centre đã chọn. |
 | BR-002 | Khi bật, phụ huynh tải được ảnh của bài đăng có ngày đăng từ ngày bật trở đi; bài đăng trước ngày bật không tải được. Khi tắt, phụ huynh không tải được ảnh của mọi bài đăng. |
-| BR-003 | ==Khi xóa, hệ thống hỏi xác nhận trước. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo mặc định của hệ thống: không cho tải ảnh. Lịch sử ghi lại lần xóa này.== |
+| BR-003 | Khi xóa, hệ thống hỏi xác nhận trước. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo mặc định của hệ thống: không cho tải ảnh. Lịch sử ghi lại lần xóa này. |
 | BR-004 | Mỗi lần đổi cài đặt web được ghi lịch sử gồm cài đặt, country / centre, giá trị cũ, giá trị mới, người đổi và thời điểm. Lịch sử chỉ xem, không sửa, không xoá. |
 | BR-005 | Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có. |
 
@@ -164,7 +164,7 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 1\. HQ Admin chỉ chọn country, không chọn centre. Hệ thống áp giá trị cho mọi centre của country đó (FR-006, BR-001).
 2\. Phụ huynh mở bài đăng có ngày đăng từ ngày bật trở đi khi cài đặt của centre đang bật. Parents App hiển thị nút thích (BR-006).
 3\. Phụ huynh mở bài đăng có ngày đăng trước ngày bật, hoặc cài đặt của centre đang tắt. Parents App không hiển thị nút thích (BR-006).
-4\. ==HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-008, BR-007, BR-004).==
+4\. HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-008, BR-007, BR-004).
 5\. HQ Admin chọn Huỷ ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-008).
 
 ### Functional Flow - Exceptions
@@ -177,7 +177,7 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 | BR ID | Quy tắc |
 |---|---|
 | BR-006 | Khi bật, phụ huynh thích được bài đăng có ngày đăng từ ngày bật trở đi; bài đăng trước ngày bật không hiển thị nút thích. Khi tắt, mọi bài đăng không hiển thị nút thích. Bật lại sau khi tắt: ngày bật là ngày bật lại. Phạm vi áp dụng theo BR-001; lịch sử theo BR-004. |
-| BR-007 | ==Khi xóa, hệ thống hỏi xác nhận trước. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo mặc định của hệ thống: không cho thích bài đăng. Lịch sử ghi lại lần xóa này.== |
+| BR-007 | Khi xóa, hệ thống hỏi xác nhận trước. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo mặc định của hệ thống: không cho thích bài đăng. Lịch sử ghi lại lần xóa này. |
 | BR-008 | Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có. |
 
 ### UI References
@@ -194,13 +194,13 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 | Centre | Chọn nhiều | Không | Trống | VAL-001; BR-001 | Centre của country đã chọn. Để trống thì áp cho mọi centre của country. |
 | Cho phép thích bài đăng | Công tắc | — | Bật | BR-006 | Bật thì áp cho bài đăng từ ngày bật; tắt thì áp cho mọi bài đăng. |
 | Lịch sử | Nút | — | — | FR-007; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
-| Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | ==FR-008; BR-007; VAL-002== | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá.   |
+| Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-008; BR-007; VAL-002 | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá.   |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-002 | ==Lưu cài đặt Cho phép thích bài đăng theo centre: giá trị, ngày bật, người đổi, thời điểm. Lưu lượt thích: bài đăng, phụ huynh, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-007). Ghi lịch sử theo BR-004.== |
+| DATA-002 | Lưu cài đặt Cho phép thích bài đăng theo centre: giá trị, ngày bật, người đổi, thời điểm. Lưu lượt thích: bài đăng, phụ huynh, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-007). Ghi lịch sử theo BR-004. |
 
 ### Acceptance Criteria
 
@@ -209,7 +209,7 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 | AC-010 | Country Singapore có centre C1, C2, C3. | HQ Admin chọn Singapore, không chọn centre, bật Cho phép thích bài đăng và lưu. | C1, C2, C3 hiển thị Bật; lịch sử có dòng thay đổi của từng centre. | FR-005; FR-006; FR-007; BR-001; BR-004; DATA-002 |
 | AC-011 | C1 bật ngày 21/12/2026. C1 có bài đăng ngày 20/12 và 22/12. | Phụ huynh của C1 mở hai bài đăng ngày 22/12. | Bài 22/12 có nút thích; bài 20/12 không có. | FR-006; BR-006 |
 | AC-012 | Như AC-011; ngày 25/12/2026 C1 tắt. | Phụ huynh của C1 mở bài 22/12 ngày 26/12. | Bài 22/12 không có nút thích. | BR-006 |
-| AC-013 | C1 có Cho phép thích bài đăng = Bật do HQ Admin đặt. | HQ Admin chọn xóa ở dòng C1 và xác nhận. | Dòng C1 không còn trong danh sách; mọi bài đăng của C1 không có nút thích; lịch sử có dòng Xóa của C1. | ==FR-008; BR-007; BR-004; DATA-002== |
+| AC-013 | C1 có Cho phép thích bài đăng = Bật do HQ Admin đặt. | HQ Admin chọn xóa ở dòng C1 và xác nhận. | Dòng C1 không còn trong danh sách; mọi bài đăng của C1 không có nút thích; lịch sử có dòng Xóa của C1. | FR-008; BR-007; BR-004; DATA-002 |
 
 ## 6.3 BBA-180: US-003 - Cài đặt thời hạn hiệu lực link
 
@@ -240,7 +240,7 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 1\. Người nhận mở link đã hết hạn. Hệ thống hiển thị “Link đã hết hạn.” (FR-011, BR-010).
 2\. HQ Admin đổi thời hạn. Link đã chia sẻ giữ thời điểm hết hạn cũ; link chia sẻ sau thời điểm lưu dùng thời hạn mới (FR-010, BR-011).
 3\. HQ Admin mở lịch sử. Hệ thống hiển thị các lần thay đổi, mới nhất trước (FR-012, BR-004).
-4\. ==HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử; link đã chia sẻ giữ thời điểm hết hạn đã ghi (FR-013, BR-013, BR-004, BR-011).==
+4\. HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử; link đã chia sẻ giữ thời điểm hết hạn đã ghi (FR-013, BR-013, BR-004, BR-011).
 5\. HQ Admin chọn Huỷ ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-013).
 
 ### Functional Flow - Exceptions
@@ -257,7 +257,7 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | BR-010 | Thời hạn bắt đầu tính khi nhà trường chia sẻ link tới phụ huynh hoặc giáo viên. Thời điểm hết hạn bằng thời điểm chia sẻ cộng thời hạn của centre sở hữu nội dung tại thời điểm chia sẻ. Mỗi lần chia sẻ tạo một link mới với thời điểm hết hạn riêng. Từ thời điểm hết hạn, link không mở được. |
 | BR-011 | Đổi thời hạn chỉ áp cho link chia sẻ sau thời điểm lưu; link đã chia sẻ giữ thời điểm hết hạn đã ghi. |
 | BR-012 | Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có. |
-| BR-013 | ==Khi xóa, hệ thống hỏi xác nhận trước. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo mặc định của hệ thống: thời hạn hiệu lực link 7 ngày. Lịch sử ghi lại lần xóa này.== |
+| BR-013 | Khi xóa, hệ thống hỏi xác nhận trước. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo mặc định của hệ thống: thời hạn hiệu lực link 7 ngày. Lịch sử ghi lại lần xóa này. |
 
 ### Validation Rules
 
@@ -280,13 +280,13 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | Thời hạn hiệu lực | Ô nhập số | Có | 7 | VAL-003; BR-009 | — |
 | Đơn vị | Chọn | Có | Ngày | BR-009 | Giờ hoặc Ngày. |
 | Lịch sử | Nút | — | — | FR-012; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
-| Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | ==FR-013; BR-013; VAL-002== | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá.   |
+| Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-013; BR-013; VAL-002 | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá.   |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-003 | ==Lưu thời hạn hiệu lực link theo centre: giá trị, đơn vị, người đổi, thời điểm; khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-013); ghi lịch sử theo BR-004. Với mỗi link: nội dung, loại link, centre, người chia sẻ, người nhận, thời điểm chia sẻ, thời điểm hết hạn.== |
+| DATA-003 | Lưu thời hạn hiệu lực link theo centre: giá trị, đơn vị, người đổi, thời điểm; khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-013); ghi lịch sử theo BR-004. Với mỗi link: nội dung, loại link, centre, người chia sẻ, người nhận, thời điểm chia sẻ, thời điểm hết hạn. |
 
 ### Acceptance Criteria
 
@@ -295,7 +295,7 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | AC-014 | Thời hạn của C1 là 48 Giờ. | Nhân viên C1 chia sẻ link tải về cho phụ huynh lúc 09:00 ngày 21/12/2026; người nhận mở link lúc 08:00 ngày 23/12, rồi lúc 09:01 ngày 23/12. | Lần mở lúc 08:00 mở được nội dung; lần mở lúc 09:01 hiển thị “Link đã hết hạn.” | FR-011; BR-009; BR-010; DATA-003 |
 | AC-015 | Thời hạn của C1 là 7 Ngày. Nhân viên C1 chia sẻ link A lúc 10:00 ngày 01/01/2027. | HQ Admin đổi thời hạn của C1 thành 3 Ngày lúc 09:00 ngày 02/01/2027; nhân viên chia sẻ link B lúc 10:00 cùng ngày. | Link A hết hạn lúc 10:00 ngày 08/01/2027; link B hết hạn lúc 10:00 ngày 05/01/2027. C1 hiển thị 3 Ngày; lịch sử có dòng: giá trị cũ 7 Ngày, giá trị mới 3 Ngày. | FR-009; FR-010; FR-012; BR-004; BR-010; BR-011 |
 | AC-016 | HQ Admin đang sửa thời hạn của C1. | Nhập 0 và lưu. | Không lưu; hiển thị “Nhập số lớn hơn 0.” | VAL-003 |
-| AC-017 | Thời hạn của C1 là 48 Giờ do HQ Admin đặt. Nhân viên C1 chia sẻ link A lúc 09:00 ngày 21/12/2026. | HQ Admin xóa cài đặt của C1 lúc 10:00 cùng ngày; nhân viên chia sẻ link B lúc 11:00. | Dòng C1 không còn trong danh sách; link A hết hạn lúc 09:00 ngày 23/12/2026; link B hết hạn lúc 11:00 ngày 28/12/2026. | ==FR-013; BR-013; BR-011; DATA-003== |
+| AC-017 | Thời hạn của C1 là 48 Giờ do HQ Admin đặt. Nhân viên C1 chia sẻ link A lúc 09:00 ngày 21/12/2026. | HQ Admin xóa cài đặt của C1 lúc 10:00 cùng ngày; nhân viên chia sẻ link B lúc 11:00. | Dòng C1 không còn trong danh sách; link A hết hạn lúc 09:00 ngày 23/12/2026; link B hết hạn lúc 11:00 ngày 28/12/2026. | FR-013; BR-013; BR-011; DATA-003 |
 
 ## 6.4 BBA-180: US-004 - Cho phép sử dụng hình ảnh của trẻ
 

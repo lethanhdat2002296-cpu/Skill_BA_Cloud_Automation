@@ -937,6 +937,55 @@
           "note": "Tạo: API 2 luồng EMS ↔ web tự đặt lịch"
         }
       ]
+    },
+    "FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_EN": {
+      "file_id": "18brPcW3Le1v2eMBLQrLMrAtLb_P8Elwz",
+      "url": "https://drive.google.com/file/d/12RjssDqPGfXwG9sreJi4ymFdSfp9x20R/view",
+      "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
+      "title": "[FRS-S6-08] Communication and Media Sharing Settings - BBA-180_v0.1.docx",
+      "version": "",
+      "source_sha256": "8fb29165edf9e22f886eccd219d446988f46a87790988548e955e250e5da55ce",
+      "synced_at": "2026-12-22T03:50:01Z",
+      "history": [
+        {
+          "at": "2026-12-21T04:40:56Z",
+          "file_id": "1SvXGClMbVmU2bYAvNEAZBeHZzm7EHWgk",
+          "note": "bản dịch tiếng Anh, dịch trên Word VI của user (04:38, giữ định dạng)"
+        },
+        {
+          "at": "2026-12-21T04:42:45Z",
+          "file_id": "1sEV2YDqgkDFhQN_PShWyqju5kdYnscM4",
+          "replaced": "1SvXGClMbVmU2bYAvNEAZBeHZzm7EHWgk (thùng rác)",
+          "note": "ngày bìa và bảng phiên bản = 20/12/2026 (user)"
+        },
+        {
+          "at": "2026-12-21T06:51:56Z",
+          "file_id": "1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8",
+          "replaced": "1sEV2YDqgkDFhQN_PShWyqju5kdYnscM4 (thùng rác)",
+          "note": "theo sếp: bỏ màn Children & families › Pickup; web chỉ còn tab Relationship (dùng chung, vai trò + trạng thái duyệt, không lịch sử) và My Approvals; bỏ xuất theo lớp"
+        },
+        {
+          "at": "2026-12-21T07:28:18Z",
+          "file_id": "1aSfGMsbA1S9bfB1_opCv3L6YmOW5i-6t",
+          "note": "Gộp US-006 vào US-004 (tab Relationship + duyệt yêu cầu); thay 1sgRgb (đã trash)"
+        },
+        {
+          "at": "2026-12-21T07:36:38Z",
+          "file_id": "1sgRgb2pUC1h6-WrsmPbvnBAaQpO35rs8",
+          "note": "User khôi phục bản cũ 1sgRgb, bỏ bản gộp US-006 (1aSfGM đã trash); git về theo bản cũ"
+        },
+        {
+          "at": "2026-12-21T10:33:47Z",
+          "file_id": "1cqoG7SZDMT28ro7be2smN61jnwAzf5b0",
+          "note": "Relationship type when adding pickup persons on web; mobile fixed Authorised pickup; thay 1sgRgb (đã trash)"
+        },
+        {
+          "at": "2026-12-21T13:55:09Z",
+          "file_id": "18brPcW3Le1v2eMBLQrLMrAtLb_P8Elwz",
+          "note": "EN theo bản VI user sửa 13:01: bỏ bôi vàng, tách BR-017 thành dòng; thay 1cqoG7 (đã trash)"
+        }
+      ],
+      "id": "12RjssDqPGfXwG9sreJi4ymFdSfp9x20R"
     }
   },
   "folders_used": {
