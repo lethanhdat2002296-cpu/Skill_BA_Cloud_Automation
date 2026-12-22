@@ -668,13 +668,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182": {
-      "file_id": "1hoQ7YNQ0P6crWV7xh6sQBtLnIPKC0Ljf",
-      "url": "https://drive.google.com/file/d/1hoQ7YNQ0P6crWV7xh6sQBtLnIPKC0Ljf/view",
+      "file_id": "1QcMgo-LwTfLDaxe8zTqL5SjoVlBPWb2o",
+      "url": "https://drive.google.com/file/d/1QcMgo-LwTfLDaxe8zTqL5SjoVlBPWb2o/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-05] Ủy quyền đón trẻ - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
-      "source_sha256": "7ca0b574ef86c6243f5146638fffb2f9bb5a93443e2f3d8f6c809fb657d4a61f",
-      "synced_at": "2026-12-21T10:33:47Z",
+      "source_sha256": "e941856166cb4e5dbb6aa2e284f2dc0150e0e9442027eac46cb1158cd847ff89",
+      "synced_at": "2026-12-22T07:15:47Z",
       "history": [
         {
           "at": "2026-12-19T03:30:12Z",
@@ -725,6 +725,11 @@
           "at": "2026-12-21T10:33:47Z",
           "file_id": "1hoQ7YNQ0P6crWV7xh6sQBtLnIPKC0Ljf",
           "note": "Thêm loại quan hệ khi tạo người đón trên web; mobile cố định Authorised pickup; thay 1-C5ac (đã trash)"
+        },
+        {
+          "at": "2026-12-22T07:15:47Z",
+          "file_id": "1QcMgo-LwTfLDaxe8zTqL5SjoVlBPWb2o",
+          "note": "Thêm người đón: chọn Contact có sẵn hoặc tạo mới; thay 1hoQ7Y (đã trash)"
         }
       ]
     },
@@ -895,13 +900,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN": {
-      "file_id": "18brPcW3Le1v2eMBLQrLMrAtLb_P8Elwz",
-      "url": "https://drive.google.com/file/d/18brPcW3Le1v2eMBLQrLMrAtLb_P8Elwz/view",
+      "file_id": "1fRwIAHIYcrmdCBqX9VApT6wffXyhY78H",
+      "url": "https://drive.google.com/file/d/1fRwIAHIYcrmdCBqX9VApT6wffXyhY78H/view",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[FRS-S6-05] Authorised Pickup - BBA-181_BBA-169_BBA-182_v0.1.docx",
       "version": "",
-      "source_sha256": "b5063a5a975f86b577c488f5e8683842e9daa0071c07d7d8b9a404bcf8ed4f19",
-      "synced_at": "2026-12-21T13:55:09Z",
+      "source_sha256": "dae15c34fe1533cc2e0887c53bde760981df61fed5172bb0aaeac61a34e6b8e7",
+      "synced_at": "2026-12-22T07:15:47Z",
       "history": [
         {
           "at": "2026-12-21T04:40:56Z",
@@ -939,6 +944,11 @@
           "at": "2026-12-21T13:55:09Z",
           "file_id": "18brPcW3Le1v2eMBLQrLMrAtLb_P8Elwz",
           "note": "EN theo bản VI user sửa 13:01: bỏ bôi vàng, tách BR-017 thành dòng; thay 1cqoG7 (đã trash)"
+        },
+        {
+          "at": "2026-12-22T07:15:47Z",
+          "file_id": "1fRwIAHIYcrmdCBqX9VApT6wffXyhY78H",
+          "note": "Add pickup: select or create Contact; thay 18brPc (đã trash)"
         }
       ]
     },
@@ -1558,6 +1568,16 @@
       "at": "2026-12-22T05:28:27Z",
       "file": "FSD/Sprint 6/FRS-S6-12_Child_Record_Lookup_Tabs_BBA-67_EN",
       "note": "US-001 per CRUD Class"
+    },
+    {
+      "at": "2026-12-22T07:15:47Z",
+      "file": "FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182",
+      "note": "Thêm người đón: chọn Contact có sẵn hoặc tạo mới"
+    },
+    {
+      "at": "2026-12-22T07:15:47Z",
+      "file": "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN",
+      "note": "Add pickup: select or create Contact"
     }
   ]
 }

@@ -32,6 +32,8 @@ The document has two parts: Parents App (sections 6.1 to 6.3) and SMS web (secti
 |---|---|---|
 | BBA-181 · 4.1.4.01 | Authorised pickup – create request | Prerequisite for BBA-169 and BBA-182 (completed before BA starts the dependent items). |
 | BBA-169 · 3.1.2.01 | Authorised pickup – approve / reject parent request | Prerequisite for BBA-182. |
+| CRUD Contact | ==Contact management== | ==A pickup person is a Contact. Adding a pickup person on SMS web selects an existing Contact or creates a new Contact; a new Contact is checked for duplicates per that document.== |
+| CRUD Relationship | ==Relationship management== | ==A pickup person is a Parent/guardian or Authorised pickup Relationship between the child and a Contact. Source: created on SMS web or received as a parent request from the Parents App.== |
 
 # 4. Actors, Roles and Access
 
@@ -356,21 +358,21 @@ As a Centre Director or School Admin, I want to add, edit and delete pickup pers
 | FR ID | Functional Requirement |
 |---|---|
 | FR-013 | The system shall allow adding, editing and deleting pickup persons on the Relationship tab of the child profile. |
-| FR-014 | The system shall allow adding a pickup person for one child with relationship type, relationship, full name, ID number, phone number and photo. |
+| FR-014 | ==The system shall allow adding a pickup person for one child: select an existing Contact from the Contact list or create a new Contact (full name, ID number, phone number, photo), then select the relationship type and relationship.== |
 | FR-015 | The system shall allow editing pickup person information, including adding a photo. |
 | FR-016 | The system shall send the request to delete a pickup person to the parent in the Parents App, allow the parent to confirm or reject it, and delete only when the parent confirms. |
 
 ### Functional Flow - Main
 
 1\. The Centre Director opens child profile › Relationship and selects Add pickup person (FR-014, FR-013).
-2\. The child being viewed is preselected; the Centre Director selects the relationship type and relationship, enters the full name, ID number and phone number; uploads a photo if available (FR-014, BR-014, BR-016, BR-017).
+2\. The child being viewed is preselected; ==the Centre Director selects an existing Contact from the Contact list or creates a new Contact (enters the full name, ID number and phone number; uploads a photo if available), then selects the relationship type and relationship (FR-014, BR-014, BR-016, BR-017, BR-019).==
 3\. The Centre Director saves. The system validates the data, saves the pickup person with Approved status, adds them to the list teachers use and the check-out selection list, and records history with source SMS web (FR-014, BR-014, BR-015, BR-008, VAL-003).
 
 ### Functional Flow - Alternative
 
 1\. Add a photo later. The Centre Director opens a pickup person without a photo, selects Edit, uploads a photo and saves. The system stores the photo and records history (FR-015, BR-016, BR-018).
 2\. Edit information. The Centre Director selects Edit on a Pending or Approved pickup person, changes the information and saves. The status stays the same; history records the old and new values (FR-015, BR-014, BR-018).
-3\. Delete. The Centre Director selects Delete on a Pending or Approved pickup person and confirms. The system records the deletion request, sends a notification to the parent and shows a label awaiting parent confirmation; the pickup person keeps the current status until the parent decides. If the parent confirms, the pickup person changes to Removed and leaves the teacher list and the check-out selection list immediately; if the parent rejects, the pickup person stays unchanged (FR-016, BR-014, BR-019).
+3\. Delete. The Centre Director selects Delete on a Pending or Approved pickup person and confirms. The system records the deletion request, sends a notification to the parent and shows a label awaiting parent confirmation; the pickup person keeps the current status until the parent decides. If the parent confirms, the pickup person changes to Removed and leaves the teacher list and the check-out selection list immediately; if the parent rejects, the pickup person stays unchanged (FR-016, BR-014, BR-020).
 
 ### Functional Flow - Exceptions
 
@@ -382,11 +384,12 @@ As a Centre Director or School Admin, I want to add, edit and delete pickup pers
 | BR ID | Rule |
 |---|---|
 | BR-014 | The Centre Director and School Admin of the centre add, edit and delete pickup persons on the parents' behalf when parents cannot do it themselves in the Parents App. Every action is recorded in history: action, performed by, time, source SMS web; edits also record the old and new values. |
-| BR-015 | A pickup person added by the Centre Director or School Admin is Approved immediately, without the approval step, and appears in the list teachers use and the check-out selection list (BR-020). Consent to the terms is not required. |
+| BR-015 | A pickup person added by the Centre Director or School Admin is Approved immediately, without the approval step, and appears in the list teachers use and the check-out selection list (BR-021). Consent to the terms is not required. |
 | BR-016 | Adding on SMS web requires the child, relationship type, relationship, full name, ID number and phone number. The photo is optional; users add the photo later with the edit function. A pickup person without a photo shows the label "No photo" in the pickup person list and on the teacher's pickup screen. |
 | BR-017 | The relationship type when adding on SMS web is Parent/guardian or Authorised pickup. The relationship is selected by type: - Parent/guardian has Mother, Father, Legal Guardian, MSF Foster Parent, Head, Children Home, Any Other Caregiver; - Authorised pickup has Grandparent, Sibling, Uncle, Aunt, Cousin, Helper, Others. Parent/guardian also has a Role group (Primary contact, Emergency contact, Billing contact, Pickup); several roles can be selected, Emergency contact and Pickup are selected by default; a Parent/guardian can pick up the child when they have the Pickup role. Authorised pickup has no Role. |
 | BR-018 | Editing does not change the pickup person's status. A deleted person can be re-added with a new add action. |
-| BR-019 | Deleting a pickup person on SMS web by the Centre Director or School Admin requires parent confirmation in the Parents App. Until confirmed, the pickup person keeps the current status; an Approved person can still be selected at check-out. If the parent confirms, the pickup person changes to Removed; if the parent rejects, the pickup person stays unchanged. The Centre Director and School Admin are notified of the result. |
+| BR-019 | ==A pickup person is a Contact, linked to the child by a Parent/guardian or Authorised pickup Relationship. When adding on SMS web, the user selects an existing Contact from the Contact list or creates a new Contact; a new Contact is checked for duplicates per CRUD Contact.== |
+| BR-020 | Deleting a pickup person on SMS web by the Centre Director or School Admin requires parent confirmation in the Parents App. Until confirmed, the pickup person keeps the current status; an Approved person can still be selected at check-out. If the parent confirms, the pickup person changes to Removed; if the parent rejects, the pickup person stays unchanged. The Centre Director and School Admin are notified of the result. |
 
 ### Validation Rules
 
@@ -406,6 +409,7 @@ As a Centre Director or School Admin, I want to add, edit and delete pickup pers
 |---|---|---|---|---|---|
 | Add pickup person | Button | — | — | FR-014 | Opens the add pickup person form. |
 | Child | Display | Yes | The child being viewed | — | The child of the open profile. |
+| Contact | ==Select / Create new== | ==Yes== | ==Empty== | ==BR-019== | ==Select an existing Contact from the Contact list, or select Create new Contact to enter the photo, full name, ID number and phone number.== |
 | Relationship type | Select | Yes | Empty | VAL-003, BR-017 | Parent/guardian or Authorised pickup; changing the type changes the Relationship list. |
 | Photo | Upload photo | No | Empty | BR-016 | Face photo of the pickup person; if left empty, the label "No photo" is shown. |
 | Full name | Text | Yes | Empty | VAL-003 | — |
@@ -415,14 +419,14 @@ As a Centre Director or School Admin, I want to add, edit and delete pickup pers
 | Phone number | Phone | Yes | Empty | VAL-003 | — |
 | Save | Button | — | — | BR-015, VAL-003 | New: saves as Approved. Edit: keeps the status. |
 | Edit | Button | — | Shown for Pending and Approved | FR-015 | Opens the form with the current information. |
-| Delete | Button + confirmation dialog | — | Shown for Pending and Approved without a pending deletion request | FR-016, BR-019 | "Are you sure you want to delete pickup person <name>? The pickup person is deleted only when the parent confirms." Delete / Cancel. |
-| Deletion request from the centre (Parents App) | Label + Confirm / Reject buttons | — | Shown when the centre has a pending request to delete a pickup person | FR-016, BR-019 | Confirm: the pickup person changes to Removed. Reject: stays unchanged. |
+| Delete | Button + confirmation dialog | — | Shown for Pending and Approved without a pending deletion request | FR-016, BR-020 | "Are you sure you want to delete pickup person <name>? The pickup person is deleted only when the parent confirms." Delete / Cancel. |
+| Deletion request from the centre (Parents App) | Label + Confirm / Reject buttons | — | Shown when the centre has a pending request to delete a pickup person | FR-016, BR-020 | Confirm: the pickup person changes to Removed. Reject: stays unchanged. |
 
 ### Data and Audit
 
 | ID | Requirement |
 |---|---|
-| DATA-005 | Store pickup persons added on SMS web: child, photo if any, relationship type, relationship, role (for Parent/guardian), full name, ID type and number (in full), phone number, Approved status, source SMS web, created by, time. Record history for each add, edit (old and new values), deletion request sent and the parent's confirmation result per DATA-006. |
+| DATA-005 | Store pickup persons added on SMS web: child, ==Contact (existing or newly created)==, photo if any, relationship type, relationship, role (for Parent/guardian), full name, ID type and number (in full), phone number, Approved status, source SMS web, created by, time. Record history for each add, edit (old and new values), deletion request sent and the parent's confirmation result per DATA-006. |
 
 ### Acceptance Criteria
 
@@ -433,11 +437,12 @@ As a Centre Director or School Admin, I want to add, edit and delete pickup pers
 | AC-026 | The Centre Director is adding a pickup person for Emma. | Leaves Phone number empty and saves. | Not saved; an error is shown under Phone number. | VAL-003 |
 | AC-027 | The Centre Director is adding a pickup person for Emma. | Selects the relationship type Parent/guardian, then changes it to Authorised pickup. | With Parent/guardian: the Relationship list has Mother, Father, Legal Guardian, MSF Foster Parent, Head, Children Home, Any Other Caregiver; the Role group is shown with Emergency contact and Pickup preselected. With Authorised pickup: the list has Grandparent, Sibling, Uncle, Aunt, Cousin, Helper, Others; there is no Role group. | FR-014, BR-017 |
 | AC-028 | Mrs Lim is Approved, phone number 91234567. | The School Admin changes the phone number to 98765432 and saves. | Mrs Lim remains Approved with the new number; the system stores the old value 91234567, the new value 98765432, the editor and the time. | FR-015, BR-014, BR-018 |
-| AC-029 | Mrs Lim is Approved for Emma. | The Centre Director selects delete for Mrs Lim and confirms. | Mrs Lim remains Approved with the label awaiting parent confirmation of deletion and can still be selected at check-out; the parent receives the deletion request notification; history records the deletion request. | FR-016, BR-019, DATA-005 |
+| AC-029 | Mrs Lim is Approved for Emma. | The Centre Director selects delete for Mrs Lim and confirms. | Mrs Lim remains Approved with the label awaiting parent confirmation of deletion and can still be selected at check-out; the parent receives the deletion request notification; history records the deletion request. | FR-016, BR-020, DATA-005 |
 | AC-030 | Mrs Lim (NRIC S1234567A) is Approved for Emma. | The Centre Director adds a new pickup person for Emma with NRIC S1234567A. | Not saved; "This person is already in the child's pickup person list." is shown. | BR-008, VAL-003 |
 | AC-031 | The Centre Director opens Emma's profile › Relationship. | Selects Add pickup person, enters all information and saves. | Child Emma is preselected; the pickup person is saved as Approved and shown on Emma's Relationship tab. | FR-013, BR-015 |
-| AC-032 | The Centre Director sent a request to delete Mrs Lim (Approved) for Emma. | The parent opens the notification and selects Confirm. | Mrs Lim changes to Removed; Mrs Lim cannot be selected at check-out; the Centre Director and School Admin receive a notification. | FR-016, BR-019, DATA-005 |
-| AC-033 | As AC-032. | The parent selects Reject. | Mrs Lim remains Approved and can still be selected at check-out; the Centre Director and School Admin receive a notification that the parent rejected. | FR-016, BR-019 |
+| AC-032 | The Centre Director sent a request to delete Mrs Lim (Approved) for Emma. | The parent opens the notification and selects Confirm. | Mrs Lim changes to Removed; Mrs Lim cannot be selected at check-out; the Centre Director and School Admin receive a notification. | FR-016, BR-020, DATA-005 |
+| AC-033 | ==Mr Wong already has a Contact in the system.== | ==The Centre Director adds a pickup person for Emma, selects Mr Wong's Contact from the Contact list, selects relationship type Authorised pickup, relationship Uncle and saves.== | ==Mr Wong is an Approved pickup person for Emma; no new Contact is created.== | ==FR-014, BR-019== |
+| AC-034 | As AC-032. | The parent selects Reject. | Mrs Lim remains Approved and can still be selected at check-out; the Centre Director and School Admin receive a notification that the parent rejected. | FR-016, BR-020 |
 
 ## 6.6 BBA-169: US-006 - SMS web: Relationship tab of the child profile
 
@@ -454,7 +459,7 @@ As a Centre Director, I want to view all of the child's relationships with their
 
 ### Functional Flow - Main
 
-1\. The user opens child profile › Relationship. The system displays the child's relationships with full name, role and approval status; pickup persons have a photo (FR-017, BR-021).
+1\. The user opens child profile › Relationship. The system displays the child's relationships with full name, role and approval status; pickup persons have a photo (FR-017, BR-022).
 
 
 ### Functional Flow - Alternative
@@ -469,8 +474,8 @@ As a Centre Director, I want to view all of the child's relationships with their
 
 | BR ID | Rule |
 |---|---|
-| BR-020 | Only Approved persons appear in the list teachers use; Pending and Removed are never shown to teachers. Check-out only selects persons from the Approved list. |
-| BR-021 | The Relationship tab is a screen shared by all of the child's relationships; a pickup person is one type of relationship. The tab only shows the role and the approval status if any, and has no change history; the system still stores the history (DATA-006). |
+| BR-021 | Only Approved persons appear in the list teachers use; Pending and Removed are never shown to teachers. Check-out only selects persons from the Approved list. |
+| BR-022 | The Relationship tab is a screen shared by all of the child's relationships; a pickup person is one type of relationship. The tab only shows the role and the approval status if any, and has no change history; the system still stores the history (DATA-006). |
 
 ### UI References
 
@@ -482,7 +487,7 @@ As a Centre Director, I want to view all of the child's relationships with their
 
 | Field / Component | Type | Required | Default / State | Validation | Behaviour |
 |---|---|---|---|---|---|
-| Relationship list | Table | — | All of the child's relationships | FR-017, BR-021 | Full name, role, approval status if any, pickup person photo, label awaiting parent confirmation of deletion; Pending rows have Approve / Reject. Teachers only see Approved pickup persons (BR-020). |
+| Relationship list | Table | — | All of the child's relationships | FR-017, BR-022 | Full name, role, approval status if any, pickup person photo, label awaiting parent confirmation of deletion; Pending rows have Approve / Reject. Teachers only see Approved pickup persons (BR-021). |
 
 ### Data and Audit
 
@@ -494,9 +499,9 @@ As a Centre Director, I want to view all of the child's relationships with their
 
 | AC ID | Given | When | Then | Related Rules |
 |---|---|---|---|---|
-| AC-034 | Emma has Mrs Lim Approved, Mr Tan Pending. | A teacher opens Emma's profile › Relationship. | Only Mrs Lim is shown, with her photo. | FR-017, BR-020 |
-| AC-035 | Emma has her father (parent), Mrs Lim (pickup person, Approved), Mr Tan (pickup person, Pending). | The Centre Director opens Emma's profile › Relationship. | 3 rows with roles and approval statuses; Mr Tan's row has Approve / Reject; the tab has no change history. | FR-017, BR-021 |
-| AC-036 | Emma has Mrs Lim Approved, Mr Tan Pending. | A teacher opens Emma's pickup screen at check-out. | Only Mrs Lim is shown with her photo and can be selected. | FR-018, BR-020 |
+| AC-035 | Emma has Mrs Lim Approved, Mr Tan Pending. | A teacher opens Emma's profile › Relationship. | Only Mrs Lim is shown, with her photo. | FR-017, BR-021 |
+| AC-036 | Emma has her father (parent), Mrs Lim (pickup person, Approved), Mr Tan (pickup person, Pending). | The Centre Director opens Emma's profile › Relationship. | 3 rows with roles and approval statuses; Mr Tan's row has Approve / Reject; the tab has no change history. | FR-017, BR-022 |
+| AC-037 | Emma has Mrs Lim Approved, Mr Tan Pending. | A teacher opens Emma's pickup screen at check-out. | Only Mrs Lim is shown with her photo and can be selected. | FR-018, BR-021 |
 
 # 7. Glossary
 
@@ -506,11 +511,12 @@ As a Centre Director, I want to view all of the child's relationships with their
 | Pending / Approved / Rejected / Removed | Awaiting approval / Approved / Rejected / Removed. |
 | Bulk approve | Approving several Pending requests in one action. |
 | NRIC/FIN, MyKad | Singapore and Malaysia identity documents; displayed masked to the last 4 characters. |
+| Contact | ==A contact person in the system holding shared personal information; a pickup person is a Contact linked to the child by a Relationship.== |
 | Add on the parents' behalf | The Centre Director or School Admin adds, edits and deletes pickup persons on SMS web when parents cannot do it themselves in the Parents App (BR-014). |
 | Source | Where the pickup person was created: Parents App or SMS web; recorded in history. |
 | My Approvals | Approval screen on SMS web; Pending pickup requests are approved or rejected here. |
 | Relationship tab | Tab on the child profile shared by all of the child's relationships (including pickup persons): shows roles and approval statuses; allows approving requests and adding, editing and deleting pickup persons; has no history. |
-| Deletion request | A request the Centre Director or School Admin creates when deleting a pickup person on SMS web; takes effect only when the parent confirms (BR-019). |
+| Deletion request | A request the Centre Director or School Admin creates when deleting a pickup person on SMS web; takes effect only when the parent confirms (BR-020). |
 
 # 8. Appendix
 
