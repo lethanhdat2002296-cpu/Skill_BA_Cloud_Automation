@@ -76,7 +76,7 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh tải ảnh của bà
 1\. HQ Admin chỉ chọn country, không chọn centre. Hệ thống áp giá trị cho mọi centre của country đó (FR-002, BR-001).
 2\. Phụ huynh mở bài đăng có ngày đăng từ ngày bật trở đi khi cài đặt của centre đang bật. Parents App hiển thị chức năng tải ảnh (BR-002).
 3\. Phụ huynh mở bài đăng có ngày đăng trước ngày bật, hoặc cài đặt của centre đang tắt. Parents App không hiển thị chức năng tải ảnh (BR-002).
-4\. HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn, đưa centre về giá trị mặc định và ghi lịch sử (FR-004, BR-003, BR-004).
+4\. ==HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-004, BR-003, BR-004).==
 5\. HQ Admin chọn Huỷ ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-004).
 
 ### Functional Flow - Exceptions
@@ -90,10 +90,9 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh tải ảnh của bà
 |---|---|
 | BR-001 | Cài đặt web chỉ đặt ở cấp country hoặc centre. Lưu khi chỉ chọn country: giá trị áp cho mọi centre của country đó. Lưu khi chọn centre: giá trị chỉ áp cho các centre đã chọn. |
 | BR-002 | Khi bật, phụ huynh tải được ảnh của bài đăng có ngày đăng từ ngày bật trở đi; bài đăng trước ngày bật không tải được. Khi tắt, phụ huynh không tải được ảnh của mọi bài đăng. |
-| BR-003 | Chỉ xóa được cài đặt do người dùng đặt cho centre; dòng có người đặt là System không có chức năng Xoá. xóa một hoặc nhiều dòng cần xác nhận. Sau khi xoá, centre dùng giá trị mặc định của hệ thống (Phụ lục 8.1) và hiển thị người đặt là System: Cho phép tải ảnh và Cho phép thích bài đăng là Bật, áp cho mọi bài đăng; Thời hạn hiệu lực link là 7 Ngày. Thao tác xóa được ghi lịch sử theo BR-004 với giá trị mới là giá trị mặc định. |
+| BR-003 | ==Khi xóa, hệ thống hỏi xác nhận trước. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo mặc định của hệ thống: không cho tải ảnh, không cho thích bài đăng, thời hạn hiệu lực link 7 ngày. Lịch sử ghi lại lần xóa này.== |
 | BR-004 | Mỗi lần đổi cài đặt web được ghi lịch sử gồm cài đặt, country / centre, giá trị cũ, giá trị mới, người đổi và thời điểm. Lịch sử chỉ xem, không sửa, không xoá. |
-| BR-005 | ==Đã thiết lập cho tất cả cơ sở. Không thể thêm cài đặt riêng cho từng cơ sở khi quốc gia đã có cài đặt chung.== |
-| BR-006 | ==Đã thiết lập cho từng cơ sở. Không thể thêm cài đặt chung khi quốc gia đã có ít nhất một cơ sở được thiết lập riêng. Nếu cơ sở đã có cài đặt, hệ thống sẽ cập nhật cài đặt hiện có.== |
+| BR-005 | ==Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có.== |
 
 ### Validation Rules
 
@@ -116,7 +115,7 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh tải ảnh của bà
 | Centre | Chọn nhiều | Không | Trống | VAL-001; BR-001 | Centre của country đã chọn. Để trống thì áp cho mọi centre của country. |
 | Cho phép tải ảnh | Công tắc | — | Bật | BR-002 | Bật thì áp cho bài đăng từ ngày bật; tắt thì áp cho mọi bài đăng. |
 | Lịch sử | Nút | — | — | FR-003; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
-| Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | Ẩn với dòng có người đặt System | FR-004; BR-003; VAL-002 | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá. |
+|  Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-004; BR-003; VAL-002 | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá.  |
 
 ### Data and Audit
 
@@ -134,10 +133,9 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh tải ảnh của bà
 | AC-004 | Như AC-003; ngày 25/12/2026 C1 tắt. | Phụ huynh của C1 mở bài 21/12 và 22/12 ngày 26/12. | Không bài nào có chức năng tải ảnh. | BR-002 |
 | AC-005 | HQ Admin chưa chọn country. | Lưu cài đặt. | Không lưu; hiển thị lỗi dưới trường Country / Centre. | VAL-001 |
 | AC-006 | Cài đặt của C1 đã đổi 2 lần. | Mở lịch sử. | Hiển thị 2 dòng, mới nhất trước; không có nút sửa, xoá. | FR-003; BR-004 |
-| AC-007 | C1 có Cho phép tải ảnh = Tắt do HQ Admin đặt. | HQ Admin chọn xóa ở dòng C1 và xác nhận. | Dòng C1 hiển thị Bật, người đặt System; phụ huynh của C1 tải được ảnh của mọi bài đăng; lịch sử có dòng Xoá: giá trị cũ Tắt, giá trị mới Bật. | FR-004; BR-003; BR-004; DATA-001 |
-| AC-008 | C1, C2 có cài đặt do HQ Admin đặt. | HQ Admin chọn dòng C1, C2, chọn xóa rồi chọn Huỷ; sau đó chọn xóa lại và xác nhận. | Lần chọn Huỷ: không xoá. Lần xác nhận: C1, C2 về giá trị mặc định, người đặt System. | FR-004; BR-003 |
-| AC-009 | C3 có người đặt là System. | HQ Admin mở menu của dòng C3. | Menu không có Xoá. | BR-003 |
-| AC-010 | Centre Director của C1 không được cấp quyền cài đặt cấp centre. | Chọn xóa ở dòng C1 và xác nhận. | Không xoá; hiển thị “Bạn không có quyền xóa cài đặt của centre này.” | VAL-002 |
+|  AC-007 | ==C1 có Cho phép tải ảnh = Bật do HQ Admin đặt.== | HQ Admin chọn xóa ở dòng C1 và xác nhận. | ==Dòng C1 không còn trong danh sách; phụ huynh của C1 không tải được ảnh của mọi bài đăng; lịch sử có dòng Xóa của C1.== | FR-004; BR-003; BR-004; DATA-001  |
+|  AC-008 | C1, C2 có cài đặt do HQ Admin đặt. | HQ Admin chọn dòng C1, C2, chọn xóa rồi chọn Huỷ; sau đó chọn xóa lại và xác nhận. | ==Lần chọn Huỷ: không xoá. Lần xác nhận: dòng C1, C2 không còn trong danh sách.== | FR-004; BR-003  |
+| AC-009 | Centre Director của C1 không được cấp quyền cài đặt cấp centre. | Chọn xóa ở dòng C1 và xác nhận. | Không xoá; hiển thị “Bạn không có quyền xóa cài đặt của centre này.” | VAL-002 |
 
 ## 6.2 BBA-180: US-002 - Cài đặt cho phép thích bài đăng
 
@@ -158,15 +156,15 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 
 1\. HQ Admin mở Settings › Communication › Cho phép thích bài đăng. Hệ thống hiển thị giá trị của từng centre (FR-005).
 2\. HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin bật / tắt công tắc và lưu (FR-006, BR-001).
-3\. Hệ thống lưu giá trị cho các centre áp dụng; với giá trị Bật, ghi ngày bật là ngày lưu. Hệ thống ghi lịch sử (FR-006, BR-004, BR-007).
+3\. Hệ thống lưu giá trị cho các centre áp dụng; với giá trị Bật, ghi ngày bật là ngày lưu. Hệ thống ghi lịch sử (FR-006, BR-004, BR-006).
 4\. HQ Admin mở lịch sử. Hệ thống hiển thị các lần thay đổi, mới nhất trước (FR-007, BR-004).
 
 ### Functional Flow - Alternative
 
 1\. HQ Admin chỉ chọn country, không chọn centre. Hệ thống áp giá trị cho mọi centre của country đó (FR-006, BR-001).
-2\. Phụ huynh mở bài đăng có ngày đăng từ ngày bật trở đi khi cài đặt của centre đang bật. Parents App hiển thị nút thích (BR-007).
-3\. Phụ huynh mở bài đăng có ngày đăng trước ngày bật, hoặc cài đặt của centre đang tắt. Parents App không hiển thị nút thích (BR-007).
-4\. HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn, đưa centre về giá trị mặc định và ghi lịch sử (FR-008, BR-003, BR-004).
+2\. Phụ huynh mở bài đăng có ngày đăng từ ngày bật trở đi khi cài đặt của centre đang bật. Parents App hiển thị nút thích (BR-006).
+3\. Phụ huynh mở bài đăng có ngày đăng trước ngày bật, hoặc cài đặt của centre đang tắt. Parents App không hiển thị nút thích (BR-006).
+4\. ==HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-008, BR-003, BR-004).==
 5\. HQ Admin chọn Huỷ ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-008).
 
 ### Functional Flow - Exceptions
@@ -178,9 +176,8 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-007 | Khi bật, phụ huynh thích được bài đăng có ngày đăng từ ngày bật trở đi; bài đăng trước ngày bật không hiển thị nút thích. Khi tắt, mọi bài đăng không hiển thị nút thích. Bật lại sau khi tắt: ngày bật là ngày bật lại. Phạm vi áp dụng theo BR-001; lịch sử theo BR-004. |
-| BR-008 | ==Đã thiết lập cho tất cả cơ sở. Không thể thêm cài đặt riêng cho từng cơ sở khi quốc gia đã có cài đặt chung.== |
-| BR-009 | ==Đã thiết lập cho từng cơ sở. Không thể thêm cài đặt chung khi quốc gia đã có ít nhất một cơ sở được thiết lập riêng. Nếu cơ sở đã có cài đặt, hệ thống sẽ cập nhật cài đặt hiện có.== |
+| BR-006 | Khi bật, phụ huynh thích được bài đăng có ngày đăng từ ngày bật trở đi; bài đăng trước ngày bật không hiển thị nút thích. Khi tắt, mọi bài đăng không hiển thị nút thích. Bật lại sau khi tắt: ngày bật là ngày bật lại. Phạm vi áp dụng theo BR-001; lịch sử theo BR-004. |
+| BR-007 | ==Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có.== |
 
 ### UI References
 
@@ -194,9 +191,9 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 |---|---|---|---|---|---|
 | Country | Chọn | Có | — | VAL-001; BR-001 | Chỉ country trong phạm vi người dùng. |
 | Centre | Chọn nhiều | Không | Trống | VAL-001; BR-001 | Centre của country đã chọn. Để trống thì áp cho mọi centre của country. |
-| Cho phép thích bài đăng | Công tắc | — | Bật | BR-007 | Bật thì áp cho bài đăng từ ngày bật; tắt thì áp cho mọi bài đăng. |
+| Cho phép thích bài đăng | Công tắc | — | Bật | BR-006 | Bật thì áp cho bài đăng từ ngày bật; tắt thì áp cho mọi bài đăng. |
 | Lịch sử | Nút | — | — | FR-007; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
-| Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | Ẩn với dòng có người đặt System | FR-008; BR-003; VAL-002 | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá. |
+|  Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-008; BR-003; VAL-002 | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá.  |
 
 ### Data and Audit
 
@@ -208,10 +205,10 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-011 | Country Singapore có centre C1, C2, C3. | HQ Admin chọn Singapore, không chọn centre, bật Cho phép thích bài đăng và lưu. | C1, C2, C3 hiển thị Bật; lịch sử có dòng thay đổi của từng centre. | FR-005; FR-006; FR-007; BR-001; BR-004; DATA-002 |
-| AC-012 | C1 bật ngày 21/12/2026. C1 có bài đăng ngày 20/12 và 22/12. | Phụ huynh của C1 mở hai bài đăng ngày 22/12. | Bài 22/12 có nút thích; bài 20/12 không có. | FR-006; BR-007 |
-| AC-013 | Như AC-012; ngày 25/12/2026 C1 tắt. | Phụ huynh của C1 mở bài 22/12 ngày 26/12. | Bài 22/12 không có nút thích. | BR-007 |
-| AC-014 | C1 có Cho phép thích bài đăng = Tắt do HQ Admin đặt. | HQ Admin chọn xóa ở dòng C1 và xác nhận. | Dòng C1 hiển thị Bật, người đặt System; mọi bài đăng của C1 có nút thích; lịch sử có dòng Xoá. | FR-008; BR-003; BR-004; DATA-002 |
+| AC-010 | Country Singapore có centre C1, C2, C3. | HQ Admin chọn Singapore, không chọn centre, bật Cho phép thích bài đăng và lưu. | C1, C2, C3 hiển thị Bật; lịch sử có dòng thay đổi của từng centre. | FR-005; FR-006; FR-007; BR-001; BR-004; DATA-002 |
+| AC-011 | C1 bật ngày 21/12/2026. C1 có bài đăng ngày 20/12 và 22/12. | Phụ huynh của C1 mở hai bài đăng ngày 22/12. | Bài 22/12 có nút thích; bài 20/12 không có. | FR-006; BR-006 |
+| AC-012 | Như AC-011; ngày 25/12/2026 C1 tắt. | Phụ huynh của C1 mở bài 22/12 ngày 26/12. | Bài 22/12 không có nút thích. | BR-006 |
+|  AC-013 | ==C1 có Cho phép thích bài đăng = Bật do HQ Admin đặt.== | HQ Admin chọn xóa ở dòng C1 và xác nhận. | ==Dòng C1 không còn trong danh sách; mọi bài đăng của C1 không có nút thích; lịch sử có dòng Xóa của C1.== | FR-008; BR-003; BR-004; DATA-002  |
 
 ## 6.3 BBA-180: US-003 - Cài đặt thời hạn hiệu lực link
 
@@ -232,17 +229,17 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 ### Functional Flow - Main
 
 1\. HQ Admin mở Settings › Communication › Thời hạn hiệu lực link. Hệ thống hiển thị giá trị của từng centre (FR-009).
-2\. HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin nhập số, chọn đơn vị Giờ hoặc Ngày và lưu (FR-010, BR-001, BR-010).
+2\. HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin nhập số, chọn đơn vị Giờ hoặc Ngày và lưu (FR-010, BR-001, BR-008).
 3\. Hệ thống lưu giá trị cho các centre áp dụng và ghi lịch sử (FR-010, BR-004).
-4\. Nhân viên centre chia sẻ link tới phụ huynh hoặc giáo viên. Hệ thống tạo link và ghi thời điểm hết hạn bằng thời điểm chia sẻ cộng thời hạn đang đặt của centre (FR-011, BR-011).
-5\. Người nhận mở link còn hạn. Hệ thống mở nội dung của link (FR-011, BR-011).
+4\. Nhân viên centre chia sẻ link tới phụ huynh hoặc giáo viên. Hệ thống tạo link và ghi thời điểm hết hạn bằng thời điểm chia sẻ cộng thời hạn đang đặt của centre (FR-011, BR-009).
+5\. Người nhận mở link còn hạn. Hệ thống mở nội dung của link (FR-011, BR-009).
 
 ### Functional Flow - Alternative
 
-1\. Người nhận mở link đã hết hạn. Hệ thống hiển thị “Link đã hết hạn.” (FR-011, BR-011).
-2\. HQ Admin đổi thời hạn. Link đã chia sẻ giữ thời điểm hết hạn cũ; link chia sẻ sau thời điểm lưu dùng thời hạn mới (FR-010, BR-012).
+1\. Người nhận mở link đã hết hạn. Hệ thống hiển thị “Link đã hết hạn.” (FR-011, BR-009).
+2\. HQ Admin đổi thời hạn. Link đã chia sẻ giữ thời điểm hết hạn cũ; link chia sẻ sau thời điểm lưu dùng thời hạn mới (FR-010, BR-010).
 3\. HQ Admin mở lịch sử. Hệ thống hiển thị các lần thay đổi, mới nhất trước (FR-012, BR-004).
-4\. HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn, đưa centre về giá trị mặc định và ghi lịch sử; link đã chia sẻ giữ thời điểm hết hạn đã ghi (FR-013, BR-003, BR-004, BR-012).
+4\. ==HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử; link đã chia sẻ giữ thời điểm hết hạn đã ghi (FR-013, BR-003, BR-004, BR-010).==
 5\. HQ Admin chọn Huỷ ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-013).
 
 ### Functional Flow - Exceptions
@@ -255,11 +252,10 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-010 | Thời hạn hiệu lực link nhập theo số giờ hoặc số ngày; người cấu hình chọn đơn vị. Thời hạn áp cho mọi link nhà trường chia sẻ: link tải về, link bài đăng và các link chia sẻ khác. |
-| BR-011 | Thời hạn bắt đầu tính khi nhà trường chia sẻ link tới phụ huynh hoặc giáo viên. Thời điểm hết hạn bằng thời điểm chia sẻ cộng thời hạn của centre sở hữu nội dung tại thời điểm chia sẻ. Mỗi lần chia sẻ tạo một link mới với thời điểm hết hạn riêng. Từ thời điểm hết hạn, link không mở được. |
-| BR-012 | Đổi thời hạn chỉ áp cho link chia sẻ sau thời điểm lưu; link đã chia sẻ giữ thời điểm hết hạn đã ghi. |
-| BR-013 | ==Đã thiết lập cho tất cả cơ sở. Không thể thêm cài đặt riêng cho từng cơ sở khi quốc gia đã có cài đặt chung.== |
-| BR-014 | ==Đã thiết lập cho từng cơ sở. Không thể thêm cài đặt chung khi quốc gia đã có ít nhất một cơ sở được thiết lập riêng. Nếu cơ sở đã có cài đặt, hệ thống sẽ cập nhật cài đặt hiện có.== |
+| BR-008 | Thời hạn hiệu lực link nhập theo số giờ hoặc số ngày; người cấu hình chọn đơn vị. Thời hạn áp cho mọi link nhà trường chia sẻ: link tải về, link bài đăng và các link chia sẻ khác. |
+| BR-009 | Thời hạn bắt đầu tính khi nhà trường chia sẻ link tới phụ huynh hoặc giáo viên. Thời điểm hết hạn bằng thời điểm chia sẻ cộng thời hạn của centre sở hữu nội dung tại thời điểm chia sẻ. Mỗi lần chia sẻ tạo một link mới với thời điểm hết hạn riêng. Từ thời điểm hết hạn, link không mở được. |
+| BR-010 | Đổi thời hạn chỉ áp cho link chia sẻ sau thời điểm lưu; link đã chia sẻ giữ thời điểm hết hạn đã ghi. |
+| BR-011 | ==Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có.== |
 
 ### Validation Rules
 
@@ -279,10 +275,10 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 |---|---|---|---|---|---|
 | Country | Chọn | Có | — | VAL-001; BR-001 | Chỉ country trong phạm vi người dùng. |
 | Centre | Chọn nhiều | Không | Trống | VAL-001; BR-001 | Centre của country đã chọn. Để trống thì áp cho mọi centre của country. |
-| Thời hạn hiệu lực | Ô nhập số | Có | 7 | VAL-003; BR-010 | — |
-| Đơn vị | Chọn | Có | Ngày | BR-010 | Giờ hoặc Ngày. |
+| Thời hạn hiệu lực | Ô nhập số | Có | 7 | VAL-003; BR-008 | — |
+| Đơn vị | Chọn | Có | Ngày | BR-008 | Giờ hoặc Ngày. |
 | Lịch sử | Nút | — | — | FR-012; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
-| Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | Ẩn với dòng có người đặt System | FR-013; BR-003; VAL-002 | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá. |
+|  Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-013; BR-003; VAL-002 | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá.  |
 
 ### Data and Audit
 
@@ -294,10 +290,10 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-015 | Thời hạn của C1 là 48 Giờ. | Nhân viên C1 chia sẻ link tải về cho phụ huynh lúc 09:00 ngày 21/12/2026; người nhận mở link lúc 08:00 ngày 23/12, rồi lúc 09:01 ngày 23/12. | Lần mở lúc 08:00 mở được nội dung; lần mở lúc 09:01 hiển thị “Link đã hết hạn.” | FR-011; BR-010; BR-011; DATA-003 |
-| AC-016 | Thời hạn của C1 là 7 Ngày. Nhân viên C1 chia sẻ link A lúc 10:00 ngày 01/01/2027. | HQ Admin đổi thời hạn của C1 thành 3 Ngày lúc 09:00 ngày 02/01/2027; nhân viên chia sẻ link B lúc 10:00 cùng ngày. | Link A hết hạn lúc 10:00 ngày 08/01/2027; link B hết hạn lúc 10:00 ngày 05/01/2027. C1 hiển thị 3 Ngày; lịch sử có dòng: giá trị cũ 7 Ngày, giá trị mới 3 Ngày. | FR-009; FR-010; FR-012; BR-004; BR-011; BR-012 |
-| AC-017 | HQ Admin đang sửa thời hạn của C1. | Nhập 0 và lưu. | Không lưu; hiển thị “Nhập số lớn hơn 0.” | VAL-003 |
-| AC-018 | Thời hạn của C1 là 48 Giờ do HQ Admin đặt. Nhân viên C1 chia sẻ link A lúc 09:00 ngày 21/12/2026. | HQ Admin xóa cài đặt của C1 lúc 10:00 cùng ngày; nhân viên chia sẻ link B lúc 11:00. | Dòng C1 hiển thị 7 Ngày, người đặt System; link A hết hạn lúc 09:00 ngày 23/12/2026; link B hết hạn lúc 11:00 ngày 28/12/2026. | FR-013; BR-003; BR-012; DATA-003 |
+| AC-014 | Thời hạn của C1 là 48 Giờ. | Nhân viên C1 chia sẻ link tải về cho phụ huynh lúc 09:00 ngày 21/12/2026; người nhận mở link lúc 08:00 ngày 23/12, rồi lúc 09:01 ngày 23/12. | Lần mở lúc 08:00 mở được nội dung; lần mở lúc 09:01 hiển thị “Link đã hết hạn.” | FR-011; BR-008; BR-009; DATA-003 |
+| AC-015 | Thời hạn của C1 là 7 Ngày. Nhân viên C1 chia sẻ link A lúc 10:00 ngày 01/01/2027. | HQ Admin đổi thời hạn của C1 thành 3 Ngày lúc 09:00 ngày 02/01/2027; nhân viên chia sẻ link B lúc 10:00 cùng ngày. | Link A hết hạn lúc 10:00 ngày 08/01/2027; link B hết hạn lúc 10:00 ngày 05/01/2027. C1 hiển thị 3 Ngày; lịch sử có dòng: giá trị cũ 7 Ngày, giá trị mới 3 Ngày. | FR-009; FR-010; FR-012; BR-004; BR-009; BR-010 |
+| AC-016 | HQ Admin đang sửa thời hạn của C1. | Nhập 0 và lưu. | Không lưu; hiển thị “Nhập số lớn hơn 0.” | VAL-003 |
+|  AC-017 | Thời hạn của C1 là 48 Giờ do HQ Admin đặt. Nhân viên C1 chia sẻ link A lúc 09:00 ngày 21/12/2026. | HQ Admin xóa cài đặt của C1 lúc 10:00 cùng ngày; nhân viên chia sẻ link B lúc 11:00. | ==Dòng C1 không còn trong danh sách; link A hết hạn lúc 09:00 ngày 23/12/2026; link B hết hạn lúc 11:00 ngày 28/12/2026.== | FR-013; BR-003; BR-010; DATA-003  |
 
 ## 6.4 BBA-180: US-004 - Cho phép sử dụng hình ảnh của trẻ
 
@@ -314,19 +310,19 @@ Là phụ huynh, tôi muốn bật / tắt việc nhà trường sử dụng hì
 ### Functional Flow - Main
 
 1\. Phụ huynh mở Cài đặt trên Parents App và chọn trẻ. Hệ thống hiển thị giá trị hiện tại (FR-014).
-2\. Phụ huynh bật / tắt Cho phép sử dụng hình ảnh và lưu. Hệ thống áp giá trị mới từ thời điểm lưu và ghi lịch sử (FR-014, BR-015, BR-016).
+2\. Phụ huynh bật / tắt Cho phép sử dụng hình ảnh và lưu. Hệ thống áp giá trị mới từ thời điểm lưu và ghi lịch sử (FR-014, BR-012, BR-013).
 
 ### Functional Flow - Alternative
 
-1\. Phụ huynh tắt. Hệ thống không hiển thị ảnh đại diện của trẻ, hiển thị ảnh mặc định; nhà trường không in và không sử dụng được ảnh cá nhân của trẻ (BR-015).
-2\. Phụ huynh bật lại. Hệ thống hiển thị lại ảnh đại diện; nhà trường in và sử dụng được ảnh cá nhân của trẻ (BR-015).
+1\. Phụ huynh tắt. Hệ thống không hiển thị ảnh đại diện của trẻ, hiển thị ảnh mặc định; nhà trường không in và không sử dụng được ảnh cá nhân của trẻ (BR-012).
+2\. Phụ huynh bật lại. Hệ thống hiển thị lại ảnh đại diện; nhà trường in và sử dụng được ảnh cá nhân của trẻ (BR-012).
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-015 | Cho phép sử dụng hình ảnh đặt theo từng trẻ, mặc định Bật. Khi tắt: ảnh đại diện của trẻ không hiển thị, thay bằng ảnh mặc định; nhà trường không in và không sử dụng được ảnh cá nhân của trẻ. Khi bật: ảnh đại diện và ảnh cá nhân của trẻ dùng như bình thường. |
-| BR-016 | Mỗi lần phụ huynh đổi cài đặt trên Parents App được ghi lịch sử gồm phụ huynh, trẻ (với cài đặt hình ảnh), cài đặt, giá trị cũ, giá trị mới và thời điểm. |
+| BR-012 | Cho phép sử dụng hình ảnh đặt theo từng trẻ, mặc định Bật. Khi tắt: ảnh đại diện của trẻ không hiển thị, thay bằng ảnh mặc định; nhà trường không in và không sử dụng được ảnh cá nhân của trẻ. Khi bật: ảnh đại diện và ảnh cá nhân của trẻ dùng như bình thường. |
+| BR-013 | Mỗi lần phụ huynh đổi cài đặt trên Parents App được ghi lịch sử gồm phụ huynh, trẻ (với cài đặt hình ảnh), cài đặt, giá trị cũ, giá trị mới và thời điểm. |
 
 ### UI References
 
@@ -338,20 +334,20 @@ Là phụ huynh, tôi muốn bật / tắt việc nhà trường sử dụng hì
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Cho phép sử dụng hình ảnh của trẻ | Công tắc theo từng trẻ | — | Bật | BR-015 | — |
+| Cho phép sử dụng hình ảnh của trẻ | Công tắc theo từng trẻ | — | Bật | BR-012 | — |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-004 | Lưu Cho phép sử dụng hình ảnh theo trẻ: giá trị, phụ huynh đổi, thời điểm. Ghi lịch sử theo BR-016. |
+| DATA-004 | Lưu Cho phép sử dụng hình ảnh theo trẻ: giá trị, phụ huynh đổi, thời điểm. Ghi lịch sử theo BR-013. |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-019 | Phụ huynh của Mia tắt Cho phép sử dụng hình ảnh của Mia lúc 10:00 ngày 22/12/2026. | Nhân viên centre mở hồ sơ của Mia và chọn in ảnh của Mia lúc 11:00. | Hồ sơ hiển thị ảnh mặc định; không in được ảnh của Mia; lịch sử ghi lần đổi của phụ huynh. | FR-014; BR-015; BR-016; DATA-004 |
-| AC-020 | Như AC-019. | Phụ huynh bật lại Cho phép sử dụng hình ảnh của Mia. | Hồ sơ hiển thị lại ảnh đại diện của Mia; nhân viên in được ảnh của Mia. | FR-014; BR-015 |
+| AC-018 | Phụ huynh của Mia tắt Cho phép sử dụng hình ảnh của Mia lúc 10:00 ngày 22/12/2026. | Nhân viên centre mở hồ sơ của Mia và chọn in ảnh của Mia lúc 11:00. | Hồ sơ hiển thị ảnh mặc định; không in được ảnh của Mia; lịch sử ghi lần đổi của phụ huynh. | FR-014; BR-012; BR-013; DATA-004 |
+| AC-019 | Như AC-018. | Phụ huynh bật lại Cho phép sử dụng hình ảnh của Mia. | Hồ sơ hiển thị lại ảnh đại diện của Mia; nhân viên in được ảnh của Mia. | FR-014; BR-012 |
 
 ## 6.5 BBA-180: US-005 - Nhận thông báo
 
@@ -368,21 +364,21 @@ Là phụ huynh, tôi muốn bật / tắt hiển thị thông báo trên màn h
 
 ### Functional Flow - Main
 
-1\. Phụ huynh mở Cài đặt trên Parents App, bật / tắt Nhận thông báo và lưu (FR-015, BR-016, BR-017).
-2\. Có thông báo mới khi Nhận thông báo tắt. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-017).
-3\. Phụ huynh mở Parents App. Hệ thống hiển thị số thông báo đã nhận chưa đọc (FR-016, BR-017).
+1\. Phụ huynh mở Cài đặt trên Parents App, bật / tắt Nhận thông báo và lưu (FR-015, BR-013, BR-014).
+2\. Có thông báo mới khi Nhận thông báo tắt. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-014).
+3\. Phụ huynh mở Parents App. Hệ thống hiển thị số thông báo đã nhận chưa đọc (FR-016, BR-014).
 
 ### Functional Flow - Alternative
 
-1\. Phụ huynh tắt Nhận thông báo khi Nhận thông báo trong khoảng thời gian đang bật. Hệ thống tắt Nhận thông báo trong khoảng thời gian theo và giữ khoảng thời gian đã lưu (BR-018).
-2\. Phụ huynh bật lại Nhận thông báo. Hệ thống đưa Nhận thông báo trong khoảng thời gian về trạng thái và khoảng thời gian trước khi tắt (BR-018).
+1\. Phụ huynh tắt Nhận thông báo khi Nhận thông báo trong khoảng thời gian đang bật. Hệ thống tắt Nhận thông báo trong khoảng thời gian theo và giữ khoảng thời gian đã lưu (BR-015).
+2\. Phụ huynh bật lại Nhận thông báo. Hệ thống đưa Nhận thông báo trong khoảng thời gian về trạng thái và khoảng thời gian trước khi tắt (BR-015).
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-017 | Nhận thông báo mặc định Bật. Khi tắt, thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. |
-| BR-018 | Khi phụ huynh tắt Nhận thông báo, Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được; hệ thống giữ khoảng thời gian và giờ đã lưu. Khi phụ huynh bật lại Nhận thông báo, Nhận thông báo trong khoảng thời gian trở về đúng trạng thái, khoảng thời gian và giờ trước khi tắt. |
+| BR-014 | Nhận thông báo mặc định Bật. Khi tắt, thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. |
+| BR-015 | Khi phụ huynh tắt Nhận thông báo, Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được; hệ thống giữ khoảng thời gian và giờ đã lưu. Khi phụ huynh bật lại Nhận thông báo, Nhận thông báo trong khoảng thời gian trở về đúng trạng thái, khoảng thời gian và giờ trước khi tắt. |
 
 ### UI References
 
@@ -394,21 +390,21 @@ Là phụ huynh, tôi muốn bật / tắt hiển thị thông báo trên màn h
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Nhận thông báo | Công tắc | — | Bật | BR-017; BR-018 | Tắt thì Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được. |
-| Số thông báo chưa đọc | Nhãn số | — | — | FR-016; BR-017 | Hiển thị khi phụ huynh mở Parents App. |
+| Nhận thông báo | Công tắc | — | Bật | BR-014; BR-015 | Tắt thì Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được. |
+| Số thông báo chưa đọc | Nhãn số | — | — | FR-016; BR-014 | Hiển thị khi phụ huynh mở Parents App. |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-005 | Lưu Nhận thông báo theo phụ huynh: giá trị, thời điểm đổi. Ghi lịch sử theo BR-016. |
+| DATA-005 | Lưu Nhận thông báo theo phụ huynh: giá trị, thời điểm đổi. Ghi lịch sử theo BR-013. |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-021 | Phụ huynh tắt Nhận thông báo; Parents App có 2 thông báo chưa đọc. | Centre gửi announcement; phụ huynh mở Parents App. | Announcement không hiển thị trên màn hình điện thoại; announcement có trong danh sách thông báo; số thông báo chưa đọc là 3. | FR-015; FR-016; BR-017; DATA-005 |
-| AC-022 | Nhận thông báo trong khoảng thời gian đang bật, khoảng Sáng 06:00–09:00. | Phụ huynh tắt Nhận thông báo, rồi bật lại. | Khi tắt: Nhận thông báo trong khoảng thời gian tắt và không chỉnh được. Khi bật lại: Nhận thông báo trong khoảng thời gian bật, khoảng Sáng 06:00–09:00. | BR-018; BR-019 |
+| AC-020 | Phụ huynh tắt Nhận thông báo; Parents App có 2 thông báo chưa đọc. | Centre gửi announcement; phụ huynh mở Parents App. | Announcement không hiển thị trên màn hình điện thoại; announcement có trong danh sách thông báo; số thông báo chưa đọc là 3. | FR-015; FR-016; BR-014; DATA-005 |
+| AC-021 | Nhận thông báo trong khoảng thời gian đang bật, khoảng Sáng 06:00–09:00. | Phụ huynh tắt Nhận thông báo, rồi bật lại. | Khi tắt: Nhận thông báo trong khoảng thời gian tắt và không chỉnh được. Khi bật lại: Nhận thông báo trong khoảng thời gian bật, khoảng Sáng 06:00–09:00. | BR-015; BR-016 |
 
 ## 6.6 BBA-180: US-006 - Nhận thông báo trong khoảng thời gian
 
@@ -425,14 +421,14 @@ Là phụ huynh, tôi muốn chọn khoảng thời gian thông báo không hi�
 
 ### Functional Flow - Main
 
-1\. Phụ huynh bật Nhận thông báo trong khoảng thời gian (FR-017, BR-019).
-2\. Phụ huynh chọn Sáng, Trưa hoặc Chiều. Hệ thống điền giờ mặc định của khoảng đã chọn; phụ huynh chỉnh giờ khi cần và lưu (FR-018, BR-020, BR-016).
-3\. Có thông báo phát sinh trong khoảng đã chọn. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-021).
+1\. Phụ huynh bật Nhận thông báo trong khoảng thời gian (FR-017, BR-016).
+2\. Phụ huynh chọn Sáng, Trưa hoặc Chiều. Hệ thống điền giờ mặc định của khoảng đã chọn; phụ huynh chỉnh giờ khi cần và lưu (FR-018, BR-017, BR-013).
+3\. Có thông báo phát sinh trong khoảng đã chọn. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-018).
 
 ### Functional Flow - Alternative
 
-1\. Phụ huynh chọn Tùy chọn, nhập giờ bắt đầu, giờ kết thúc bất kỳ và lưu (FR-018, BR-020).
-2\. Nhận thông báo đang tắt. Nhận thông báo trong khoảng thời gian tắt và không chỉnh được (FR-017, BR-018, BR-019).
+1\. Phụ huynh chọn Tùy chọn, nhập giờ bắt đầu, giờ kết thúc bất kỳ và lưu (FR-018, BR-017).
+2\. Nhận thông báo đang tắt. Nhận thông báo trong khoảng thời gian tắt và không chỉnh được (FR-017, BR-015, BR-016).
 
 ### Functional Flow - Exceptions
 
@@ -442,9 +438,9 @@ Là phụ huynh, tôi muốn chọn khoảng thời gian thông báo không hi�
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-019 | Nhận thông báo trong khoảng thời gian mặc định Tắt; chỉ chỉnh được khi Nhận thông báo bật. |
-| BR-020 | Khoảng thời gian mặc định: Sáng 00:00–10:59; Trưa 11:00–13:59; Chiều 14:00–23:59. Phụ huynh chỉnh được giờ bắt đầu, giờ kết thúc của khoảng đã chọn. Tùy chọn: phụ huynh nhập khoảng bất kỳ; giờ bắt đầu sau giờ kết thúc được hiểu là kéo qua ngày hôm sau (ví dụ 21:00–07:00). |
-| BR-021 | Khi bật, thông báo phát sinh trong khoảng đã chọn không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. Ngoài khoảng đã chọn, thông báo hiển thị theo Nhận thông báo. |
+| BR-016 | Nhận thông báo trong khoảng thời gian mặc định Tắt; chỉ chỉnh được khi Nhận thông báo bật. |
+| BR-017 | Khoảng thời gian mặc định: Sáng 00:00–10:59; Trưa 11:00–13:59; Chiều 14:00–23:59. Phụ huynh chỉnh được giờ bắt đầu, giờ kết thúc của khoảng đã chọn. Tùy chọn: phụ huynh nhập khoảng bất kỳ; giờ bắt đầu sau giờ kết thúc được hiểu là kéo qua ngày hôm sau (ví dụ 21:00–07:00). |
+| BR-018 | Khi bật, thông báo phát sinh trong khoảng đã chọn không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. Ngoài khoảng đã chọn, thông báo hiển thị theo Nhận thông báo. |
 
 ### Validation Rules
 
@@ -462,24 +458,24 @@ Là phụ huynh, tôi muốn chọn khoảng thời gian thông báo không hi�
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Nhận thông báo trong khoảng thời gian | Công tắc | — | Tắt | BR-018; BR-019 | Không chỉnh được khi Nhận thông báo tắt. |
-| Khoảng thời gian | Chọn một | Có khi bật | — | BR-020 | Sáng, Trưa, Chiều, Tùy chọn. Chọn Sáng, Trưa hoặc Chiều thì điền giờ mặc định. |
-| Giờ bắt đầu / Giờ kết thúc | Chọn giờ | Có khi bật | Theo khoảng đã chọn | VAL-004; BR-020 | — |
+| Nhận thông báo trong khoảng thời gian | Công tắc | — | Tắt | BR-015; BR-016 | Không chỉnh được khi Nhận thông báo tắt. |
+| Khoảng thời gian | Chọn một | Có khi bật | — | BR-017 | Sáng, Trưa, Chiều, Tùy chọn. Chọn Sáng, Trưa hoặc Chiều thì điền giờ mặc định. |
+| Giờ bắt đầu / Giờ kết thúc | Chọn giờ | Có khi bật | Theo khoảng đã chọn | VAL-004; BR-017 | — |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-006 | Lưu Nhận thông báo trong khoảng thời gian theo phụ huynh: bật / tắt, khoảng đã chọn, giờ bắt đầu, giờ kết thúc, thời điểm đổi. Giữ khoảng và giờ đã lưu khi Nhận thông báo tắt (BR-018). Ghi lịch sử theo BR-016. |
+| DATA-006 | Lưu Nhận thông báo trong khoảng thời gian theo phụ huynh: bật / tắt, khoảng đã chọn, giờ bắt đầu, giờ kết thúc, thời điểm đổi. Giữ khoảng và giờ đã lưu khi Nhận thông báo tắt (BR-015). Ghi lịch sử theo BR-013. |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-023 | Nhận thông báo đang bật. | Phụ huynh bật Nhận thông báo trong khoảng thời gian và chọn lần lượt Sáng, Trưa, Chiều. | Giờ được điền lần lượt 00:00–10:59, 11:00–13:59, 14:00–23:59. | FR-018; BR-020 |
-| AC-024 | Phụ huynh chọn Sáng, chỉnh thành 06:00–09:00 và lưu. | Có thông báo lúc 07:30 và lúc 09:30. | Thông báo 07:30 không hiển thị trên màn hình điện thoại, có trong danh sách thông báo; thông báo 09:30 hiển thị trên màn hình điện thoại. | FR-017; FR-018; BR-021; DATA-006 |
-| AC-025 | Phụ huynh chọn Tùy chọn 21:00–07:00 và lưu. | Có thông báo lúc 22:30. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-020; BR-021 |
-| AC-026 | Phụ huynh chọn Tùy chọn. | Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00 và lưu. | Không lưu; hiển thị lỗi dưới trường giờ. | VAL-004 |
+| AC-022 | Nhận thông báo đang bật. | Phụ huynh bật Nhận thông báo trong khoảng thời gian và chọn lần lượt Sáng, Trưa, Chiều. | Giờ được điền lần lượt 00:00–10:59, 11:00–13:59, 14:00–23:59. | FR-018; BR-017 |
+| AC-023 | Phụ huynh chọn Sáng, chỉnh thành 06:00–09:00 và lưu. | Có thông báo lúc 07:30 và lúc 09:30. | Thông báo 07:30 không hiển thị trên màn hình điện thoại, có trong danh sách thông báo; thông báo 09:30 hiển thị trên màn hình điện thoại. | FR-017; FR-018; BR-018; DATA-006 |
+| AC-024 | Phụ huynh chọn Tùy chọn 21:00–07:00 và lưu. | Có thông báo lúc 22:30. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-017; BR-018 |
+| AC-025 | Phụ huynh chọn Tùy chọn. | Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00 và lưu. | Không lưu; hiển thị lỗi dưới trường giờ. | VAL-004 |
 
 # 7. Thuật ngữ
 
@@ -497,8 +493,8 @@ Là phụ huynh, tôi muốn chọn khoảng thời gian thông báo không hi�
 
 | Cài đặt | Nơi cài đặt | Kiểu | Mặc định |
 |---|---|---|---|
-| Cho phép tải ảnh | Web, theo country / centre | Công tắc | Bật, áp cho mọi bài đăng |
-| Cho phép thích bài đăng | Web, theo country / centre | Công tắc | Bật, áp cho mọi bài đăng |
+|  Cho phép tải ảnh | Web, theo country / centre | Công tắc | ==Không cho phép== |
+|  Cho phép thích bài đăng | Web, theo country / centre | Công tắc | ==Không cho phép== |
 | Thời hạn hiệu lực link | Web, theo country / centre | Ô nhập số + đơn vị Giờ / Ngày | 7 Ngày |
 | Cho phép sử dụng hình ảnh của trẻ | Parents App, theo trẻ | Công tắc | Bật |
 | Nhận thông báo | Parents App, theo phụ huynh | Công tắc | Bật |
