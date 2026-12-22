@@ -718,3 +718,4 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - Chưa sửa: bản gộp Gate (BBA-149/150/151) còn nội dung cũ ở BR-002, DATA-001, AC-005.
 - Đã kiểm (không sửa): BBA-148 hiện chỉ gửi thông báo khi tạo mới, sửa không gửi (ngược yêu cầu sếp); chưa tìm thấy mẫu thông báo BBA-78. "Ghi chú từ nhà" nằm ở HISUINTERN-570 (Teacher App, khối "From the family").
 - Drive: thay bản VI và EN BBA-149 (xoá bản cũ, up bản mới cùng tên, cùng thư mục).
+- Đính chính: BA cần sửa bản gộp Gate, không phải bản đơn. Đã sửa bản gộp Gate (BR-002, DATA-001, AC-005, nội dung giống bản đơn) và thay bản VI, EN trên Drive. Bản đơn BBA-149 giữ bản đã sửa nên hai bản khớp nhau.

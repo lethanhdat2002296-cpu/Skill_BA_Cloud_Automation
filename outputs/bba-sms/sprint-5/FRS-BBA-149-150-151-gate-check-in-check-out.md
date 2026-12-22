@@ -98,7 +98,7 @@ Chụp ảnh khi check-in hoặc check-out
 | BR ID | Rule |
 |---|---|
 | BR-001 | Mỗi lượt check-in hoặc check-out lưu một ảnh bàn giao và thời điểm thực hiện lượt đó. |
-| BR-002 | Tên nhân viên thực hiện thao tác không hiển thị trên Parents App. Hệ thống vẫn lưu người thực hiện vào bản ghi điểm danh. |
+| BR-002 | Hệ thống lưu tên tài khoản user đang đăng nhập thực hiện check-in hoặc check-out vào bản ghi điểm danh, không lưu tên nhân viên, vì Attendance App có thể chỉ dùng một tài khoản chung. Parents App không hiển thị thông tin người thực hiện. |
 | BR-003 | Phụ huynh chỉ được xem ảnh bàn giao của con mình. |
 | BR-004 | Sau khi lưu, nhân viên không sửa hoặc xóa được bản ghi điểm danh hay ảnh đi kèm. Nếu cần hủy bản ghi, nhân viên gửi yêu cầu hủy kèm lý do qua chức năng hủy (void) kết quả điểm danh. |
 
@@ -127,7 +127,7 @@ Chụp ảnh khi check-in hoặc check-out
 
 | ID | Requirement |
 |---|---|
-| DATA-001 | Lưu ảnh bàn giao kèm bản ghi điểm danh tương ứng: trẻ, ngày, loại lượt (check-in hoặc check-out), thời điểm thực hiện và người thực hiện. |
+| DATA-001 | Lưu ảnh bàn giao kèm bản ghi điểm danh tương ứng: trẻ, ngày, loại lượt (check-in hoặc check-out), thời điểm thực hiện và tên tài khoản user đang đăng nhập thực hiện check-in hoặc check-out. |
 
 ### Acceptance Criteria
 
@@ -137,7 +137,7 @@ Chụp ảnh khi check-in hoặc check-out
 | AC-002 | Nhân viên đã chụp ảnh nhưng ảnh bị mờ. | Nhân viên chụp lại ảnh rồi lưu. | Bản ghi check-in lưu ảnh mới. | FR-002, BR-001 |
 | AC-003 | Emma đã check-out lúc 17:30 và có ảnh bàn giao. | Mẹ Emma mở mục Attendance trên Parents App. | Mẹ Emma thấy ảnh bàn giao lúc check-out của Emma. Quyền xem ảnh giới hạn ở con mình. | FR-003, FR-004, BR-003, DATA-001 |
 | AC-004 | Bản ghi check-in của Emma đã được lưu. | Nhân viên muốn thay ảnh bàn giao. | Ảnh và bản ghi đã lưu không sửa hoặc xóa được. Nhân viên gửi yêu cầu hủy bản ghi kèm lý do. | BR-004 |
-| AC-005 | Nhân viên đã check-in Emma. | Mẹ Emma xem lượt check-in trên Parents App. | Parents App không hiển thị tên nhân viên đã thực hiện. Bản ghi điểm danh trên hệ thống vẫn lưu người thực hiện. | BR-002 |
+| AC-005 | Nhân viên dùng tài khoản chung của Centre để check-in Emma. | Mẹ Emma xem lượt check-in trên Parents App. | Parents App không hiển thị thông tin người thực hiện. Bản ghi điểm danh lưu tên tài khoản chung đang đăng nhập khi check-in. | BR-002 |
 
 ## 6.2 BBA-150: US-002 - Xác minh người đón khi check-out
 
