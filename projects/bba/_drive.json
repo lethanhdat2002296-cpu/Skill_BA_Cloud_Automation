@@ -637,13 +637,13 @@
       "synced_at": "2026-12-15 07:54"
     },
     "FSD/Sprint 6/FRS-S6-06_Calendar_And_Event_Management_BBA-156_BBA-157_EN": {
-      "file_id": "1RYWvtfnBxg3iFBS_eb2AKzvJVZj7p7UU",
-      "url": "https://drive.google.com/file/d/1RYWvtfnBxg3iFBS_eb2AKzvJVZj7p7UU/view",
+      "file_id": "17o3EV3NFHybZzJ-MRuhDtMSe0toFPd7J",
+      "url": "https://drive.google.com/file/d/17o3EV3NFHybZzJ-MRuhDtMSe0toFPd7J/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Calendar and Event Management - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "86ba8dc39a95374ed12b1294288eb530e777252bb892c419109eb3a7f783eaa0",
-      "synced_at": "2026-12-21T13:45:33Z",
+      "source_sha256": "61d5d1d314b5f08778774b3f6eef4552059783ce75be0c7bbff03eef5f785612",
+      "synced_at": "2026-12-22T10:18:46Z",
       "history": [
         {
           "at": "2026-12-18T08:10:00Z",
@@ -664,6 +664,11 @@
           "at": "2026-12-21T13:45:33Z",
           "file_id": "1RYWvtfnBxg3iFBS_eb2AKzvJVZj7p7UU",
           "note": "EN — dịch bản gộp Lịch + Quản lý sự kiện; thay 1gli9q (đã trash)"
+        },
+        {
+          "at": "2026-12-22T10:18:46Z",
+          "file_id": "17o3EV3NFHybZzJ-MRuhDtMSe0toFPd7J",
+          "note": "Removed event management; view and filter only; thay 1RYWvt (đã trash)"
         }
       ]
     },
@@ -802,13 +807,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157": {
-      "file_id": "1X1dveHGdpGt7S5FID_4w6wklF9upHbi3",
-      "url": "https://drive.google.com/file/d/1X1dveHGdpGt7S5FID_4w6wklF9upHbi3/view",
+      "file_id": "1qZVaBxvcZpZi-UjnSzjZ2isS9ADjE-Ro",
+      "url": "https://drive.google.com/file/d/1qZVaBxvcZpZi-UjnSzjZ2isS9ADjE-Ro/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "1dc1309f24bbc3927aa240c09163eb8c42b745288f19d1dd3215abdc574666d6",
-      "synced_at": "2026-12-21T13:39:14Z",
+      "source_sha256": "c0e1e0d1f33933392c95fdb91a9379a2c06bf540ebc32f67597a93f4159ad9eb",
+      "synced_at": "2026-12-22T10:18:46Z",
       "history": [
         {
           "at": "2026-12-15T09:30:02Z",
@@ -875,6 +880,11 @@
           "at": "2026-12-21T13:39:14Z",
           "file_id": "1X1dveHGdpGt7S5FID_4w6wklF9upHbi3",
           "note": "Gộp Quản lý sự kiện vào S6-06 (US-003..US-006); bản cũ 1xe_Ux… chưa trash (user giữ)"
+        },
+        {
+          "at": "2026-12-22T10:18:46Z",
+          "file_id": "1qZVaBxvcZpZi-UjnSzjZ2isS9ADjE-Ro",
+          "note": "Bỏ tạo/quản lý sự kiện, chỉ còn xem và lọc lịch; thay 1X1dve (đã trash)"
         }
       ]
     },
@@ -1598,6 +1608,16 @@
       "at": "2026-12-22T08:36:17Z",
       "file": "FSD/Sprint 6/FRS_API_Dat_Lich_Tham_Quan_BBA-167",
       "note": "Theo comment: chọn Từ ngày – Đến ngày, rút gọn BR-002, làm rõ BR-001"
+    },
+    {
+      "at": "2026-12-22T10:18:46Z",
+      "file": "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157",
+      "note": "Bỏ tạo/quản lý sự kiện, chỉ còn xem và lọc lịch"
+    },
+    {
+      "at": "2026-12-22T10:18:46Z",
+      "file": "FSD/Sprint 6/FRS-S6-06_Calendar_And_Event_Management_BBA-156_BBA-157_EN",
+      "note": "Removed event management; view and filter only"
     }
   ]
 }
