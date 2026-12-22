@@ -367,7 +367,7 @@ Là HQ Finance, tôi muốn xem trên hồ sơ trẻ cách gia đình trả phí
 | BR-019 | Payment method lấy từ hồ sơ trẻ. |
 | BR-020 | Số liệu và trạng thái của payment (Total payable, Collected, Outstanding, Status, Earliest due date, số ngày quá hạn) lấy từ Fees & Payments. Outstanding ở How this family pays là tổng Outstanding của các payment. |
 | BR-021 | What needs doing gồm việc cần xử lý do Fees & Payments ghi nhận và các payment quá hạn. Không có việc nào thì không hiển thị Action needed. |
-| BR-022 | ==Bill to mặc định là Parent. Người nhận hoá đơn phía phụ huynh là người có vai trò Billing contact ở tab Relationship, không hiển thị ở tab Finance.Bill to là Parent thì chỉ hiển thị Recipient là Parent, không hiển thị tên. Bill to là Company thì phải chọn một công ty; bảng hiển thị Recipient, Company name, Registration number, Billing email, Billing address.== |
+| BR-022 | ==Bill to mặc định là Parent. Người nhận hoá đơn phía phụ huynh là người có vai trò Billing contact ở tab Relationship, không hiển thị ở tab Finance. Bill to là Parent thì chỉ hiển thị Recipient là Parent, không hiển thị tên. Bill to là Company thì phải chọn một công ty; bảng hiển thị Recipient, Company name, Registration number, Billing email, Billing address.== |
 | BR-023 | Một trẻ có tối đa 2 tài khoản GIRO: GIRO CDA và GIRO. |
 | BR-024 | Tài khoản GIRO đăng ký theo pháp nhân của Centre; trẻ chuyển sang Centre thuộc pháp nhân khác thì phụ huynh đăng ký GIRO lại. |
 | BR-025 | Cảnh báo trợ cấp dùng cùng điều kiện và số liệu với Subsidy compliance alert; cảnh báo chỉ để nhắc, không làm thay đổi điểm danh, trợ cấp hay hoá đơn. |
