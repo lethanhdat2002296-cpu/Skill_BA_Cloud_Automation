@@ -556,13 +556,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "1m9kcOI12d90I9HM0vdNFhHBFRbHKktHr",
-      "url": "https://drive.google.com/file/d/1m9kcOI12d90I9HM0vdNFhHBFRbHKktHr/view",
+      "file_id": "13aCK2g-k0yVST2PzWfxzHRSTsznFU7lf",
+      "url": "https://drive.google.com/file/d/13aCK2g-k0yVST2PzWfxzHRSTsznFU7lf/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "1da4a22f7e07f3a810b5cc07e9dca61d870090ba552ce7d4ef51a70c15779608",
-      "synced_at": "2026-12-21T10:39:21Z",
+      "source_sha256": "e26d74d7d4d0515318e57040c1ac6dceb60a2cfa7e839c191f6ca5fe487749b5",
+      "synced_at": "2026-12-22T04:14:28Z",
       "history": [
         {
           "at": "2026-12-21T05:16:50Z",
@@ -589,6 +589,11 @@
           "at": "2026-12-21T10:39:21Z",
           "file_id": "1m9kcOI12d90I9HM0vdNFhHBFRbHKktHr",
           "note": "Bỏ lịch sử ở mọi tab; Enrolment gộp thành Thông tin ghi danh; Attendance theo cột mới + Leave, Temp-Out; thay 1sTypd (đã trash)"
+        },
+        {
+          "at": "2026-12-22T04:14:28Z",
+          "file_id": "13aCK2g-k0yVST2PzWfxzHRSTsznFU7lf",
+          "note": "S6-12: US-003, US-004 theo Prototype; thay 1m9kcO (đã trash)"
         }
       ]
     },
@@ -1442,6 +1447,11 @@
       "at": "2026-12-22T03:45:31Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
       "note": "S6-08: tách BR xóa theo từng US"
+    },
+    {
+      "at": "2026-12-22T04:14:28Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
+      "note": "S6-12: US-003, US-004 theo Prototype"
     }
   ]
 }
