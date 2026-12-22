@@ -556,13 +556,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "1EsmVjqhgQSp1OH-jEW7Ruqi9gcHXddFl",
-      "url": "https://drive.google.com/file/d/1EsmVjqhgQSp1OH-jEW7Ruqi9gcHXddFl/view",
+      "file_id": "1774IDh5NHTEVp4YoiZS7g6BQL49eyFna",
+      "url": "https://drive.google.com/file/d/1774IDh5NHTEVp4YoiZS7g6BQL49eyFna/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "6af9b8b3d57c6cf6a5f4b1b4378fa44a38dda388d2474420f602ba871f8369a9",
-      "synced_at": "2026-12-22T05:28:27Z",
+      "source_sha256": "2c86f59c26671976043fe3d740fdf5fa1c9b6fcc7023da5afa526f5054a58fcf",
+      "synced_at": "2026-12-22T14:05:22Z",
       "history": [
         {
           "at": "2026-12-21T05:16:50Z",
@@ -624,6 +624,11 @@
           "at": "2026-12-22T05:28:27Z",
           "file_id": "1EsmVjqhgQSp1OH-jEW7Ruqi9gcHXddFl",
           "note": "US-001 theo CRUD Class; thay 1235JP (đã trash)"
+        },
+        {
+          "at": "2026-12-22T14:05:22Z",
+          "file_id": "1774IDh5NHTEVp4YoiZS7g6BQL49eyFna",
+          "note": "Thay bằng v0.2 (user duyệt); thay 1EsmVj (đã trash)"
         }
       ]
     },
@@ -1618,6 +1623,11 @@
       "at": "2026-12-22T10:18:46Z",
       "file": "FSD/Sprint 6/FRS-S6-06_Calendar_And_Event_Management_BBA-156_BBA-157_EN",
       "note": "Removed event management; view and filter only"
+    },
+    {
+      "at": "2026-12-22T14:05:22Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
+      "note": "Thay bằng v0.2 (user duyệt)"
     }
   ]
 }
