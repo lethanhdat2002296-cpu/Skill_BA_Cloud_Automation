@@ -9,6 +9,7 @@
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
 | 0.1 | 26/11/2026 | Business Analysis | Khởi tạo | HaiNguyen |
+| 0.1.1 | 22/12/2026 | Business Analysis | Gửi thông báo cho phụ huynh cả khi tạo mới và khi sửa routine; bổ sung mẫu thông báo (FR-006, BR-011, AC-016, AC-023); bổ sung ô “From the family” (FR-011, AC-025) | |
 
 **Mức sẵn sàng:** Tài liệu gồm User Story, yêu cầu chức năng, quy tắc nghiệp vụ, quy tắc kiểm tra dữ liệu và tiêu chí nghiệm thu.
 
@@ -22,14 +23,14 @@ Teacher App và SMS Web dùng cùng bộ dữ liệu routine. Cách nhập trên
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Xem tình trạng ghi sinh hoạt của lớp trong ngày, gồm trẻ chưa có routine nào và các routine bắt buộc còn thiếu. Ghi cho nhiều trẻ được chọn và điều chỉnh riêng từng trẻ. Gửi thông báo cho phụ huynh khi tạo mới thành công. Xem routine trong ngày của một trẻ, sửa hoặc xóa routine đã ghi. | Điểm danh và nhiệt độ (Attendance App), xem routine trên Parents App, cấu hình loại routine áp dụng, loại bắt buộc, Visible to Parents theo cấp lớp và danh mục món ăn (SMS) |
+| Xem tình trạng ghi sinh hoạt của lớp trong ngày, gồm trẻ chưa có routine nào và các routine bắt buộc còn thiếu. Ghi cho nhiều trẻ được chọn và điều chỉnh riêng từng trẻ. Gửi thông báo cho phụ huynh khi tạo mới hoặc sửa routine thành công. Xem routine trong ngày của một trẻ, sửa hoặc xóa routine đã ghi. Xem ghi chú phụ huynh viết cho ngày đó (From the family). | Điểm danh và nhiệt độ (Attendance App), xem routine trên Parents App, cấu hình loại routine áp dụng, loại bắt buộc, Visible to Parents theo cấp lớp và danh mục món ăn (SMS) |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
 | Tác nhân | Phạm vi | Quyền / Trách nhiệm |
 |---|---|---|
 | Giáo viên (Teacher) | Lớp được phân công. | Xem, tạo, sửa và xóa routine của trẻ trong lớp được phân công. |
-| System | Dữ liệu routine, danh sách lớp, phân công giáo viên, điểm danh trong ngày và cấu hình routine theo cấp lớp. | Hiển thị danh sách trẻ của lớp cùng kết quả điểm danh. Khi lưu, hệ thống tạo bản ghi riêng cho từng trẻ được chọn, tính thời gian từ lần ghi gần nhất và thời lượng ngủ, ghi lịch sử thao tác, gửi thông báo khi tạo mới thành công và cung cấp dữ liệu cho Parents App. |
+| System | Dữ liệu routine, danh sách lớp, phân công giáo viên, điểm danh trong ngày và cấu hình routine theo cấp lớp. | Hiển thị danh sách trẻ của lớp cùng kết quả điểm danh. Khi lưu, hệ thống tạo bản ghi riêng cho từng trẻ được chọn, tính thời gian từ lần ghi gần nhất và thời lượng ngủ, ghi lịch sử thao tác, gửi thông báo khi tạo mới hoặc sửa routine thành công và cung cấp dữ liệu cho Parents App. |
 
 ## 5. Tổng quan tính năng và phân rã chức năng
 
@@ -138,7 +139,7 @@ Là giáo viên, tôi muốn nhập nội dung sinh hoạt chung một lần cho
 | FR-003 | Giáo viên chọn một loại routine áp dụng cho cấp lớp, nhập thông tin chung một lần và áp dụng cho nhiều trẻ. |
 | FR-004 | Hệ thống hiển thị danh sách trẻ đã check-in hôm nay của lớp và chọn sẵn tất cả. Giáo viên có thể bỏ chọn trẻ không áp dụng và chỉnh riêng thông tin của từng trẻ theo hai cách:<br>• Chỉnh nhanh trên dòng của trẻ: Meals chỉnh mức ăn (Amount eaten); Toileting & nappy changes chỉnh tình trạng (Contents); Mood chỉnh tâm trạng (Mood).<br>• Mở biểu mẫu đầy đủ của trẻ (Open form) để sửa mọi trường của loại routine đang ghi, gồm thời gian, các trường theo loại, Note và ảnh. Chỉ bản ghi của trẻ đó thay đổi.<br>Milk và Sleep chỉ chỉnh riêng qua biểu mẫu đầy đủ. |
 | FR-005 | Khi lưu, hệ thống tạo một bản ghi routine riêng cho mỗi trẻ được chọn. Người ghi là giáo viên đang đăng nhập. |
-| FR-006 | Khi lưu thành công một routine mới, hệ thống gửi thông báo cho phụ huynh của trẻ tương ứng. |
+| FR-006 | Khi lưu thành công routine mới hoặc sửa routine đã có, hệ thống gửi push notification trên Parents App cho phụ huynh của trẻ tương ứng:<br>**Title:** Daily Log Update<br>**Content:** [Child's Name]'s daily log has been updated. Take a look at your child's day at school! |
 | FR-007 | Với Meals, Milk và Toileting & nappy changes, hệ thống hiển thị khoảng thời gian đã qua kể từ lần ghi gần nhất cùng loại của trẻ. |
 
 #### Functional Flow - Main (Luồng chính)
@@ -146,7 +147,7 @@ Là giáo viên, tôi muốn nhập nội dung sinh hoạt chung một lần cho
 1. Giáo viên chọn Record for the class, rồi chọn một loại routine. Danh sách chỉ hiển thị các loại áp dụng cho cấp lớp trong số Meals, Milk, Sleep, Toileting & nappy changes và Mood (FR-003; BR-008).
 2. Giáo viên nhập thông tin chung một lần theo các trường của loại routine đã chọn (BR-009; FR-007; BR-010; BR-014).
 3. Hệ thống hiển thị trẻ đã check-in hôm nay và chọn sẵn tất cả. Giáo viên bỏ chọn trẻ không áp dụng và chỉnh riêng thông tin của từng trẻ (chỉnh nhanh hoặc mở biểu mẫu đầy đủ) nếu cần (FR-004; BR-007).
-4. Giáo viên chọn Save. Hệ thống kiểm tra dữ liệu (VAL-002 đến VAL-006), lưu bản ghi riêng cho từng trẻ được chọn (FR-005; BR-006; BR-012), gửi thông báo cho phụ huynh khi tạo mới thành công (FR-006; BR-011) và hiển thị số trẻ đã lưu thành công.
+4. Giáo viên chọn Save. Hệ thống kiểm tra dữ liệu (VAL-002 đến VAL-006), lưu bản ghi riêng cho từng trẻ được chọn (FR-005; BR-006; BR-012), gửi thông báo cho phụ huynh (FR-006; BR-011) và hiển thị số trẻ đã lưu thành công.
 
 #### Functional Flow - Alternative (Luồng thay thế)
 
@@ -167,7 +168,7 @@ Là giáo viên, tôi muốn nhập nội dung sinh hoạt chung một lần cho
 | BR-008 | Teacher App chỉ hiển thị các loại routine mà SMS cấu hình áp dụng cho cấp lớp. Mặc định Milk chỉ áp dụng cho Infant và các loại còn lại áp dụng cho mọi cấp lớp. |
 | BR-009 | Biểu mẫu dùng cùng các trường dữ liệu với SMS Web.<br>+ Meals gồm giờ diễn ra (Time it happened), loại bữa (Meal type gồm Breakfast, Morning snack, Lunch, Afternoon snack hoặc Late snack), mức ăn (Amount eaten gồm All, Most, Some hoặc None) và món đã phục vụ (What was served).<br>+ Milk gồm giờ diễn ra (Time it happened), lượng sữa đã pha (Milk prepared, ml) và lượng sữa đã uống (Milk consumed, ml).<br>+ Sleep gồm giờ bắt đầu (Sleep start time), giờ kết thúc (Sleep end time), chất lượng giấc ngủ (Sleep quality gồm Slept well hoặc Disrupted sleep) và thời lượng ngủ (Sleep duration).<br>+ Toileting & nappy changes gồm giờ diễn ra (Time it happened), hình thức (Toileting / nappy changes gồm Diaper, Potty hoặc Accident) và tình trạng (Contents gồm Wet, BM hoặc Dry).<br>+ Mood gồm giờ diễn ra (Time it happened) và tâm trạng (Mood).<br>Mọi loại routine đều có ghi chú (Note) và ảnh (Photograph). Với Milk, bắt buộc nhập Milk consumed. Với Sleep, bắt buộc nhập Sleep start time và Sleep end time. |
 | BR-010 | Time it happened mặc định là giờ tạo bản ghi. Sleep start time và Sleep end time lấy giờ mặc định từ khung giờ ngủ đã khai báo cho lớp trên SMS. Giáo viên có thể sửa các mốc giờ này. Hệ thống tự tính Sleep duration từ giờ bắt đầu và kết thúc. |
-| BR-011 | Hệ thống gửi thông báo khi lưu thành công routine mới. Phụ huynh không nhận thêm thông báo khi giáo viên sửa routine đã có. |
+| BR-011 | Hệ thống gửi thông báo cho phụ huynh mỗi lần lưu thành công, gồm tạo routine mới và sửa routine đã có. Nội dung thông báo theo mẫu ở FR-006. |
 | BR-012 | Trường Logged by hiển thị tên giáo viên đang đăng nhập, ví dụ “Logged by Ms Priya Raman”. Giáo viên không sửa được trường này. |
 | BR-013 | Phụ huynh chỉ xem routine của con mình và chỉ xem các loại được bật Visible to Parents cho cấp lớp của trẻ. |
 | BR-014 | Hệ thống lưu ảnh vào album của từng trẻ theo loại routine. Trước khi giáo viên thêm ảnh, Teacher App thông báo ảnh cũng xuất hiện trong album của trẻ trên Parents App. |
@@ -231,7 +232,7 @@ Là giáo viên, tôi muốn nhập nội dung sinh hoạt chung một lần cho
 | AC-013 | Giáo viên bỏ chọn tất cả trẻ | giáo viên chọn Save | Hệ thống yêu cầu chọn ít nhất một trẻ trước khi lưu. | VAL-002 |
 | AC-014 | Giáo viên đã nhập form Meals cho cả lớp | giáo viên chọn Close | Hệ thống đóng biểu mẫu mà không tạo routine hoặc gửi thông báo. | FR-003 |
 | AC-015 | Giáo viên ghi Meals cho 10 trẻ, 2 trẻ không lưu được | hệ thống hoàn tất lưu | Hệ thống giữ 8 bản ghi đã lưu, báo 8 trẻ lưu thành công và hiển thị lỗi của 2 trẻ còn lại. | FR-005;BR-006 |
-| AC-016 | Giáo viên tạo mới Meals cho Mia và lưu thành công | hệ thống hoàn tất lưu | Phụ huynh của Mia nhận thông báo về routine mới. | FR-006;BR-011 |
+| AC-016 | Giáo viên tạo mới Meals cho Mia và lưu thành công | hệ thống hoàn tất lưu | Phụ huynh của Mia nhận push notification trên Parents App với tiêu đề “Daily Log Update” và nội dung “Mia's daily log has been updated. Take a look at your child's day at school!”. | FR-006;BR-011 |
 | AC-017 | Milk gần nhất của Leo lúc 09:00 | lúc 12:10 giáo viên mở form Milk cho Leo | Biểu mẫu hiển thị “3h 10m since the last Milk”. | FR-007;BR-015 |
 | AC-018 | Giáo viên ghi Meals cho riêng Mia | giáo viên thêm ảnh rồi Save | Teacher App thông báo trước khi thêm ảnh rằng ảnh cũng xuất hiện trên Parents App. Sau khi lưu, ảnh nằm trong album Meals của Mia. | BR-014 |
 | AC-019 | Hôm nay là 01/12/2026 | giáo viên ghi routine cho ngày 02/12/2026 và Save | Hệ thống yêu cầu chọn ngày hiện tại hoặc ngày trước đó trước khi lưu. | VAL-006 |
@@ -253,11 +254,12 @@ Là giáo viên, tôi muốn sửa hoặc xóa routine ghi nhầm để phụ hu
 | FR-008 | Hệ thống hiển thị các routine của một trẻ trong ngày, theo thứ tự thời gian. |
 | FR-009 | Giáo viên có thể sửa thời gian và nội dung routine. Hệ thống lưu người sửa. |
 | FR-010 | Giáo viên có thể xóa routine sau khi xác nhận. Hệ thống ẩn routine đã xóa khỏi Parents App và giữ lại trong lịch sử. |
+| FR-011 | Khi giáo viên chọn một trẻ, hệ thống hiển thị ô “From the family” với ghi chú phụ huynh viết cho ngày đó trên Parents App, kèm “Written by [tên người viết]” (BBA-146). |
 
 #### Functional Flow - Main (Luồng chính)
 
-1. Giáo viên chọn một trẻ trên màn tổng quan lớp. Hệ thống hiển thị các routine trong ngày của trẻ theo thứ tự thời gian (FR-008).
-2. Giáo viên mở routine cần sửa, cập nhật thông tin rồi chọn Save. Hệ thống kiểm tra dữ liệu như US-002, lưu thay đổi và ghi lịch sử. Phụ huynh không nhận thêm thông báo (FR-009; BR-016; BR-018).
+1. Giáo viên chọn một trẻ trên màn tổng quan lớp. Hệ thống hiển thị các routine trong ngày của trẻ theo thứ tự thời gian (FR-008). Nếu phụ huynh đã viết ghi chú cho ngày đó, hệ thống hiển thị ô “From the family” (FR-011).
+2. Giáo viên mở routine cần sửa, cập nhật thông tin rồi chọn Save. Hệ thống kiểm tra dữ liệu như US-002, lưu thay đổi và ghi lịch sử. Hệ thống gửi thông báo cho phụ huynh của trẻ (FR-006; FR-009; BR-011; BR-016; BR-018).
 3. Giáo viên chọn xóa routine rồi xác nhận. Hệ thống ẩn routine khỏi Parents App (FR-010; BR-017).
 
 #### Functional Flow - Alternative (Luồng thay thế)
@@ -302,6 +304,7 @@ Là giáo viên, tôi muốn sửa hoặc xóa routine ghi nhầm để phụ hu
 | Sửa | Thao tác | — | — | FR-009;BR-016;VAL-007 | Mở form sửa. |
 | Xóa | Thao tác | — | — | FR-010;BR-017 | Yêu cầu xác nhận trước khi xóa. |
 | Ghi thêm | Thao tác | — | — | — | Mở biểu mẫu ghi routine cho trẻ đang xem (US-002). |
+| Ô “From the family” | Hiển thị | — | Ẩn khi phụ huynh chưa viết ghi chú | FR-011 | Hiển thị ghi chú của phụ huynh cho ngày đó và “Written by [tên người viết]”. |
 
 #### Data and Audit (Dữ liệu và audit)
 
@@ -316,12 +319,13 @@ Là giáo viên, tôi muốn sửa hoặc xóa routine ghi nhầm để phụ hu
 | AC-020 | Mia có Meals lúc 11:45 và Sleep lúc 12:30 | Cô Priya mở màn hình routine trong ngày của Mia. | Meals hiện trước Sleep | FR-008 |
 | AC-021 | Cô Priya ghi Meals cho cả lớp 10 trẻ, Amount eaten All | cô Priya sửa Amount eaten của Mia thành Some và Save | Chỉ bản ghi của Mia đổi. Bản ghi của 9 trẻ còn lại giữ nguyên. Màn hình hiển thị người sửa và lịch sử ghi nhận thay đổi từ All sang Some. | FR-009;BR-016;BR-018;DATA-003 |
 | AC-022 | Milk 10:00 của Mia ghi nhầm | giáo viên xóa và xác nhận | Milk lúc 10:00 không còn hiển thị cho phụ huynh. Lịch sử ghi nhận người xóa và thời điểm xóa. | FR-010;BR-017;DATA-003 |
-| AC-023 | Meals của Mia đã gửi thông báo khi tạo | giáo viên sửa Amount eaten và Save | Nội dung mới được lưu và phụ huynh không nhận thêm thông báo. | FR-009;BR-011 |
+| AC-023 | Meals của Mia đã được tạo | giáo viên sửa Amount eaten và Save | Nội dung mới được lưu và phụ huynh của Mia nhận thông báo “Daily Log Update” theo mẫu ở FR-006. | FR-006;FR-009;BR-011 |
 | AC-024 | Milk của Mia có Milk prepared 120 ml | giáo viên sửa Milk consumed thành 150 ml và Save | Hệ thống yêu cầu nhập lượng sữa đã uống không vượt quá lượng đã pha trước khi lưu. | VAL-007;BR-019 |
+| AC-025 | Mẹ Mia đã viết ghi chú cho Mia hôm nay trên Parents App | Cô Priya chọn Mia trên Routines | Ô “From the family” hiện ghi chú của mẹ Mia, kèm “Written by” và tên mẹ Mia. | FR-011 |
 
 #### Dependencies (Phụ thuộc)
 
-US-001 và US-002. Lịch sử đầy đủ được xem trên SMS.
+US-001 và US-002. Ghi chú của phụ huynh viết trên Parents App (BBA-146). Lịch sử đầy đủ được xem trên SMS.
 
 ## 7. Phụ lục
 

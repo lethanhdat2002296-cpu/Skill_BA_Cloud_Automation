@@ -9,31 +9,33 @@
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
 | 0.1 | 26/11/2026 | Business Analysis | Khởi tạo | HaiNguyen |
+| 0.1.1 | 22/12/2026 | Business Analysis | Bổ sung US-002: phụ huynh viết ghi chú cho ngày hôm nay (Add a note for today) |  |
 
 **Mức sẵn sàng:** Đã đặc tả đủ User Story, FR, quy tắc, kiểm tra, dữ liệu, tiêu chí nghiệm thu.
 
 ## 2. Mục đích và bối cảnh
 
-Tài liệu đặc tả màn hình Routines trên Parents App: phụ huynh xem Routine của trẻ đang chọn theo ngày, lọc theo loại Routine.
+Tài liệu đặc tả màn hình Routines trên Parents App: phụ huynh xem Routine của trẻ đang chọn theo ngày, lọc theo loại Routine và viết ghi chú cho ngày hôm nay.
 
 ## 3. Phạm vi và ranh giới phase
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Xem Routine của trẻ đang chọn theo ngày: thời gian, thông tin theo từng loại Routine, ghi chú và ảnh nếu có; lọc theo loại Routine; chọn ngày trong khoảng từ ngày bắt đầu học đến hôm nay. | Ghi, sửa, xóa Routine; quản lý danh mục và thiết lập Routine (BBA-78, BBA-148); thông báo về Routine và cài đặt thông báo; điểm danh, nhiệt độ, check-out; chọn trẻ (BBA-145); bình luận, thả cảm xúc, dịch tự động; trao đổi dạng chat. |
+| Xem Routine của trẻ đang chọn theo ngày: thời gian, thông tin theo từng loại Routine, ghi chú và ảnh nếu có; lọc theo loại Routine; chọn ngày trong khoảng từ ngày bắt đầu học đến hôm nay. Viết ghi chú cho ngày hôm nay (Add a note for today); ghi chú hiển thị trong danh sách của ngày đó. | Ghi, sửa, xóa Routine; quản lý danh mục và thiết lập Routine (BBA-78, BBA-148); thông báo về Routine và cài đặt thông báo; điểm danh, nhiệt độ, check-out; chọn trẻ (BBA-145); bình luận, thả cảm xúc, dịch tự động; trao đổi dạng chat. |
 
 ## 4. Tác nhân, vai trò và quyền truy cập
 
 | Tác nhân | Phạm vi | Quyền / Trách nhiệm |
 |---|---|---|
-| Phụ huynh (Guardian) | Con của mình, đang được chọn. | Xem Routine. |
-| System | Routine đã ghi nhận. | Hiển thị Routine theo trẻ và ngày. |
+| Phụ huynh (Guardian) | Con của mình, đang được chọn. | Xem Routine. Viết ghi chú cho ngày hôm nay. |
+| System | Routine đã ghi nhận. | Hiển thị Routine theo trẻ và ngày. Lưu và hiển thị ghi chú của phụ huynh. |
 
 ## 5. Tổng quan tính năng và phân rã chức năng
 
 | Module | Tính năng | Mô tả | User Story |
 |---|---|---|---|
 | Daily life | Xem Routine | Xem Routine của trẻ đang chọn theo ngày; lọc theo loại Routine; chọn ngày. | BBA-146: US-001 |
+| Daily life | Ghi chú cho ngày hôm nay | Phụ huynh viết ghi chú cho ngày hôm nay; giáo viên xem ghi chú trên Teacher App. | BBA-146: US-002 |
 
 ## 6. Yêu cầu chức năng theo User Story
 
@@ -138,6 +140,76 @@ Là phụ huynh, tôi muốn xem các Routine trong ngày của con ở trườn
 
 Trẻ đang chọn (BBA-145); Routine, thông tin theo loại Routine và các loại Routine được hiển thị cho phụ huynh (BBA-78, BBA-148); quan hệ phụ huynh – trẻ và ngày bắt đầu học (Children & Families); lịch nghỉ lễ, sự kiện của Centre và điểm danh của trẻ trên SMS.
 
+### 6.2 BBA-146: US-002 - Viết ghi chú cho ngày hôm nay
+
+#### User Story
+
+Là phụ huynh, tôi muốn viết ghi chú cho ngày hôm nay của con, để giáo viên biết thông tin từ gia đình.
+
+#### Functional Requirements (Yêu cầu chức năng)
+
+| FR ID | Yêu cầu chức năng |
+|---|---|
+| FR-003 | Hệ thống hiển thị nút “Add a note for today” ở cuối danh sách Routine khi phụ huynh xem ngày hôm nay. |
+| FR-004 | Hệ thống lưu ghi chú của phụ huynh và hiển thị ghi chú trong danh sách của ngày đó. |
+
+#### Functional Flow - Main (Luồng chính)
+
+1. Phụ huynh mở Routines, xem ngày hôm nay và chọn “Add a note for today” ở cuối danh sách (FR-003; BR-008).
+2. Phụ huynh viết ghi chú rồi lưu. Hệ thống lưu ghi chú cho trẻ đang chọn (FR-004; BR-009).
+3. Ghi chú hiển thị trong danh sách của ngày hôm nay. Giáo viên xem ghi chú ở ô “From the family” trên Teacher App (FR-004; BR-010).
+
+#### Functional Flow - Alternative (Luồng thay thế)
+
+1. Phụ huynh chọn ngày khác hôm nay: không hiển thị nút “Add a note for today” (FR-003; BR-008).
+
+#### Functional Flow - Exception (Luồng ngoại lệ)
+
+1. Trẻ không phải con của phụ huynh: phụ huynh không viết được ghi chú cho trẻ đó (BR-009).
+
+#### Business Rules (Quy tắc nghiệp vụ)
+
+| BR ID | Quy tắc |
+|---|---|
+| BR-008 | Phụ huynh chỉ viết ghi chú cho ngày hôm nay. Nút “Add a note for today” chỉ hiển thị khi xem ngày hôm nay. |
+| BR-009 | Phụ huynh chỉ viết ghi chú cho con mình. Ghi chú gắn với trẻ đang chọn và ngày hôm nay. |
+| BR-010 | Ghi chú của phụ huynh hiển thị cho giáo viên ở ô “From the family” trên Teacher App, kèm “Written by [tên người viết]” (BBA-148). |
+
+#### UI Reference (Tham chiếu giao diện)
+
+*Lưu ý: UX/UI hiện tại mang tính tham khảo, chưa chốt.*
+
+| Mã màn hình / Phiên bản | Tham chiếu / Link |
+|---|---|
+| BBA-146: UI-US-002 - Add a note for today | https://bba-parents.lovable.app/routines |
+
+#### UI Components / Field Specification (Thành phần giao diện)
+
+| Trường / Điều khiển | Loại | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
+|---|---|---|---|---|---|
+| Nút “Add a note for today” | Thao tác | — | Hiện khi xem ngày hôm nay | FR-003;BR-008 | Mở ô viết ghi chú. |
+| Ô ghi chú | Nhập | — | Trống | FR-004 | Phụ huynh viết nội dung ghi chú. |
+| Ghi chú trong danh sách | Hiển thị | — | Ẩn khi chưa có ghi chú | FR-004 | Hiển thị ghi chú đã lưu trong danh sách của ngày đó. |
+
+#### Data and Audit (Dữ liệu và audit)
+
+| ID | Yêu cầu |
+|---|---|
+| DATA-002 | Mỗi ghi chú lưu trẻ, ngày, nội dung và người viết. |
+
+#### Acceptance Criteria (Tiêu chí nghiệm thu)
+
+| AC ID | Given (Cho trước) | When | Then (Thì) | Linked Rule |
+|---|---|---|---|---|
+| AC-020 | Hôm nay là 30/11/2026 | Sarah mở Routines của Emma, ngày hôm nay | cuối danh sách có nút “Add a note for today” | FR-003;BR-008 |
+| AC-021 | Sarah đang xem Routines của Emma ngày hôm nay | Sarah chọn “Add a note for today”, viết “Emma ngủ muộn tối qua” và lưu | ghi chú hiện trong danh sách ngày hôm nay của Emma | FR-004;BR-009 |
+| AC-022 | Sarah đang xem Routines của Emma | Sarah chọn ngày hôm qua | không hiện nút “Add a note for today” | FR-003;BR-008 |
+| AC-023 | Sarah đã lưu ghi chú cho Emma hôm nay | cô Lan mở Routines trên Teacher App và chọn Emma | ô “From the family” hiện ghi chú của Sarah và “Written by Sarah” | BR-010 |
+
+#### Dependencies (Phụ thuộc)
+
+Trẻ đang chọn (BBA-145); hiển thị ghi chú cho giáo viên ở ô “From the family” trên Teacher App (BBA-148).
+
 ## 7. Phụ lục
 
 ### Phụ lục A. Thuật ngữ
@@ -147,3 +219,4 @@ Trẻ đang chọn (BBA-145); Routine, thông tin theo loại Routine và các l
 | Routine | Một hoạt động chăm sóc được ghi nhận cho trẻ ở nghiệp vụ nguồn (BBA-78, BBA-148). Loại Routine theo nghiệp vụ nguồn. |
 | Loại Routine được hiển thị cho phụ huynh | Loại Routine được thiết lập cho phụ huynh xem tại nghiệp vụ nguồn (BBA-78). |
 | Trạng thái trống | Thông điệp khi ngày có lịch học nhưng chưa có Routine (BR-007) hoặc bộ lọc không có kết quả; không nêu lý do. |
+| Ghi chú từ nhà | Ghi chú phụ huynh viết cho ngày hôm nay của trẻ trên Parents App (Add a note for today). Giáo viên xem ở ô “From the family” trên Teacher App (BBA-148). |

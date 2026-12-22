@@ -11,6 +11,7 @@ Author: Business Analysis     Reviewer: HaiNguyen     Approver: BBA
 | Version | Date | Author | Summary of changes | Approved by |
 |---|---|---|---|---|
 | 0.1 | 26/11/2026 | Business Analysis | Initial draft | HaiNguyen |
+| 0.1.1 | 22/12/2026 | Business Analysis | Notify parents both when a routine is created and when it is edited; added the notification template (FR-006, BR-011, AC-016, AC-023); added the “From the family” box (FR-011, AC-025) | |
 
 Readiness: The document includes user stories, functional requirements, business rules, data validation rules and acceptance criteria.
 
@@ -24,14 +25,14 @@ The Teacher App and SMS Web share the same routine data. The Teacher App's entry
 
 | In scope | Out of scope |
 |---|---|
-| View the class's routine recording status for the day, including children with no routine yet and required routines still missing. Record for several selected children and adjust for individual children. Notify parents when a new routine is created. View a child's routines for the day and edit or delete recorded routines. | Attendance and temperature (Attendance App), viewing routines on the Parents App, configuring applicable routine types, required types and Visible to Parents by class level, and the food list (SMS) |
+| View the class's routine recording status for the day, including children with no routine yet and required routines still missing. Record for several selected children and adjust for individual children. Notify parents when a routine is created or edited successfully. View a child's routines for the day and edit or delete recorded routines. View the note the parent wrote for that day (From the family). | Attendance and temperature (Attendance App), viewing routines on the Parents App, configuring applicable routine types, required types and Visible to Parents by class level, and the food list (SMS) |
 
 ## 4. Actors, roles and access
 
 | Actor | Scope | Permissions / Responsibilities |
 |---|---|---|
 | Teacher | Assigned classes. | View, create, edit and delete routines for children in assigned classes. |
-| System | Routine data, class lists, teacher assignments, daily attendance and routine settings by class level. | Shows the class's children with their attendance. On save, creates a separate record for each selected child, calculates the time since the last entry and the sleep duration, logs the action, sends a notification when a new routine is created and provides the data to the Parents App. |
+| System | Routine data, class lists, teacher assignments, daily attendance and routine settings by class level. | Shows the class's children with their attendance. On save, creates a separate record for each selected child, calculates the time since the last entry and the sleep duration, logs the action, sends a notification when a routine is created or edited and provides the data to the Parents App. |
 
 ## 5. Feature overview and breakdown
 
@@ -140,7 +141,7 @@ As a teacher, I want to enter shared routine details once for several children i
 | FR-003 | The teacher chooses a routine type that applies to the class level, enters the shared details once and applies them to several children. |
 | FR-004 | The system shows the class's children checked in today, all preselected. The teacher can deselect children it does not apply to and adjust details for individual children in two ways: / • Quick edit on the child's row: Meals changes Amount eaten; Toileting & nappy changes changes Contents; Mood changes Mood. / • Open the child's full form (Open form) to edit every field of the routine type being recorded, including time, type-specific fields, Note and photo. Only that child's record changes. / Milk and Sleep can only be adjusted individually through the full form. |
 | FR-005 | On save, the system creates a separate routine record for each selected child. The recorder is the teacher who is logged in. |
-| FR-006 | When a new routine is saved successfully, the system notifies the parents of that child. |
+| FR-006 | When a new routine is saved or an existing routine is edited successfully, the system sends a push notification on the Parents App to the parents of that child:<br>**Title:** Daily Log Update<br>**Content:** [Child's Name]'s daily log has been updated. Take a look at your child's day at school! |
 | FR-007 | For Meals, Milk and Toileting & nappy changes, the system shows how long it has been since the child's last entry of the same type. |
 
 #### Functional Flow - Main
@@ -148,7 +149,7 @@ As a teacher, I want to enter shared routine details once for several children i
 1. The teacher selects Record for the class, then a routine type. The list only shows the types that apply to the class level among Meals, Milk, Sleep, Toileting & nappy changes and Mood (FR-003; BR-008).
 2. The teacher enters the shared details once, using the fields of the chosen routine type (BR-009; FR-007; BR-010; BR-014).
 3. The system shows the children checked in today, all preselected. The teacher deselects children it does not apply to and adjusts details for individual children (quick edit or the full form) if needed (FR-004; BR-007).
-4. The teacher selects Save. The system validates the data (VAL-002 to VAL-006), saves a separate record for each selected child (FR-005; BR-006; BR-012), notifies parents when a new routine is created (FR-006; BR-011) and shows how many children were saved successfully.
+4. The teacher selects Save. The system validates the data (VAL-002 to VAL-006), saves a separate record for each selected child (FR-005; BR-006; BR-012), notifies parents (FR-006; BR-011) and shows how many children were saved successfully.
 
 #### Functional Flow - Alternative
 
@@ -169,7 +170,7 @@ As a teacher, I want to enter shared routine details once for several children i
 | BR-008 | The Teacher App only shows the routine types the SMS has set to apply to the class level. By default, Milk only applies to Infant and the other types apply to every class level. |
 | BR-009 | The form uses the same data fields as SMS Web. / + Meals has Time it happened, Meal type (Breakfast, Morning snack, Lunch, Afternoon snack or Late snack), Amount eaten (All, Most, Some or None) and What was served. / + Milk has Time it happened, Milk prepared (ml) and Milk consumed (ml). / + Sleep has Sleep start time, Sleep end time, Sleep quality (Slept well or Disrupted sleep) and Sleep duration. / + Toileting & nappy changes has Time it happened, Toileting / nappy changes (Diaper, Potty or Accident) and Contents (Wet, BM or Dry). / + Mood has Time it happened and Mood. / Every routine type has a Note and a Photograph. For Milk, Milk consumed is required. For Sleep, Sleep start time and Sleep end time are required. |
 | BR-010 | Time it happened defaults to the time the record is created. Sleep start time and Sleep end time default to the nap time window set for the class on the SMS. The teacher can change these times. The system calculates Sleep duration from the start and end times. |
-| BR-011 | The system sends a notification when a new routine is saved successfully. Parents do not receive another notification when the teacher edits an existing routine. |
+| BR-011 | The system notifies parents every time a save succeeds, both when a new routine is created and when an existing routine is edited. The notification follows the template in FR-006. |
 | BR-012 | The Logged by field shows the name of the teacher who is logged in, for example “Logged by Ms Priya Raman”. The teacher cannot change it. |
 | BR-013 | Parents only see their own child's routines, and only the types switched on as Visible to Parents for the child's class level. |
 | BR-014 | The system saves photos to each child's album by routine type. Before the teacher adds a photo, the Teacher App explains that the photo also appears in the child's album on the Parents App. |
@@ -233,7 +234,7 @@ As a teacher, I want to enter shared routine details once for several children i
 | AC-013 | The teacher deselects all children | the teacher selects Save | The system asks for at least one child to be selected before saving. | VAL-002 |
 | AC-014 | The teacher has filled in the Meals form for the whole class | the teacher selects Close | The system closes the form without creating routines or sending notifications. | FR-003 |
 | AC-015 | The teacher records Meals for 10 children and 2 cannot be saved | the system finishes saving | The system keeps the 8 saved records, reports 8 children saved successfully and shows the errors for the other 2. | FR-005;BR-006 |
-| AC-016 | The teacher creates a new Meals entry for Mia and it saves successfully | the system finishes saving | Mia's parents receive a notification about the new routine. | FR-006;BR-011 |
+| AC-016 | The teacher creates a new Meals entry for Mia and it saves successfully | the system finishes saving | Mia's parents receive a push notification on the Parents App with the title “Daily Log Update” and the content “Mia's daily log has been updated. Take a look at your child's day at school!”. | FR-006;BR-011 |
 | AC-017 | Leo's last Milk was at 09:00 | at 12:10 the teacher opens the Milk form for Leo | The form shows “3h 10m since the last Milk”. | FR-007;BR-015 |
 | AC-018 | The teacher records Meals for Mia only | the teacher adds a photo and selects Save | Before the photo is added, the Teacher App explains that it also appears on the Parents App. After saving, the photo is in Mia's Meals album. | BR-014 |
 | AC-019 | Today is 01/12/2026 | the teacher records a routine for 02/12/2026 and selects Save | The system asks for today or an earlier date before saving. | VAL-006 |
@@ -255,11 +256,12 @@ As a teacher, I want to edit or delete routines recorded by mistake, so that par
 | FR-008 | The system shows a child's routines for the day in time order. |
 | FR-009 | The teacher can edit the time and details of a routine. The system records who edited it. |
 | FR-010 | The teacher can delete a routine after confirming. The system hides the deleted routine from the Parents App and keeps it in the history. |
+| FR-011 | When the teacher selects a child, the system shows the “From the family” box with the note the parent wrote for that day on the Parents App, with “Written by [writer's name]” (BBA-146). |
 
 #### Functional Flow - Main
 
-1. The teacher selects a child on the class overview. The system shows the child's routines for the day in time order (FR-008).
-2. The teacher opens the routine to edit, updates the details and selects Save. The system validates the data as in US-002, saves the change and records the history. Parents do not receive another notification (FR-009; BR-016; BR-018).
+1. The teacher selects a child on the class overview. The system shows the child's routines for the day in time order (FR-008). If the parent has written a note for that day, the system shows the “From the family” box (FR-011).
+2. The teacher opens the routine to edit, updates the details and selects Save. The system validates the data as in US-002, saves the change and records the history. The system notifies the child's parents (FR-006; FR-009; BR-011; BR-016; BR-018).
 3. The teacher selects delete on a routine and confirms. The system hides the routine from the Parents App (FR-010; BR-017).
 
 #### Functional Flow - Alternative
@@ -304,6 +306,7 @@ As a teacher, I want to edit or delete routines recorded by mistake, so that par
 | Edit | Action | — | — | FR-009;BR-016;VAL-007 | Opens the edit form. |
 | Delete | Action | — | — | FR-010;BR-017 | Asks for confirmation before deleting. |
 | Add another | Action | — | — | — | Opens the routine form for the child being viewed (US-002). |
+| “From the family” box | Display | — | Hidden when the parent has not written a note | FR-011 | Shows the parent's note for that day and “Written by [writer's name]”. |
 
 #### Data and Audit
 
@@ -318,12 +321,13 @@ As a teacher, I want to edit or delete routines recorded by mistake, so that par
 | AC-020 | Mia has Meals at 11:45 and Sleep at 12:30 | Ms Priya opens Mia's routines for the day. | Meals is shown before Sleep | FR-008 |
 | AC-021 | Ms Priya records Meals for the whole class of 10 children, Amount eaten All | Ms Priya changes Mia's Amount eaten to Some and selects Save | Only Mia's record changes. The other 9 children's records stay the same. The screen shows the editor and the history records the change from All to Some. | FR-009;BR-016;BR-018;DATA-003 |
 | AC-022 | Mia's 10:00 Milk was recorded by mistake | the teacher deletes it and confirms | The 10:00 Milk is no longer shown to parents. The history records who deleted it and when. | FR-010;BR-017;DATA-003 |
-| AC-023 | Mia's Meals sent a notification when it was created | the teacher edits Amount eaten and selects Save | The new details are saved and parents do not receive another notification. | FR-009;BR-011 |
+| AC-023 | Mia's Meals has been created | the teacher edits Amount eaten and selects Save | The new details are saved and Mia's parents receive the “Daily Log Update” notification as in FR-006. | FR-006;FR-009;BR-011 |
 | AC-024 | Mia's Milk has Milk prepared 120 ml | the teacher changes Milk consumed to 150 ml and selects Save | The system asks for milk consumed that does not exceed milk prepared before saving. | VAL-007;BR-019 |
+| AC-025 | Mia's mother has written a note for Mia today on the Parents App | Ms Priya selects Mia on Routines | The “From the family” box shows the mother's note, with “Written by” and her name. | FR-011 |
 
 #### Dependencies
 
-US-001 and US-002. The full history is viewed on the SMS.
+US-001 and US-002. The parent's note written on the Parents App (BBA-146). The full history is viewed on the SMS.
 
 ## 7. Appendices
 

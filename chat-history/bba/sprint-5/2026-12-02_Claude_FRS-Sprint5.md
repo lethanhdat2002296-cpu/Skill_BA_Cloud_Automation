@@ -721,3 +721,12 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - Đính chính: BA cần sửa bản gộp Gate, không phải bản đơn. Đã sửa bản gộp Gate (BR-002, DATA-001, AC-005, nội dung giống bản đơn) và thay bản VI, EN trên Drive. Bản đơn BBA-149 giữ bản đã sửa nên hai bản khớp nhau.
 - Bổ sung log trong bảng lịch sử phiên bản (dòng 0.1.1, 22/12/2026) cho bản gộp Gate và bản đơn BBA-149, cả VI và EN.
 - Bản gộp Gate trên Drive có chỉnh sửa của BA sau lần up trước (thêm link Figma ở UI Reference; bản EN đổi danh sách bước sang numbering tự động). Đã thêm log trên chính bản của BA để giữ nguyên các chỉnh sửa. Link Figma là link nội bộ nên không đưa vào git.
+
+## 22/12/2026 — BBA-148 thông báo, ghi chú từ nhà (BBA-146, BBA-148)
+
+- BA chốt vị trí "Ghi chú từ nhà": Parents App › Routines › ngày hôm nay, nút "Add a note for today" ở cuối danh sách, viết xong hiện trong danh sách ngày đó (BBA-146). Teacher App › Routines › chọn trẻ, ô "From the family" kèm "Written by [tên người viết]" (BBA-148).
+- BBA-148: gửi push notification cho phụ huynh cả khi tạo mới và khi sửa routine; mẫu thông báo đặt ở FR-006 (Title: Daily Log Update; Content: [Child's Name]'s daily log has been updated. Take a look at your child's day at school!). Sửa FR-006, BR-011, AC-016, AC-023 (đảo: sửa thì có thông báo), phạm vi, System, flow US-002/US-003. Thêm FR-011, AC-025 và UI component ô "From the family".
+- BBA-146: thêm US-002 "Viết ghi chú cho ngày hôm nay" (FR-003–004, BR-008–010, DATA-002, AC-020–023), cập nhật mục đích, phạm vi, tác nhân, bảng tính năng, thuật ngữ.
+- Log 0.1.1 trong bảng lịch sử phiên bản cả 2 tài liệu (VI, EN).
+- Chưa rõ, chưa đưa vào: phụ huynh sửa/xoá ghi chú, số ghi chú mỗi ngày, giới hạn ký tự, ghi chú trống; xoá routine có gửi thông báo không.
+- Drive: thay bản VI, EN của BBA-146 và BBA-148.

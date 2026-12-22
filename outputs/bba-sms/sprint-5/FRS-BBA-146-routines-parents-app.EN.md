@@ -11,31 +11,33 @@ Author: Business Analysis     Reviewer: HaiNguyen     Approver: BBA
 | Version | Date | Author | Summary of changes | Approved by |
 |---|---|---|---|---|
 | 0.1 | 26 Nov 2026 | Business Analysis | Initial draft | HaiNguyen |
+| 0.1.1 | 22 Dec 2026 | Business Analysis | Added US-002: parents write a note for today (Add a note for today) |  |
 
 Readiness: Fully specified with user stories, functional requirements, rules, validation, data and acceptance criteria.
 
 ## 2. Purpose and background
 
-This document specifies the Routines screen on the Parents App: parents see the Routines of the selected child by day and can filter by Routine type.
+This document specifies the Routines screen on the Parents App: parents see the Routines of the selected child by day, can filter by Routine type and can write a note for today.
 
 ## 3. Scope and phase boundaries
 
 | In scope | Out of scope |
 |---|---|
-| View the selected child's Routines by day: time, details, note and photo if any; filter by Routine type; choose a day from the child's start date up to today; | Recording, editing and deleting Routines; managing the Routine list and settings (BBA-78, BBA-148); notifications about Routines and notification settings; attendance, temperature, check-out; selecting a child (BBA-145); comments, reactions, automatic translation; chat-style conversation. |
+| View the selected child's Routines by day: time, details, note and photo if any; filter by Routine type; choose a day from the child's start date up to today; write a note for today (Add a note for today), which is shown in that day's list; | Recording, editing and deleting Routines; managing the Routine list and settings (BBA-78, BBA-148); notifications about Routines and notification settings; attendance, temperature, check-out; selecting a child (BBA-145); comments, reactions, automatic translation; chat-style conversation. |
 
 ## 4. Actors, roles and access
 
 | Actor | Scope | Permissions / Responsibilities |
 |---|---|---|
-| Parent (Guardian) | The parent's own child, as selected. | View Routines; |
-| System | Recorded Routines | Show Routines by child and day; |
+| Parent (Guardian) | The parent's own child, as selected. | View Routines; write a note for today; |
+| System | Recorded Routines | Show Routines by child and day; save and show the parent's note; |
 
 ## 5. Feature overview and breakdown
 
 | Module | Feature | Description | User Story |
 |---|---|---|---|
 | Daily life | View Routines | View the selected child's Routines by day; filter by Routine type; choose a day. | BBA-146: US-001 |
+| Daily life | Note for today | Parents write a note for today; teachers see the note on the Teacher App. | BBA-146: US-002 |
 
 ## 6. Functional requirements by user story
 
@@ -134,6 +136,76 @@ As a parent, I want to see my child's Routines during the day at school so that 
 
 Selected child (BBA-145); Routines and the Routine types shown to parents (BBA-78, BBA-148); parent–child relationship and the child's start date (Children & Families); the Centre's public holidays and events and the child's attendance on the SMS.
 
+### 6.2 BBA-146: US-002 - Add a note for today
+
+#### User Story
+
+As a parent, I want to write a note for my child's day today so that the teachers know the information from home.
+
+#### Functional Requirements
+
+| FR ID | Functional requirement |
+|---|---|
+| FR-003 | The system shows the “Add a note for today” button at the bottom of the Routine list when the parent views today. |
+| FR-004 | The system saves the parent's note and shows it in the list for that day. |
+
+#### Functional Flow - Main
+
+1. The parent opens Routines, views today and selects “Add a note for today” at the bottom of the list (FR-003; BR-008).
+2. The parent writes the note and saves it. The system saves the note for the selected child (FR-004; BR-009).
+3. The note is shown in today's list. Teachers see the note in the “From the family” box on the Teacher App (FR-004; BR-010).
+
+#### Functional Flow - Alternative
+
+1. The parent selects a day other than today: the “Add a note for today” button is not shown (FR-003; BR-008).
+
+#### Functional Flow - Exception
+
+1. The child is not the parent's own child: the parent cannot write a note for that child (BR-009).
+
+#### Business Rules
+
+| BR ID | Rule |
+|---|---|
+| BR-008 | Parents can only write a note for today. The “Add a note for today” button is shown only when viewing today. |
+| BR-009 | Parents can only write notes for their own children. The note is linked to the selected child and today's date. |
+| BR-010 | The parent's note is shown to teachers in the “From the family” box on the Teacher App, with “Written by [writer's name]” (BBA-148). |
+
+#### UI Reference
+
+*Note: The current UX/UI is for reference only and has not been finalised.*
+
+| Screen code / Version | Reference / Link |
+|---|---|
+| BBA-146: UI-US-002 - Add a note for today | https://bba-parents.lovable.app/routines |
+
+#### UI Components / Field Specification
+
+| Field / Control | Type | Required | Default / State | Validation | Behaviour |
+|---|---|---|---|---|---|
+| “Add a note for today” button | Action | — | Shown when viewing today | FR-003;BR-008 | Opens the note entry. |
+| Note | Input | — | Empty | FR-004 | The parent writes the note. |
+| Note in the list | Display | — | Hidden when there is no note | FR-004 | Shows the saved note in that day's list. |
+
+#### Data and Audit
+
+| ID | Requirement |
+|---|---|
+| DATA-002 | Each note stores the child, date, content and writer. |
+
+#### Acceptance Criteria
+
+| AC ID | Given | When | Then | Linked Rule |
+|---|---|---|---|---|
+| AC-020 | Today is 30 Nov 2026 | Sarah opens Emma's Routines for today | the “Add a note for today” button is shown at the bottom of the list | FR-003;BR-008 |
+| AC-021 | Sarah is viewing Emma's Routines for today | Sarah selects “Add a note for today”, writes “Emma slept late last night” and saves | the note is shown in Emma's list for today | FR-004;BR-009 |
+| AC-022 | Sarah is viewing Emma's Routines | Sarah selects yesterday | the “Add a note for today” button is not shown | FR-003;BR-008 |
+| AC-023 | Sarah has saved a note for Emma today | Teacher Lan opens Routines on the Teacher App and selects Emma | the “From the family” box shows Sarah's note and “Written by Sarah” | BR-010 |
+
+#### Dependencies
+
+Selected child (BBA-145); showing the note to teachers in the “From the family” box on the Teacher App (BBA-148).
+
 ## 7. Appendix
 
 ### Appendix A. Glossary
@@ -143,3 +215,4 @@ Selected child (BBA-145); Routines and the Routine types shown to parents (BBA-7
 | Routine | A care activity recorded for a child in the source requirements (BBA-78, BBA-148). The Routine types follow the source requirements. |
 | Routine types shown to parents | Routine types that are set to be visible to parents in the source requirements (BBA-78). |
 | Empty state | Message shown when a school day has no Routine yet (BR-007) or the filter has no result; no reason is given. |
+| Note from home | A note a parent writes for the child's day today on the Parents App (Add a note for today). Teachers see it in the “From the family” box on the Teacher App (BBA-148). |
