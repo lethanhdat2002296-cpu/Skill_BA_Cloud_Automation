@@ -60,7 +60,7 @@ The child record brings together what other modules record about a child, so tha
 
 | **Tab** | **Function** | **Owning Module** | **User Story** |
 |---|---|---|---|
-| **Enrolment** | Enrolment information: one row per enrolment and per change, ==status Not start / In process / Withdrawn / Temporary withdrawal / Finished==; view only. | Enrolment; Joining & Leaving | US-001 |
+| **Enrolment** | Enrolment information: one row per enrolment and per change, ==status Not start / Inprocess / Withdrawn / Temporary withdrawal / Finished==; view only. | Enrolment; Joining & Leaving | US-001 |
 | **Enrichment** | The child's enrichment classes: class, schedule, trainer, start date, end date, status; view only. | Learning › Enrichment | US-002 |
 | **Attendance** | Daily attendance: Present / Absent / On leave, check-in time, check-out time, temperature, Temperature alert, leave type; view only. | Daily Operations › Child attendance | US-003 |
 | **Finance** | Summary, items to resolve, payments, amount owed, payment schedule, GIRO / CDA, subsidies and subsidy alert, discounts, deposit; view only. | Fees & Payments | US-004 |
@@ -106,7 +106,7 @@ As a Teacher, I want to quickly see which Centre, class and programme the child 
 | BR-001 | ==When the enrolment is confirmed but the start date has not been reached, the child has the status Not start; the start date is still shown.== |
 | BR-002 | Every change after enrolment (temporary withdrawal, withdrawal, Centre transfer, graduation) belongs to Joining & leaving; class transfers belong to Classes; the Enrolment tab only displays them. |
 | BR-003 | Each enrolment and each change after enrolment is a separate row; re-enrolment, Centre transfer and class transfer create a new row, the old row is not overwritten or deleted; withdrawn and graduated children remain viewable. |
-| BR-004 | ==The child's status in the class is one of: Not start (enrolled, start date not reached); In process (attending); Withdrawn (withdrew); Temporary withdrawal (temporarily withdrawn); Finished (graduated).== |
+| BR-004 | ==The child's status in the class is one of: Not start (enrolled, start date not reached); Inprocess (attending); Withdrawn (withdrew); Temporary withdrawal (temporarily withdrawn); Finished (graduated).== |
 
 ### UI References
 
@@ -130,14 +130,14 @@ As a Teacher, I want to quickly see which Centre, class and programme the child 
 
 | AC ID | Given | When | Then | Related Rules |
 |---|---|---|---|---|
-| AC-001 | Ethan was enrolled at Small Wonder Tampines on 2025-11-24, start date 2026-01-05, N2 · Sunbeams, Full day | The Teacher opens the Enrolment tab | Enrolment information has 1 row with Centre, level, class, programme, the 2 dates, ==last day "—" and status In process; no edit or start-case button== | FR-001; FR-002; DATA-001 |
+| AC-001 | Ethan was enrolled at Small Wonder Tampines on 2025-11-24, start date 2026-01-05, N2 · Sunbeams, Full day | The Teacher opens the Enrolment tab | Enrolment information has 1 row with Centre, level, class, programme, the 2 dates, ==last day "—" and status Inprocess; no edit or start-case button== | FR-001; FR-002; DATA-001 |
 | AC-002 | Chloe's enrolment was confirmed on 2026-11-11, start date 2027-01-04 | The Teacher opens the Enrolment tab on 2026-11-12 | ==Status Not start, start date 2027-01-04== | FR-002; BR-001 |
 | AC-003 | An unborn child, expected date of birth 2027-01-15, enrolled in infant care | The Teacher opens the Enrolment tab | The enrolment row shows the expected date of birth 2027-01-15 | FR-003 |
 | AC-004 | Mia Wong withdrew, last day 2026-06-30 | The Teacher opens Mia's Enrolment tab | The withdrawal row is at the top with last day 2026-06-30, ==the reason for leaving and status Withdrawn== | FR-002; BR-003; BR-004 |
-| AC-005 | ==Ethan has the status In process== | The Teacher opens the Enrolment tab | No action to change the status or start a case on the tab | BR-002 |
+| AC-005 | ==Ethan has the status Inprocess== | The Teacher opens the Enrolment tab | No action to change the status or start a case on the tab | BR-002 |
 | AC-006 | Mia has a withdrawal row | The user selects that row | The related Joining & leaving screen opens | FR-004 |
-| AC-007 | Mia withdrew from Small Wonder Tampines, last day 2026-06-30, then re-enrolled at Small Wonder Punggol, start date 2026-09-01 | The Teacher opens Mia's Enrolment tab | ==Enrolment information has the Punggol row at the top with status In process; the Tampines withdrawal row keeps last day 2026-06-30, the reason for leaving and status Withdrawn== | FR-002; BR-003 |
-| AC-008 | Ethan is transferred from class N2 · Sunbeams to K1 · Sunflowers, effective date 2027-01-04 | The Teacher opens the Enrolment tab | ==Enrolment information has a new row at the top with class K1 · Sunflowers, start date 2027-01-04, status In process; the N2 · Sunbeams row stays unchanged== | FR-002; BR-002; BR-003 |
+| AC-007 | Mia withdrew from Small Wonder Tampines, last day 2026-06-30, then re-enrolled at Small Wonder Punggol, start date 2026-09-01 | The Teacher opens Mia's Enrolment tab | ==Enrolment information has the Punggol row at the top with status Inprocess; the Tampines withdrawal row keeps last day 2026-06-30, the reason for leaving and status Withdrawn== | FR-002; BR-003 |
+| AC-008 | Ethan is transferred from class N2 · Sunbeams to K1 · Sunflowers, effective date 2027-01-04 | The Teacher opens the Enrolment tab | ==Enrolment information has a new row at the top with class K1 · Sunflowers, start date 2027-01-04, status Inprocess; the N2 · Sunbeams row stays unchanged== | FR-002; BR-002; BR-003 |
 | AC-009 | ==Mia is temporarily withdrawn from 2026-11-02 to 2026-11-13== | ==The Teacher opens Mia's Enrolment tab on 2026-11-05== | ==The temporary withdrawal row is at the top with start date 2026-11-02 and status Temporary withdrawal== | ==FR-002; BR-004== |
 | AC-010 | ==Sophie Tan graduated, last day 2026-11-27== | ==The Teacher opens Sophie's Enrolment tab== | ==The graduation row is at the top with last day 2026-11-27 and status Finished== | ==FR-002; BR-004== |
 
