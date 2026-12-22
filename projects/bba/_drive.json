@@ -556,13 +556,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "1235JPcjOtkI9cxtuozgIY_1IRmnd5v4H",
-      "url": "https://drive.google.com/file/d/1235JPcjOtkI9cxtuozgIY_1IRmnd5v4H/view",
+      "file_id": "1EsmVjqhgQSp1OH-jEW7Ruqi9gcHXddFl",
+      "url": "https://drive.google.com/file/d/1EsmVjqhgQSp1OH-jEW7Ruqi9gcHXddFl/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "584e22b9d502af45bb5398e7ee92da1081ea68fd49efa538574a9b5d854b4967",
-      "synced_at": "2026-12-22T05:25:42Z",
+      "source_sha256": "6af9b8b3d57c6cf6a5f4b1b4378fa44a38dda388d2474420f602ba871f8369a9",
+      "synced_at": "2026-12-22T05:28:27Z",
       "history": [
         {
           "at": "2026-12-21T05:16:50Z",
@@ -619,6 +619,11 @@
           "at": "2026-12-22T05:25:42Z",
           "file_id": "1235JPcjOtkI9cxtuozgIY_1IRmnd5v4H",
           "note": "Inprocess theo tên hệ thống; thay 17mE_b (đã trash)"
+        },
+        {
+          "at": "2026-12-22T05:28:27Z",
+          "file_id": "1EsmVjqhgQSp1OH-jEW7Ruqi9gcHXddFl",
+          "note": "US-001 theo CRUD Class; thay 1235JP (đã trash)"
         }
       ]
     },
@@ -985,13 +990,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-12_Child_Record_Lookup_Tabs_BBA-67_EN": {
-      "file_id": "1M3Zxt6NAAohagCS4dEEJQ6T50I1dG6Au",
-      "url": "https://drive.google.com/file/d/1M3Zxt6NAAohagCS4dEEJQ6T50I1dG6Au/view",
+      "file_id": "1Q0I4wk9d7_F749lFAtGROqY3NqjzW83Q",
+      "url": "https://drive.google.com/file/d/1Q0I4wk9d7_F749lFAtGROqY3NqjzW83Q/view",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[FRS-S6-12] Child Record Lookup Tabs - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "74d5a18d263f22c09718aec94a313189a332dbb27d6f3f556c79f10b3048ebc6",
-      "synced_at": "2026-12-22T05:25:42Z",
+      "source_sha256": "7a68f1863a24a6657e678c7e05289d9483727ee092c4b50bec047133391e619b",
+      "synced_at": "2026-12-22T05:28:27Z",
       "history": [
         {
           "at": "2026-12-22T05:01:27Z",
@@ -1007,6 +1012,11 @@
           "at": "2026-12-22T05:25:42Z",
           "file_id": "1M3Zxt6NAAohagCS4dEEJQ6T50I1dG6Au",
           "note": "Inprocess as in system; thay 1UmTzm (đã trash)"
+        },
+        {
+          "at": "2026-12-22T05:28:27Z",
+          "file_id": "1Q0I4wk9d7_F749lFAtGROqY3NqjzW83Q",
+          "note": "US-001 per CRUD Class; thay 1M3Zxt (đã trash)"
         }
       ]
     }
@@ -1538,6 +1548,16 @@
       "at": "2026-12-22T05:25:42Z",
       "file": "FSD/Sprint 6/FRS-S6-12_Child_Record_Lookup_Tabs_BBA-67_EN",
       "note": "Inprocess as in system"
+    },
+    {
+      "at": "2026-12-22T05:28:27Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
+      "note": "US-001 theo CRUD Class"
+    },
+    {
+      "at": "2026-12-22T05:28:27Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Child_Record_Lookup_Tabs_BBA-67_EN",
+      "note": "US-001 per CRUD Class"
     }
   ]
 }

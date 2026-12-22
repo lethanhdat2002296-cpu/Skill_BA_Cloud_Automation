@@ -31,7 +31,8 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 | BBA-66 · 3.1.1.01 | Child record – Overview | Khung hồ sơ trẻ, header, tab Overview, quyền mở hồ sơ. |
 | BBA-142 · 3.7.2.01 | Temporary withdrawal | Ghi nhận tạm nghỉ của trẻ. Tab Enrolment hiển thị trạng thái Temporary withdrawal và dòng tạm nghỉ; tab Attendance không có dòng cho các ngày trẻ tạm nghỉ. |
 | BBA-137 – BBA-141 · 3.7.1.01 – 3.7.1.06 | Withdrawal | Ghi nhận thôi học: ngày học cuối, lý do rời. Tab Enrolment hiển thị trạng thái Withdrawn và dòng thôi học; lớp enrichment của trẻ kết thúc vào ngày học cuối. |
-| BBA-143 · 3.7.2.03 | Graduation – mass mode | Ghi nhận tốt nghiệp. ==Tab Enrolment hiển thị trạng thái Finished và dòng tốt nghiệp.== |
+| BBA-143 · 3.7.2.03 | Graduation – mass mode | Ghi nhận tốt nghiệp. Tab Enrolment hiển thị trạng thái Finished và dòng tốt nghiệp. |
+| CRUD Class | ==Quản lý lớp học (Class)== | ==Lớp học (Class code, Class name, Centre, Level, Programme type, Academic year) và trạng thái của trẻ trong lớp. Tab Enrolment hiển thị thông tin lớp, trạng thái của trẻ trong lớp và mở Class Detail của lớp.== |
 | BBA-74 · 3.2.1.02 | Temperature readings | Ghi nhận các lần đo nhiệt độ trong ngày và ngưỡng sốt. Tab Attendance hiển thị nhiệt độ và Temperature alert. |
 | BBA-149, BBA-150, BBA-151 · 4.4.1.03 – 4.4.1.05 | Handover photo, pickup verification, gate temperature entry | Check-in, check-out tại cổng trên Attendance App: ảnh bàn giao, chọn người đón đã duyệt, nhập nhiệt độ khi check-in và check-out. Tab Attendance hiển thị giờ check-in, giờ check-out và nhiệt độ. |
 | BBA-77 · 3.2.1.07 | Attendance correction with reason | Sửa và void bản ghi điểm danh có lý do. Tab Attendance hiển thị dữ liệu sau khi sửa; bản ghi đã void không hiển thị và không tính là ngày đi học. |
@@ -60,7 +61,7 @@ Hồ sơ trẻ gom về một chỗ những gì các module khác ghi nhận v�
 
 | **Tab** | **Chức năng** | **Module sở hữu** | **User Story** |
 |---|---|---|---|
-| **Enrolment** | Thông tin ghi danh: mỗi lần ghi danh và mỗi thay đổi một dòng, ==trạng thái Not start / Inprocess / Withdrawn / Temporary withdrawal / Finished==; chỉ xem. | Enrolment; Joining & Leaving | US-001 |
+| **Enrolment** | Thông tin ghi danh: mỗi lần ghi danh và mỗi thay đổi một dòng, trạng thái Not start / Inprocess / Withdrawn / Temporary withdrawal / Finished; chỉ xem. | ==Enrolment; Joining & Leaving; Classes== | US-001 |
 | **Enrichment** | Các lớp enrichment của trẻ: lớp, lịch học, trainer, ngày bắt đầu, ngày kết thúc, trạng thái; chỉ xem. | Learning › Enrichment | US-002 |
 | **Attendance** | Thông tin điểm danh theo ngày: Present / Absent / On leave, giờ check-in, giờ check-out, nhiệt độ, Temperature alert, loại nghỉ phép; chỉ xem. | Daily Operations › Child attendance | US-003 |
 | **Finance** | Tóm tắt, việc cần xử lý, payment, công nợ, lịch thanh toán, GIRO / CDA, trợ cấp và cảnh báo trợ cấp, giảm giá, đặt cọc; chỉ xem. | Fees & Payments | US-004 |
@@ -78,9 +79,9 @@ Là Teacher, tôi muốn xem nhanh trẻ đã ghi danh ở Centre, lớp, chươ
 | FR ID | Yêu cầu chức năng |
 |---|---|
 | FR-001 | Tab Enrolment chỉ hiển thị, không có thao tác sửa, tạo hay bắt đầu case; gồm một bảng "Thông tin ghi danh". Dữ liệu lấy từ Enrolment, Joining & leaving và Classes. Tab không hiển thị lịch sử thay đổi dữ liệu. |
-| FR-002 | Thông tin ghi danh: mỗi lần ghi danh và mỗi thay đổi sau ghi danh (tạm nghỉ, thôi học, chuyển Centre, chuyển lớp, tốt nghiệp) là một dòng, mới nhất trước. Dòng thay đổi ghi thông tin của trẻ sau thay đổi, ngày bắt đầu là ngày hiệu lực. Ô chưa có giá trị hiển thị "—". |
+| FR-002 | Thông tin ghi danh: mỗi lần ghi danh và mỗi thay đổi sau ghi danh (tạm nghỉ, thôi học, chuyển Centre, chuyển lớp, tốt nghiệp) là một dòng, mới nhất trước. ==Mỗi dòng gồm: Centre, Level, Class code, Class name, Programme type, Academic year, ngày ghi danh, ngày bắt đầu học, ngày học cuối, lý do rời, trạng thái của trẻ trong lớp.== Dòng thay đổi ghi thông tin của trẻ sau thay đổi, ngày bắt đầu là ngày hiệu lực. Ô chưa có giá trị hiển thị "—". |
 | FR-003 | Trẻ chưa sinh: dòng ghi danh hiển thị thêm ngày dự sinh. |
-| FR-004 | Chọn một dòng thì mở màn tương ứng: dòng ghi danh mở màn ghi danh trong Enrolment; dòng chuyển lớp mở màn của Classes; dòng tạm nghỉ, thôi học, chuyển Centre, tốt nghiệp mở màn tương ứng trong Joining & leaving. |
+| FR-004 | Chọn một dòng thì mở màn tương ứng: dòng ghi danh mở màn ghi danh trong Enrolment; ==dòng chuyển lớp mở Class Detail của lớp trong Classes;== dòng tạm nghỉ, thôi học, chuyển Centre, tốt nghiệp mở màn tương ứng trong Joining & leaving. |
 
 ### Functional Flow - Main
 
@@ -90,9 +91,9 @@ Là Teacher, tôi muốn xem nhanh trẻ đã ghi danh ở Centre, lớp, chươ
 
 ### Functional Flow - Alternative
 
-1\. ==Trẻ đã ghi danh nhưng chưa tới ngày bắt đầu học: trạng thái Not start kèm ngày bắt đầu học (FR-002; BR-001).==
+1\. Trẻ đã ghi danh nhưng chưa tới ngày bắt đầu học: trạng thái Not start kèm ngày bắt đầu học (FR-002; BR-001).
 2\. Trẻ chưa sinh: dòng ghi danh có ngày dự sinh (FR-003).
-3\. Trẻ đã thôi học hoặc tốt nghiệp: tab vẫn hiển thị đủ các dòng; ==dòng mới nhất có trạng thái Withdrawn hoặc Finished (FR-002; BR-003; BR-004).==
+3\. Trẻ đã thôi học hoặc tốt nghiệp: tab vẫn hiển thị đủ các dòng; dòng mới nhất có trạng thái Withdrawn hoặc Finished (FR-002; BR-003; BR-004).
 4\. Trẻ ghi danh lại sau khi thôi học, chuyển Centre hoặc chuyển lớp: bảng có thêm một dòng mới ở trên cùng; dòng cũ giữ nguyên (FR-002; BR-003).
 
 ### Functional Flow - Exceptions
@@ -103,10 +104,10 @@ Là Teacher, tôi muốn xem nhanh trẻ đã ghi danh ở Centre, lớp, chươ
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-001 | ==Ghi danh đã được xác nhận nhưng chưa tới ngày bắt đầu học thì trẻ có trạng thái Not start; ngày bắt đầu học vẫn hiển thị.== |
+| BR-001 | Ghi danh đã được xác nhận nhưng chưa tới ngày bắt đầu học thì trẻ có trạng thái Not start; ngày bắt đầu học vẫn hiển thị. |
 | BR-002 | Mọi thay đổi sau ghi danh (tạm nghỉ, thôi học, chuyển Centre, tốt nghiệp) thuộc Joining & leaving; chuyển lớp thuộc Classes; tab Enrolment chỉ hiển thị. |
-| BR-003 | Mỗi lần ghi danh và mỗi thay đổi sau ghi danh là một dòng riêng; ghi danh lại, chuyển Centre, chuyển lớp tạo dòng mới, dòng cũ không bị ghi đè hay xóa; trẻ đã thôi học, tốt nghiệp vẫn xem được. |
-| BR-004 | ==Trạng thái trẻ trong lớp gồm: Not start (đã ghi danh, chưa tới ngày bắt đầu học); Inprocess (đang học); Withdrawn (thôi học); Temporary withdrawal (tạm nghỉ); Finished (tốt nghiệp).== |
+| BR-003 | Mỗi lần ghi danh và mỗi thay đổi sau ghi danh là một dòng riêng; ghi danh lại, chuyển Centre, chuyển lớp tạo dòng mới, dòng cũ không bị ghi đè hay xóa; trẻ đã thôi học, tốt nghiệp vẫn xem được. ==Trẻ thuộc nhiều lớp trong cùng một Academic year thì mỗi lớp là một dòng.== |
+| BR-004 | Trạng thái trẻ trong lớp gồm: Not start (đã ghi danh, chưa tới ngày bắt đầu học); Inprocess (đang học); Withdrawn (thôi học); Temporary withdrawal (tạm nghỉ); Finished (tốt nghiệp). ==Trạng thái lấy theo trạng thái của trẻ trong lớp ở Classes.== |
 
 ### UI References
 
@@ -124,22 +125,22 @@ Là Teacher, tôi muốn xem nhanh trẻ đã ghi danh ở Centre, lớp, chươ
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-001 | Tab đọc từ Enrolment: mỗi lần ghi danh (Centre, level, lớp, programme, ngày ghi danh, ngày bắt đầu học, ngày học cuối, lý do rời); từ hồ sơ trẻ: ngày dự sinh; từ Joining & leaving: tạm nghỉ, thôi học, chuyển Centre, tốt nghiệp (ngày hiệu lực, Centre mới, ngày học cuối, lý do rời); từ Classes: chuyển lớp (lớp mới, ngày hiệu lực). Tab không ghi dữ liệu. |
+| DATA-001 | ==Tab đọc từ Enrolment: mỗi lần ghi danh (Centre, ngày ghi danh, ngày bắt đầu học, ngày học cuối, lý do rời);== từ hồ sơ trẻ: ngày dự sinh; từ Joining & leaving: tạm nghỉ, thôi học, chuyển Centre, tốt nghiệp (ngày hiệu lực, Centre mới, ngày học cuối, lý do rời); ==từ Classes: lớp (Class code, Class name, Level, Programme type, Academic year), trạng thái của trẻ trong lớp, chuyển lớp (lớp mới, ngày hiệu lực).== Tab không ghi dữ liệu. |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-001 | Ethan được ghi danh ở Small Wonder Tampines ngày 2025-11-24, bắt đầu học 2026-01-05, N2 · Sunbeams, Full day | Teacher mở tab Enrolment | Thông tin ghi danh có 1 dòng với đủ Centre, level, lớp, programme, 2 ngày, ==ngày học cuối "—" và trạng thái Inprocess; không có nút sửa hay bắt đầu case== | FR-001; FR-002; DATA-001 |
-| AC-002 | ghi danh của Chloe được xác nhận ngày 2026-11-11, ngày bắt đầu học 2027-01-04 | Teacher mở tab Enrolment ngày 2026-11-12 | ==trạng thái Not start, ngày bắt đầu học 2027-01-04== | FR-002; BR-001 |
-| AC-003 | trẻ chưa sinh, ngày dự sinh 2027-01-15, đã ghi danh infant care | Teacher mở tab Enrolment | dòng ghi danh có ngày dự sinh 2027-01-15 | FR-003 |
-| AC-004 | Mia Wong thôi học, ngày học cuối 2026-06-30 | Teacher mở tab Enrolment của Mia | dòng thôi học ở trên cùng với ngày học cuối 2026-06-30, ==lý do rời trường và trạng thái Withdrawn== | FR-002; BR-003; BR-004 |
-| AC-005 | ==Ethan có trạng thái Inprocess== | Teacher mở tab Enrolment | không có thao tác đổi trạng thái hay bắt đầu case trên tab | BR-002 |
+| AC-001 | Ethan được ghi danh ở Small Wonder Tampines ngày 2025-11-24, ==bắt đầu học 2026-01-05, Level Nursery, lớp Nursery 1 · Sunbeams, Programme type Full Day, Academic year 2026== | Teacher mở tab Enrolment | Thông tin ghi danh có 1 dòng với ==đủ Centre, Level, Class code, Class name, Programme type, Academic year, 2 ngày,== ngày học cuối "—" và trạng thái Inprocess; không có nút sửa hay bắt đầu case | FR-001; FR-002; DATA-001 |
+| AC-002 | ghi danh của Chloe được xác nhận ngày 2026-11-11, ngày bắt đầu học 2027-01-04 | Teacher mở tab Enrolment ngày 2026-11-12 | trạng thái Not start, ngày bắt đầu học 2027-01-04 | FR-002; BR-001 |
+| AC-003 | trẻ chưa sinh, ngày dự sinh 2027-01-15, ==đã ghi danh Level Infant Care== | Teacher mở tab Enrolment | dòng ghi danh có ngày dự sinh 2027-01-15 | FR-003 |
+| AC-004 | Mia Wong thôi học, ngày học cuối 2026-06-30 | Teacher mở tab Enrolment của Mia | dòng thôi học ở trên cùng với ngày học cuối 2026-06-30, lý do rời trường và trạng thái Withdrawn | FR-002; BR-003; BR-004 |
+| AC-005 | Ethan có trạng thái Inprocess | Teacher mở tab Enrolment | không có thao tác đổi trạng thái hay bắt đầu case trên tab | BR-002 |
 | AC-006 | Mia có dòng thôi học | người dùng chọn dòng đó | màn tương ứng của Joining & leaving mở | FR-004 |
-| AC-007 | Mia thôi học ở Small Wonder Tampines, ngày học cuối 2026-06-30, rồi ghi danh lại ở Small Wonder Punggol, bắt đầu học 2026-09-01 | Teacher mở tab Enrolment của Mia | ==Thông tin ghi danh có dòng Punggol ở trên cùng với trạng thái Inprocess; dòng thôi học ở Tampines giữ ngày học cuối 2026-06-30, lý do rời trường và trạng thái Withdrawn== | FR-002; BR-003 |
-| AC-008 | Ethan được chuyển từ lớp N2 · Sunbeams sang K1 · Sunflowers, ngày hiệu lực 2027-01-04 | Teacher mở tab Enrolment | ==Thông tin ghi danh có dòng mới ở trên cùng với lớp K1 · Sunflowers, ngày bắt đầu 2027-01-04, trạng thái Inprocess; dòng N2 · Sunbeams giữ nguyên== | FR-002; BR-002; BR-003 |
-| AC-009 | ==Mia tạm nghỉ từ 2026-11-02 đến 2026-11-13== | ==Teacher mở tab Enrolment của Mia ngày 2026-11-05== | ==dòng tạm nghỉ ở trên cùng với ngày bắt đầu 2026-11-02 và trạng thái Temporary withdrawal== | ==FR-002; BR-004== |
-| AC-010 | ==Sophie Tan tốt nghiệp, ngày học cuối 2026-11-27== | ==Teacher mở tab Enrolment của Sophie== | ==dòng tốt nghiệp ở trên cùng với ngày học cuối 2026-11-27 và trạng thái Finished== | ==FR-002; BR-004== |
+| AC-007 | Mia thôi học ở Small Wonder Tampines, ngày học cuối 2026-06-30, rồi ghi danh lại ở Small Wonder Punggol, bắt đầu học 2026-09-01 | Teacher mở tab Enrolment của Mia | Thông tin ghi danh có dòng Punggol ở trên cùng với trạng thái Inprocess; dòng thôi học ở Tampines giữ ngày học cuối 2026-06-30, lý do rời trường và trạng thái Withdrawn | FR-002; BR-003 |
+| AC-008 | ==Ethan được chuyển từ lớp Nursery 1 · Sunbeams sang lớp K1 1 · Sunflowers, ngày hiệu lực 2027-01-04== | Teacher mở tab Enrolment | Thông tin ghi danh có dòng mới ở trên cùng ==với lớp K1 1 · Sunflowers, ngày bắt đầu 2027-01-04, trạng thái Inprocess; dòng Nursery 1 · Sunbeams giữ nguyên== | FR-002; BR-002; BR-003 |
+| AC-009 | Mia tạm nghỉ từ 2026-11-02 đến 2026-11-13 | Teacher mở tab Enrolment của Mia ngày 2026-11-05 | dòng tạm nghỉ ở trên cùng với ngày bắt đầu 2026-11-02 và trạng thái Temporary withdrawal | FR-002; BR-004 |
+| AC-010 | Sophie Tan tốt nghiệp, ngày học cuối 2026-11-27 | Teacher mở tab Enrolment của Sophie | dòng tốt nghiệp ở trên cùng với ngày học cuối 2026-11-27 và trạng thái Finished | FR-002; BR-004 |
 
 ## 6.2 BBA-67: US-002 - Tab Enrichment: các lớp enrichment của trẻ
 
