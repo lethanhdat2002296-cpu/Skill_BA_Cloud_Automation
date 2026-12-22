@@ -500,13 +500,13 @@
       "synced_at": "2026-11-11 07:40"
     },
     "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
-      "file_id": "1qrZDkn-6Y-aH-M2LyZV3mTsmstyaqDau",
-      "url": "https://drive.google.com/file/d/1qrZDkn-6Y-aH-M2LyZV3mTsmstyaqDau/view",
+      "file_id": "1ChulK_cw2oD4kLZqbBQuft2Nh92jw-DR",
+      "url": "https://drive.google.com/file/d/1ChulK_cw2oD4kLZqbBQuft2Nh92jw-DR/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "1ade6a63600b62a8318f60e9196099b95943f671226f617a5dcb5de06068ce84",
-      "synced_at": "2026-12-22T03:32:16Z",
+      "source_sha256": "ca98b0d182122c49236745aa813c3e0e46651e5124ea3fd87c9edc1ef4788a55",
+      "synced_at": "2026-12-22T03:45:31Z",
       "history": [
         {
           "at": "2026-12-21T10:52:09Z",
@@ -547,6 +547,11 @@
           "at": "2026-12-22T03:32:16Z",
           "file_id": "1qrZDkn-6Y-aH-M2LyZV3mTsmstyaqDau",
           "note": "S6-08: BR-003 xóa về mặc định ngầm, gộp BR chống trùng; thay 1nDkKY (đã trash)"
+        },
+        {
+          "at": "2026-12-22T03:45:31Z",
+          "file_id": "1ChulK_cw2oD4kLZqbBQuft2Nh92jw-DR",
+          "note": "S6-08: tách BR xóa theo từng US; thay 1qrZDk (đã trash)"
         }
       ]
     },
@@ -1416,6 +1421,11 @@
       "at": "2026-12-22T03:32:16Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
       "note": "S6-08: BR-003 xóa về mặc định ngầm, gộp BR chống trùng"
+    },
+    {
+      "at": "2026-12-22T03:45:31Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
+      "note": "S6-08: tách BR xóa theo từng US"
     }
   ]
 }
