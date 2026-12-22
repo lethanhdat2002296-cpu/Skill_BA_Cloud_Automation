@@ -13,6 +13,7 @@ Prepared by: Business Analysis     Approved by: Hai Nguyen     Sign-off: BBA
 | Version | Date | Author | Change Summary | Approval |
 |---|---|---|---|---|
 | 0.1 | 14/12/2026 | Business Analysis | Gộp BBA-149, BBA-150, BBA-151 thành một tài liệu | Pending confirmation |
+| 0.1.1 | 22/12/2026 | Business Analysis | BR-002, DATA-001, AC-005: lưu tên tài khoản user đang đăng nhập thực hiện check-in/check-out thay vì tên nhân viên | Pending confirmation |
 
 # Functional Requirements Specification — 2. Purpose and Background
 

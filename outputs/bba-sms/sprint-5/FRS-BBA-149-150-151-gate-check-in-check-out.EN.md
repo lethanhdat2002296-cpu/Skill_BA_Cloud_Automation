@@ -13,6 +13,7 @@ Prepared by: Business Analysis     Approved by: Hai Nguyen     Sign-off: BBA
 | Version | Date | Author | Change Summary | Approval |
 |---|---|---|---|---|
 | 0.1 | 14/12/2026 | Business Analysis | Combined BBA-149, BBA-150 and BBA-151 into one document | Pending confirmation |
+| 0.1.1 | 22/12/2026 | Business Analysis | BR-002, DATA-001, AC-005: store the account name of the logged-in user who performs check-in/check-out instead of the staff member's name | Pending confirmation |
 
 # Functional Requirements Specification — 2. Purpose and Background
 

@@ -11,6 +11,7 @@ Author: Business Analysis     Reviewer: HaiNguyen     Approver: BBA
 | Version | Date | Author | Summary of changes | Approved by |
 |---|---|---|---|---|
 | 0.1 | 26/11/2026 | Business Analysis | Initial draft |  |
+| 0.1.1 | 22/12/2026 | Business Analysis | BR-002, DATA-001, AC-005: store the account name of the logged-in user who performs check-in/check-out instead of the staff member's name | |
 
 Readiness: The document has user stories, functional requirements, business rules, data validation and acceptance criteria.
 

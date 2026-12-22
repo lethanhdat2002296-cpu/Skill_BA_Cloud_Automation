@@ -719,3 +719,5 @@ BA chỉ sửa câu chữ, không đổi mã hay phạm vi. Dựng lại vào đ
 - Đã kiểm (không sửa): BBA-148 hiện chỉ gửi thông báo khi tạo mới, sửa không gửi (ngược yêu cầu sếp); chưa tìm thấy mẫu thông báo BBA-78. "Ghi chú từ nhà" nằm ở HISUINTERN-570 (Teacher App, khối "From the family").
 - Drive: thay bản VI và EN BBA-149 (xoá bản cũ, up bản mới cùng tên, cùng thư mục).
 - Đính chính: BA cần sửa bản gộp Gate, không phải bản đơn. Đã sửa bản gộp Gate (BR-002, DATA-001, AC-005, nội dung giống bản đơn) và thay bản VI, EN trên Drive. Bản đơn BBA-149 giữ bản đã sửa nên hai bản khớp nhau.
+- Bổ sung log trong bảng lịch sử phiên bản (dòng 0.1.1, 22/12/2026) cho bản gộp Gate và bản đơn BBA-149, cả VI và EN.
+- Bản gộp Gate trên Drive có chỉnh sửa của BA sau lần up trước (thêm link Figma ở UI Reference; bản EN đổi danh sách bước sang numbering tự động). Đã thêm log trên chính bản của BA để giữ nguyên các chỉnh sửa. Link Figma là link nội bộ nên không đưa vào git.

@@ -9,6 +9,7 @@
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
 | 0.1 | 26/11/2026 | Business Analysis | Khởi tạo |  |
+| 0.1.1 | 22/12/2026 | Business Analysis | BR-002, DATA-001, AC-005: lưu tên tài khoản user đang đăng nhập thực hiện check-in/check-out thay vì tên nhân viên | |
 
 **Mức sẵn sàng:** Tài liệu đã có User Story, yêu cầu chức năng, quy tắc nghiệp vụ, kiểm tra dữ liệu và tiêu chí nghiệm thu.
 
