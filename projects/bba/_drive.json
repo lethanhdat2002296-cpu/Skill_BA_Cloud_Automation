@@ -1049,6 +1049,78 @@
           "note": "US-001 per CRUD Class; thay 1M3Zxt (đã trash)"
         }
       ]
+    },
+    "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67_v0.2": {
+      "file_id": "1qLVRSmFdgKl9rh-_XIBCOyvOqP6e2FfP",
+      "url": "https://drive.google.com/file/d/1qLVRSmFdgKl9rh-_XIBCOyvOqP6e2FfP/view",
+      "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
+      "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.2.docx",
+      "version": "0.2",
+      "source_sha256": "0741809d528dcaed5e481bdbcaa2e25b117e469685a21b9c3c0f686b6eab04b6",
+      "synced_at": "2026-12-22T05:28:27Z",
+      "history": [
+        {
+          "at": "2026-12-21T05:16:50Z",
+          "file_id": "1xM08--xAS3LmOtzYjFQTB5bYGvW3_IHa",
+          "replaced": "1hD22TvRPtphrORSATdgic-jX05ZMjA4c (thùng rác)",
+          "note": "Enrolment = lịch sử ghi danh; Enrichment bỏ phí; Attendance bổ sung đón muộn, Round nhiệt độ, Pending void, cảnh báo trợ cấp; Finance chỉ xem + cảnh báo trợ cấp; bỏ tham chiếu nguồn; sửa trên Word của user"
+        },
+        {
+          "at": "2026-12-21T07:22:48Z",
+          "file_id": "1afoiCBVihl1Pd1ES9tpI9zN3aIlvCTPM",
+          "note": "Sửa US-002/003 tách FR/BR, US-004 viết lại FR và bổ sung BR; giữ bản user sửa 07:15/07:20; thay 1xM08 (đã trash)"
+        },
+        {
+          "at": "2026-12-21T08:10:17Z",
+          "file_id": "1jOw7MKpbm48GNeVJinkS0ygsu7yG2jVv",
+          "note": "Rút gọn US-001/002/003 cho giáo viên xem nhanh, ghi nguồn dữ liệu, thêm item liên quan; giữ bản user sửa 07:52; thay 1afoiC (đã trash)"
+        },
+        {
+          "at": "2026-12-21T08:24:14Z",
+          "file_id": "1sTypdvSEobuJTdB8BGdM8qroatBZqG46",
+          "note": "US-003 chỉ còn điểm danh: chuyển cảnh báo trợ cấp sang US-004; giữ bản user sửa 08:19; thay 1jOw7M (đã trash)"
+        },
+        {
+          "at": "2026-12-21T10:39:21Z",
+          "file_id": "1m9kcOI12d90I9HM0vdNFhHBFRbHKktHr",
+          "note": "Bỏ lịch sử ở mọi tab; Enrolment gộp thành Thông tin ghi danh; Attendance theo cột mới + Leave, Temp-Out; thay 1sTypd (đã trash)"
+        },
+        {
+          "at": "2026-12-22T04:14:28Z",
+          "file_id": "13aCK2g-k0yVST2PzWfxzHRSTsznFU7lf",
+          "note": "S6-12: US-003, US-004 theo Prototype; thay 1m9kcO (đã trash)"
+        },
+        {
+          "at": "2026-12-22T04:36:36Z",
+          "file_id": "1lClAXagOJpcbXsiNwEgg8G2mW7JV4yAv",
+          "note": "S6-12: theo bản user sửa US-003/004, gọn BR, bỏ chi tiết payment; thay 13aCK2 (đã trash)"
+        },
+        {
+          "at": "2026-12-22T04:47:10Z",
+          "file_id": "1hWR1RfDlfVL5rjPL9yS9w9qvEsvZ51TW",
+          "note": "S6-12: US-004 FR gọn, bỏ FR user xoá; thay 1lClAX (đã trash)"
+        },
+        {
+          "at": "2026-12-22T05:01:17Z",
+          "file_id": "1QY0diZFphVaRbOzH61zoElv1m6wYwSoh",
+          "note": "Bỏ phần còn sót của US-005; thay 1hWR1R (đã trash)"
+        },
+        {
+          "at": "2026-12-22T05:07:03Z",
+          "file_id": "17mE_bok9BOwc91qps1sKakNNiiQdNrmU",
+          "note": "US-001: 5 trạng thái trẻ trong lớp; thay 1QY0di (đã trash)"
+        },
+        {
+          "at": "2026-12-22T05:25:42Z",
+          "file_id": "1235JPcjOtkI9cxtuozgIY_1IRmnd5v4H",
+          "note": "Inprocess theo tên hệ thống; thay 17mE_b (đã trash)"
+        },
+        {
+          "at": "2026-12-22T05:28:27Z",
+          "file_id": "1EsmVjqhgQSp1OH-jEW7Ruqi9gcHXddFl",
+          "note": "US-001 theo CRUD Class; thay 1235JP (đã trash)"
+        }
+      ]
     }
   },
   "folders_used": {
