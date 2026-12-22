@@ -971,15 +971,20 @@
       ]
     },
     "FSD/Sprint 6/FRS_API_Dat_Lich_Tham_Quan_BBA-167": {
-      "file_id": "15_tB9eAjeVwrEgH_ClDz_xr50b5gVBD5",
-      "url": "https://drive.google.com/file/d/15_tB9eAjeVwrEgH_ClDz_xr50b5gVBD5/view",
-      "source_sha256": "91a84cdb506443fb741d9b6b41aef1cbaab3fe1df17250ab815490f6b4375571",
-      "synced_at": "2026-12-21T10:54:11Z",
+      "file_id": "1u2xufl5Aw4_MbOPNeXNY8-RYnGSQOrXx",
+      "url": "https://drive.google.com/file/d/1u2xufl5Aw4_MbOPNeXNY8-RYnGSQOrXx/view",
+      "source_sha256": "34b5d36fe820483dbfc68698288f5b713a77d68bb843f4ef89eff63ca7b54b69",
+      "synced_at": "2026-12-22T07:40:07Z",
       "history": [
         {
           "at": "2026-12-21T10:54:11Z",
           "file_id": "15_tB9eAjeVwrEgH_ClDz_xr50b5gVBD5",
           "note": "Tạo: API 2 luồng EMS ↔ web tự đặt lịch"
+        },
+        {
+          "at": "2026-12-22T07:40:07Z",
+          "file_id": "1u2xufl5Aw4_MbOPNeXNY8-RYnGSQOrXx",
+          "note": "Viết lại 2 luồng theo CRUD Lead/Contact/Relationship/Enquiry và BBA-63/64/65; thay 15_tB9 (đã trash)"
         }
       ]
     },
@@ -1578,6 +1583,11 @@
       "at": "2026-12-22T07:15:47Z",
       "file": "FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_EN",
       "note": "Add pickup: select or create Contact"
+    },
+    {
+      "at": "2026-12-22T07:40:07Z",
+      "file": "FSD/Sprint 6/FRS_API_Dat_Lich_Tham_Quan_BBA-167",
+      "note": "Viết lại 2 luồng theo CRUD Lead/Contact/Relationship/Enquiry và BBA-63/64/65"
     }
   ]
 }
