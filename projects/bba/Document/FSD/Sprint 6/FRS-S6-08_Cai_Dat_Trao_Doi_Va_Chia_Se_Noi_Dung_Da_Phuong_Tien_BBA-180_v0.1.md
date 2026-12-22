@@ -92,7 +92,7 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh tải ảnh của bà
 | BR-002 | Khi bật, phụ huynh tải được ảnh của bài đăng có ngày đăng từ ngày bật trở đi; bài đăng trước ngày bật không tải được. Khi tắt, phụ huynh không tải được ảnh của mọi bài đăng. |
 | BR-003 | Chỉ xóa được cài đặt do người dùng đặt cho centre; dòng có người đặt là System không có chức năng Xoá. xóa một hoặc nhiều dòng cần xác nhận. Sau khi xoá, centre dùng giá trị mặc định của hệ thống (Phụ lục 8.1) và hiển thị người đặt là System: Cho phép tải ảnh và Cho phép thích bài đăng là Bật, áp cho mọi bài đăng; Thời hạn hiệu lực link là 7 Ngày. Thao tác xóa được ghi lịch sử theo BR-004 với giá trị mới là giá trị mặc định. |
 | BR-004 | Mỗi lần đổi cài đặt web được ghi lịch sử gồm cài đặt, country / centre, giá trị cũ, giá trị mới, người đổi và thời điểm. Lịch sử chỉ xem, không sửa, không xoá. |
-| BR-005 | ==Mỗi centre chỉ có một cài đặt Cho phép tải ảnh. Trong một country, cài đặt Cho phép tải ảnh đặt theo một trong hai cách: cho cả country (Tất cả centre) hoặc riêng cho từng centre, không dùng cùng lúc. Hệ thống không lưu và báo lỗi khi: - Country đã có cài đặt cho cả country và người dùng chọn centre của country đó; - Country đã có cài đặt riêng của centre và người dùng chỉ chọn country. Lưu lại cho đúng phạm vi đã có thì cập nhật cài đặt đó, không tạo dòng mới. Đổi cách đặt: xóa cài đặt đang có rồi tạo lại.== |
+| BR-005 | ==Mỗi country chỉ chọn một trong hai cách cài đặt Cho phép tải ảnh: cài đặt chung cho cả country, hoặc cài đặt riêng cho từng centre. Ví dụ: Malaysia đã có cài đặt chung thì không thêm được cài đặt riêng cho centre Kuala Lumpur; ngược lại, Malaysia đã có cài đặt riêng của centre thì không thêm được cài đặt chung. Muốn đổi cách, xóa cài đặt đang có rồi tạo lại. Mỗi centre chỉ có một cài đặt Cho phép tải ảnh; lưu lại cho centre đã có cài đặt thì hệ thống cập nhật cài đặt đó.== |
 
 ### Validation Rules
 
@@ -178,7 +178,7 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 | BR ID | Quy tắc |
 |---|---|
 | BR-006 | Khi bật, phụ huynh thích được bài đăng có ngày đăng từ ngày bật trở đi; bài đăng trước ngày bật không hiển thị nút thích. Khi tắt, mọi bài đăng không hiển thị nút thích. Bật lại sau khi tắt: ngày bật là ngày bật lại. Phạm vi áp dụng theo BR-001; lịch sử theo BR-004. |
-| BR-007 | ==Mỗi centre chỉ có một cài đặt Cho phép thích bài đăng. Trong một country, cài đặt Cho phép thích bài đăng đặt theo một trong hai cách: cho cả country (Tất cả centre) hoặc riêng cho từng centre, không dùng cùng lúc. Hệ thống không lưu và báo lỗi khi: - Country đã có cài đặt cho cả country và người dùng chọn centre của country đó; - Country đã có cài đặt riêng của centre và người dùng chỉ chọn country. Lưu lại cho đúng phạm vi đã có thì cập nhật cài đặt đó, không tạo dòng mới. Đổi cách đặt: xóa cài đặt đang có rồi tạo lại.== |
+| BR-007 | ==Mỗi country chỉ chọn một trong hai cách cài đặt Cho phép thích bài đăng: cài đặt chung cho cả country, hoặc cài đặt riêng cho từng centre. Ví dụ: Malaysia đã có cài đặt chung thì không thêm được cài đặt riêng cho centre Kuala Lumpur; ngược lại, Malaysia đã có cài đặt riêng của centre thì không thêm được cài đặt chung. Muốn đổi cách, xóa cài đặt đang có rồi tạo lại. Mỗi centre chỉ có một cài đặt Cho phép thích bài đăng; lưu lại cho centre đã có cài đặt thì hệ thống cập nhật cài đặt đó.== |
 
 ### UI References
 
@@ -256,7 +256,7 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | BR-008 | Thời hạn hiệu lực link nhập theo số giờ hoặc số ngày; người cấu hình chọn đơn vị. Thời hạn áp cho mọi link nhà trường chia sẻ: link tải về, link bài đăng và các link chia sẻ khác. |
 | BR-009 | Thời hạn bắt đầu tính khi nhà trường chia sẻ link tới phụ huynh hoặc giáo viên. Thời điểm hết hạn bằng thời điểm chia sẻ cộng thời hạn của centre sở hữu nội dung tại thời điểm chia sẻ. Mỗi lần chia sẻ tạo một link mới với thời điểm hết hạn riêng. Từ thời điểm hết hạn, link không mở được. |
 | BR-010 | Đổi thời hạn chỉ áp cho link chia sẻ sau thời điểm lưu; link đã chia sẻ giữ thời điểm hết hạn đã ghi. |
-| BR-011 | ==Mỗi centre chỉ có một cài đặt Thời hạn hiệu lực link. Trong một country, cài đặt Thời hạn hiệu lực link đặt theo một trong hai cách: cho cả country (Tất cả centre) hoặc riêng cho từng centre, không dùng cùng lúc. Hệ thống không lưu và báo lỗi khi: - Country đã có cài đặt cho cả country và người dùng chọn centre của country đó; - Country đã có cài đặt riêng của centre và người dùng chỉ chọn country. Lưu lại cho đúng phạm vi đã có thì cập nhật cài đặt đó, không tạo dòng mới. Đổi cách đặt: xóa cài đặt đang có rồi tạo lại.== |
+| BR-011 | ==Mỗi country chỉ chọn một trong hai cách cài đặt Thời hạn hiệu lực link: cài đặt chung cho cả country, hoặc cài đặt riêng cho từng centre. Ví dụ: Malaysia đã có cài đặt chung thì không thêm được cài đặt riêng cho centre Kuala Lumpur; ngược lại, Malaysia đã có cài đặt riêng của centre thì không thêm được cài đặt chung. Muốn đổi cách, xóa cài đặt đang có rồi tạo lại. Mỗi centre chỉ có một cài đặt Thời hạn hiệu lực link; lưu lại cho centre đã có cài đặt thì hệ thống cập nhật cài đặt đó.== |
 
 ### Validation Rules
 
