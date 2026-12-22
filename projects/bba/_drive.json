@@ -500,13 +500,13 @@
       "synced_at": "2026-11-11 07:40"
     },
     "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
-      "file_id": "1bWBN0ISlnY4mzZUPIBCE-CEnmy6y5VEX",
-      "url": "https://drive.google.com/file/d/1bWBN0ISlnY4mzZUPIBCE-CEnmy6y5VEX/view",
+      "file_id": "1nDkKYZ_nAtzBTJNlFH7GR3UohgwO2oak",
+      "url": "https://drive.google.com/file/d/1nDkKYZ_nAtzBTJNlFH7GR3UohgwO2oak/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "38262bbc61776945286ef46736449445eae49e8a5f19ae0d27a6f68f13c8de48",
-      "synced_at": "2026-12-22T03:16:19Z",
+      "source_sha256": "7c4aa9c37d0347844343b584a3bb2bfcdd4133e2f7c4f9567d8949f85ba881ac",
+      "synced_at": "2026-12-22T03:20:57Z",
       "history": [
         {
           "at": "2026-12-21T10:52:09Z",
@@ -537,6 +537,11 @@
           "at": "2026-12-22T03:16:19Z",
           "file_id": "1bWBN0ISlnY4mzZUPIBCE-CEnmy6y5VEX",
           "note": "S6-08: viết lại BR chống trùng dễ đọc; thay 1P9T4A (đã trash)"
+        },
+        {
+          "at": "2026-12-22T03:20:57Z",
+          "file_id": "1nDkKYZ_nAtzBTJNlFH7GR3UohgwO2oak",
+          "note": "S6-08: tách BR chống trùng thành 2 BR mỗi US; thay 1bWBN0 (đã trash)"
         }
       ]
     },
@@ -1396,6 +1401,11 @@
       "at": "2026-12-22T03:16:19Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
       "note": "S6-08: viết lại BR chống trùng dễ đọc"
+    },
+    {
+      "at": "2026-12-22T03:20:57Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
+      "note": "S6-08: tách BR chống trùng thành 2 BR mỗi US"
     }
   ]
 }
