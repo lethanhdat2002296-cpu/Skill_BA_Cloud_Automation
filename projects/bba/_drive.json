@@ -556,13 +556,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67": {
-      "file_id": "13aCK2g-k0yVST2PzWfxzHRSTsznFU7lf",
-      "url": "https://drive.google.com/file/d/13aCK2g-k0yVST2PzWfxzHRSTsznFU7lf/view",
+      "file_id": "1lClAXagOJpcbXsiNwEgg8G2mW7JV4yAv",
+      "url": "https://drive.google.com/file/d/1lClAXagOJpcbXsiNwEgg8G2mW7JV4yAv/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx",
       "version": "",
-      "source_sha256": "e26d74d7d4d0515318e57040c1ac6dceb60a2cfa7e839c191f6ca5fe487749b5",
-      "synced_at": "2026-12-22T04:14:28Z",
+      "source_sha256": "464dc1e8c29b4faee1a7b1c87431844b86757f8066d7091e4c9d1633c404e097",
+      "synced_at": "2026-12-22T04:36:36Z",
       "history": [
         {
           "at": "2026-12-21T05:16:50Z",
@@ -594,6 +594,11 @@
           "at": "2026-12-22T04:14:28Z",
           "file_id": "13aCK2g-k0yVST2PzWfxzHRSTsznFU7lf",
           "note": "S6-12: US-003, US-004 theo Prototype; thay 1m9kcO (đã trash)"
+        },
+        {
+          "at": "2026-12-22T04:36:36Z",
+          "file_id": "1lClAXagOJpcbXsiNwEgg8G2mW7JV4yAv",
+          "note": "S6-12: theo bản user sửa US-003/004, gọn BR, bỏ chi tiết payment; thay 13aCK2 (đã trash)"
         }
       ]
     },
@@ -1452,6 +1457,11 @@
       "at": "2026-12-22T04:14:28Z",
       "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
       "note": "S6-12: US-003, US-004 theo Prototype"
+    },
+    {
+      "at": "2026-12-22T04:36:36Z",
+      "file": "FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67",
+      "note": "S6-12: theo bản user sửa US-003/004, gọn BR, bỏ chi tiết payment"
     }
   ]
 }
