@@ -971,10 +971,10 @@
       ]
     },
     "FSD/Sprint 6/FRS_API_Dat_Lich_Tham_Quan_BBA-167": {
-      "file_id": "1u2xufl5Aw4_MbOPNeXNY8-RYnGSQOrXx",
-      "url": "https://drive.google.com/file/d/1u2xufl5Aw4_MbOPNeXNY8-RYnGSQOrXx/view",
-      "source_sha256": "34b5d36fe820483dbfc68698288f5b713a77d68bb843f4ef89eff63ca7b54b69",
-      "synced_at": "2026-12-22T07:40:07Z",
+      "file_id": "1S_leIr6lSmjTbLaUYtYsJpz7pM3XZHQI",
+      "url": "https://drive.google.com/file/d/1S_leIr6lSmjTbLaUYtYsJpz7pM3XZHQI/view",
+      "source_sha256": "5280da8272d73ff0dd1e9ab1e03fa7215f6c1d27609896af3d0bb434fbe88c2f",
+      "synced_at": "2026-12-22T08:36:17Z",
       "history": [
         {
           "at": "2026-12-21T10:54:11Z",
@@ -985,6 +985,11 @@
           "at": "2026-12-22T07:40:07Z",
           "file_id": "1u2xufl5Aw4_MbOPNeXNY8-RYnGSQOrXx",
           "note": "Viết lại 2 luồng theo CRUD Lead/Contact/Relationship/Enquiry và BBA-63/64/65; thay 15_tB9 (đã trash)"
+        },
+        {
+          "at": "2026-12-22T08:36:17Z",
+          "file_id": "1S_leIr6lSmjTbLaUYtYsJpz7pM3XZHQI",
+          "note": "Theo comment: chọn Từ ngày – Đến ngày, rút gọn BR-002, làm rõ BR-001; thay 1u2xuf (đã trash)"
         }
       ]
     },
@@ -1588,6 +1593,11 @@
       "at": "2026-12-22T07:40:07Z",
       "file": "FSD/Sprint 6/FRS_API_Dat_Lich_Tham_Quan_BBA-167",
       "note": "Viết lại 2 luồng theo CRUD Lead/Contact/Relationship/Enquiry và BBA-63/64/65"
+    },
+    {
+      "at": "2026-12-22T08:36:17Z",
+      "file": "FSD/Sprint 6/FRS_API_Dat_Lich_Tham_Quan_BBA-167",
+      "note": "Theo comment: chọn Từ ngày – Đến ngày, rút gọn BR-002, làm rõ BR-001"
     }
   ]
 }
