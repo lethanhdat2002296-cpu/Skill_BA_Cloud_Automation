@@ -1,6 +1,6 @@
 # CV — điểm nổi bật (sinh tự động, chọn từ sổ thành tích)
 
-Cập nhật: 2026-12-23 · chọn 8/13 mục · giai đoạn 2026-10 → 2026-12.
+Cập nhật: 2026-12-23 · chọn 8/14 mục · giai đoạn 2026-10 → 2026-12.
 Cách chọn: mỗi nhóm năng lực lấy mục điểm cao nhất (≥ 3★), rồi bù các mục 4–5★, tối đa 8 dòng.
 
 ## Tiếng Việt
@@ -10,7 +10,7 @@ Cách chọn: mỗi nhóm năng lực lấy mục điểm cao nhất (≥ 3★),
 - Soạn 6 FRS cho một sprint (18 user story, 139 tiêu chí nghiệm thu) trên web và mobile; phát hiện các điểm mâu thuẫn giữa SRS và WBS về cách tính phí, lịch phát hành báo cáo, thu lại GIRO và đưa thành câu hỏi cần chốt.
 - Viết 5 tài liệu FRS Sprint 6 (đón trẻ ủy quyền, lịch sự kiện, cài đặt trao đổi, báo cáo tài chính, hồ sơ trẻ) gồm 22 user story, 90 yêu cầu chức năng, 132 tiêu chí nghiệm thu; cả 5 qua kiểm tra cấu trúc tự động.
 - Viết đặc tả FRS cho 9 tính năng ứng dụng di động giáo viên và phụ huynh (điểm danh cổng, đo nhiệt độ, nhật ký sinh hoạt, báo cáo phụ huynh), song ngữ Việt – Anh, chốt qua nhiều vòng review.
-- Tổng hợp và chốt 105 câu hỏi nghiệp vụ với khách hàng cho 14 user story, đối chiếu bản nháp đặc tả và cập nhật lên phiên bản 0.2.
+- Chuyển đặc tả module lớp ngoại khóa từ danh mục khóa sang quản lý lớp theo học kỳ: 23 yêu cầu, 35 quy tắc, 26 kiểm tra dữ liệu, 73 tiêu chí nghiệm thu, đối chiếu với logic của prototype.
 - Thiết kế quy trình review tài liệu theo sprint, trạng thái lưu trên Git và log hội thoại tự ghi (4 hook), giúp đổi phiên làm việc hoặc công cụ AI mà không mất ngữ cảnh.
 - Review đặc tả tính năng ghi nhận hàng loạt, phát hiện 23 lỗi (1 blocker, 12 major) nhờ đối chiếu chéo với các đặc tả liên quan, trước khi gửi khách.
 
@@ -21,7 +21,7 @@ Cách chọn: mỗi nhóm năng lực lấy mục điểm cao nhất (≥ 3★),
 - Drafted 6 functional specifications for one sprint (18 user stories, 139 acceptance criteria) across web and mobile, surfacing conflicts between the SRS and WBS on billing basis, report release and GIRO retries as decisions to resolve.
 - Delivered 5 Sprint 6 FRS documents (authorised pickup, calendar, communication settings, finance reporting, child records) covering 22 user stories, 90 functional requirements and 132 acceptance criteria, all passing automated structure checks.
 - Specified 9 Teacher and Parents mobile app features (gate check-in/out, temperature screening, daily routines, parent reports) in bilingual VI/EN FRS documents, signed off over multiple review rounds.
-- Consolidated and closed 105 business questions with the client across 14 user stories, reconciling them with draft specs and releasing v0.2.
+- Reworked the extracurricular class specification from a course catalogue into term-based class management: 23 requirements, 35 business rules, 26 validations and 73 acceptance criteria, cross-checked against prototype logic.
 - Designed a sprint-based document review workflow with Git-backed state and automatic session logs (4 hooks), so work carries across sessions and AI tools without losing context.
 - Reviewed a bulk-recording spec and raised 23 issues (1 blocker, 12 major) through cross-spec traceability checks before client delivery.
 
@@ -37,5 +37,5 @@ Python (4), FRS (4), Claude Code (2), Git (2), Pandoc (2), User Story (2), Accep
 | Mô hình hoá quy trình | 1 | 5★ |
 | Tự động hoá công việc BA | 3 | 5★ |
 | Review & kiểm soát chất lượng | 1 | 3★ |
-| Phân tích & làm rõ nghiệp vụ | 2 | 4★ |
+| Phân tích & làm rõ nghiệp vụ | 3 | 4★ |
 | Phối hợp & quy trình làm việc | 1 | 4★ |

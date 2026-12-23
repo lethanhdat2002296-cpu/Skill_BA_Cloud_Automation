@@ -1,8 +1,15 @@
 # Sổ thành tích (sinh tự động bởi `tools/career.py render`, không sửa tay)
 
-Cập nhật: 2026-12-23 · 13 mục. Nguồn: `career/achievements.jsonl`.
+Cập nhật: 2026-12-23 · 14 mục. Nguồn: `career/achievements.jsonl`.
 
 ## 2026-12
+
+### Đặc tả quản lý lớp ngoại khóa theo học kỳ  (★★★★)
+
+- **Ngày:** 2026-12-23 · **Nhóm:** Phân tích & làm rõ nghiệp vụ · **Dự án:** —
+- **Đã làm:** FRS v0.2 BBA-210/207/208: đồng bộ với prototype, 73 AC
+- **CV (VI):** Chuyển đặc tả module lớp ngoại khóa từ danh mục khóa sang quản lý lớp theo học kỳ: 23 yêu cầu, 35 quy tắc, 26 kiểm tra dữ liệu, 73 tiêu chí nghiệm thu, đối chiếu với logic của prototype.
+- **CV (EN):** Reworked the extracurricular class specification from a course catalogue into term-based class management: 23 requirements, 35 business rules, 26 validations and 73 acceptance criteria, cross-checked against prototype logic.
 
 ### FRS khóa ngoại khóa, đăng ký trẻ và điểm danh (Sprint 7)  (★★★)
 
