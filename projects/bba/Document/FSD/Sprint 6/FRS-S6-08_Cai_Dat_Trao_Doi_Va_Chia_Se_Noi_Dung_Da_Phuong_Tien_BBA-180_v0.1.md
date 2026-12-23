@@ -16,15 +16,15 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 
 # 2. Mục tiêu và bối cảnh
 
-Mỗi country và centre của BBA có cách chia sẻ nội dung với phụ huynh khác nhau. BBA-180 cho HQ Admin cấu hình trên web ba cài đặt riêng: cho phép tải ảnh, cho phép thích bài đăng và thời hạn hiệu lực của link. Mỗi cài đặt đặt cho cả country hoặc cho từng centre. Cài đặt tải ảnh và thích bài đăng áp cho bài đăng từ ngày bật; khi tắt, chức năng không dùng được trên mọi bài đăng. Cài đặt của centre được xóa khi không cần; centre bị xóa cài đặt dùng giá trị mặc định của hệ thống. Mọi thay đổi và thao tác xóa được ghi lịch sử.
+==Mỗi country và centre của BBA có cách chia sẻ nội dung với phụ huynh khác nhau. BBA-180 cho HQ Admin cấu hình trên web bốn cài đặt riêng: cho phép tải ảnh, cho phép thích bài đăng, thời hạn hiệu lực của link và watermark trên ảnh tải về. Mỗi cài đặt đặt cho cả country hoặc cho từng centre. Cài đặt tải ảnh và thích bài đăng áp cho bài đăng từ ngày bật; khi tắt, chức năng không dùng được trên mọi bài đăng. Cài đặt của centre được xóa khi không cần; centre bị xóa cài đặt dùng giá trị mặc định của hệ thống. Mọi thay đổi và thao tác xóa được ghi lịch sử.==
 
-Trên Parents App, phụ huynh tự cài đặt cho tài khoản của mình: cho phép sử dụng hình ảnh của trẻ, nhận thông báo và nhận thông báo trong khoảng thời gian.
+==Trên Parents App, phụ huynh tự cài đặt cho tài khoản của mình: nhận thông báo qua App hoặc Email và nhận thông báo trong khoảng thời gian.==
 
 # 3. Phạm vi
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Web: ba cài đặt riêng, đặt cho cả country hoặc từng centre: cho phép tải ảnh, cho phép thích bài đăng (áp cho bài đăng từ ngày bật), thời hạn hiệu lực của link theo giờ hoặc ngày; xóa cài đặt của một hoặc nhiều centre; lịch sử thay đổi. Parents App: phụ huynh bật / tắt cho phép sử dụng hình ảnh của trẻ, nhận thông báo, nhận thông báo trong khoảng thời gian (Sáng, Trưa, Chiều, Tùy chọn). | Người được đăng bài và duyệt bài trước khi đăng. Watermark ảnh. Giới hạn video và tệp đính kèm. Danh mục announcement, inquiry. Giờ hoạt động, trả lời tự động ngoài giờ. Cảnh báo School Admin. Đăng class update, Gallery, announcement, message. Phân quyền vai trò (Roles & permissions). Màn cài đặt trên Centre Director App. Cài đặt web ở cấp khác country và centre. |
+| ==Web: bốn cài đặt riêng, đặt cho cả country hoặc từng centre: cho phép tải ảnh, cho phép thích bài đăng (áp cho bài đăng từ ngày bật), thời hạn hiệu lực của link theo giờ hoặc ngày, watermark dạng chữ trên ảnh tải về; xóa cài đặt của một hoặc nhiều centre; lịch sử thay đổi. Parents App: phụ huynh bật / tắt nhận thông báo và chọn nhận qua App hoặc Email; bật / tắt nhận thông báo trong khoảng thời gian với một hoặc nhiều khung giờ tự chọn.== | ==Người được đăng bài và duyệt bài trước khi đăng. Giới hạn video và tệp đính kèm. Danh mục announcement, inquiry. Giờ hoạt động, trả lời tự động ngoài giờ. Cảnh báo School Admin. Đăng class update, Gallery, announcement, message. Phân quyền vai trò (Roles & permissions). Màn cài đặt trên Centre Director App. Cài đặt web ở cấp khác country và centre.== |
 
 # 4. Tác nhân, vai trò và quyền truy cập
 
@@ -33,8 +33,8 @@ Trên Parents App, phụ huynh tự cài đặt cho tài khoản của mình: ch
 | HQ Admin | Mọi country, centre. | Xem, chỉnh và xóa mọi cài đặt trao đổi trên web; xem lịch sử thay đổi. |
 | Centre Director | Centre của mình. | Xem cài đặt của centre; chỉnh, xóa cài đặt cấp centre được cấp quyền. |
 | Parent (Parents App) | Tài khoản của mình. | Tải ảnh, thích bài đăng theo cài đặt của centre; mở link được chia sẻ trong thời hạn hiệu lực; bật / tắt cài đặt cá nhân trên Parents App. |
-| Teacher | Lớp của mình. | Không in, không sử dụng ảnh cá nhân của trẻ khi phụ huynh tắt cho phép sử dụng hình ảnh; mở link được chia sẻ trong thời hạn hiệu lực. |
-| Hệ thống | Mọi centre. | Áp cài đặt cho từng bài đăng và từng link theo centre, áp cài đặt của phụ huynh cho Parents App, ghi lịch sử. |
+| Teacher | Lớp của mình. | ==Mở link được chia sẻ trong thời hạn hiệu lực.== |
+| Hệ thống | Mọi centre. | ==Áp cài đặt cho từng bài đăng và từng link theo centre, thêm watermark vào ảnh tải về, áp cài đặt của phụ huynh cho Parents App, ghi lịch sử.== |
 
 # 5. Tổng quan và phân rã tính năng
 
@@ -43,9 +43,9 @@ Trên Parents App, phụ huynh tự cài đặt cho tài khoản của mình: ch
 | **Communication settings** | Cho phép tải ảnh | Bật / tắt tải ảnh cho cả country hoặc từng centre; áp cho bài đăng từ ngày bật; xóa cài đặt của centre; lịch sử thay đổi. | US-001 · BBA-180 |
 | **Communication settings** | Cho phép thích bài đăng | Bật / tắt thích bài đăng cho cả country hoặc từng centre; áp cho bài đăng từ ngày bật; xóa cài đặt của centre; lịch sử thay đổi. | US-002 · BBA-180 |
 | **Communication settings** | Thời hạn hiệu lực link | Thời hạn theo giờ hoặc ngày cho mọi link nhà trường chia sẻ, đặt cho cả country hoặc từng centre; xóa cài đặt của centre; lịch sử thay đổi. | US-003 · BBA-180 |
-| **Parents App** | Cho phép sử dụng hình ảnh của trẻ | Phụ huynh bật / tắt việc nhà trường sử dụng ảnh cá nhân của từng trẻ. | US-004 · BBA-180 |
-| **Parents App** | Nhận thông báo | Phụ huynh bật / tắt hiển thị thông báo trên màn hình điện thoại. | US-005 · BBA-180 |
-| **Parents App** | Nhận thông báo trong khoảng thời gian | Phụ huynh chọn khoảng thời gian không hiển thị thông báo trên màn hình điện thoại: Sáng, Trưa, Chiều, Tùy chọn. | US-006 · BBA-180 |
+| **Communication settings** | ==Watermark trên ảnh tải về== | ==Bật / tắt watermark dạng chữ trên ảnh phụ huynh tải về, cho cả country hoặc từng centre; nhập nội dung watermark và xem trước; xóa cài đặt của centre; lịch sử thay đổi.== | US-004 · BBA-180  |
+| **Parents App** | Nhận thông báo | ==Phụ huynh bật / tắt nhận thông báo; khi bật, chọn nhận qua App hoặc qua Email.== | US-005 · BBA-180  |
+| **Parents App** | Nhận thông báo trong khoảng thời gian | ==Phụ huynh thêm một hoặc nhiều khung giờ tự chọn để thông báo không hiển thị trên màn hình điện thoại.== | US-006 · BBA-180  |
 
 # 6. Yêu cầu chức năng theo User Story
 
@@ -297,187 +297,243 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | AC-016 | HQ Admin đang sửa thời hạn của C1. | Nhập 0 và lưu. | Không lưu; hiển thị “Nhập số lớn hơn 0.” | VAL-003 |
 | AC-017 | Thời hạn của C1 là 48 Giờ do HQ Admin đặt. Nhân viên C1 chia sẻ link A lúc 09:00 ngày 21/12/2026. | HQ Admin xóa cài đặt của C1 lúc 10:00 cùng ngày; nhân viên chia sẻ link B lúc 11:00. | Dòng C1 không còn trong danh sách; link A hết hạn lúc 09:00 ngày 23/12/2026; link B hết hạn lúc 11:00 ngày 28/12/2026. | FR-013; BR-013; BR-011; DATA-003 |
 
-## 6.4 BBA-180: US-004 - Cho phép sử dụng hình ảnh của trẻ
+## 6.4 BBA-180: US-004 - ==Cài đặt watermark trên ảnh tải về==
 
 ### User Story
 
-Là phụ huynh, tôi muốn bật / tắt việc nhà trường sử dụng hình ảnh của con, để kiểm soát hình ảnh cá nhân của con.
+==Là HQ Admin, tôi muốn bật / tắt watermark dạng chữ trên ảnh phụ huynh tải về, cho cả country hoặc cho từng centre, để ảnh của nhà trường khi được tải về luôn có tên nhà trường.==
 
 ### Functional Requirements
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-014 | Parents App phải cho phụ huynh bật / tắt Cho phép sử dụng hình ảnh của từng trẻ. |
+| FR-014 | ==Hệ thống phải hiển thị cài đặt Watermark của từng centre gồm trạng thái, nội dung watermark, người đổi gần nhất và thời điểm.== |
+| FR-015 | ==Hệ thống phải cho bật / tắt Watermark cho cả country hoặc cho từng centre của country; khi bật, người dùng nhập nội dung watermark.== |
+| FR-016 | ==Hệ thống phải hiển thị ảnh xem trước có watermark theo nội dung đang nhập.== |
+| FR-017 | ==Hệ thống phải hiển thị lịch sử thay đổi của cài đặt Watermark.== |
+| FR-018 | ==Hệ thống phải cho xóa cài đặt Watermark của một hoặc nhiều centre.== |
 
 ### Functional Flow - Main
 
-1\. Phụ huynh mở Cài đặt trên Parents App và chọn trẻ. Hệ thống hiển thị giá trị hiện tại (FR-014).
-2\. Phụ huynh bật / tắt Cho phép sử dụng hình ảnh và lưu. Hệ thống áp giá trị mới từ thời điểm lưu và ghi lịch sử (FR-014, BR-014, BR-015).
+1\. ==HQ Admin mở Settings › Communication › Watermark. Hệ thống hiển thị trạng thái và nội dung watermark của từng centre (FR-014).==
+2\. ==HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin bật công tắc và nhập nội dung watermark. Hệ thống cập nhật ảnh xem trước theo nội dung đang nhập (FR-015, FR-016, BR-001, BR-015).==
+3\. ==HQ Admin lưu. Hệ thống lưu giá trị cho các centre áp dụng và ghi lịch sử (FR-015, BR-004).==
+4\. ==Phụ huynh tải ảnh của bài đăng ở centre đang bật Watermark. Hệ thống thêm nội dung watermark vào bản ảnh tải về; ảnh trong bài đăng giữ nguyên (BR-014).==
 
 ### Functional Flow - Alternative
 
-1\. Phụ huynh tắt. Hệ thống không hiển thị ảnh đại diện của trẻ, hiển thị ảnh mặc định; nhà trường không in và không sử dụng được ảnh cá nhân của trẻ (BR-014).
-2\. Phụ huynh bật lại. Hệ thống hiển thị lại ảnh đại diện; nhà trường in và sử dụng được ảnh cá nhân của trẻ (BR-014).
-
-### Business Rules
-
-| BR ID | Quy tắc |
-|---|---|
-| BR-014 | Cho phép sử dụng hình ảnh đặt theo từng trẻ, mặc định Bật. Khi tắt: ảnh đại diện của trẻ không hiển thị, thay bằng ảnh mặc định; nhà trường không in và không sử dụng được ảnh cá nhân của trẻ. Khi bật: ảnh đại diện và ảnh cá nhân của trẻ dùng như bình thường. |
-| BR-015 | Mỗi lần phụ huynh đổi cài đặt trên Parents App được ghi lịch sử gồm phụ huynh, trẻ (với cài đặt hình ảnh), cài đặt, giá trị cũ, giá trị mới và thời điểm. |
-
-### UI References
-
-| Mã màn hình / Phiên bản | Tham chiếu / Link |
-|---|---|
-| BBA-180: UI-US-004-01 - Parents App › Cài đặt |  |
-
-### UI Components / Field Specification
-
-| Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
-|---|---|---|---|---|---|
-| Cho phép sử dụng hình ảnh của trẻ | Công tắc theo từng trẻ | — | Bật | BR-014 | — |
-
-### Data and Audit
-
-| ID | Yêu cầu |
-|---|---|
-| DATA-004 | Lưu Cho phép sử dụng hình ảnh theo trẻ: giá trị, phụ huynh đổi, thời điểm. Ghi lịch sử theo BR-015. |
-
-### Acceptance Criteria
-
-| AC ID | Given | When | Then | Quy tắc liên quan |
-|---|---|---|---|---|
-| AC-018 | Phụ huynh của Mia tắt Cho phép sử dụng hình ảnh của Mia lúc 10:00 ngày 22/12/2026. | Nhân viên centre mở hồ sơ của Mia và chọn in ảnh của Mia lúc 11:00. | Hồ sơ hiển thị ảnh mặc định; không in được ảnh của Mia; lịch sử ghi lần đổi của phụ huynh. | FR-014; BR-014; BR-015; DATA-004 |
-| AC-019 | Như AC-018. | Phụ huynh bật lại Cho phép sử dụng hình ảnh của Mia. | Hồ sơ hiển thị lại ảnh đại diện của Mia; nhân viên in được ảnh của Mia. | FR-014; BR-014 |
-
-## 6.5 BBA-180: US-005 - Nhận thông báo
-
-### User Story
-
-Là phụ huynh, tôi muốn bật / tắt hiển thị thông báo trên màn hình điện thoại, để không bị làm phiền nhưng vẫn xem được thông báo trong Parents App.
-
-### Functional Requirements
-
-| FR ID | Yêu cầu chức năng |
-|---|---|
-| FR-015 | Parents App phải cho phụ huynh bật / tắt Nhận thông báo. |
-| FR-016 | Parents App phải hiển thị số thông báo đã nhận chưa đọc khi phụ huynh mở app. |
-
-### Functional Flow - Main
-
-1\. Phụ huynh mở Cài đặt trên Parents App, bật / tắt Nhận thông báo và lưu (FR-015, BR-015, BR-016).
-2\. Có thông báo mới khi Nhận thông báo tắt. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-016).
-3\. Phụ huynh mở Parents App. Hệ thống hiển thị số thông báo đã nhận chưa đọc (FR-016, BR-016).
-
-### Functional Flow - Alternative
-
-1\. Phụ huynh tắt Nhận thông báo khi Nhận thông báo trong khoảng thời gian đang bật. Hệ thống tắt Nhận thông báo trong khoảng thời gian theo và giữ khoảng thời gian đã lưu (BR-017).
-2\. Phụ huynh bật lại Nhận thông báo. Hệ thống đưa Nhận thông báo trong khoảng thời gian về trạng thái và khoảng thời gian trước khi tắt (BR-017).
-
-### Business Rules
-
-| BR ID | Quy tắc |
-|---|---|
-| BR-016 | Nhận thông báo mặc định Bật. Khi tắt, thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. |
-| BR-017 | Khi phụ huynh tắt Nhận thông báo, Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được; hệ thống giữ khoảng thời gian và giờ đã lưu. Khi phụ huynh bật lại Nhận thông báo, Nhận thông báo trong khoảng thời gian trở về đúng trạng thái, khoảng thời gian và giờ trước khi tắt. |
-
-### UI References
-
-| Mã màn hình / Phiên bản | Tham chiếu / Link |
-|---|---|
-| BBA-180: UI-US-004-01 - Parents App › Cài đặt |  |
-
-### UI Components / Field Specification
-
-| Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
-|---|---|---|---|---|---|
-| Nhận thông báo | Công tắc | — | Bật | BR-016; BR-017 | Tắt thì Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được. |
-| Số thông báo chưa đọc | Nhãn số | — | — | FR-016; BR-016 | Hiển thị khi phụ huynh mở Parents App. |
-
-### Data and Audit
-
-| ID | Yêu cầu |
-|---|---|
-| DATA-005 | Lưu Nhận thông báo theo phụ huynh: giá trị, thời điểm đổi. Ghi lịch sử theo BR-015. |
-
-### Acceptance Criteria
-
-| AC ID | Given | When | Then | Quy tắc liên quan |
-|---|---|---|---|---|
-| AC-020 | Phụ huynh tắt Nhận thông báo; Parents App có 2 thông báo chưa đọc. | Centre gửi announcement; phụ huynh mở Parents App. | Announcement không hiển thị trên màn hình điện thoại; announcement có trong danh sách thông báo; số thông báo chưa đọc là 3. | FR-015; FR-016; BR-016; DATA-005 |
-| AC-021 | Nhận thông báo trong khoảng thời gian đang bật, khoảng Sáng 06:00–09:00. | Phụ huynh tắt Nhận thông báo, rồi bật lại. | Khi tắt: Nhận thông báo trong khoảng thời gian tắt và không chỉnh được. Khi bật lại: Nhận thông báo trong khoảng thời gian bật, khoảng Sáng 06:00–09:00. | BR-017; BR-018 |
-
-## 6.6 BBA-180: US-006 - Nhận thông báo trong khoảng thời gian
-
-### User Story
-
-Là phụ huynh, tôi muốn chọn khoảng thời gian thông báo không hiển thị trên màn hình điện thoại, để không bị làm phiền vào lúc đó.
-
-### Functional Requirements
-
-| FR ID | Yêu cầu chức năng |
-|---|---|
-| FR-017 | Parents App phải cho phụ huynh bật / tắt Nhận thông báo trong khoảng thời gian khi Nhận thông báo đang bật. |
-| FR-018 | Parents App phải cho phụ huynh chọn khoảng thời gian Sáng, Trưa, Chiều hoặc Tùy chọn và chỉnh giờ bắt đầu, giờ kết thúc. |
-
-### Functional Flow - Main
-
-1\. Phụ huynh bật Nhận thông báo trong khoảng thời gian (FR-017, BR-018).
-2\. Phụ huynh chọn Sáng, Trưa hoặc Chiều. Hệ thống điền giờ mặc định của khoảng đã chọn; phụ huynh chỉnh giờ khi cần và lưu (FR-018, BR-019, BR-015).
-3\. Có thông báo phát sinh trong khoảng đã chọn. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-020).
-
-### Functional Flow - Alternative
-
-1\. Phụ huynh chọn Tùy chọn, nhập giờ bắt đầu, giờ kết thúc bất kỳ và lưu (FR-018, BR-019).
-2\. Nhận thông báo đang tắt. Nhận thông báo trong khoảng thời gian tắt và không chỉnh được (FR-017, BR-017, BR-018).
+1\. HQ Admin chỉ chọn country, không chọn centre. Hệ thống áp giá trị cho mọi centre của country đó (FR-015, BR-001).
+2\. ==Cho phép tải ảnh của centre đang tắt. Phụ huynh không tải được ảnh; danh sách hiển thị Watermark của centre là không áp dụng (BR-016).==
+3\. ==HQ Admin đổi nội dung watermark. Ảnh tải về sau thời điểm lưu dùng nội dung mới (FR-015, BR-014).==
+4\. HQ Admin mở lịch sử. Hệ thống hiển thị các lần thay đổi, mới nhất trước (FR-017, BR-004).
+5\. ==HQ Admin chọn xóa ở một dòng, hoặc chọn nhiều dòng rồi chọn Xoá. Hệ thống hiển thị hộp xác nhận. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-018, BR-017, BR-004).==
+6\. ==HQ Admin chọn Huỷ ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-018).==
 
 ### Functional Flow - Exceptions
 
-1\. Thiếu giờ bắt đầu, giờ kết thúc, hoặc giờ bắt đầu bằng giờ kết thúc. Hệ thống không lưu và báo lỗi (VAL-004).
+1\. ==Bật Watermark nhưng chưa nhập nội dung. Hệ thống không lưu và báo lỗi (VAL-004).==
+2\. Chưa chọn country, hoặc người dùng không có quyền với country, centre đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).
+3\. Người dùng không có quyền xóa cài đặt của centre đã chọn. Hệ thống không xóa và báo lỗi (VAL-002).
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-018 | Nhận thông báo trong khoảng thời gian mặc định Tắt; chỉ chỉnh được khi Nhận thông báo bật. |
-| BR-019 | Khoảng thời gian mặc định: Sáng 00:00–10:59; Trưa 11:00–13:59; Chiều 14:00–23:59. Phụ huynh chỉnh được giờ bắt đầu, giờ kết thúc của khoảng đã chọn. Tùy chọn: phụ huynh nhập khoảng bất kỳ; giờ bắt đầu sau giờ kết thúc được hiểu là kéo qua ngày hôm sau (ví dụ 21:00–07:00). |
-| BR-020 | Khi bật, thông báo phát sinh trong khoảng đã chọn không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. Ngoài khoảng đã chọn, thông báo hiển thị theo Nhận thông báo. |
+| BR-014 | ==Watermark là nội dung chữ đặt ở góc dưới bên phải của bản ảnh phụ huynh tải về. Ảnh trong bài đăng và Gallery giữ nguyên, không có watermark. Watermark theo cài đặt của centre tại thời điểm phụ huynh tải ảnh, áp cho ảnh của mọi bài đăng.== |
+| BR-015 | ==Khi bật Watermark, nội dung watermark bắt buộc nhập. Khi tắt, ảnh tải về không có watermark.== |
+| BR-016 | ==Bật Watermark không bật Cho phép tải ảnh. Khi Cho phép tải ảnh của centre tắt, cài đặt Watermark được giữ nhưng không áp dụng.== |
+| BR-017 | ==Khi xóa, hệ thống hỏi xác nhận trước. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo mặc định của hệ thống: Watermark tắt. Lịch sử ghi lại lần xóa này.== |
+| BR-018 | Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có. |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-004 | Nhận thông báo trong khoảng thời gian bật nhưng thiếu giờ bắt đầu, giờ kết thúc, hoặc giờ bắt đầu bằng giờ kết thúc. | Không lưu. Hiển thị lỗi dưới trường giờ. |
+| VAL-004 | ==Watermark bật nhưng nội dung watermark trống.== | ==Không lưu. Hiển thị “Nhập nội dung watermark.” dưới trường Nội dung watermark.== |
 
 ### UI References
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| BBA-180: UI-US-004-01 - Parents App › Cài đặt |  |
+| ==BBA-180: UI-US-004-01 - Settings › Communication › Watermark== | ==Prototype: Sprint 6 › Communication settings › Watermark== |
 
 ### UI Components / Field Specification
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Nhận thông báo trong khoảng thời gian | Công tắc | — | Tắt | BR-017; BR-018 | Không chỉnh được khi Nhận thông báo tắt. |
-| Khoảng thời gian | Chọn một | Có khi bật | — | BR-019 | Sáng, Trưa, Chiều, Tùy chọn. Chọn Sáng, Trưa hoặc Chiều thì điền giờ mặc định. |
-| Giờ bắt đầu / Giờ kết thúc | Chọn giờ | Có khi bật | Theo khoảng đã chọn | VAL-004; BR-019 | — |
+| Country | Chọn | Có | — | VAL-001; BR-001 | Chỉ country trong phạm vi người dùng. |
+| Centre | Chọn nhiều | Không | Trống | VAL-001; BR-001 | Centre của country đã chọn. Để trống thì áp cho mọi centre của country. |
+| ==Watermark== | Công tắc | — | Tắt | BR-015; BR-016 | ==Bật thì hiển thị trường Nội dung watermark và ảnh xem trước.== |
+| ==Nội dung watermark== | ==Ô nhập chữ== | Có khi bật | ==Trống; gợi ý “e.g. Small Wonder Preschool”== | VAL-004; BR-015 | ==Ảnh xem trước cập nhật khi người dùng nhập.== |
+| ==Xem trước== | ==Ảnh mẫu== | — | — | FR-016 | ==Hiển thị ảnh mẫu có nội dung watermark ở góc dưới bên phải.== |
+| Lịch sử | Nút | — | — | FR-017; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
+| Xoá | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-018; BR-017; VAL-002 | Mở hộp xác nhận “xóa cài đặt của {số} centre? Centre sẽ dùng giá trị mặc định.” với nút Huỷ, Xoá.  |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-006 | Lưu Nhận thông báo trong khoảng thời gian theo phụ huynh: bật / tắt, khoảng đã chọn, giờ bắt đầu, giờ kết thúc, thời điểm đổi. Giữ khoảng và giờ đã lưu khi Nhận thông báo tắt (BR-017). Ghi lịch sử theo BR-015. |
+| DATA-004 | ==Lưu cài đặt Watermark theo centre: bật / tắt, nội dung watermark, người đổi, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-017). Ghi lịch sử theo BR-004; giá trị trong lịch sử gồm trạng thái và nội dung watermark.== |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-022 | Nhận thông báo đang bật. | Phụ huynh bật Nhận thông báo trong khoảng thời gian và chọn lần lượt Sáng, Trưa, Chiều. | Giờ được điền lần lượt 00:00–10:59, 11:00–13:59, 14:00–23:59. | FR-018; BR-019 |
-| AC-023 | Phụ huynh chọn Sáng, chỉnh thành 06:00–09:00 và lưu. | Có thông báo lúc 07:30 và lúc 09:30. | Thông báo 07:30 không hiển thị trên màn hình điện thoại, có trong danh sách thông báo; thông báo 09:30 hiển thị trên màn hình điện thoại. | FR-017; FR-018; BR-020; DATA-006 |
-| AC-024 | Phụ huynh chọn Tùy chọn 21:00–07:00 và lưu. | Có thông báo lúc 22:30. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-019; BR-020 |
-| AC-025 | Phụ huynh chọn Tùy chọn. | Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00 và lưu. | Không lưu; hiển thị lỗi dưới trường giờ. | VAL-004 |
+| AC-018 | ==Country Singapore có centre C1, C2, C3; Cho phép tải ảnh của C1 đang bật.== | ==HQ Admin chọn Singapore, không chọn centre, bật Watermark, nhập “Small Wonder Preschool” và lưu; phụ huynh của C1 tải ảnh của một bài đăng.== | ==C1, C2, C3 hiển thị Bật · Small Wonder Preschool; ảnh tải về có chữ “Small Wonder Preschool” ở góc dưới bên phải; ảnh trong bài đăng không có watermark; lịch sử có dòng thay đổi của từng centre.== | FR-014; FR-015; BR-001; BR-014; BR-004; DATA-004  |
+| AC-019 | ==HQ Admin đang bật Watermark.== | ==Nhập “Small Wonder Tampines”.== | ==Ảnh xem trước hiển thị “Small Wonder Tampines” ở góc dưới bên phải ngay khi nhập.== | FR-016  |
+| AC-020 | ==HQ Admin bật Watermark.== | ==Để trống nội dung watermark và lưu.== | ==Không lưu; hiển thị “Nhập nội dung watermark.”== | VAL-004; BR-015  |
+| AC-021 | ==C2 bật Watermark; Cho phép tải ảnh của C2 tắt.== | ==Phụ huynh của C2 mở bài đăng; HQ Admin mở danh sách Watermark.== | ==Bài đăng không có chức năng tải ảnh; dòng C2 hiển thị Watermark không áp dụng, vẫn giữ nội dung đã lưu.== | BR-016  |
+| AC-022 | ==C1 bật Watermark “Small Wonder Preschool” do HQ Admin đặt.== | ==HQ Admin đổi nội dung thành “Small Wonder Tampines” và lưu; phụ huynh của C1 tải lại ảnh.== | ==Ảnh tải về có chữ “Small Wonder Tampines”; lịch sử có dòng: giá trị cũ Bật · Small Wonder Preschool, giá trị mới Bật · Small Wonder Tampines.== | FR-015; FR-017; BR-014; BR-004  |
+| AC-023 | ==C1 bật Watermark do HQ Admin đặt.== | ==HQ Admin chọn xóa ở dòng C1 và xác nhận; phụ huynh của C1 tải ảnh.== | ==Dòng C1 không còn trong danh sách; ảnh tải về không có watermark; lịch sử có dòng Xóa của C1.== | FR-018; BR-017; BR-004; DATA-004  |
+
+## 6.5 BBA-180: US-005 - ==Nhận thông báo (Push notifications)==
+
+### User Story
+
+==Là phụ huynh, tôi muốn bật / tắt nhận thông báo và chọn nhận qua App hoặc qua Email, để nhận thông báo theo cách thuận tiện cho mình.==
+
+### Functional Requirements
+
+| FR ID | Yêu cầu chức năng |
+|---|---|
+| FR-019 | Parents App phải cho phụ huynh bật / tắt Nhận thông báo. |
+| FR-020 | ==Khi Nhận thông báo bật, Parents App phải cho phụ huynh chọn kiểu nhận: App hoặc Email; chọn Email thì nhập email nhận thông báo.== |
+| FR-021 | Parents App phải hiển thị số thông báo đã nhận chưa đọc khi phụ huynh mở app. |
+
+### Functional Flow - Main
+
+1\. ==Phụ huynh mở Cài đặt trên Parents App, bật / tắt Nhận thông báo (FR-019, BR-020).==
+2\. ==Khi bật, phụ huynh chọn kiểu nhận App hoặc Email; chọn Email thì nhập email; phụ huynh lưu (FR-020, BR-022, BR-019).==
+3\. ==Có thông báo mới khi Nhận thông báo tắt. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-020).==
+4\. ==Phụ huynh mở Parents App. Hệ thống hiển thị số thông báo đã nhận chưa đọc (FR-021, BR-020).==
+
+### Functional Flow - Alternative
+
+1\. Phụ huynh tắt Nhận thông báo khi Nhận thông báo trong khoảng thời gian đang bật. Hệ thống tắt Nhận thông báo trong khoảng thời gian theo và giữ khoảng thời gian đã lưu (BR-021).
+2\. ==Phụ huynh bật lại Nhận thông báo. Hệ thống đưa Nhận thông báo trong khoảng thời gian về trạng thái và các khung giờ trước khi tắt (BR-021).==
+3\. ==Phụ huynh chọn kiểu nhận Email. Thông báo mới được gửi tới email phụ huynh đã nhập (FR-020, BR-022).==
+
+### Functional Flow - Exceptions
+
+1\. ==Phụ huynh chọn Email nhưng để trống email hoặc email sai định dạng. Hệ thống không lưu và báo lỗi (VAL-005).==
+
+### Business Rules
+
+| BR ID | Quy tắc |
+|---|---|
+| BR-019 | ==Mỗi lần phụ huynh đổi cài đặt trên Parents App được ghi lịch sử gồm phụ huynh, cài đặt, giá trị cũ, giá trị mới và thời điểm.== |
+| BR-020 | Nhận thông báo mặc định Bật. Khi tắt, thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. |
+| BR-021 | ==Khi phụ huynh tắt Nhận thông báo, Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được; hệ thống giữ các khung giờ đã lưu. Khi phụ huynh bật lại Nhận thông báo, Nhận thông báo trong khoảng thời gian trở về đúng trạng thái và các khung giờ trước khi tắt.== |
+| BR-022 | ==Khi Nhận thông báo bật, phụ huynh chọn một kiểu nhận: App hoặc Email; mặc định App. App: thông báo hiển thị trên màn hình điện thoại. Email: thông báo được gửi tới email phụ huynh nhập; email bắt buộc nhập.== |
+
+### Validation Rules
+
+| VAL ID | Điều kiện | Phản hồi của hệ thống |
+|---|---|---|
+| VAL-005 | ==Kiểu nhận là Email nhưng email trống hoặc sai định dạng.== | ==Không lưu. Hiển thị lỗi dưới trường Email.== |
+
+### UI References
+
+| Mã màn hình / Phiên bản | Tham chiếu / Link |
+|---|---|
+| BBA-180: UI-US-005-01 - Parents App › Cài đặt |  |
+
+### UI Components / Field Specification
+
+| Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
+|---|---|---|---|---|---|
+| Nhận thông báo | Công tắc | — | Bật | BR-020; BR-021 | Tắt thì Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được. |
+| ==Kiểu nhận== | Chọn một | Có khi bật | ==App== | BR-022 | ==App hoặc Email. Chọn Email thì hiển thị trường Email.== |
+| ==Email== | ==Ô nhập email== | ==Có khi chọn Email== | Trống | VAL-005; BR-022 | —  |
+| Số thông báo chưa đọc | Nhãn số | — | — | FR-021; BR-020 | Hiển thị khi phụ huynh mở Parents App. |
+
+### Data and Audit
+
+| ID | Yêu cầu |
+|---|---|
+| DATA-005 | ==Lưu Nhận thông báo theo phụ huynh: giá trị, kiểu nhận, email, thời điểm đổi. Ghi lịch sử theo BR-019.== |
+
+### Acceptance Criteria
+
+| AC ID | Given | When | Then | Quy tắc liên quan |
+|---|---|---|---|---|
+| AC-024 | Phụ huynh tắt Nhận thông báo; Parents App có 2 thông báo chưa đọc. | Centre gửi announcement; phụ huynh mở Parents App. | Announcement không hiển thị trên màn hình điện thoại; announcement có trong danh sách thông báo; số thông báo chưa đọc là 3. | FR-019; FR-021; BR-020; DATA-005 |
+| AC-025 | ==Nhận thông báo trong khoảng thời gian đang bật, khung giờ 06:00–09:00.== | Phụ huynh tắt Nhận thông báo, rồi bật lại. | ==Khi tắt: Nhận thông báo trong khoảng thời gian tắt và không chỉnh được. Khi bật lại: Nhận thông báo trong khoảng thời gian bật, khung giờ 06:00–09:00.== | BR-021; BR-023  |
+| AC-026 | ==Nhận thông báo đang bật, kiểu nhận App.== | ==Phụ huynh chọn Email, nhập email và lưu; centre gửi announcement.== | ==Announcement được gửi tới email đã nhập.== | FR-020; BR-022; DATA-005  |
+| AC-027 | ==Phụ huynh chọn kiểu nhận Email.== | ==Để trống email và lưu.== | ==Không lưu; hiển thị lỗi dưới trường Email.== | VAL-005  |
+
+## 6.6 BBA-180: US-006 - Nhận thông báo trong khoảng thời gian
+
+### User Story
+
+==Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển thị trên màn hình điện thoại, để không bị làm phiền vào lúc đó.==
+
+### Functional Requirements
+
+| FR ID | Yêu cầu chức năng |
+|---|---|
+| FR-022 | Parents App phải cho phụ huynh bật / tắt Nhận thông báo trong khoảng thời gian khi Nhận thông báo đang bật. |
+| FR-023 | ==Parents App phải cho phụ huynh thêm một hoặc nhiều khung giờ, mỗi khung giờ có giờ bắt đầu, giờ kết thúc, và xóa khung giờ đã thêm.== |
+
+### Functional Flow - Main
+
+1\. Phụ huynh bật Nhận thông báo trong khoảng thời gian (FR-022, BR-023).
+2\. ==Phụ huynh nhập giờ bắt đầu, giờ kết thúc của khung giờ và lưu (FR-023, BR-024, BR-019).==
+3\. ==Có thông báo phát sinh trong một khung giờ đã lưu. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-025).==
+
+### Functional Flow - Alternative
+
+1\. ==Phụ huynh chọn thêm khung giờ, nhập giờ bắt đầu, giờ kết thúc của khung giờ mới và lưu (FR-023, BR-024).==
+2\. ==Phụ huynh xóa một khung giờ và lưu. Khung giờ đó không còn áp dụng (FR-023).==
+3\. ==Nhận thông báo đang tắt. Nhận thông báo trong khoảng thời gian tắt và không chỉnh được (FR-022, BR-021, BR-023).==
+
+### Functional Flow - Exceptions
+
+1\. ==Một khung giờ thiếu giờ bắt đầu, giờ kết thúc, hoặc giờ bắt đầu bằng giờ kết thúc. Hệ thống không lưu và báo lỗi (VAL-006).==
+
+### Business Rules
+
+| BR ID | Quy tắc |
+|---|---|
+| BR-023 | Nhận thông báo trong khoảng thời gian mặc định Tắt; chỉ chỉnh được khi Nhận thông báo bật. |
+| BR-024 | ==Phụ huynh tự nhập giờ bắt đầu, giờ kết thúc của từng khung giờ; không có khung giờ mặc định. Giờ bắt đầu sau giờ kết thúc được hiểu là kéo qua ngày hôm sau (ví dụ 21:00–07:00).== |
+| BR-025 | ==Khi bật, thông báo phát sinh trong một khung giờ đã lưu không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. Ngoài các khung giờ đã lưu, thông báo hiển thị theo Nhận thông báo.== |
+
+### Validation Rules
+
+| VAL ID | Điều kiện | Phản hồi của hệ thống |
+|---|---|---|
+| VAL-006 | ==Nhận thông báo trong khoảng thời gian bật nhưng một khung giờ thiếu giờ bắt đầu, giờ kết thúc, hoặc giờ bắt đầu bằng giờ kết thúc.== | Không lưu. Hiển thị lỗi dưới trường giờ.  |
+
+### UI References
+
+| Mã màn hình / Phiên bản | Tham chiếu / Link |
+|---|---|
+| BBA-180: UI-US-005-01 - Parents App › Cài đặt |  |
+
+### UI Components / Field Specification
+
+| Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
+|---|---|---|---|---|---|
+| Nhận thông báo trong khoảng thời gian | Công tắc | — | Tắt | BR-021; BR-023 | Không chỉnh được khi Nhận thông báo tắt. |
+| ==Khung giờ== | ==Danh sách== | Có khi bật | ==Một khung giờ trống== | BR-024 | ==Mỗi dòng có Giờ bắt đầu, Giờ kết thúc và nút xóa khung giờ.== |
+| Giờ bắt đầu / Giờ kết thúc | Chọn giờ | Có khi bật | Trống | VAL-006; BR-024 | —  |
+| ==Thêm khung giờ== | Nút | — | — | FR-023 | ==Thêm một dòng khung giờ mới.== |
+
+### Data and Audit
+
+| ID | Yêu cầu |
+|---|---|
+| DATA-006 | ==Lưu Nhận thông báo trong khoảng thời gian theo phụ huynh: bật / tắt, các khung giờ (giờ bắt đầu, giờ kết thúc), thời điểm đổi. Giữ các khung giờ đã lưu khi Nhận thông báo tắt (BR-021). Ghi lịch sử theo BR-019.== |
+
+### Acceptance Criteria
+
+| AC ID | Given | When | Then | Quy tắc liên quan |
+|---|---|---|---|---|
+| AC-028 | Nhận thông báo đang bật. | ==Phụ huynh bật Nhận thông báo trong khoảng thời gian, nhập khung giờ 12:00–13:30, chọn Thêm khung giờ, nhập 21:00–07:00 và lưu.== | ==Hai khung giờ 12:00–13:30 và 21:00–07:00 được lưu; không có khung giờ Sáng, Trưa, Chiều.== | FR-023; BR-024  |
+| AC-029 | ==Phụ huynh thêm khung giờ 06:00–09:00 và lưu.== | Có thông báo lúc 07:30 và lúc 09:30. | Thông báo 07:30 không hiển thị trên màn hình điện thoại, có trong danh sách thông báo; thông báo 09:30 hiển thị trên màn hình điện thoại. | FR-022; FR-023; BR-025; DATA-006  |
+| AC-030 | ==Phụ huynh thêm khung giờ 21:00–07:00 và lưu.== | Có thông báo lúc 22:30. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-024; BR-025  |
+| AC-031 | ==Phụ huynh thêm khung giờ.== | Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00 và lưu. | Không lưu; hiển thị lỗi dưới trường giờ. | VAL-006  |
 
 # 7. Thuật ngữ
 
@@ -487,7 +543,8 @@ Là phụ huynh, tôi muốn chọn khoảng thời gian thông báo không hi�
 | Ngày bật | Ngày cài đặt Cho phép tải ảnh hoặc Cho phép thích bài đăng của centre được bật gần nhất. |
 | Link chia sẻ | Link nhà trường gửi tới phụ huynh hoặc giáo viên: link tải về, link bài đăng hoặc link khác. |
 | Thời điểm chia sẻ | Thời điểm hệ thống tạo link để nhà trường gửi tới phụ huynh hoặc giáo viên; thời hạn hiệu lực link tính từ thời điểm này. |
-| Nhận thông báo trong khoảng thời gian | Khoảng thời gian phụ huynh chọn để thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong Parents App. |
+| Nhận thông báo trong khoảng thời gian | ==Các khung giờ phụ huynh tự chọn để thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong Parents App.== |
+| ==Watermark== | ==Nội dung chữ thêm vào bản ảnh phụ huynh tải về; ảnh trong bài đăng không thay đổi.== |
 
 # 8. Phụ lục
 
@@ -498,6 +555,6 @@ Là phụ huynh, tôi muốn chọn khoảng thời gian thông báo không hi�
 | Cho phép tải ảnh | Web, theo country / centre | Công tắc | Không cho phép |
 | Cho phép thích bài đăng | Web, theo country / centre | Công tắc | Không cho phép |
 | Thời hạn hiệu lực link | Web, theo country / centre | Ô nhập số + đơn vị Giờ / Ngày | 7 Ngày |
-| Cho phép sử dụng hình ảnh của trẻ | Parents App, theo trẻ | Công tắc | Bật |
-| Nhận thông báo | Parents App, theo phụ huynh | Công tắc | Bật |
-| Nhận thông báo trong khoảng thời gian | Parents App, theo phụ huynh | Công tắc + khoảng thời gian + giờ bắt đầu / kết thúc | Tắt |
+| ==Watermark== | Web, theo country / centre | ==Công tắc + nội dung watermark== | Tắt  |
+| Nhận thông báo | Parents App, theo phụ huynh | ==Công tắc + kiểu nhận App / Email + email== | ==Bật, App== |
+| Nhận thông báo trong khoảng thời gian | Parents App, theo phụ huynh | ==Công tắc + danh sách khung giờ (giờ bắt đầu / kết thúc)== | Tắt  |
