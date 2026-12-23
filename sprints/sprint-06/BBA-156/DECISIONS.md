@@ -73,3 +73,4 @@
 - [2026-12-21] Public holiday: khi lưu chọn giữ hoặc huỷ Slot (VI + EN) — nguồn: user
 - [2026-12-22] BBA-167 (API đặt lịch tham quan): viết lại 2 luồng EMS→Web và Web→EMS (4 US) theo CRUD và Slot; US-001 chọn Từ ngày – Đến ngày, rút gọn BR theo comment — nguồn: user
 - [2026-12-22] FRS-S6-06 bỏ phần tạo / quản lý sự kiện, chỉ còn xem và lọc lịch (VI + EN), đã lên Drive 10:18 UTC — nguồn: user
+- [2026-12-23] Sếp Hải sửa bản EN S6-06 (sửa thẳng, không track changes): Duyệt = HaiNguyen; bỏ câu "lịch chỉ để xem và lọc"; Ngoài phạm vi gộp thành "Public holiday list (core feature)", "Event Management (core feature)" (bỏ ý nhập Excel, Parents App / thông báo mobile); bỏ bảng Related Items (BBA-63, BBA-65); phụ lục: Trial (Phase 2), nguồn sự kiện / Public holiday = core feature, người tạo Event = Teacher, Centre Director, Centre Admin. Áp cho VI + EN, giữ sửa của user trên Drive; lên Drive 09:08 UTC — nguồn: sếp, user duyệt

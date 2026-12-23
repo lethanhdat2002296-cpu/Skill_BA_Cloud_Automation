@@ -57,9 +57,16 @@ Bàn giao: 187 → 18/12 · 156 → 20/12 · 180, 181 → 22/12 · 67 → 24/12 
 | BBA-180 | FRS-S6-08 Cài đặt trao đổi và chia sẻ nội dung đa phương tiện | Drive 23/12 08:14 | Drive 23/12 08:25 | ba93d13 |
 | BBA-67 | FRS-S6-12 Các tab tra cứu trong hồ sơ trẻ v0.2 | Drive 22/12 | Drive 22/12 | ee9847e |
 | BBA-181 | FRS-S6-05 Ủy quyền đón trẻ | Drive 22/12 | Drive 22/12 | 86e6733 |
-| BBA-156 | FRS-S6-06 Lịch (xem + lọc) | Drive 22/12 | Drive 22/12 | afe6eb7 |
+| BBA-156 | FRS-S6-06 Lịch (xem + lọc) — theo bản sếp sửa | Drive 23/12 09:08 | Drive 23/12 09:08 | 8031ec8 |
+| (nội bộ, không có Plane) | FRS Lịch học của centre (School schedules) v0.1 — CRUD theo prototype tab schedules | Drive 23/12 08:42 | Drive 23/12 09:08 | 4b4e3a5 |
 | BBA-156 | FRS Danh mục Public holiday | Drive 21/12 | Drive 21/12 | 0419dd2 |
 | BBA-156 | FRS Quản lý sự kiện | Drive 21/12 | — | eb3bfb8 |
 | BBA-156 | FRS API đặt lịch tham quan (BBA-167) | Drive 22/12 | — | c6ee3d1 |
 | BBA-187 | FRS-S6-15 | Bỏ (16/12) | — | — |
 Mọi tài liệu chờ user / sếp Hải duyệt; chưa task nào Chốt.
+
+## FRS Lịch học của centre (School schedules) — task nội bộ, không có Plane (23/12)
+- File: FRS_Lich_Hoc_Cua_Centre_v0.1.md (VI), FRS_School_Schedules_v0.1_EN.md (EN); mã tài liệu FRS_School_Schedules; đặt tên theo kiểu FRS Public Holiday, không gắn mã BBA — nguồn: user
+- Nguồn: prototype Sprint 6 tab schedules (Learning › School schedules). Khung giống BBA-180 nhưng chỉ CRUD, không có quy tắc nghiệp vụ — nguồn: user
+- 4 US · 10 FR · 9 BR · 3 VAL · 4 DATA · 19 AC; check_fsd PASS
+- Tự quyết, chờ user xác nhận: bỏ Export (như BBA-180); tác nhân chỉ HQ Admin (prototype mặc định role HQ Curriculum); Edit trên dòng centre lưu thành lịch cấp Centre
