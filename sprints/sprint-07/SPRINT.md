@@ -2,12 +2,18 @@
 
 - Mở ngày: 2026-12-23
 - Plane cycle: S7 – Enrolment end-to-end + payments II (19/01 → 12/02/2027) · Mốc bàn giao T−14 (cách tính như S6): 05/01/2027
-- Nguồn kế hoạch: CHƯA CÓ — cần tab S7 của BBA_S3_S10_Review_and_FRS_Handover_Plan (file chỉ đính kèm ở session S6, không có trên Drive / git)
-- Phạm vi harness: BA 3 (dat.le) — chờ user xác nhận danh sách FRS
-- Mục tiêu: (điền khi có danh sách FRS)
+- Nguồn kế hoạch: BBA_BA_Handover_Plan.xlsm, tab S7 (user gửi 23/12) — 20 tài liệu / 51 item; BA 1: 8 · BA 2: 5 · BA 3: 6 · chưa gán: 1 (BBA-245)
+- Phạm vi harness: BA 3 (dat.le) — 6 tài liệu / 12 item
+- Mục tiêu: bàn giao 6 FRS của BA 3 từ 26/12/2026 đến 04/01/2027
 
 | Task | Tiêu đề | Branch | Trạng thái | Cập nhật |
 |---|---|---|---|---|
+| BBA-210 | Enrichment courses, child assignment and attendance (210+207+208, BA 3) · bàn giao 26/12 |  | Chưa bắt đầu | 2026-12-23 |
+| BBA-211 | Gallery photo approval and removal (211+212, BA 3) · bàn giao 28/12 |  | Chưa bắt đầu | 2026-12-23 |
+| BBA-209 | Enrichment billing feed (BA 3) · bàn giao 29/12 |  | Chưa bắt đầu | 2026-12-23 |
+| BBA-213 | Progress reports and Centre Director review (213+214+215+216, BA 3) · bàn giao 31/12 |  | Chưa bắt đầu | 2026-12-23 |
+| BBA-235 | Teacher App — Class update posts (BA 3) · bàn giao 03/01 |  | Chưa bắt đầu | 2026-12-23 |
+| BBA-233 | Parent App — GIRO status and failed deductions (BA 3) · bàn giao 04/01 |  | Chưa bắt đầu | 2026-12-23 |
 
 ## Chuyển từ sprint-06 (chưa chốt — folder vẫn ở sprint-06/ hoặc sprint-05/)
 
@@ -41,3 +47,10 @@ Trạng thái dưới đây là của harness ngày 11/12; branch `claude/inspir
 - BBA input cần trước sprint (theo mô tả cycle): file mẫu báo cáo Taidii cho nhóm 5.4.1.
 - Ngày của item cha trên Plane còn là 04/01 → 15/01/2027, lệch với cycle.
 - Liên quan FRS S6 của BA 3: BBA-180 (FRS-S6-08) là đầu vào cho BBA-211 (nguồn: CONTEXT BBA-180).
+
+## Điểm cần chốt cho FRS của BA 3 (theo cột "Chi tiết yêu cầu", tab S7)
+- BBA-208: có làm học bù không — SRS Phase 1 để ngoài phạm vi, WBS thì có.
+- BBA-209: tính phí theo buổi đã xếp hay đã tham dự, cách xử lý học bù — SRS tính theo buổi đã xếp, kể cả buổi vắng.
+- BBA-213: giới hạn ký tự phần tổng kết — WBS có giới hạn, SRS Learning không giới hạn.
+- Phụ thuộc: 211 ← 180 (S6) · 235 ← 211 · 209 ← 207/208/210 · 233 ← 91, 224 (BA 1, bàn giao 29/12).
+- File có ô ngày bị đảo ngày/tháng (vd. 2027-03-01 = 03/01/2027).
