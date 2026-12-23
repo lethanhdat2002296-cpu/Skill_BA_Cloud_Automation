@@ -2,7 +2,7 @@
 
 - Mở ngày: 2026-12-23
 - Plane cycle: S7 – Enrolment end-to-end + payments II (19/01 → 12/02/2027) · Mốc bàn giao T−14 (cách tính như S6): 05/01/2027
-- Nguồn kế hoạch: BBA_BA_Handover_Plan.xlsm, tab S7 (user gửi 23/12) — 20 tài liệu / 51 item; BA 1: 8 · BA 2: 5 · BA 3: 6 · chưa gán: 1 (BBA-245)
+- Nguồn kế hoạch: BBA_BA_Handover_Plan.xlsm, tab S7 (user gửi 23/12). **Chỉ theo dõi tài liệu của BA 3** (user 23/12), bỏ qua tài liệu BA 1 / BA 2 trừ khi là phụ thuộc
 - Phạm vi harness: BA 3 (dat.le) — 6 tài liệu / 12 item
 - Mục tiêu: bàn giao 6 FRS của BA 3 từ 26/12/2026 đến 04/01/2027
 
@@ -27,24 +27,10 @@ Cập nhật 23/12 — chi tiết từng tài liệu ở sprints/sprint-06/SPRIN
 | BBA-67 | FRS-S6-12 · 3.1.1.02 Child record tabs (BA 3) | claude/inspiring-noether-t4tdm6 | Chờ duyệt — v0.2 VI + EN trên Drive (22/12) | 2026-12-23 |
 | BBA-145 | Parents App – xem thông tin trẻ & chuyển trẻ |  | Đang review | 2026-12-01 |
 
-## Phạm vi S7 trên Plane (23/12) — 52 task [BA], chưa task nào gán dat.le
+## Item S7 của BA 3 trên Plane (23/12)
 
-| Nhóm | WBS | Item | Số task BA |
-|---|---|---|---|
-| Hoãn / huỷ sau ghi danh | 3.7.2.04 | BBA-144 (long.pham, Todo) | 1 |
-| Chuyển đổi & waitlist | 2.5.1 | BBA-195 → 197 | 3 |
-| Registration & Enrolment | 2.5.2 | BBA-198 → 203 | 6 |
-| Đăng ký online & onboarding | 2.5.3 | BBA-204 → 206 | 3 |
-| Enrichment | 3.3.1 | BBA-207 → 210 | 4 |
-| Duyệt ảnh & gallery | 3.4.1 | BBA-211, 212 | 2 |
-| Progress report | 3.4.2 | BBA-213 → 216 | 4 |
-| GIRO/CDA collection | 3.6.3 | BBA-217 → 224 | 8 |
-| Subsidy & GSII | 3.6.5 | BBA-225 → 232 | 8 |
-| Parents App – thanh toán | 4.1.6 | BBA-233, 234, 335 | 3 |
-| Teacher App – class update | 4.2.1.05 | BBA-235 | 1 |
-| Báo cáo tài chính Taidii | 5.4.1 | BBA-238 → 246 | 9 |
+12 task [BA] (BBA-207 → 216, 233, 235) đều Backlog, chưa gán ai.
 
-- BBA input cần trước sprint (theo mô tả cycle): file mẫu báo cáo Taidii cho nhóm 5.4.1.
 - Ngày của item cha trên Plane còn là 04/01 → 15/01/2027, lệch với cycle.
 - Liên quan FRS S6 của BA 3: BBA-180 (FRS-S6-08) là đầu vào cho BBA-211 (nguồn: CONTEXT BBA-180).
 
