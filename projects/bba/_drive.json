@@ -500,13 +500,13 @@
       "synced_at": "2026-11-11 07:40"
     },
     "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
-      "file_id": "1vwgvGdbdAgQ3cGJh6TEG9B6eO96JyXPD",
-      "url": "https://drive.google.com/file/d/1vwgvGdbdAgQ3cGJh6TEG9B6eO96JyXPD/view",
+      "file_id": "1ymgo-vHxdst0rxgZKDp14DvLM1voIudi",
+      "url": "https://drive.google.com/file/d/1ymgo-vHxdst0rxgZKDp14DvLM1voIudi/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "2ecc36befa3b82c1417a3c9e9262a6f4dd341612a67179d8f9c67e7597491c4c",
-      "synced_at": "2026-12-23T01:43:06Z",
+      "source_sha256": "fb8a14153e64ab61d60011819140497d7ebb4f7e152ce374dd3c96cd39603751",
+      "synced_at": "2026-12-23T02:15:37Z",
       "history": [
         {
           "at": "2026-12-21T10:52:09Z",
@@ -557,6 +557,11 @@
           "at": "2026-12-23T01:43:06Z",
           "file_id": "1vwgvGdbdAgQ3cGJh6TEG9B6eO96JyXPD",
           "note": "Watermark, Parents App mới, bổ sung theo prototype; thay 1ChulK (đã trash)"
+        },
+        {
+          "at": "2026-12-23T02:15:37Z",
+          "file_id": "1ymgo-vHxdst0rxgZKDp14DvLM1voIudi",
+          "note": "US-005/006: App, Email hai công tắc; BR theo prototype mobile; thay 1vwgvG (đã trash)"
         }
       ]
     },
@@ -1658,6 +1663,11 @@
       "at": "2026-12-23T01:43:06Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
       "note": "Watermark, Parents App mới, bổ sung theo prototype"
+    },
+    {
+      "at": "2026-12-23T02:15:37Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
+      "note": "US-005/006: App, Email hai công tắc; BR theo prototype mobile"
     }
   ]
 }
