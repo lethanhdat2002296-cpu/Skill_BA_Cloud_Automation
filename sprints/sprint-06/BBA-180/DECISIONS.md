@@ -29,3 +29,5 @@
 - [2026-12-23] Khung giờ nhận thông báo không được qua ngày hôm sau: giờ bắt đầu phải trước giờ kết thúc trong cùng ngày — nguồn: user
 - [2026-12-23] Cài đặt App, Email và từng loại thông báo trên Parents App được ghi nhận vào Contact của phụ huynh trên EMS (In the app, By email, từng loại); chỉ ghi nhận, không có rule — nguồn: user, ảnh màn Contact EMS
 - [2026-12-23] VI (08:14 UTC) và EN (08:16 UTC) bản mới lên Drive; bản EN trùng tên cũ đã vào thùng rác — nguồn: user duyệt
+- [2026-12-23] BR-017 chốt: đổi Thời gian tải ảnh, Remove, Restore To Default chỉ áp cho bài đăng sau thời điểm lưu — nguồn: user
+- [2026-12-23] User bỏ câu "EMS ghi nhận trạng thái App, Email vào Contact" ở US-005 luồng chính bước 1 (vẫn giữ FR-028); EN dịch theo — nguồn: user sửa trên Drive

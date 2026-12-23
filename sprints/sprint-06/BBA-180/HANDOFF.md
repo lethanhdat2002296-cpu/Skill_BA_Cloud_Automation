@@ -24,11 +24,10 @@ v0.1 VI + EN bản mới lên Drive 23/12 (08:14, 08:16 UTC), chờ user / sếp
 - Upload Drive chỉ khi user duyệt; giữ tên file user đặt; trước khi sửa luôn tải bản Drive về, giữ sửa của user.
 
 ## Câu hỏi mở (đã nêu trong chat, chưa có trong FRS)
-1. Đổi Thời gian tải ảnh chỉ áp cho bài đăng sau thời điểm đổi (BR-017, giả định) — cần user xác nhận.
-2. Có cho xoá cài đặt cấp Country / Brand không (prototype còn "Restore country to default")?
-3. Brand thuộc nhiều country: cài đặt Brand áp mọi country hay một country?
-4. BR-COM-051 SRS ghi Phase 1 không có email — mâu thuẫn với kênh Email.
-5. Khung giờ nhận thông báo có cần ghi nhận vào Contact trên EMS không (hiện chỉ App, Email, loại thông báo).
+1. Có cho xoá cài đặt cấp Country / Brand không (prototype còn "Restore country to default")?
+2. Brand thuộc nhiều country: cài đặt Brand áp mọi country hay một country?
+3. BR-COM-051 SRS ghi Phase 1 không có email — mâu thuẫn với kênh Email.
+4. Khung giờ nhận thông báo có cần ghi nhận vào Contact trên EMS không (hiện chỉ App, Email, loại thông báo).
 
 ## Việc tiếp theo
 1. Chờ user / sếp góp ý trên Drive; trước khi sửa: get_file_metadata, tải bản Drive về, giữ sửa của user; sửa VI trước, user duyệt rồi mới dịch EN.
