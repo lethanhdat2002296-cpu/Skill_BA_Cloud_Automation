@@ -1,6 +1,6 @@
 # CV — điểm nổi bật (sinh tự động, chọn từ sổ thành tích)
 
-Cập nhật: 2026-12-20 · chọn 8/11 mục · giai đoạn 2026-10 → 2026-12.
+Cập nhật: 2026-12-23 · chọn 8/12 mục · giai đoạn 2026-10 → 2026-12.
 Cách chọn: mỗi nhóm năng lực lấy mục điểm cao nhất (≥ 3★), rồi bù các mục 4–5★, tối đa 8 dòng.
 
 ## Tiếng Việt
@@ -27,13 +27,13 @@ Cách chọn: mỗi nhóm năng lực lấy mục điểm cao nhất (≥ 3★),
 
 ## Kỹ năng / công cụ (số lần xuất hiện)
 
-Python (4), Claude Code (2), Git (2), Pandoc (2), User Story (2), Acceptance Criteria (2), Song ngữ VI/EN (2), FRS (2), Playwright (1), Google Drive (1), BPMN 2.0 (1), UML Activity (1), Camunda (1), Workflow design (1), Requirements elicitation (1), Q&A log (1), Gap analysis (1), FRD (1), Wireframe (1), Claude Code hooks (1)
+Python (4), FRS (3), Claude Code (2), Git (2), Pandoc (2), User Story (2), Acceptance Criteria (2), Song ngữ VI/EN (2), Playwright (1), Google Drive (1), BPMN 2.0 (1), UML Activity (1), Camunda (1), Workflow design (1), Requirements elicitation (1), Q&A log (1), Gap analysis (1), FRD (1), Wireframe (1), Claude Code hooks (1)
 
 ## Theo nhóm
 
 | Nhóm | Số mục | Điểm cao nhất |
 |---|---|---|
-| Đặc tả yêu cầu | 3 | 4★ |
+| Đặc tả yêu cầu | 4 | 4★ |
 | Mô hình hoá quy trình | 1 | 5★ |
 | Tự động hoá công việc BA | 3 | 5★ |
 | Review & kiểm soát chất lượng | 1 | 3★ |

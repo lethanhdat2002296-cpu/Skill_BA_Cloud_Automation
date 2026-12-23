@@ -1,8 +1,18 @@
 # Sổ thành tích (sinh tự động bởi `tools/career.py render`, không sửa tay)
 
-Cập nhật: 2026-12-20 · 11 mục. Nguồn: `career/achievements.jsonl`.
+Cập nhật: 2026-12-23 · 12 mục. Nguồn: `career/achievements.jsonl`.
 
 ## 2026-12
+
+### FRS khóa ngoại khóa, đăng ký trẻ và điểm danh (Sprint 7)  (★★★)
+
+- **Ngày:** 2026-12-23 · **Nhóm:** Đặc tả yêu cầu · **Dự án:** bba · **Task:** BBA-210, BBA-207, BBA-208
+- **Đã làm:** Đối chiếu SRS, WBS, prototype và các FRS trước để viết bản nháp v0.1 gộp 3 item; nêu 9 điểm chưa chốt kèm hướng đang viết theo.
+- **Con số:** 3 item, 4 US, 17 FR, 23 BR, 39 AC, 9 câu hỏi mở
+- **Kỹ năng / công cụ:** FRS, gap analysis, acceptance criteria
+- **Bằng chứng:** `projects/bba/Document/FSD/Sprint 7/`
+- **CV (VI):** Viết đặc tả chức năng cho phân hệ ngoại khóa của hệ thống quản lý trường mầm non (4 user story, 17 yêu cầu, 39 tiêu chí nghiệm thu), phát hiện và nêu 9 điểm chưa thống nhất giữa các nguồn yêu cầu.
+- **CV (EN):** Wrote the functional specification for the enrichment module of a preschool management system (4 user stories, 17 requirements, 39 acceptance criteria), surfacing 9 unresolved points across requirement sources.
 
 ### Skill cv-log — sổ thành tích cho CV  (★★)
 
