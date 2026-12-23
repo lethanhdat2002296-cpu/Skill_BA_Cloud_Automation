@@ -1039,18 +1039,23 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_EN": {
-      "file_id": "12RjssDqPGfXwG9sreJi4ymFdSfp9x20R",
-      "url": "https://drive.google.com/file/d/12RjssDqPGfXwG9sreJi4ymFdSfp9x20R/view",
+      "file_id": "1LDEAY4z-ztPy1qoChozrKbD0wmBhmlu2",
+      "url": "https://drive.google.com/file/d/1LDEAY4z-ztPy1qoChozrKbD0wmBhmlu2/view",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[FRS-S6-08] Communication and Media Sharing Settings - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "8fb29165edf9e22f886eccd219d446988f46a87790988548e955e250e5da55ce",
-      "synced_at": "2026-12-22T03:50:01Z",
+      "source_sha256": "7455b776a286b7d61c930c43f2fbe17b7a958904eb8045e172bfdde3d8258650",
+      "synced_at": "2026-12-23T04:40:51Z",
       "history": [
         {
           "at": "2026-12-22T03:50:01Z",
           "file_id": "12RjssDqPGfXwG9sreJi4ymFdSfp9x20R",
           "note": "bản dịch tiếng Anh, dịch trên Word VI của user (03:46)"
+        },
+        {
+          "at": "2026-12-23T04:40:51Z",
+          "file_id": "1LDEAY4z-ztPy1qoChozrKbD0wmBhmlu2",
+          "note": "EN theo bản VI 23/12 (Brand cho Watermark, bỏ Export, BR gọn); thay 12Rjss (đã trash)"
         }
       ]
     },
@@ -1698,6 +1703,11 @@
       "at": "2026-12-23T04:29:21Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
       "note": "bỏ Export, BR gọn theo calculation order"
+    },
+    {
+      "at": "2026-12-23T04:40:51Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_EN",
+      "note": "EN theo bản VI 23/12 (Brand cho Watermark, bỏ Export, BR gọn)"
     }
   ]
 }
