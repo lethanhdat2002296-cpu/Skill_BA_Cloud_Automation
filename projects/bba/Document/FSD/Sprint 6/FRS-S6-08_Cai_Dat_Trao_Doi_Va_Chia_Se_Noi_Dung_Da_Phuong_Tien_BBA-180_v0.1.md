@@ -16,25 +16,25 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 
 # 2. Mục tiêu và bối cảnh
 
-==Mỗi country và centre của BBA có cách chia sẻ nội dung với phụ huynh khác nhau. BBA-180 cho HQ Admin cấu hình trên web bốn cài đặt riêng: cho phép tải ảnh, cho phép thích bài đăng, thời hạn hiệu lực của link và watermark trên ảnh tải về. Mỗi cài đặt đặt cho cả country hoặc cho từng centre. Cài đặt tải ảnh và thích bài đăng áp cho bài đăng từ ngày bật; khi tắt, chức năng không dùng được trên mọi bài đăng. Cài đặt của centre được xóa khi không cần; centre bị xóa cài đặt dùng giá trị mặc định của hệ thống. Mọi thay đổi và thao tác xóa được ghi lịch sử.==
+Mỗi country và centre của BBA có cách chia sẻ nội dung với phụ huynh khác nhau. BBA-180 cho HQ Admin cấu hình trên web bốn cài đặt riêng: cho phép tải ảnh, cho phép thích bài đăng, thời hạn hiệu lực của link và watermark trên ảnh tải về. Mỗi cài đặt đặt cho cả country hoặc cho từng centre. Cài đặt tải ảnh và thích bài đăng áp cho bài đăng từ ngày bật; khi tắt, chức năng không dùng được trên mọi bài đăng. Cài đặt của centre được xóa khi không cần; centre bị xóa cài đặt dùng giá trị mặc định của hệ thống. Mọi thay đổi và thao tác xóa được ghi lịch sử.
 
-==Trên Parents App, phụ huynh tự cài đặt cho tài khoản của mình: nhận thông báo qua App hoặc Email và nhận thông báo trong khoảng thời gian.==
+Trên Parents App, phụ huynh tự cài đặt cho tài khoản của mình: nhận thông báo qua App hoặc Email và nhận thông báo trong khoảng thời gian.
 
 # 3. Phạm vi
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| ==Web: bốn cài đặt riêng, đặt cho cả country hoặc từng centre: cho phép tải ảnh, cho phép thích bài đăng (áp cho bài đăng từ ngày bật), thời hạn hiệu lực của link theo giờ hoặc ngày, watermark dạng chữ trên ảnh tải về; danh sách cài đặt có tìm kiếm, lọc, xuất; xem chi tiết; cập nhật giá trị mặc định; khôi phục cài đặt của một hoặc nhiều centre về mặc định; lịch sử thay đổi. Parents App: phụ huynh bật / tắt nhận thông báo và chọn nhận qua App hoặc Email; bật / tắt nhận thông báo trong khoảng thời gian với một hoặc nhiều khung giờ tự chọn.== | ==Người được đăng bài và duyệt bài trước khi đăng. Giới hạn video và tệp đính kèm. Danh mục announcement, inquiry. Giờ hoạt động, trả lời tự động ngoài giờ. Cảnh báo School Admin. Đăng class update, Gallery, announcement, message. Phân quyền vai trò (Roles & permissions). Màn cài đặt trên Centre Director App. Cài đặt web ở cấp khác country và centre.== |
+| **Web:** bốn cài đặt riêng, đặt cho cả country hoặc từng centre: cho phép tải ảnh, cho phép thích bài đăng (áp cho bài đăng từ ngày bật), thời hạn hiệu lực của link theo giờ hoặc ngày, watermark dạng chữ trên ảnh tải về; danh sách cài đặt có tìm kiếm, lọc, xuất; xem chi tiết; cập nhật giá trị mặc định; khôi phục cài đặt của một hoặc nhiều centre về mặc định; lịch sử thay đổi. Parents **App:** phụ huynh bật / tắt nhận thông báo và chọn nhận qua App hoặc Email; bật / tắt nhận thông báo trong khoảng thời gian với một hoặc nhiều khung giờ tự chọn. | Người được đăng bài và duyệt bài trước khi đăng. Giới hạn video và tệp đính kèm. Danh mục announcement, inquiry. Giờ hoạt động, trả lời tự động ngoài giờ. Cảnh báo School Admin. Đăng class update, Gallery, announcement, message. Phân quyền vai trò (Roles & permissions). Màn cài đặt trên Centre Director App. Cài đặt web ở cấp khác country và centre. |
 
 # 4. Tác nhân, vai trò và quyền truy cập
 
 | Tác nhân | Phạm vi | Quyền / Trách nhiệm |
 |---|---|---|
-| HQ Admin | Mọi country, centre. | ==Xem, chỉnh và khôi phục về mặc định mọi cài đặt trao đổi trên web; cập nhật giá trị mặc định; xem lịch sử thay đổi.== |
+| HQ Admin | Mọi country, centre. | Xem, chỉnh và khôi phục về mặc định mọi cài đặt trao đổi trên web; cập nhật giá trị mặc định; xem lịch sử thay đổi. |
 | Centre Director | Centre của mình. | Xem cài đặt của centre; chỉnh, xóa cài đặt cấp centre được cấp quyền. |
 | Parent (Parents App) | Tài khoản của mình. | Tải ảnh, thích bài đăng theo cài đặt của centre; mở link được chia sẻ trong thời hạn hiệu lực; bật / tắt cài đặt cá nhân trên Parents App. |
-| Teacher | Lớp của mình. | ==Mở link được chia sẻ trong thời hạn hiệu lực.== |
-| Hệ thống | Mọi centre. | ==Áp cài đặt cho từng bài đăng và từng link theo centre, thêm watermark vào ảnh tải về, áp cài đặt của phụ huynh cho Parents App, ghi lịch sử.== |
+| Teacher | Lớp của mình. | Mở link được chia sẻ trong thời hạn hiệu lực. |
+| Hệ thống | Mọi centre. | Áp cài đặt cho từng bài đăng và từng link theo centre, thêm watermark vào ảnh tải về, áp cài đặt của phụ huynh cho Parents App, ghi lịch sử. |
 
 # 5. Tổng quan và phân rã tính năng
 
@@ -43,9 +43,9 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 | **Communication settings** | Cho phép tải ảnh | Bật / tắt tải ảnh cho cả country hoặc từng centre; áp cho bài đăng từ ngày bật; xóa cài đặt của centre; lịch sử thay đổi. | US-001 · BBA-180 |
 | **Communication settings** | Cho phép thích bài đăng | Bật / tắt thích bài đăng cho cả country hoặc từng centre; áp cho bài đăng từ ngày bật; xóa cài đặt của centre; lịch sử thay đổi. | US-002 · BBA-180 |
 | **Communication settings** | Thời hạn hiệu lực link | Thời hạn theo giờ hoặc ngày cho mọi link nhà trường chia sẻ, đặt cho cả country hoặc từng centre; xóa cài đặt của centre; lịch sử thay đổi. | US-003 · BBA-180 |
-| **Communication settings** | ==Watermark trên ảnh tải về== | ==Bật / tắt watermark dạng chữ trên ảnh phụ huynh tải về, cho cả country hoặc từng centre; nhập nội dung watermark và xem trước; xóa cài đặt của centre; lịch sử thay đổi.== | US-004 · BBA-180   |
-| **Parents App** | Nhận thông báo | ==Phụ huynh bật / tắt nhận thông báo; khi bật, chọn nhận qua App hoặc qua Email.== | US-005 · BBA-180   |
-| **Parents App** | Nhận thông báo trong khoảng thời gian | ==Phụ huynh thêm một hoặc nhiều khung giờ tự chọn để thông báo không hiển thị trên màn hình điện thoại.== | US-006 · BBA-180   |
+| **Communication settings** | Watermark trên ảnh tải về | Bật / tắt watermark dạng chữ trên ảnh phụ huynh tải về, cho cả country hoặc từng centre; nhập nội dung watermark và xem trước; xóa cài đặt của centre; lịch sử thay đổi. | US-004 · BBA-180 |
+| **Parents App** | Nhận thông báo | Phụ huynh bật / tắt nhận thông báo; khi bật, chọn nhận qua App hoặc qua Email. | US-005 · BBA-180 |
+| **Parents App** | Nhận thông báo trong khoảng thời gian | Phụ huynh thêm một hoặc nhiều khung giờ tự chọn để thông báo không hiển thị trên màn hình điện thoại. | US-006 · BBA-180 |
 
 # 6. Yêu cầu chức năng theo User Story
 
@@ -59,60 +59,60 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh tải ảnh của bà
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-001 | ==Xem danh sách cài đặt Cho phép tải ảnh của các centre; tìm kiếm, lọc và xuất danh sách.== |
-| FR-002 | ==Thêm, sửa cài đặt Cho phép tải ảnh cho cả country hoặc cho từng centre.== |
-| FR-003 | ==Xem chi tiết cài đặt Cho phép tải ảnh của một centre.== |
-| FR-004 | ==Cập nhật giá trị mặc định của cài đặt Cho phép tải ảnh.== |
-| FR-005 | ==Xem lịch sử thay đổi của cài đặt Cho phép tải ảnh.== |
-| FR-006 | ==Khôi phục cài đặt Cho phép tải ảnh của một hoặc nhiều centre về giá trị mặc định.== |
+| FR-001 | Xem danh sách cài đặt Cho phép tải ảnh của các centre; tìm kiếm, lọc và xuất danh sách. |
+| FR-002 | Thêm, sửa cài đặt Cho phép tải ảnh cho cả country hoặc cho từng centre. |
+| FR-003 | Xem chi tiết cài đặt Cho phép tải ảnh của một centre. |
+| FR-004 | Cập nhật giá trị mặc định của cài đặt Cho phép tải ảnh. |
+| FR-005 | Xem lịch sử thay đổi của cài đặt Cho phép tải ảnh. |
+| FR-006 | Khôi phục cài đặt Cho phép tải ảnh của một hoặc nhiều centre về giá trị mặc định. |
 
 ### Functional Flow - Main
 
 1\. HQ Admin mở Settings › Communication › Cho phép tải ảnh. Hệ thống hiển thị giá trị của từng centre (FR-001).
-2\. ==HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin bật / tắt công tắc và chọn Save. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm (FR-002, BR-001, BR-008).==
+2\. HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin bật / tắt công tắc và chọn Save. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm (FR-002, BR-001, BR-008).
 3\. Hệ thống lưu giá trị cho các centre áp dụng; với giá trị Bật, ghi ngày bật là ngày lưu. Hệ thống ghi lịch sử (FR-002, BR-002, BR-004).
 4\. HQ Admin mở lịch sử. Hệ thống hiển thị các lần thay đổi, mới nhất trước (FR-005, BR-004).
 
 ### Functional Flow - Alternative
 
-1\. ==HQ Admin chọn country và bật All. Hệ thống áp giá trị cho mọi centre của country đó (FR-002, BR-001).==
+1\. HQ Admin chọn country và bật All. Hệ thống áp giá trị cho mọi centre của country đó (FR-002, BR-001).
 2\. Phụ huynh mở bài đăng có ngày đăng từ ngày bật trở đi khi cài đặt của centre đang bật. Parents App hiển thị chức năng tải ảnh (BR-002).
 3\. Phụ huynh mở bài đăng có ngày đăng trước ngày bật, hoặc cài đặt của centre đang tắt. Parents App không hiển thị chức năng tải ảnh (BR-002).
-4\. ==HQ Admin chọn Restore to default ở một dòng, hoặc chọn nhiều dòng rồi chọn Restore to default. Hệ thống hiển thị hộp xác nhận gồm giá trị mặc định và các centre bị ảnh hưởng. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-006, BR-003, BR-004).==
-5\. ==HQ Admin chọn Cancel ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-006).==
-6\. ==HQ Admin tìm kiếm, lọc theo country, centre, cấp áp dụng hoặc chọn Export để xuất danh sách (FR-001, BR-006).==
-7\. ==HQ Admin chọn tên centre hoặc View ở một dòng. Hệ thống hiển thị chi tiết cài đặt của centre (FR-003).==
-8\. ==HQ Admin chọn Update ở dòng All other centres, chọn giá trị mới và chọn Save. Hệ thống hiển thị số centre bị ảnh hưởng; HQ Admin chọn Confirm. Hệ thống lưu giá trị mặc định và ghi lịch sử (FR-004, BR-007, BR-008).==
+4\. HQ Admin chọn Restore to default ở một dòng, hoặc chọn nhiều dòng rồi chọn Restore to default. Hệ thống hiển thị hộp xác nhận gồm giá trị mặc định và các centre bị ảnh hưởng. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-006, BR-003, BR-004).
+5\. HQ Admin chọn Cancel ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-006).
+6\. HQ Admin tìm kiếm, lọc theo country, centre, cấp áp dụng hoặc chọn Export để xuất danh sách (FR-001, BR-006).
+7\. HQ Admin chọn tên centre hoặc View ở một dòng. Hệ thống hiển thị chi tiết cài đặt của centre (FR-003).
+8\. HQ Admin chọn Update ở dòng All other centres, chọn giá trị mới và chọn Save. Hệ thống hiển thị số centre bị ảnh hưởng; HQ Admin chọn Confirm. Hệ thống lưu giá trị mặc định và ghi lịch sử (FR-004, BR-007, BR-008).
 
 ### Functional Flow - Exceptions
 
-1\. ==Chưa chọn country, chưa chọn centre và chưa bật All, hoặc người dùng không có quyền với country, centre đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).==
+1\. Chưa chọn country, chưa chọn centre và chưa bật All, hoặc người dùng không có quyền với country, centre đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).
 2\. Người dùng không có quyền xóa cài đặt của centre đã chọn. Hệ thống không xóa và báo lỗi (VAL-002).
-3\. ==Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).==
-4\. ==Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).==
+3\. Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).
+4\. Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-001 | ==Cài đặt web chỉ đặt ở cấp country hoặc centre. Lưu khi chọn country và bật All: giá trị áp cho mọi centre của country đó. Lưu khi chọn centre: giá trị chỉ áp cho các centre đã chọn.== |
+| BR-001 | Cài đặt web chỉ đặt ở cấp country hoặc centre. Lưu khi chọn country và bật All: giá trị áp cho mọi centre của country đó. Lưu khi chọn centre: giá trị chỉ áp cho các centre đã chọn. |
 | BR-002 | Khi bật, phụ huynh tải được ảnh của bài đăng có ngày đăng từ ngày bật trở đi; bài đăng trước ngày bật không tải được. Khi tắt, phụ huynh không tải được ảnh của mọi bài đăng. |
-| BR-003 | ==Khi khôi phục về mặc định, hệ thống hỏi xác nhận trước, hiển thị giá trị mặc định và các centre bị ảnh hưởng. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo giá trị mặc định hiện tại (ban đầu: không cho tải ảnh). Lịch sử ghi lại lần xóa này.== |
+| BR-003 | Khi khôi phục về mặc định, hệ thống hỏi xác nhận trước, hiển thị giá trị mặc định và các centre bị ảnh hưởng. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo giá trị mặc định hiện tại (ban đầu: không cho tải ảnh). Lịch sử ghi lại lần xóa này. |
 | BR-004 | Mỗi lần đổi cài đặt web được ghi lịch sử gồm cài đặt, country / centre, giá trị cũ, giá trị mới, người đổi và thời điểm. Lịch sử chỉ xem, không sửa, không xoá. |
 | BR-005 | Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có. |
-| BR-006 | ==Danh sách có một dòng cho mỗi centre, kèm cấp áp dụng của giá trị: Default, Country hoặc Centre. Dòng All other centres hiển thị giá trị mặc định. Cài đặt cấp Country là một bản ghi chung cho mọi centre của country; sửa hoặc khôi phục bản ghi này áp cho mọi centre của country.== |
-| BR-007 | ==Chỉ HQ Admin cập nhật được giá trị mặc định. Giá trị mặc định chỉ áp cho centre không có cài đặt cấp Country hoặc Centre; cài đặt cấp Country và Centre giữ nguyên khi đổi giá trị mặc định. Mỗi lần đổi được ghi lịch sử gồm giá trị cũ, giá trị mới và các centre bị ảnh hưởng.== |
-| BR-008 | ==Trước khi lưu thêm, sửa cài đặt hoặc cập nhật giá trị mặc định, hệ thống hiển thị bước xác nhận: với cài đặt là country, centre, giá trị cũ, giá trị mới; với giá trị mặc định là số centre bị ảnh hưởng và danh sách centre. Người dùng chọn Confirm để lưu hoặc Back để quay lại sửa.== |
-| BR-009 | ==Khi thêm cài đặt, centre đã có cài đặt vẫn hiển thị trong danh sách chọn nhưng không chọn được, kèm lý do: "Set for the whole country" hoặc "Already set". Không bật được All khi country đã có cài đặt riêng cho centre.== |
-| BR-010 | ==Cài đặt bị người khác thay đổi trong lúc đang sửa thì hệ thống không lưu, tải lại giá trị mới nhất và báo “Cài đặt vừa được thay đổi ở nơi khác. Xem lại giá trị mới nhất và thử lại.”== |
+| BR-006 | Danh sách có một dòng cho mỗi centre, kèm cấp áp dụng của giá trị: Default, Country hoặc Centre. Dòng All other centres hiển thị giá trị mặc định. Cài đặt cấp Country là một bản ghi chung cho mọi centre của country; sửa hoặc khôi phục bản ghi này áp cho mọi centre của country. |
+| BR-007 | Chỉ HQ Admin cập nhật được giá trị mặc định. Giá trị mặc định chỉ áp cho centre không có cài đặt cấp Country hoặc Centre; cài đặt cấp Country và Centre giữ nguyên khi đổi giá trị mặc định. Mỗi lần đổi được ghi lịch sử gồm giá trị cũ, giá trị mới và các centre bị ảnh hưởng. |
+| BR-008 | Trước khi lưu thêm, sửa cài đặt hoặc cập nhật giá trị mặc định, hệ thống hiển thị bước xác nhận: với cài đặt là country, centre, giá trị cũ, giá trị mới; với giá trị mặc định là số centre bị ảnh hưởng và danh sách centre. Người dùng chọn Confirm để lưu hoặc Back để quay lại sửa. |
+| BR-009 | Khi thêm cài đặt, centre đã có cài đặt vẫn hiển thị trong danh sách chọn nhưng không chọn được, kèm lý do: "Set for the whole country" hoặc "Already set". Không bật được All khi country đã có cài đặt riêng cho centre. |
+| BR-010 | Cài đặt bị người khác thay đổi trong lúc đang sửa thì hệ thống không lưu, tải lại giá trị mới nhất và báo “Cài đặt vừa được thay đổi ở nơi khác. Xem lại giá trị mới nhất và thử lại.” |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-001 | ==Chưa chọn country; chưa chọn centre và chưa bật All; người dùng không có quyền với country, centre đã chọn.== | Không lưu. Hiển thị lỗi dưới trường Country / Centre.  |
+| VAL-001 | Chưa chọn country; chưa chọn centre và chưa bật All; người dùng không có quyền với country, centre đã chọn. | Không lưu. Hiển thị lỗi dưới trường Country / Centre. |
 | VAL-002 | xóa cài đặt của centre mà người dùng không có quyền. | Không xoá. Hiển thị “Bạn không có quyền xóa cài đặt của centre này.” |
-| VAL-003 | ==Cập nhật giá trị mặc định nhưng giá trị không đổi.== | ==Không lưu. Hiển thị “Chọn giá trị khác để cập nhật mặc định.”== |
+| VAL-003 | Cập nhật giá trị mặc định nhưng giá trị không đổi. | Không lưu. Hiển thị “Chọn giá trị khác để cập nhật mặc định.” |
 
 ### UI References
 
@@ -125,42 +125,42 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh tải ảnh của bà
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Country | Chọn | Có | — | VAL-001; BR-001 | Chỉ country trong phạm vi người dùng. |
-| ==All== | Công tắc | — | Tắt | BR-001; BR-009 | ==Bật thì áp cho mọi centre của country; không chọn được Centre.== |
-| Centre | ==Chọn nhiều, có tìm kiếm và Select all== | ==Có khi chưa bật All== | Trống | VAL-001; BR-001; BR-009 | ==Centre của country đã chọn; centre đã có cài đặt không chọn được.== |
+| All | Công tắc | — | Tắt | BR-001; BR-009 | Bật thì áp cho mọi centre của country; không chọn được Centre. |
+| Centre | Chọn nhiều, có tìm kiếm và Select all | Có khi chưa bật All | Trống | VAL-001; BR-001; BR-009 | Centre của country đã chọn; centre đã có cài đặt không chọn được. |
 | Cho phép tải ảnh | Công tắc | — | Bật | BR-002 | Bật thì áp cho bài đăng từ ngày bật; tắt thì áp cho mọi bài đăng. |
 | Lịch sử | Nút | — | — | FR-005; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
-| ==Restore to default== | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-006; BR-003; VAL-002 | ==Mở hộp xác nhận gồm giá trị mặc định, số centre bị ảnh hưởng và danh sách centre, với nút Cancel, Restore to default.== |
-| ==Tìm kiếm, bộ lọc Country / Centre / Level, Export== | ==Ô tìm kiếm; chọn; nút== | — | ==All countries; All centres; All levels== | BR-006 | ==Lọc danh sách; Export tải danh sách đang hiển thị.== |
-| ==All other centres== | ==Dòng mặc định, nút Update== | — | ==Giá trị mặc định== | BR-007; VAL-003 | ==Update mở hộp cập nhật giá trị mặc định.== |
-| ==View== | ==Tên centre; mục trong menu của dòng== | — | — | BR-006 | ==Mở chi tiết: Country, Centre, giá trị, cấp áp dụng, người đặt, thời điểm cập nhật.== |
-| ==Bước xác nhận== | ==Hộp xác nhận== | — | — | BR-008 | ==Nút Back, Confirm.== |
+| Restore to default | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-006; BR-003; VAL-002 | Mở hộp xác nhận gồm giá trị mặc định, số centre bị ảnh hưởng và danh sách centre, với nút Cancel, Restore to default. |
+| Tìm kiếm, bộ lọc Country / Centre / Level, Export | Ô tìm kiếm; chọn; nút | — | All countries; All centres; All levels | BR-006 | Lọc danh sách; Export tải danh sách đang hiển thị. |
+| All other centres | Dòng mặc định, nút Update | — | Giá trị mặc định | BR-007; VAL-003 | Update mở hộp cập nhật giá trị mặc định. |
+| View | Tên centre; mục trong menu của dòng | — | — | BR-006 | Mở chi tiết: Country, Centre, giá trị, cấp áp dụng, người đặt, thời điểm cập nhật. |
+| Bước xác nhận | Hộp xác nhận | — | — | BR-008 | Nút Back, Confirm. |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-001 | ==Lưu cài đặt Cho phép tải ảnh theo centre: giá trị, ngày bật, người đổi, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-003). Ghi lịch sử theo BR-004. Lưu giá trị mặc định: giá trị, người đổi, thời điểm; ghi lịch sử theo BR-007.== |
+| DATA-001 | Lưu cài đặt Cho phép tải ảnh theo centre: giá trị, ngày bật, người đổi, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-003). Ghi lịch sử theo BR-004. Lưu giá trị mặc định: giá trị, người đổi, thời điểm; ghi lịch sử theo BR-007. |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-001 | Country Singapore có centre C1, C2, C3. | ==HQ Admin chọn Singapore, bật All, tắt Cho phép tải ảnh và lưu.== | C1, C2, C3 hiển thị Tắt; lịch sử có dòng thay đổi của từng centre. | FR-002; BR-001; BR-004; DATA-001  |
+| AC-001 | Country Singapore có centre C1, C2, C3. | HQ Admin chọn Singapore, bật All, tắt Cho phép tải ảnh và lưu. | C1, C2, C3 hiển thị Tắt; lịch sử có dòng thay đổi của từng centre. | FR-002; BR-001; BR-004; DATA-001 |
 | AC-002 | C1, C2, C3 đang Tắt. | HQ Admin chọn Singapore và centre C1, bật Cho phép tải ảnh và lưu ngày 21/12/2026. | C1 hiển thị Bật, ngày bật 21/12/2026; C2, C3 giữ Tắt. | FR-001; FR-002; BR-001; BR-002 |
 | AC-003 | C1 bật ngày 21/12/2026. C1 có bài đăng ngày 19/12, 20/12, 21/12, 22/12. | Phụ huynh của C1 mở từng bài đăng ngày 22/12. | Bài 21/12, 22/12 có chức năng tải ảnh; bài 19/12, 20/12 không có. | BR-002 |
 | AC-004 | Như AC-003; ngày 25/12/2026 C1 tắt. | Phụ huynh của C1 mở bài 21/12 và 22/12 ngày 26/12. | Không bài nào có chức năng tải ảnh. | BR-002 |
 | AC-005 | HQ Admin chưa chọn country. | Lưu cài đặt. | Không lưu; hiển thị lỗi dưới trường Country / Centre. | VAL-001 |
 | AC-006 | Cài đặt của C1 đã đổi 2 lần. | Mở lịch sử. | Hiển thị 2 dòng, mới nhất trước; không có nút sửa, xoá. | FR-005; BR-004 |
-| AC-007 | C1 có Cho phép tải ảnh = Bật do HQ Admin đặt. | ==HQ Admin chọn Restore to default ở dòng C1 và xác nhận.== | Dòng C1 không còn trong danh sách; phụ huynh của C1 không tải được ảnh của mọi bài đăng; lịch sử có dòng Xóa của C1. | FR-006; BR-003; BR-004; DATA-001   |
-| AC-008 | C1, C2 có cài đặt do HQ Admin đặt. | ==HQ Admin chọn dòng C1, C2, chọn Restore to default rồi chọn Cancel; sau đó chọn Restore to default lại và xác nhận.== | ==Lần chọn Cancel: không xoá. Lần xác nhận: dòng C1, C2 không còn trong danh sách.== | FR-006; BR-003   |
-| AC-009 | Centre Director của C1 không được cấp quyền cài đặt cấp centre. | ==Chọn Restore to default ở dòng C1 và xác nhận.== | Không xoá; hiển thị “Bạn không có quyền xóa cài đặt của centre này.” | VAL-002  |
-| AC-010 | ==C1 có cài đặt cấp Centre; C2, C3 theo cài đặt cấp Country Singapore.== | ==HQ Admin lọc Level = Centre, rồi chọn Export.== | ==Danh sách chỉ còn dòng C1; file tải về có các dòng đang hiển thị.== | FR-001; BR-006  |
-| AC-011 | ==C1 bật Cho phép tải ảnh ngày 21/12/2026 do HQ Admin đặt.== | ==HQ Admin chọn tên C1.== | ==Chi tiết hiển thị Country Singapore, Centre C1, Bật, cấp Centre, ngày bật 21/12/2026, người đặt và thời điểm cập nhật.== | FR-003; BR-006  |
-| AC-012 | ==C1 đang Tắt.== | ==HQ Admin chọn C1, bật công tắc và chọn Save; chọn Back; chọn Save lại rồi chọn Confirm.== | ==Bước xác nhận hiển thị Singapore, C1, giá trị cũ Tắt, giá trị mới Bật; Back quay lại hộp chỉnh; Confirm lưu C1 Bật.== | FR-002; BR-008  |
-| AC-013 | ==Giá trị mặc định Tắt; C1 có cài đặt cấp Centre; C2, C3 không có cài đặt.== | ==HQ Admin chọn Update ở dòng All other centres, chọn Bật, chọn Save rồi Confirm.== | ==Bước xác nhận hiển thị 2 centre bị ảnh hưởng: C2, C3; sau khi lưu C2, C3 hiển thị Bật, cấp Default; C1 giữ nguyên.== | FR-004; BR-007; BR-008  |
-| AC-014 | ==Giá trị mặc định Tắt.== | ==HQ Admin cập nhật giá trị mặc định, giữ Tắt và chọn Save.== | ==Không lưu; hiển thị “Chọn giá trị khác để cập nhật mặc định.”== | VAL-003  |
-| AC-015 | ==Singapore có cài đặt cấp Country.== | ==HQ Admin chọn Add setting, chọn Singapore.== | ==Các centre của Singapore hiển thị “Set for the whole country”, không chọn được.== | BR-009; BR-005  |
-| AC-016 | ==Hai HQ Admin cùng mở sửa cài đặt của C1; người thứ nhất lưu trước.== | ==Người thứ hai chọn Confirm.== | ==Không lưu; hiển thị “Cài đặt vừa được thay đổi ở nơi khác. Xem lại giá trị mới nhất và thử lại.”== | BR-010  |
+| AC-007 | C1 có Cho phép tải ảnh = Bật do HQ Admin đặt. | HQ Admin chọn Restore to default ở dòng C1 và xác nhận. | Dòng C1 không còn trong danh sách; phụ huynh của C1 không tải được ảnh của mọi bài đăng; lịch sử có dòng Xóa của C1. | FR-006; BR-003; BR-004; DATA-001 |
+| AC-008 | C1, C2 có cài đặt do HQ Admin đặt. | HQ Admin chọn dòng C1, C2, chọn Restore to default rồi chọn Cancel; sau đó chọn Restore to default lại và xác nhận. | Lần chọn Cancel: không xoá. Lần xác nhận: dòng C1, C2 không còn trong danh sách. | FR-006; BR-003 |
+| AC-009 | Centre Director của C1 không được cấp quyền cài đặt cấp centre. | Chọn Restore to default ở dòng C1 và xác nhận. | Không xoá; hiển thị “Bạn không có quyền xóa cài đặt của centre này.” | VAL-002 |
+| AC-010 | C1 có cài đặt cấp Centre; C2, C3 theo cài đặt cấp Country Singapore. | HQ Admin lọc Level = Centre, rồi chọn Export. | Danh sách chỉ còn dòng C1; file tải về có các dòng đang hiển thị. | FR-001; BR-006 |
+| AC-011 | C1 bật Cho phép tải ảnh ngày 21/12/2026 do HQ Admin đặt. | HQ Admin chọn tên C1. | Chi tiết hiển thị Country Singapore, Centre C1, Bật, cấp Centre, ngày bật 21/12/2026, người đặt và thời điểm cập nhật. | FR-003; BR-006 |
+| AC-012 | C1 đang Tắt. | HQ Admin chọn C1, bật công tắc và chọn Save; chọn Back; chọn Save lại rồi chọn Confirm. | Bước xác nhận hiển thị Singapore, C1, giá trị cũ Tắt, giá trị mới Bật; Back quay lại hộp chỉnh; Confirm lưu C1 Bật. | FR-002; BR-008 |
+| AC-013 | Giá trị mặc định Tắt; C1 có cài đặt cấp Centre; C2, C3 không có cài đặt. | HQ Admin chọn Update ở dòng All other centres, chọn Bật, chọn Save rồi Confirm. | Bước xác nhận hiển thị 2 centre bị ảnh hưởng: C2, C3; sau khi lưu C2, C3 hiển thị Bật, cấp Default; C1 giữ nguyên. | FR-004; BR-007; BR-008 |
+| AC-014 | Giá trị mặc định Tắt. | HQ Admin cập nhật giá trị mặc định, giữ Tắt và chọn Save. | Không lưu; hiển thị “Chọn giá trị khác để cập nhật mặc định.” | VAL-003 |
+| AC-015 | Singapore có cài đặt cấp Country. | HQ Admin chọn Add setting, chọn Singapore. | Các centre của Singapore hiển thị “Set for the whole country”, không chọn được. | BR-009; BR-005 |
+| AC-016 | Hai HQ Admin cùng mở sửa cài đặt của C1; người thứ nhất lưu trước. | Người thứ hai chọn Confirm. | Không lưu; hiển thị “Cài đặt vừa được thay đổi ở nơi khác. Xem lại giá trị mới nhất và thử lại.” | BR-010 |
 
 ## 6.2 BBA-180: US-002 - Cài đặt cho phép thích bài đăng
 
@@ -172,44 +172,44 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-007 | ==Xem danh sách cài đặt Cho phép thích bài đăng của các centre; tìm kiếm, lọc và xuất danh sách.== |
-| FR-008 | ==Thêm, sửa cài đặt Cho phép thích bài đăng cho cả country hoặc cho từng centre.== |
-| FR-009 | ==Xem chi tiết cài đặt Cho phép thích bài đăng của một centre.== |
-| FR-010 | ==Cập nhật giá trị mặc định của cài đặt Cho phép thích bài đăng.== |
-| FR-011 | ==Xem lịch sử thay đổi của cài đặt Cho phép thích bài đăng.== |
-| FR-012 | ==Khôi phục cài đặt Cho phép thích bài đăng của một hoặc nhiều centre về giá trị mặc định.== |
+| FR-007 | Xem danh sách cài đặt Cho phép thích bài đăng của các centre; tìm kiếm, lọc và xuất danh sách. |
+| FR-008 | Thêm, sửa cài đặt Cho phép thích bài đăng cho cả country hoặc cho từng centre. |
+| FR-009 | Xem chi tiết cài đặt Cho phép thích bài đăng của một centre. |
+| FR-010 | Cập nhật giá trị mặc định của cài đặt Cho phép thích bài đăng. |
+| FR-011 | Xem lịch sử thay đổi của cài đặt Cho phép thích bài đăng. |
+| FR-012 | Khôi phục cài đặt Cho phép thích bài đăng của một hoặc nhiều centre về giá trị mặc định. |
 
 ### Functional Flow - Main
 
 1\. HQ Admin mở Settings › Communication › Cho phép thích bài đăng. Hệ thống hiển thị giá trị của từng centre (FR-007).
-2\. ==HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin bật / tắt công tắc và chọn Save. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm (FR-008, BR-001, BR-008).==
+2\. HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin bật / tắt công tắc và chọn Save. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm (FR-008, BR-001, BR-008).
 3\. Hệ thống lưu giá trị cho các centre áp dụng; với giá trị Bật, ghi ngày bật là ngày lưu. Hệ thống ghi lịch sử (FR-008, BR-004, BR-011).
 4\. HQ Admin mở lịch sử. Hệ thống hiển thị các lần thay đổi, mới nhất trước (FR-011, BR-004).
 
 ### Functional Flow - Alternative
 
-1\. ==HQ Admin chọn country và bật All. Hệ thống áp giá trị cho mọi centre của country đó (FR-008, BR-001).==
+1\. HQ Admin chọn country và bật All. Hệ thống áp giá trị cho mọi centre của country đó (FR-008, BR-001).
 2\. Phụ huynh mở bài đăng có ngày đăng từ ngày bật trở đi khi cài đặt của centre đang bật. Parents App hiển thị nút thích (BR-011).
 3\. Phụ huynh mở bài đăng có ngày đăng trước ngày bật, hoặc cài đặt của centre đang tắt. Parents App không hiển thị nút thích (BR-011).
-4\. ==HQ Admin chọn Restore to default ở một dòng, hoặc chọn nhiều dòng rồi chọn Restore to default. Hệ thống hiển thị hộp xác nhận gồm giá trị mặc định và các centre bị ảnh hưởng. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-012, BR-012, BR-004).==
-5\. ==HQ Admin chọn Cancel ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-012).==
-6\. ==HQ Admin tìm kiếm, lọc theo country, centre, cấp áp dụng hoặc chọn Export để xuất danh sách (FR-007, BR-006).==
-7\. ==HQ Admin chọn tên centre hoặc View ở một dòng. Hệ thống hiển thị chi tiết cài đặt của centre (FR-009).==
-8\. ==HQ Admin chọn Update ở dòng All other centres, chọn giá trị mới và chọn Save. Hệ thống hiển thị số centre bị ảnh hưởng; HQ Admin chọn Confirm. Hệ thống lưu giá trị mặc định và ghi lịch sử (FR-010, BR-007, BR-008).==
+4\. HQ Admin chọn Restore to default ở một dòng, hoặc chọn nhiều dòng rồi chọn Restore to default. Hệ thống hiển thị hộp xác nhận gồm giá trị mặc định và các centre bị ảnh hưởng. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-012, BR-012, BR-004).
+5\. HQ Admin chọn Cancel ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-012).
+6\. HQ Admin tìm kiếm, lọc theo country, centre, cấp áp dụng hoặc chọn Export để xuất danh sách (FR-007, BR-006).
+7\. HQ Admin chọn tên centre hoặc View ở một dòng. Hệ thống hiển thị chi tiết cài đặt của centre (FR-009).
+8\. HQ Admin chọn Update ở dòng All other centres, chọn giá trị mới và chọn Save. Hệ thống hiển thị số centre bị ảnh hưởng; HQ Admin chọn Confirm. Hệ thống lưu giá trị mặc định và ghi lịch sử (FR-010, BR-007, BR-008).
 
 ### Functional Flow - Exceptions
 
-1\. ==Chưa chọn country, chưa chọn centre và chưa bật All, hoặc người dùng không có quyền với country, centre đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).==
+1\. Chưa chọn country, chưa chọn centre và chưa bật All, hoặc người dùng không có quyền với country, centre đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).
 2\. Người dùng không có quyền xóa cài đặt của centre đã chọn. Hệ thống không xóa và báo lỗi (VAL-002).
-3\. ==Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).==
-4\. ==Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).==
+3\. Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).
+4\. Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
 | BR-011 | Khi bật, phụ huynh thích được bài đăng có ngày đăng từ ngày bật trở đi; bài đăng trước ngày bật không hiển thị nút thích. Khi tắt, mọi bài đăng không hiển thị nút thích. Bật lại sau khi tắt: ngày bật là ngày bật lại. Phạm vi áp dụng theo BR-001; lịch sử theo BR-004. |
-| BR-012 | ==Khi khôi phục về mặc định, hệ thống hỏi xác nhận trước, hiển thị giá trị mặc định và các centre bị ảnh hưởng. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo giá trị mặc định hiện tại (ban đầu: không cho thích bài đăng). Lịch sử ghi lại lần xóa này.== |
+| BR-012 | Khi khôi phục về mặc định, hệ thống hỏi xác nhận trước, hiển thị giá trị mặc định và các centre bị ảnh hưởng. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo giá trị mặc định hiện tại (ban đầu: không cho thích bài đăng). Lịch sử ghi lại lần xóa này. |
 | BR-013 | Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có. |
 
 ### UI References
@@ -223,30 +223,30 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Country | Chọn | Có | — | VAL-001; BR-001 | Chỉ country trong phạm vi người dùng. |
-| ==All== | Công tắc | — | Tắt | BR-001; BR-009 | ==Bật thì áp cho mọi centre của country; không chọn được Centre.== |
-| Centre | ==Chọn nhiều, có tìm kiếm và Select all== | ==Có khi chưa bật All== | Trống | VAL-001; BR-001; BR-009 | ==Centre của country đã chọn; centre đã có cài đặt không chọn được.== |
+| All | Công tắc | — | Tắt | BR-001; BR-009 | Bật thì áp cho mọi centre của country; không chọn được Centre. |
+| Centre | Chọn nhiều, có tìm kiếm và Select all | Có khi chưa bật All | Trống | VAL-001; BR-001; BR-009 | Centre của country đã chọn; centre đã có cài đặt không chọn được. |
 | Cho phép thích bài đăng | Công tắc | — | Bật | BR-011 | Bật thì áp cho bài đăng từ ngày bật; tắt thì áp cho mọi bài đăng. |
 | Lịch sử | Nút | — | — | FR-011; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
-| ==Restore to default== | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-012; BR-012; VAL-002 | ==Mở hộp xác nhận gồm giá trị mặc định, số centre bị ảnh hưởng và danh sách centre, với nút Cancel, Restore to default.== |
-| ==Tìm kiếm, bộ lọc Country / Centre / Level, Export== | ==Ô tìm kiếm; chọn; nút== | — | ==All countries; All centres; All levels== | BR-006 | ==Lọc danh sách; Export tải danh sách đang hiển thị.== |
-| ==All other centres== | ==Dòng mặc định, nút Update== | — | ==Giá trị mặc định== | BR-007; VAL-003 | ==Update mở hộp cập nhật giá trị mặc định.== |
-| ==View== | ==Tên centre; mục trong menu của dòng== | — | — | BR-006 | ==Mở chi tiết: Country, Centre, giá trị, cấp áp dụng, người đặt, thời điểm cập nhật.== |
-| ==Bước xác nhận== | ==Hộp xác nhận== | — | — | BR-008 | ==Nút Back, Confirm.== |
+| Restore to default | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-012; BR-012; VAL-002 | Mở hộp xác nhận gồm giá trị mặc định, số centre bị ảnh hưởng và danh sách centre, với nút Cancel, Restore to default. |
+| Tìm kiếm, bộ lọc Country / Centre / Level, Export | Ô tìm kiếm; chọn; nút | — | All countries; All centres; All levels | BR-006 | Lọc danh sách; Export tải danh sách đang hiển thị. |
+| All other centres | Dòng mặc định, nút Update | — | Giá trị mặc định | BR-007; VAL-003 | Update mở hộp cập nhật giá trị mặc định. |
+| View | Tên centre; mục trong menu của dòng | — | — | BR-006 | Mở chi tiết: Country, Centre, giá trị, cấp áp dụng, người đặt, thời điểm cập nhật. |
+| Bước xác nhận | Hộp xác nhận | — | — | BR-008 | Nút Back, Confirm. |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-002 | ==Lưu cài đặt Cho phép thích bài đăng theo centre: giá trị, ngày bật, người đổi, thời điểm. Lưu lượt thích: bài đăng, phụ huynh, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-012). Ghi lịch sử theo BR-004. Lưu giá trị mặc định: giá trị, người đổi, thời điểm; ghi lịch sử theo BR-007.== |
+| DATA-002 | Lưu cài đặt Cho phép thích bài đăng theo centre: giá trị, ngày bật, người đổi, thời điểm. Lưu lượt thích: bài đăng, phụ huynh, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-012). Ghi lịch sử theo BR-004. Lưu giá trị mặc định: giá trị, người đổi, thời điểm; ghi lịch sử theo BR-007. |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-017 | Country Singapore có centre C1, C2, C3. | ==HQ Admin chọn Singapore, bật All, bật Cho phép thích bài đăng và lưu.== | C1, C2, C3 hiển thị Bật; lịch sử có dòng thay đổi của từng centre. | FR-007; FR-008; FR-011; BR-001; BR-004; DATA-002  |
+| AC-017 | Country Singapore có centre C1, C2, C3. | HQ Admin chọn Singapore, bật All, bật Cho phép thích bài đăng và lưu. | C1, C2, C3 hiển thị Bật; lịch sử có dòng thay đổi của từng centre. | FR-007; FR-008; FR-011; BR-001; BR-004; DATA-002 |
 | AC-018 | C1 bật ngày 21/12/2026. C1 có bài đăng ngày 20/12 và 22/12. | Phụ huynh của C1 mở hai bài đăng ngày 22/12. | Bài 22/12 có nút thích; bài 20/12 không có. | FR-008; BR-011 |
 | AC-019 | Như AC-018; ngày 25/12/2026 C1 tắt. | Phụ huynh của C1 mở bài 22/12 ngày 26/12. | Bài 22/12 không có nút thích. | BR-011 |
-| AC-020 | C1 có Cho phép thích bài đăng = Bật do HQ Admin đặt. | ==HQ Admin chọn Restore to default ở dòng C1 và xác nhận.== | Dòng C1 không còn trong danh sách; mọi bài đăng của C1 không có nút thích; lịch sử có dòng Xóa của C1. | FR-012; BR-012; BR-004; DATA-002  |
+| AC-020 | C1 có Cho phép thích bài đăng = Bật do HQ Admin đặt. | HQ Admin chọn Restore to default ở dòng C1 và xác nhận. | Dòng C1 không còn trong danh sách; mọi bài đăng của C1 không có nút thích; lịch sử có dòng Xóa của C1. | FR-012; BR-012; BR-004; DATA-002 |
 
 ## 6.3 BBA-180: US-003 - Cài đặt thời hạn hiệu lực link
 
@@ -258,18 +258,18 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-013 | ==Xem danh sách thời hạn hiệu lực link của các centre; tìm kiếm, lọc và xuất danh sách.== |
-| FR-014 | ==Thêm, sửa thời hạn hiệu lực link cho cả country hoặc cho từng centre.== |
-| FR-015 | ==Xem chi tiết thời hạn hiệu lực link của một centre.== |
-| FR-016 | ==Cập nhật giá trị mặc định của thời hạn hiệu lực link.== |
-| FR-017 | ==Chia sẻ link tới phụ huynh hoặc giáo viên; xem các link đã chia sẻ và thời điểm hết hạn.== |
-| FR-018 | ==Xem lịch sử thay đổi của thời hạn hiệu lực link.== |
-| FR-019 | ==Khôi phục thời hạn hiệu lực link của một hoặc nhiều centre về giá trị mặc định.== |
+| FR-013 | Xem danh sách thời hạn hiệu lực link của các centre; tìm kiếm, lọc và xuất danh sách. |
+| FR-014 | Thêm, sửa thời hạn hiệu lực link cho cả country hoặc cho từng centre. |
+| FR-015 | Xem chi tiết thời hạn hiệu lực link của một centre. |
+| FR-016 | Cập nhật giá trị mặc định của thời hạn hiệu lực link. |
+| FR-017 | Chia sẻ link tới phụ huynh hoặc giáo viên; xem các link đã chia sẻ và thời điểm hết hạn. |
+| FR-018 | Xem lịch sử thay đổi của thời hạn hiệu lực link. |
+| FR-019 | Khôi phục thời hạn hiệu lực link của một hoặc nhiều centre về giá trị mặc định. |
 
 ### Functional Flow - Main
 
 1\. HQ Admin mở Settings › Communication › Thời hạn hiệu lực link. Hệ thống hiển thị giá trị của từng centre (FR-013).
-2\. ==HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin nhập số, chọn đơn vị Giờ hoặc Ngày và chọn Save. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm (FR-014, BR-001, BR-014, BR-008).==
+2\. HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin nhập số, chọn đơn vị Giờ hoặc Ngày và chọn Save. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm (FR-014, BR-001, BR-014, BR-008).
 3\. Hệ thống lưu giá trị cho các centre áp dụng và ghi lịch sử (FR-014, BR-004).
 4\. Nhân viên centre chia sẻ link tới phụ huynh hoặc giáo viên. Hệ thống tạo link và ghi thời điểm hết hạn bằng thời điểm chia sẻ cộng thời hạn đang đặt của centre (FR-017, BR-015).
 5\. Người nhận mở link còn hạn. Hệ thống mở nội dung của link (FR-017, BR-015).
@@ -279,19 +279,19 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 1\. Người nhận mở link đã hết hạn. Hệ thống hiển thị “Link đã hết hạn.” (FR-017, BR-015).
 2\. HQ Admin đổi thời hạn. Link đã chia sẻ giữ thời điểm hết hạn cũ; link chia sẻ sau thời điểm lưu dùng thời hạn mới (FR-014, BR-016).
 3\. HQ Admin mở lịch sử. Hệ thống hiển thị các lần thay đổi, mới nhất trước (FR-018, BR-004).
-4\. ==HQ Admin chọn Restore to default ở một dòng, hoặc chọn nhiều dòng rồi chọn Restore to default. Hệ thống hiển thị hộp xác nhận gồm giá trị mặc định và các centre bị ảnh hưởng. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử; link đã chia sẻ giữ thời điểm hết hạn đã ghi (FR-019, BR-018, BR-004, BR-016).==
-5\. ==HQ Admin chọn Cancel ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-019).==
-6\. ==HQ Admin tìm kiếm, lọc theo country, centre, cấp áp dụng hoặc chọn Export để xuất danh sách (FR-013, BR-006).==
-7\. ==HQ Admin chọn tên centre hoặc View ở một dòng. Hệ thống hiển thị chi tiết cài đặt của centre (FR-015).==
-8\. ==HQ Admin chọn Update ở dòng All other centres, chọn giá trị mới và chọn Save. Hệ thống hiển thị số centre bị ảnh hưởng; HQ Admin chọn Confirm. Hệ thống lưu giá trị mặc định và ghi lịch sử (FR-016, BR-007, BR-008).==
+4\. HQ Admin chọn Restore to default ở một dòng, hoặc chọn nhiều dòng rồi chọn Restore to default. Hệ thống hiển thị hộp xác nhận gồm giá trị mặc định và các centre bị ảnh hưởng. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử; link đã chia sẻ giữ thời điểm hết hạn đã ghi (FR-019, BR-018, BR-004, BR-016).
+5\. HQ Admin chọn Cancel ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-019).
+6\. HQ Admin tìm kiếm, lọc theo country, centre, cấp áp dụng hoặc chọn Export để xuất danh sách (FR-013, BR-006).
+7\. HQ Admin chọn tên centre hoặc View ở một dòng. Hệ thống hiển thị chi tiết cài đặt của centre (FR-015).
+8\. HQ Admin chọn Update ở dòng All other centres, chọn giá trị mới và chọn Save. Hệ thống hiển thị số centre bị ảnh hưởng; HQ Admin chọn Confirm. Hệ thống lưu giá trị mặc định và ghi lịch sử (FR-016, BR-007, BR-008).
 
 ### Functional Flow - Exceptions
 
 1\. Thời hạn trống hoặc không phải số nguyên dương. Hệ thống không lưu và báo lỗi (VAL-004).
-2\. ==Chưa chọn country, chưa chọn centre và chưa bật All, hoặc người dùng không có quyền với country, centre đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).==
+2\. Chưa chọn country, chưa chọn centre và chưa bật All, hoặc người dùng không có quyền với country, centre đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).
 3\. Người dùng không có quyền xóa cài đặt của centre đã chọn. Hệ thống không xóa và báo lỗi (VAL-002).
-4\. ==Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).==
-5\. ==Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).==
+4\. Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).
+5\. Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).
 
 ### Business Rules
 
@@ -301,7 +301,7 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | BR-015 | Thời hạn bắt đầu tính khi nhà trường chia sẻ link tới phụ huynh hoặc giáo viên. Thời điểm hết hạn bằng thời điểm chia sẻ cộng thời hạn của centre sở hữu nội dung tại thời điểm chia sẻ. Mỗi lần chia sẻ tạo một link mới với thời điểm hết hạn riêng. Từ thời điểm hết hạn, link không mở được. |
 | BR-016 | Đổi thời hạn chỉ áp cho link chia sẻ sau thời điểm lưu; link đã chia sẻ giữ thời điểm hết hạn đã ghi. |
 | BR-017 | Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có. |
-| BR-018 | ==Khi khôi phục về mặc định, hệ thống hỏi xác nhận trước, hiển thị giá trị mặc định và các centre bị ảnh hưởng. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo giá trị mặc định hiện tại (ban đầu: thời hạn hiệu lực link 7 ngày). Lịch sử ghi lại lần xóa này.== |
+| BR-018 | Khi khôi phục về mặc định, hệ thống hỏi xác nhận trước, hiển thị giá trị mặc định và các centre bị ảnh hưởng. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo giá trị mặc định hiện tại (ban đầu: thời hạn hiệu lực link 7 ngày). Lịch sử ghi lại lần xóa này. |
 
 ### Validation Rules
 
@@ -320,22 +320,22 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Country | Chọn | Có | — | VAL-001; BR-001 | Chỉ country trong phạm vi người dùng. |
-| ==All== | Công tắc | — | Tắt | BR-001; BR-009 | ==Bật thì áp cho mọi centre của country; không chọn được Centre.== |
-| Centre | ==Chọn nhiều, có tìm kiếm và Select all== | ==Có khi chưa bật All== | Trống | VAL-001; BR-001; BR-009 | ==Centre của country đã chọn; centre đã có cài đặt không chọn được.== |
+| All | Công tắc | — | Tắt | BR-001; BR-009 | Bật thì áp cho mọi centre của country; không chọn được Centre. |
+| Centre | Chọn nhiều, có tìm kiếm và Select all | Có khi chưa bật All | Trống | VAL-001; BR-001; BR-009 | Centre của country đã chọn; centre đã có cài đặt không chọn được. |
 | Thời hạn hiệu lực | Ô nhập số | Có | 7 | VAL-004; BR-014 | — |
 | Đơn vị | Chọn | Có | Ngày | BR-014 | Giờ hoặc Ngày. |
 | Lịch sử | Nút | — | — | FR-018; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
-| ==Restore to default== | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-019; BR-018; VAL-002 | ==Mở hộp xác nhận gồm giá trị mặc định, số centre bị ảnh hưởng và danh sách centre, với nút Cancel, Restore to default.== |
-| ==Tìm kiếm, bộ lọc Country / Centre / Level, Export== | ==Ô tìm kiếm; chọn; nút== | — | ==All countries; All centres; All levels== | BR-006 | ==Lọc danh sách; Export tải danh sách đang hiển thị.== |
-| ==All other centres== | ==Dòng mặc định, nút Update== | — | ==Giá trị mặc định== | BR-007; VAL-003 | ==Update mở hộp cập nhật giá trị mặc định.== |
-| ==View== | ==Tên centre; mục trong menu của dòng== | — | — | BR-006 | ==Mở chi tiết: Country, Centre, giá trị, cấp áp dụng, người đặt, thời điểm cập nhật.== |
-| ==Bước xác nhận== | ==Hộp xác nhận== | — | — | BR-008 | ==Nút Back, Confirm.== |
+| Restore to default | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-019; BR-018; VAL-002 | Mở hộp xác nhận gồm giá trị mặc định, số centre bị ảnh hưởng và danh sách centre, với nút Cancel, Restore to default. |
+| Tìm kiếm, bộ lọc Country / Centre / Level, Export | Ô tìm kiếm; chọn; nút | — | All countries; All centres; All levels | BR-006 | Lọc danh sách; Export tải danh sách đang hiển thị. |
+| All other centres | Dòng mặc định, nút Update | — | Giá trị mặc định | BR-007; VAL-003 | Update mở hộp cập nhật giá trị mặc định. |
+| View | Tên centre; mục trong menu của dòng | — | — | BR-006 | Mở chi tiết: Country, Centre, giá trị, cấp áp dụng, người đặt, thời điểm cập nhật. |
+| Bước xác nhận | Hộp xác nhận | — | — | BR-008 | Nút Back, Confirm. |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-003 | ==Lưu thời hạn hiệu lực link theo centre: giá trị, đơn vị, người đổi, thời điểm; khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-018); ghi lịch sử theo BR-004. Với mỗi link: nội dung, loại link, centre, người chia sẻ, người nhận, thời điểm chia sẻ, thời điểm hết hạn. Lưu giá trị mặc định: giá trị, người đổi, thời điểm; ghi lịch sử theo BR-007.== |
+| DATA-003 | Lưu thời hạn hiệu lực link theo centre: giá trị, đơn vị, người đổi, thời điểm; khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-018); ghi lịch sử theo BR-004. Với mỗi link: nội dung, loại link, centre, người chia sẻ, người nhận, thời điểm chia sẻ, thời điểm hết hạn. Lưu giá trị mặc định: giá trị, người đổi, thời điểm; ghi lịch sử theo BR-007. |
 
 ### Acceptance Criteria
 
@@ -346,152 +346,153 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | AC-023 | HQ Admin đang sửa thời hạn của C1. | Nhập 0 và lưu. | Không lưu; hiển thị “Nhập số lớn hơn 0.” | VAL-004 |
 | AC-024 | Thời hạn của C1 là 48 Giờ do HQ Admin đặt. Nhân viên C1 chia sẻ link A lúc 09:00 ngày 21/12/2026. | HQ Admin xóa cài đặt của C1 lúc 10:00 cùng ngày; nhân viên chia sẻ link B lúc 11:00. | Dòng C1 không còn trong danh sách; link A hết hạn lúc 09:00 ngày 23/12/2026; link B hết hạn lúc 11:00 ngày 28/12/2026. | FR-019; BR-018; BR-016; DATA-003 |
 
-## 6.4 BBA-180: US-004 - ==Cài đặt watermark trên ảnh tải về==
+## 6.4 BBA-180: US-004 - Cài đặt watermark trên ảnh tải về
 
 ### User Story
 
-==Là HQ Admin, tôi muốn bật / tắt watermark dạng chữ trên ảnh phụ huynh tải về, cho cả country hoặc cho từng centre, để ảnh của nhà trường khi được tải về luôn có tên nhà trường.==
+Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải về, cho cả country hoặc cho từng centre, để ảnh của nhà trường khi được tải về luôn có tên nhà trường.
 
 ### Functional Requirements
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-020 | ==Xem danh sách cài đặt Watermark của các centre; tìm kiếm, lọc và xuất danh sách.== |
-| FR-021 | ==Thêm, sửa cài đặt Watermark cho cả country hoặc cho từng centre.== |
-| FR-022 | ==Xem chi tiết cài đặt Watermark của một centre.== |
-| FR-023 | ==Cập nhật giá trị mặc định của cài đặt Watermark.== |
-| FR-024 | ==Xem trước ảnh có watermark.== |
-| FR-025 | ==Xem lịch sử thay đổi của cài đặt Watermark.== |
-| FR-026 | ==Khôi phục cài đặt Watermark của một hoặc nhiều centre về giá trị mặc định.== |
+| FR-020 | Xem danh sách cài đặt Watermark của các centre; tìm kiếm, lọc và xuất danh sách. |
+| FR-021 | Thêm, sửa cài đặt Watermark cho cả country hoặc cho từng centre. |
+| FR-022 | Xem chi tiết cài đặt Watermark của một centre. |
+| FR-023 | Cập nhật giá trị mặc định của cài đặt Watermark. |
+| FR-024 | Xem trước ảnh có watermark. |
+| FR-025 | Xem lịch sử thay đổi của cài đặt Watermark. |
+| FR-026 | Khôi phục cài đặt Watermark của một hoặc nhiều centre về giá trị mặc định. |
 
 ### Functional Flow - Main
 
-1\. ==HQ Admin mở Settings › Communication › Watermark. Hệ thống hiển thị trạng thái và nội dung watermark của từng centre (FR-020).==
-2\. ==HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin bật công tắc và nhập nội dung watermark. Hệ thống cập nhật ảnh xem trước theo nội dung đang nhập (FR-021, FR-024, BR-001, BR-020).==
-3\. ==HQ Admin chọn Save. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị cho các centre áp dụng và ghi lịch sử (FR-021, BR-004, BR-008).==
-4\. ==Phụ huynh tải ảnh của bài đăng ở centre đang bật Watermark. Hệ thống thêm nội dung watermark vào bản ảnh tải về; ảnh trong bài đăng giữ nguyên (BR-019).==
+1\. HQ Admin mở Settings › Communication › Watermark. Hệ thống hiển thị trạng thái và nội dung watermark của từng centre (FR-020).
+2\. HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin bật công tắc và nhập nội dung watermark. Hệ thống cập nhật ảnh xem trước theo nội dung đang nhập (FR-021, FR-024, BR-001, BR-020).
+3\. HQ Admin chọn Save. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị cho các centre áp dụng và ghi lịch sử (FR-021, BR-004, BR-008).
+4\. Phụ huynh tải ảnh của bài đăng ở centre đang bật Watermark. Hệ thống thêm nội dung watermark vào bản ảnh tải về; ảnh trong bài đăng giữ nguyên (BR-019).
 
 ### Functional Flow - Alternative
 
-1\. ==HQ Admin chọn country và bật All. Hệ thống áp giá trị cho mọi centre của country đó (FR-021, BR-001).==
-2\. ==Cho phép tải ảnh của centre đang tắt. Phụ huynh không tải được ảnh; danh sách hiển thị Watermark của centre là không áp dụng (BR-021).==
-3\. ==HQ Admin đổi nội dung watermark. Ảnh tải về sau thời điểm lưu dùng nội dung mới (FR-021, BR-019).==
+1\. HQ Admin chọn country và bật All. Hệ thống áp giá trị cho mọi centre của country đó (FR-021, BR-001).
+2\. Cho phép tải ảnh của centre đang tắt. Phụ huynh không tải được ảnh; danh sách hiển thị Watermark của centre là không áp dụng (BR-021).
+3\. HQ Admin đổi nội dung watermark. Ảnh tải về sau thời điểm lưu dùng nội dung mới (FR-021, BR-019).
 4\. HQ Admin mở lịch sử. Hệ thống hiển thị các lần thay đổi, mới nhất trước (FR-025, BR-004).
-5\. ==HQ Admin chọn Restore to default ở một dòng, hoặc chọn nhiều dòng rồi chọn Restore to default. Hệ thống hiển thị hộp xác nhận gồm giá trị mặc định và các centre bị ảnh hưởng. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-026, BR-022, BR-004).==
-6\. ==HQ Admin chọn Cancel ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-026).==
-7\. ==HQ Admin tìm kiếm, lọc theo country, centre, cấp áp dụng hoặc chọn Export để xuất danh sách (FR-020, BR-006).==
-8\. ==HQ Admin chọn tên centre hoặc View ở một dòng. Hệ thống hiển thị chi tiết cài đặt của centre (FR-022).==
-9\. ==HQ Admin chọn Update ở dòng All other centres, chọn giá trị mới và chọn Save. Hệ thống hiển thị số centre bị ảnh hưởng; HQ Admin chọn Confirm. Hệ thống lưu giá trị mặc định và ghi lịch sử (FR-023, BR-007, BR-008).==
+5\. HQ Admin chọn Restore to default ở một dòng, hoặc chọn nhiều dòng rồi chọn Restore to default. Hệ thống hiển thị hộp xác nhận gồm giá trị mặc định và các centre bị ảnh hưởng. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-026, BR-022, BR-004).
+6\. HQ Admin chọn Cancel ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-026).
+7\. HQ Admin tìm kiếm, lọc theo country, centre, cấp áp dụng hoặc chọn Export để xuất danh sách (FR-020, BR-006).
+8\. HQ Admin chọn tên centre hoặc View ở một dòng. Hệ thống hiển thị chi tiết cài đặt của centre (FR-022).
+9\. HQ Admin chọn Update ở dòng All other centres, chọn giá trị mới và chọn Save. Hệ thống hiển thị số centre bị ảnh hưởng; HQ Admin chọn Confirm. Hệ thống lưu giá trị mặc định và ghi lịch sử (FR-023, BR-007, BR-008).
 
 ### Functional Flow - Exceptions
 
-1\. ==Bật Watermark nhưng chưa nhập nội dung. Hệ thống không lưu và báo lỗi (VAL-005).==
-2\. ==Chưa chọn country, chưa chọn centre và chưa bật All, hoặc người dùng không có quyền với country, centre đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).==
+1\. Bật Watermark nhưng chưa nhập nội dung. Hệ thống không lưu và báo lỗi (VAL-005).
+2\. Chưa chọn country, chưa chọn centre và chưa bật All, hoặc người dùng không có quyền với country, centre đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).
 3\. Người dùng không có quyền xóa cài đặt của centre đã chọn. Hệ thống không xóa và báo lỗi (VAL-002).
-4\. ==Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).==
-5\. ==Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).==
+4\. Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).
+5\. Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-019 | ==Watermark là nội dung chữ đặt ở góc dưới bên phải của bản ảnh phụ huynh tải về. Ảnh trong bài đăng và Gallery giữ nguyên, không có watermark. Watermark theo cài đặt của centre tại thời điểm phụ huynh tải ảnh, áp cho ảnh của mọi bài đăng.== |
-| BR-020 | ==Khi bật Watermark, nội dung watermark bắt buộc nhập. Khi tắt, ảnh tải về không có watermark.== |
-| BR-021 | ==Bật Watermark không bật Cho phép tải ảnh. Khi Cho phép tải ảnh của centre tắt, cài đặt Watermark được giữ nhưng không áp dụng.== |
-| BR-022 | ==Khi khôi phục về mặc định, hệ thống hỏi xác nhận trước, hiển thị giá trị mặc định và các centre bị ảnh hưởng. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo giá trị mặc định hiện tại (ban đầu: Watermark tắt). Lịch sử ghi lại lần xóa này.== |
+| BR-019 | Watermark là nội dung chữ đặt ở góc dưới bên phải của bản ảnh phụ huynh tải về. Ảnh trong bài đăng và Gallery giữ nguyên, không có watermark. Watermark theo cài đặt của centre tại thời điểm phụ huynh tải ảnh, áp cho ảnh của mọi bài đăng. |
+| BR-020 | Khi bật Watermark, nội dung watermark bắt buộc nhập. Khi tắt, ảnh tải về không có watermark. |
+| BR-021 | Bật Watermark không bật Cho phép tải ảnh. Khi Cho phép tải ảnh của centre tắt, cài đặt Watermark được giữ nhưng không áp dụng. |
+| BR-022 | Khi khôi phục về mặc định, hệ thống hỏi xác nhận trước, hiển thị giá trị mặc định và các centre bị ảnh hưởng. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo giá trị mặc định hiện tại (ban đầu: Watermark tắt). Lịch sử ghi lại lần xóa này. |
 | BR-023 | Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có. |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-005 | ==Watermark bật nhưng nội dung watermark trống.== | ==Không lưu. Hiển thị “Nhập nội dung watermark.” dưới trường Nội dung watermark.== |
+| VAL-005 | Watermark bật nhưng nội dung watermark trống. | Không lưu. Hiển thị “Nhập nội dung watermark.” dưới trường Nội dung watermark. |
 
 ### UI References
 
 | Mã màn hình / Phiên bản | Tham chiếu / Link |
 |---|---|
-| ==BBA-180: UI-US-004-01 - Settings › Communication › Watermark== | ==Prototype: Sprint 6 › Communication settings › Watermark== |
+| BBA-180: UI-US-004-01 - Settings › Communication › Watermark | Prototype: Sprint 6 › Communication settings › Watermark |
 
 ### UI Components / Field Specification
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Country | Chọn | Có | — | VAL-001; BR-001 | Chỉ country trong phạm vi người dùng. |
-| ==All== | Công tắc | — | Tắt | BR-001; BR-009 | ==Bật thì áp cho mọi centre của country; không chọn được Centre.== |
-| Centre | ==Chọn nhiều, có tìm kiếm và Select all== | ==Có khi chưa bật All== | Trống | VAL-001; BR-001; BR-009 | ==Centre của country đã chọn; centre đã có cài đặt không chọn được.== |
-| ==Watermark== | Công tắc | — | Tắt | BR-020; BR-021 | ==Bật thì hiển thị trường Nội dung watermark và ảnh xem trước.== |
-| ==Nội dung watermark== | ==Ô nhập chữ== | Có khi bật | ==Trống; gợi ý “e.g. Small Wonder Preschool”== | VAL-005; BR-020 | ==Ảnh xem trước cập nhật khi người dùng nhập.== |
-| ==Xem trước== | ==Ảnh mẫu== | — | — | FR-024 | ==Hiển thị ảnh mẫu có nội dung watermark ở góc dưới bên phải.== |
+| All | Công tắc | — | Tắt | BR-001; BR-009 | Bật thì áp cho mọi centre của country; không chọn được Centre. |
+| Centre | Chọn nhiều, có tìm kiếm và Select all | Có khi chưa bật All | Trống | VAL-001; BR-001; BR-009 | Centre của country đã chọn; centre đã có cài đặt không chọn được. |
+| Watermark | Công tắc | — | Tắt | BR-020; BR-021 | Bật thì hiển thị trường Nội dung watermark và ảnh xem trước. |
+| Nội dung watermark | Ô nhập chữ | Có khi bật | Trống; gợi ý “e.g. Small Wonder Preschool” | VAL-005; BR-020 | Ảnh xem trước cập nhật khi người dùng nhập. |
+| Xem trước | Ảnh mẫu | — | — | FR-024 | Hiển thị ảnh mẫu có nội dung watermark ở góc dưới bên phải. |
 | Lịch sử | Nút | — | — | FR-025; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
-| ==Restore to default== | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-026; BR-022; VAL-002 | ==Mở hộp xác nhận gồm giá trị mặc định, số centre bị ảnh hưởng và danh sách centre, với nút Cancel, Restore to default.== |
-| ==Tìm kiếm, bộ lọc Country / Centre / Level, Export== | ==Ô tìm kiếm; chọn; nút== | — | ==All countries; All centres; All levels== | BR-006 | ==Lọc danh sách; Export tải danh sách đang hiển thị.== |
-| ==All other centres== | ==Dòng mặc định, nút Update== | — | ==Giá trị mặc định== | BR-007; VAL-003 | ==Update mở hộp cập nhật giá trị mặc định.== |
-| ==View== | ==Tên centre; mục trong menu của dòng== | — | — | BR-006 | ==Mở chi tiết: Country, Centre, giá trị, cấp áp dụng, người đặt, thời điểm cập nhật.== |
-| ==Bước xác nhận== | ==Hộp xác nhận== | — | — | BR-008 | ==Nút Back, Confirm.== |
+| Restore to default | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-026; BR-022; VAL-002 | Mở hộp xác nhận gồm giá trị mặc định, số centre bị ảnh hưởng và danh sách centre, với nút Cancel, Restore to default. |
+| Tìm kiếm, bộ lọc Country / Centre / Level, Export | Ô tìm kiếm; chọn; nút | — | All countries; All centres; All levels | BR-006 | Lọc danh sách; Export tải danh sách đang hiển thị. |
+| All other centres | Dòng mặc định, nút Update | — | Giá trị mặc định | BR-007; VAL-003 | Update mở hộp cập nhật giá trị mặc định. |
+| View | Tên centre; mục trong menu của dòng | — | — | BR-006 | Mở chi tiết: Country, Centre, giá trị, cấp áp dụng, người đặt, thời điểm cập nhật. |
+| Bước xác nhận | Hộp xác nhận | — | — | BR-008 | Nút Back, Confirm. |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-004 | ==Lưu cài đặt Watermark theo centre: bật / tắt, nội dung watermark, người đổi, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-022). Ghi lịch sử theo BR-004; giá trị trong lịch sử gồm trạng thái và nội dung watermark. Lưu giá trị mặc định: giá trị, người đổi, thời điểm; ghi lịch sử theo BR-007.== |
+| DATA-004 | Lưu cài đặt Watermark theo centre: bật / tắt, nội dung watermark, người đổi, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-022). Ghi lịch sử theo BR-004; giá trị trong lịch sử gồm trạng thái và nội dung watermark. Lưu giá trị mặc định: giá trị, người đổi, thời điểm; ghi lịch sử theo BR-007. |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-025 | ==Country Singapore có centre C1, C2, C3; Cho phép tải ảnh của C1 đang bật.== | ==HQ Admin chọn Singapore, bật All, bật Watermark, nhập “Small Wonder Preschool” và lưu; phụ huynh của C1 tải ảnh của một bài đăng.== | ==C1, C2, C3 hiển thị Bật · Small Wonder Preschool; ảnh tải về có chữ “Small Wonder Preschool” ở góc dưới bên phải; ảnh trong bài đăng không có watermark; lịch sử có dòng thay đổi của từng centre.== | FR-020; FR-021; BR-001; BR-019; BR-004; DATA-004   |
-| AC-026 | ==HQ Admin đang bật Watermark.== | ==Nhập “Small Wonder Tampines”.== | ==Ảnh xem trước hiển thị “Small Wonder Tampines” ở góc dưới bên phải ngay khi nhập.== | FR-024   |
-| AC-027 | ==HQ Admin bật Watermark.== | ==Để trống nội dung watermark và lưu.== | ==Không lưu; hiển thị “Nhập nội dung watermark.”== | VAL-005; BR-020   |
-| AC-028 | ==C2 bật Watermark; Cho phép tải ảnh của C2 tắt.== | ==Phụ huynh của C2 mở bài đăng; HQ Admin mở danh sách Watermark.== | ==Bài đăng không có chức năng tải ảnh; dòng C2 hiển thị Watermark không áp dụng, vẫn giữ nội dung đã lưu.== | BR-021   |
-| AC-029 | ==C1 bật Watermark “Small Wonder Preschool” do HQ Admin đặt.== | ==HQ Admin đổi nội dung thành “Small Wonder Tampines” và lưu; phụ huynh của C1 tải lại ảnh.== | ==Ảnh tải về có chữ “Small Wonder Tampines”; lịch sử có dòng: giá trị cũ Bật · Small Wonder Preschool, giá trị mới Bật · Small Wonder Tampines.== | FR-021; FR-025; BR-019; BR-004   |
-| AC-030 | ==C1 bật Watermark do HQ Admin đặt.== | ==HQ Admin chọn Restore to default ở dòng C1 và xác nhận; phụ huynh của C1 tải ảnh.== | ==Dòng C1 không còn trong danh sách; ảnh tải về không có watermark; lịch sử có dòng Xóa của C1.== | FR-026; BR-022; BR-004; DATA-004   |
+| AC-025 | Country Singapore có centre C1, C2, C3; Cho phép tải ảnh của C1 đang bật. | HQ Admin chọn Singapore, bật All, bật Watermark, nhập “Small Wonder Preschool” và lưu; phụ huynh của C1 tải ảnh của một bài đăng. | C1, C2, C3 hiển thị Bật · Small Wonder Preschool; ảnh tải về có chữ “Small Wonder Preschool” ở góc dưới bên phải; ảnh trong bài đăng không có watermark; lịch sử có dòng thay đổi của từng centre. | FR-020; FR-021; BR-001; BR-019; BR-004; DATA-004 |
+| AC-026 | HQ Admin đang bật Watermark. | Nhập “Small Wonder Tampines”. | Ảnh xem trước hiển thị “Small Wonder Tampines” ở góc dưới bên phải ngay khi nhập. | FR-024 |
+| AC-027 | HQ Admin bật Watermark. | Để trống nội dung watermark và lưu. | Không lưu; hiển thị “Nhập nội dung watermark.” | VAL-005; BR-020 |
+| AC-028 | C2 bật Watermark; Cho phép tải ảnh của C2 tắt. | Phụ huynh của C2 mở bài đăng; HQ Admin mở danh sách Watermark. | Bài đăng không có chức năng tải ảnh; dòng C2 hiển thị Watermark không áp dụng, vẫn giữ nội dung đã lưu. | BR-021 |
+| AC-029 | C1 bật Watermark “Small Wonder Preschool” do HQ Admin đặt. | HQ Admin đổi nội dung thành “Small Wonder Tampines” và lưu; phụ huynh của C1 tải lại ảnh. | Ảnh tải về có chữ “Small Wonder Tampines”; lịch sử có dòng: giá trị cũ Bật · Small Wonder Preschool, giá trị mới Bật · Small Wonder Tampines. | FR-021; FR-025; BR-019; BR-004 |
+| AC-030 | C1 bật Watermark do HQ Admin đặt. | HQ Admin chọn Restore to default ở dòng C1 và xác nhận; phụ huynh của C1 tải ảnh. | Dòng C1 không còn trong danh sách; ảnh tải về không có watermark; lịch sử có dòng Xóa của C1. | FR-026; BR-022; BR-004; DATA-004 |
 
-## 6.5 BBA-180: US-005 - ==Nhận thông báo (Push notifications)==
+## 6.5 BBA-180: US-005 - Nhận thông báo (Push notifications)
 
 ### User Story
 
-==Là phụ huynh, tôi muốn bật / tắt nhận thông báo và chọn nhận qua App hoặc qua Email, để nhận thông báo theo cách thuận tiện cho mình.==
+Là phụ huynh, tôi muốn bật / tắt nhận thông báo và chọn nhận qua App hoặc qua Email, để nhận thông báo theo cách thuận tiện cho mình.
 
 ### Functional Requirements
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-027 | ==Bật / tắt Nhận thông báo.== |
-| FR-028 | ==Chọn kiểu nhận thông báo: App hoặc Email.== |
-| FR-029 | ==Xem số thông báo chưa đọc.== |
+| FR-027 | Bật / tắt Nhận thông báo. |
+| FR-028 | Chọn kiểu nhận thông báo: App hoặc Email. |
+| FR-029 | Xem số thông báo chưa đọc. |
 
 ### Functional Flow - Main
 
-1\. ==Phụ huynh mở Cài đặt trên Parents App, bật / tắt Nhận thông báo (FR-027, BR-025).==
-2\. ==Khi bật, phụ huynh chọn kiểu nhận App hoặc Email; chọn Email thì nhập email; phụ huynh lưu (FR-028, BR-027, BR-024).==
-3\. ==Có thông báo mới khi Nhận thông báo tắt. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-025).==
-4\. ==Phụ huynh mở Parents App. Hệ thống hiển thị số thông báo đã nhận chưa đọc (FR-029, BR-025).==
+1\. Phụ huynh mở Cài đặt trên Parents App, bật / tắt Nhận thông báo (FR-027, BR-025).
+2\. ==Khi bật, phụ huynh chọn kiểu nhận App hoặc Email; chọn Email thì kiểm tra hoặc sửa email. Hệ thống lưu ngay mỗi thay đổi và báo “Đã lưu cài đặt.” (FR-028, BR-027, BR-028, BR-024).==
+3\. Có thông báo mới khi Nhận thông báo tắt. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-025).
+4\. Phụ huynh mở Parents App. Hệ thống hiển thị số thông báo đã nhận chưa đọc (FR-029, BR-025).
 
 ### Functional Flow - Alternative
 
 1\. Phụ huynh tắt Nhận thông báo khi Nhận thông báo trong khoảng thời gian đang bật. Hệ thống tắt Nhận thông báo trong khoảng thời gian theo và giữ khoảng thời gian đã lưu (BR-026).
-2\. ==Phụ huynh bật lại Nhận thông báo. Hệ thống đưa Nhận thông báo trong khoảng thời gian về trạng thái và các khung giờ trước khi tắt (BR-026).==
-3\. ==Phụ huynh chọn kiểu nhận Email. Thông báo mới được gửi tới email phụ huynh đã nhập (FR-028, BR-027).==
+2\. Phụ huynh bật lại Nhận thông báo. Hệ thống đưa Nhận thông báo trong khoảng thời gian về trạng thái và các khung giờ trước khi tắt (BR-026).
+3\. Phụ huynh chọn kiểu nhận Email. Thông báo mới được gửi tới email phụ huynh đã nhập (FR-028, BR-027).
 
 ### Functional Flow - Exceptions
 
-1\. ==Phụ huynh chọn Email nhưng để trống email hoặc email sai định dạng. Hệ thống không lưu và báo lỗi (VAL-006).==
+1\. Phụ huynh chọn Email nhưng để trống email hoặc email sai định dạng. Hệ thống không lưu và báo lỗi (VAL-006).
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-024 | ==Mỗi lần phụ huynh đổi cài đặt trên Parents App được ghi lịch sử gồm phụ huynh, cài đặt, giá trị cũ, giá trị mới và thời điểm.== |
-| BR-025 | Nhận thông báo mặc định Bật. Khi tắt, thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. |
-| BR-026 | ==Khi phụ huynh tắt Nhận thông báo, Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được; hệ thống giữ các khung giờ đã lưu. Khi phụ huynh bật lại Nhận thông báo, Nhận thông báo trong khoảng thời gian trở về đúng trạng thái và các khung giờ trước khi tắt.== |
-| BR-027 | ==Khi Nhận thông báo bật, phụ huynh chọn một kiểu nhận: App hoặc Email; mặc định App. App: thông báo hiển thị trên màn hình điện thoại. Email: thông báo được gửi tới email phụ huynh nhập; email bắt buộc nhập.== |
+| BR-024 | Mỗi lần phụ huynh đổi cài đặt trên Parents App được ghi lịch sử gồm phụ huynh, cài đặt, giá trị cũ, giá trị mới và thời điểm. |
+| BR-025 | “Nhận thông báo” mặc định Bật. Khi tắt, thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. |
+| BR-026 | Khi phụ huynh tắt “Nhận thông báo”, “Nhận thông báo trong khoảng thời gian” tắt theo và không chỉnh được; hệ thống giữ các khung giờ đã lưu. Khi phụ huynh bật lại Nhận thông báo, Nhận thông báo trong khoảng thời gian trở về đúng trạng thái và các khung giờ trước khi tắt. |
+| BR-027 | ==Khi Nhận thông báo bật, phụ huynh chọn một kiểu nhận: App hoặc Email; mặc định App. App: thông báo hiển thị trên màn hình điện thoại. Email: thông báo được gửi tới email phụ huynh nhập; email bắt buộc nhập, mặc định email lấy từ contact của phụ huynh. Email phải đúng định dạng: có ký tự @ và tên miền (ví dụ name@example.com). Chưa có email hợp lệ thì hệ thống không gửi email.== |
+| BR-028 | ==Mỗi thay đổi trên màn hình cài đặt được lưu ngay khi phụ huynh đổi, không có nút lưu. Sau khi lưu, hệ thống báo “Đã lưu cài đặt.” Giá trị không hợp lệ không được lưu.== |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-006 | ==Kiểu nhận là Email nhưng email trống hoặc sai định dạng.== | ==Không lưu. Hiển thị lỗi dưới trường Email.== |
+| VAL-006 | Kiểu nhận là Email nhưng email trống hoặc sai định dạng. | ==Không lưu. Email trống: hiển thị “Nhập email để nhận thông báo qua email.” dưới trường Email. Email sai định dạng: hiển thị “Nhập email hợp lệ.”== |
 
 ### UI References
 
@@ -504,67 +505,68 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Nhận thông báo | Công tắc | — | Bật | BR-025; BR-026 | Tắt thì Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được. |
-| ==Kiểu nhận== | Chọn một | Có khi bật | ==App== | BR-027 | ==App hoặc Email. Chọn Email thì hiển thị trường Email.== |
-| ==Email== | ==Ô nhập email== | ==Có khi chọn Email== | Trống | VAL-006; BR-027 | —   |
+| Kiểu nhận | Chọn một | Có khi bật | App | BR-027 | App hoặc Email. Chọn Email thì hiển thị trường Email. |
+| Email | Ô nhập email | Có khi chọn Email | ==Email trong contact của phụ huynh== | VAL-006; BR-027 | ==Lưu khi rời khỏi ô và email hợp lệ.== |
 | Số thông báo chưa đọc | Nhãn số | — | — | FR-029; BR-025 | Hiển thị khi phụ huynh mở Parents App. |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-005 | ==Lưu Nhận thông báo theo phụ huynh: giá trị, kiểu nhận, email, thời điểm đổi. Ghi lịch sử theo BR-024.== |
+| DATA-005 | Lưu Nhận thông báo theo phụ huynh: giá trị, kiểu nhận, email, thời điểm đổi. Ghi lịch sử theo BR-024. |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
 | AC-031 | Phụ huynh tắt Nhận thông báo; Parents App có 2 thông báo chưa đọc. | Centre gửi announcement; phụ huynh mở Parents App. | Announcement không hiển thị trên màn hình điện thoại; announcement có trong danh sách thông báo; số thông báo chưa đọc là 3. | FR-027; FR-029; BR-025; DATA-005 |
-| AC-032 | ==Nhận thông báo trong khoảng thời gian đang bật, khung giờ 06:00–09:00.== | Phụ huynh tắt Nhận thông báo, rồi bật lại. | ==Khi tắt: Nhận thông báo trong khoảng thời gian tắt và không chỉnh được. Khi bật lại: Nhận thông báo trong khoảng thời gian bật, khung giờ 06:00–09:00.== | BR-026; BR-028   |
-| AC-033 | ==Nhận thông báo đang bật, kiểu nhận App.== | ==Phụ huynh chọn Email, nhập email và lưu; centre gửi announcement.== | ==Announcement được gửi tới email đã nhập.== | FR-028; BR-027; DATA-005   |
-| AC-034 | ==Phụ huynh chọn kiểu nhận Email.== | ==Để trống email và lưu.== | ==Không lưu; hiển thị lỗi dưới trường Email.== | VAL-006   |
+| AC-032 | Nhận thông báo trong khoảng thời gian đang bật, khung giờ 06:00–09:00. | Phụ huynh tắt Nhận thông báo, rồi bật lại. | Khi tắt: Nhận thông báo trong khoảng thời gian tắt và không chỉnh được. Khi bật lại: Nhận thông báo trong khoảng thời gian bật, khung giờ 06:00–09:00. | BR-026; BR-029 |
+| AC-033 | Nhận thông báo đang bật, kiểu nhận App. | ==Phụ huynh chọn Email, nhập email; centre gửi announcement.== | Announcement được gửi tới email đã nhập. | FR-028; BR-027; DATA-005  |
+| AC-034 | Phụ huynh chọn kiểu nhận Email. | ==Để trống email.== | ==Không lưu; hiển thị “Nhập email để nhận thông báo qua email.” dưới trường Email.== | VAL-006  |
+| AC-035 | Phụ huynh chọn kiểu nhận Email. | ==Nhập “name@example” rồi rời khỏi ô.== | ==Không lưu; hiển thị “Nhập email hợp lệ.” dưới trường Email.== | VAL-006; BR-027  |
 
 ## 6.6 BBA-180: US-006 - Nhận thông báo trong khoảng thời gian
 
 ### User Story
 
-==Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển thị trên màn hình điện thoại, để không bị làm phiền vào lúc đó.==
+Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển thị trên màn hình điện thoại, để không bị làm phiền vào lúc đó.
 
 ### Functional Requirements
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-030 | ==Bật / tắt Nhận thông báo trong khoảng thời gian.== |
-| FR-031 | ==Thêm, xóa khung giờ không hiển thị thông báo.== |
+| FR-030 | Bật / tắt Nhận thông báo trong khoảng thời gian. |
+| FR-031 | Thêm, xóa khung giờ không hiển thị thông báo. |
 
 ### Functional Flow - Main
 
-1\. Phụ huynh bật Nhận thông báo trong khoảng thời gian (FR-030, BR-028).
-2\. ==Phụ huynh nhập giờ bắt đầu, giờ kết thúc của khung giờ và lưu (FR-031, BR-029, BR-024).==
-3\. ==Có thông báo phát sinh trong một khung giờ đã lưu. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-030).==
+1\. Phụ huynh bật Nhận thông báo trong khoảng thời gian (FR-030, BR-029).
+2\. ==Phụ huynh nhập giờ bắt đầu, giờ kết thúc của khung giờ. Hệ thống lưu ngay (FR-031, BR-030, BR-028, BR-024).==
+3\. ==Có thông báo phát sinh trong một khung giờ đã lưu. Hệ thống không hiển thị thông báo trên màn hình điện thoại và không gửi email; thông báo có trong danh sách thông báo của Parents App (BR-031).==
 
 ### Functional Flow - Alternative
 
-1\. ==Phụ huynh chọn thêm khung giờ, nhập giờ bắt đầu, giờ kết thúc của khung giờ mới và lưu (FR-031, BR-029).==
-2\. ==Phụ huynh xóa một khung giờ và lưu. Khung giờ đó không còn áp dụng (FR-031).==
-3\. ==Nhận thông báo đang tắt. Nhận thông báo trong khoảng thời gian tắt và không chỉnh được (FR-030, BR-026, BR-028).==
+1\. ==Phụ huynh chọn thêm khung giờ, nhập giờ bắt đầu, giờ kết thúc của khung giờ mới (FR-031, BR-030).==
+2\. ==Phụ huynh xóa một khung giờ. Khung giờ đó không còn áp dụng; không xóa được khi chỉ còn một khung giờ (FR-031, BR-030).==
+3\. Nhận thông báo đang tắt. Nhận thông báo trong khoảng thời gian tắt và không chỉnh được (FR-030, BR-026, BR-029).
 
 ### Functional Flow - Exceptions
 
-1\. ==Một khung giờ thiếu giờ bắt đầu, giờ kết thúc, hoặc giờ bắt đầu bằng giờ kết thúc. Hệ thống không lưu và báo lỗi (VAL-007).==
+1\. ==Một khung giờ thiếu giờ bắt đầu, giờ kết thúc, giờ bắt đầu bằng giờ kết thúc, hoặc các khung giờ chồng nhau. Hệ thống không lưu và báo lỗi (VAL-007).==
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-028 | Nhận thông báo trong khoảng thời gian mặc định Tắt; chỉ chỉnh được khi Nhận thông báo bật. |
-| BR-029 | ==Phụ huynh tự nhập giờ bắt đầu, giờ kết thúc của từng khung giờ; không có khung giờ mặc định. Giờ bắt đầu sau giờ kết thúc được hiểu là kéo qua ngày hôm sau (ví dụ 21:00–07:00).== |
-| BR-030 | ==Khi bật, thông báo phát sinh trong một khung giờ đã lưu không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. Ngoài các khung giờ đã lưu, thông báo hiển thị theo Nhận thông báo.== |
+| BR-029 | Nhận thông báo trong khoảng thời gian mặc định Tắt; chỉ chỉnh được khi Nhận thông báo bật. |
+| BR-030 | ==Phụ huynh tự nhập giờ bắt đầu, giờ kết thúc của từng khung giờ; không có khung giờ mặc định. Giờ bắt đầu sau giờ kết thúc được hiểu là kéo qua ngày hôm sau (ví dụ 21:00–07:00); khung giờ đó hiển thị ghi chú “Kết thúc vào ngày hôm sau”. Các khung giờ không được chồng nhau. Luôn có ít nhất một khung giờ: khi chỉ còn một khung giờ thì không xóa được.== |
+| BR-031 | ==Khi bật, thông báo phát sinh trong một khung giờ đã lưu không hiển thị trên màn hình điện thoại và không được gửi qua email; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. Ngoài các khung giờ đã lưu, thông báo hiển thị theo Nhận thông báo.== |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-007 | ==Nhận thông báo trong khoảng thời gian bật nhưng một khung giờ thiếu giờ bắt đầu, giờ kết thúc, hoặc giờ bắt đầu bằng giờ kết thúc.== | Không lưu. Hiển thị lỗi dưới trường giờ.   |
+| VAL-007 | ==Nhận thông báo trong khoảng thời gian bật nhưng một khung giờ thiếu giờ bắt đầu, giờ kết thúc; giờ bắt đầu bằng giờ kết thúc; hoặc các khung giờ chồng nhau.== | ==Không lưu. Hiển thị dưới danh sách khung giờ: “Nhập giờ bắt đầu và giờ kết thúc.”; “Giờ bắt đầu và giờ kết thúc phải khác nhau.”; “Các khung giờ bị chồng nhau. Sửa hoặc xóa một khung giờ.”== |
 
 ### UI References
 
@@ -576,25 +578,27 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Nhận thông báo trong khoảng thời gian | Công tắc | — | Tắt | BR-026; BR-028 | Không chỉnh được khi Nhận thông báo tắt. |
-| ==Khung giờ== | ==Danh sách== | Có khi bật | ==Một khung giờ trống== | BR-029 | ==Mỗi dòng có Giờ bắt đầu, Giờ kết thúc và nút xóa khung giờ.== |
-| Giờ bắt đầu / Giờ kết thúc | Chọn giờ | Có khi bật | Trống | VAL-007; BR-029 | —   |
-| ==Thêm khung giờ== | Nút | — | — | FR-031 | ==Thêm một dòng khung giờ mới.== |
+| Nhận thông báo trong khoảng thời gian | Công tắc | — | Tắt | BR-026; BR-029 | Không chỉnh được khi Nhận thông báo tắt. |
+| Khung giờ | Danh sách | Có khi bật | Một khung giờ trống | BR-030 | ==Mỗi dòng có Giờ bắt đầu, Giờ kết thúc và nút xóa khung giờ; ẩn nút xóa khi chỉ còn một khung giờ. Khung giờ kéo qua ngày hôm sau hiển thị “Kết thúc vào ngày hôm sau”.== |
+| Giờ bắt đầu / Giờ kết thúc | Chọn giờ | Có khi bật | Trống | VAL-007; BR-030 | — |
+| Thêm khung giờ | Nút | — | — | FR-031 | Thêm một dòng khung giờ mới. |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-006 | ==Lưu Nhận thông báo trong khoảng thời gian theo phụ huynh: bật / tắt, các khung giờ (giờ bắt đầu, giờ kết thúc), thời điểm đổi. Giữ các khung giờ đã lưu khi Nhận thông báo tắt (BR-026). Ghi lịch sử theo BR-024.== |
+| DATA-006 | Lưu Nhận thông báo trong khoảng thời gian theo phụ huynh: bật / tắt, các khung giờ (giờ bắt đầu, giờ kết thúc), thời điểm đổi. Giữ các khung giờ đã lưu khi Nhận thông báo tắt (BR-026). Ghi lịch sử theo BR-024. |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-035 | Nhận thông báo đang bật. | ==Phụ huynh bật Nhận thông báo trong khoảng thời gian, nhập khung giờ 12:00–13:30, chọn Thêm khung giờ, nhập 21:00–07:00 và lưu.== | ==Hai khung giờ 12:00–13:30 và 21:00–07:00 được lưu; không có khung giờ Sáng, Trưa, Chiều.== | FR-031; BR-029   |
-| AC-036 | ==Phụ huynh thêm khung giờ 06:00–09:00 và lưu.== | Có thông báo lúc 07:30 và lúc 09:30. | Thông báo 07:30 không hiển thị trên màn hình điện thoại, có trong danh sách thông báo; thông báo 09:30 hiển thị trên màn hình điện thoại. | FR-030; FR-031; BR-030; DATA-006   |
-| AC-037 | ==Phụ huynh thêm khung giờ 21:00–07:00 và lưu.== | Có thông báo lúc 22:30. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-029; BR-030   |
-| AC-038 | ==Phụ huynh thêm khung giờ.== | Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00 và lưu. | Không lưu; hiển thị lỗi dưới trường giờ. | VAL-007   |
+| AC-036 | Nhận thông báo đang bật. | ==Phụ huynh bật Nhận thông báo trong khoảng thời gian, nhập khung giờ 12:00–13:30, chọn Thêm khung giờ, nhập 21:00–07:00.== | Hai khung giờ 12:00–13:30 và 21:00–07:00 được lưu; không có khung giờ Sáng, Trưa, Chiều. | FR-031; BR-030  |
+| AC-037 | Phụ huynh thêm khung giờ 06:00–09:00 và lưu. | Có thông báo lúc 07:30 và lúc 09:30. | Thông báo 07:30 không hiển thị trên màn hình điện thoại, có trong danh sách thông báo; thông báo 09:30 hiển thị trên màn hình điện thoại. | FR-030; FR-031; BR-031; DATA-006 |
+| AC-038 | Phụ huynh thêm khung giờ 21:00–07:00 và lưu. | Có thông báo lúc 22:30. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-030; BR-031 |
+| AC-039 | Phụ huynh thêm khung giờ. | ==Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00.== | ==Không lưu; hiển thị “Giờ bắt đầu và giờ kết thúc phải khác nhau.”== | VAL-007  |
+| AC-040 | ==Phụ huynh có khung giờ 12:00–14:00.== | ==Thêm khung giờ 13:00–15:00.== | ==Không lưu; hiển thị “Các khung giờ bị chồng nhau. Sửa hoặc xóa một khung giờ.”== | VAL-007; BR-030  |
+| AC-041 | ==Phụ huynh có một khung giờ 21:00–07:00; kiểu nhận Email.== | ==Mở danh sách khung giờ; có thông báo lúc 22:30.== | ==Khung giờ hiển thị “Kết thúc vào ngày hôm sau”, không có nút xóa; không gửi email thông báo lúc 22:30.== | BR-030; BR-031  |
 
 # 7. Thuật ngữ
 
@@ -604,8 +608,8 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | Ngày bật | Ngày cài đặt Cho phép tải ảnh hoặc Cho phép thích bài đăng của centre được bật gần nhất. |
 | Link chia sẻ | Link nhà trường gửi tới phụ huynh hoặc giáo viên: link tải về, link bài đăng hoặc link khác. |
 | Thời điểm chia sẻ | Thời điểm hệ thống tạo link để nhà trường gửi tới phụ huynh hoặc giáo viên; thời hạn hiệu lực link tính từ thời điểm này. |
-| Nhận thông báo trong khoảng thời gian | ==Các khung giờ phụ huynh tự chọn để thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong Parents App.== |
-| ==Watermark== | ==Nội dung chữ thêm vào bản ảnh phụ huynh tải về; ảnh trong bài đăng không thay đổi.== |
+| Nhận thông báo trong khoảng thời gian | Các khung giờ phụ huynh tự chọn để thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong Parents App. |
+| Watermark | Nội dung chữ thêm vào bản ảnh phụ huynh tải về; ảnh trong bài đăng không thay đổi. |
 
 # 8. Phụ lục
 
@@ -616,6 +620,6 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 | Cho phép tải ảnh | Web, theo country / centre | Công tắc | Không cho phép |
 | Cho phép thích bài đăng | Web, theo country / centre | Công tắc | Không cho phép |
 | Thời hạn hiệu lực link | Web, theo country / centre | Ô nhập số + đơn vị Giờ / Ngày | 7 Ngày |
-| ==Watermark== | Web, theo country / centre | ==Công tắc + nội dung watermark== | Tắt   |
-| Nhận thông báo | Parents App, theo phụ huynh | ==Công tắc + kiểu nhận App / Email + email== | ==Bật, App== |
-| Nhận thông báo trong khoảng thời gian | Parents App, theo phụ huynh | ==Công tắc + danh sách khung giờ (giờ bắt đầu / kết thúc)== | Tắt   |
+| Watermark | Web, theo country / centre | Công tắc + nội dung watermark | Tắt |
+| Nhận thông báo | Parents App, theo phụ huynh | Công tắc + kiểu nhận App / Email + email | Bật, App |
+| Nhận thông báo trong khoảng thời gian | Parents App, theo phụ huynh | Công tắc + danh sách khung giờ (giờ bắt đầu / kết thúc) | Tắt |
