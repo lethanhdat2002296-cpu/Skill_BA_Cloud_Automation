@@ -464,7 +464,7 @@ Là phụ huynh, tôi muốn nhận thông báo qua App, qua Email hoặc cả h
 
 ### Functional Flow - Main
 
-1\. ==Phụ huynh mở Cài đặt trên Parents App, bật / tắt App và Email. EMS ghi nhận trạng thái App, Email vào Contact của phụ huynh== (FR-026, FR-027, FR-028, BR-027, BR-029).
+1\. ==Phụ huynh mở Cài đặt trên Parents App, bật / tắt App và Email.== (FR-026, FR-027, FR-028, BR-027, BR-029).
 2\. Bật Email thì Parents App hiển thị email trong Contact của phụ huynh trên EMS, không sửa được. Hệ thống lưu ngay mỗi thay đổi và báo “Đã lưu cài đặt.” (FR-027, BR-029, BR-030).
 
 ### Functional Flow - Alternative

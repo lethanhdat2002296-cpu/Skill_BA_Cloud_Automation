@@ -464,7 +464,7 @@ As a parent, I want to receive notifications via App, via Email or both, so that
 
 ### Functional Flow - Main
 
-1\. ==The parent opens Settings in the Parents App and turns App and Email on / off. EMS records the App and Email status in the parent's Contact (FR-026, FR-027, FR-028, BR-027, BR-029).==
+1\. ==The parent opens Settings in the Parents App and turns App and Email on / off (FR-026, FR-027, FR-028, BR-027, BR-029).==
 2\. ==When Email is on, the Parents App shows the email in the parent's Contact on EMS, which cannot be edited. The system saves each change immediately and shows “Settings saved.” (FR-027, BR-029, BR-030).==
 
 ### Functional Flow - Alternative
