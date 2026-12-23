@@ -1,21 +1,34 @@
 # HANDOFF BBA-156 — FRS-S6-06 · 2.4.1.01 Calendar views + filters (156+157, BA 3)
 
-- Cập nhật: 2026-12-11
-- Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ a91b05f
+- Cập nhật: 2026-12-23
+- Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ afe6eb7
 - Plane: [BBA-156](https://plane.bba.dotb.vn/bba/browse/BBA-156/)
-- Git: projects/bba/Document/FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157_v0.1.md
-- Drive: [FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx trong thư mục Sprint 6 (id trong _drive.json)
+- Drive: thư mục Sprint 6 (VI) và EN (id trong projects/bba/_drive.json)
+
+## Tài liệu của nhóm Lịch (projects/bba/Document/FSD/Sprint 6/)
+| Tài liệu | File md | Số liệu | Drive |
+|---|---|---|---|
+| FRS-S6-06 Lịch (xem + lọc) | FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157_v0.1.md (+ _EN) | 2 US · 6 FR · 6 BR · 1 VAL · 2 DATA · 9 AC | VI + EN 22/12 |
+| Danh mục Public holiday | FRS_Danh_Muc_Public_Holiday_v0.1.md (+ FRS_Public_Holiday_List_v0.1_EN.md) | 4 US · 10 FR · 14 BR · 7 VAL · 4 DATA · 31 AC | VI + EN 21/12 |
+| Quản lý sự kiện | FRS_Quan_Ly_Su_Kien_v0.1.md | 4 US · 8 FR · 11 BR · 2 VAL · 4 DATA · 22 AC | VI 21/12 (chưa có EN) |
+| API đặt lịch tham quan (BBA-167) | FRS_API_Dat_Lich_Tham_Quan_BBA-167_v0.1.md | 4 US · 14 FR · 20 BR · 4 VAL · 4 DATA · 27 AC | VI 22/12 (chưa có EN) |
+Tất cả check_fsd PASS (BBA-167: 1 cảnh báo).
 
 ## Trạng thái
-FRS v0.1 tiếng Việt xong, đã đẩy Drive, chờ user review. 4 US · 14 FR · 13 BR · 4 VAL · 4 DATA · 22 AC; check_fsd PASS.
+Chờ user / sếp duyệt trên Drive.
 
 ## Quyết định quan trọng
-- Viết tiếng Việt, khung FRS S5 (BBA-80_81_82), không thêm thông tin ngoài nguồn (user)
-- Gộp quản lý ngày lễ / sự kiện theo tab S6 (user)
+- S6-06 chỉ còn xem và lọc lịch; tạo sự kiện ở FRS Quản lý sự kiện (Danh mục sự kiện, Administration).
+- Public holiday chỉ cấp Country, một Public holiday áp nhiều country; ngày nghỉ riêng của centre là Event.
+- Lưu Public holiday: chọn giữ hoặc huỷ Slot; không huỷ sự kiện.
+- S6-06 do user định dạng Word: sửa trực tiếp trên Word của user, không build đè.
+- BBA-167: 2 luồng EMS→Web và Web→EMS, chọn khoảng ngày.
 
-## Câu hỏi mở trong FRS
-OQ-01 đào tạo nhân viên dùng loại nào · OQ-02 bảng màu · OQ-03 Trial Phase 1/2 · OQ-04 chế độ xem mặc định, khung hoạt động · OQ-05 sự kiện centre có loại trừ Slot (BBA-63 v0.2 bỏ Exclude Event)
+## Câu hỏi mở
+- Panel visit chờ confirm / reschedule trên lịch: tạm Pending.
 
 ## Việc tiếp theo
-1. User review bản Drive
-2. Sửa theo góp ý (bôi vàng phần sửa), cập nhật Drive (trash bản cũ rồi tải bản mới)
+1. Chờ góp ý; dịch EN cho Quản lý sự kiện và BBA-167 nếu user yêu cầu.
+
+## Log
+log/ của task · phần 21–22/12: sprint-07/_chung/log/2026-12-18_444bcd4f.md

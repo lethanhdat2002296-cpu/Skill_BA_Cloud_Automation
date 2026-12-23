@@ -8,3 +8,15 @@
 - [2026-12-14] Word xuất theo đúng file mẫu FRS S5 (header/footer DOTB, trang bìa, kiểu bảng) bằng projects/bba/templates/frs_docx.py — nguồn: user
 - [2026-12-17] Tổng hợp "media sharing rules (download allowed, watermark)" từ Drive SRS, WBS, Plane BBA-545, prototype Lovable + Vercel → TONG-HOP-MEDIA-SHARING.md (Word gửi user). Đề xuất phương án B (Country + Brand, HQ khoá ở Brand, hạn link một giá trị HQ) — chờ sếp chốt. LetQuill chưa đọc được (hết credit) — nguồn: user
 - [2026-12-17] Phương án tối ưu đề xuất (chờ sếp chốt): cài đặt Country/Brand là giới hạn trên + công tắc từng bài (Save, React) chỉ siết thêm; watermark chỉ cấp Brand; link expiry một giá trị Group; CD/Teacher chỉ xem cài đặt. Prompt mockup GPT: PROMPT_Mockup_Media_Sharing_Reactions.md — nguồn: user
+
+## 2026-12-21 → 2026-12-23 — bổ sung từ lịch sử commit và chat (ghi lại 23/12)
+- [2026-12-21] S6-08 viết lại: cài đặt web áp theo ngày đăng bài (ngày bật); cài đặt cá nhân của phụ huynh chuyển lên Parents App; tách US theo review — nguồn: user
+- [2026-12-22] Giữ bản user sửa trên Drive làm gốc; chỉ thêm BR chống trùng country/centre và BR xoá cài đặt cho từng US — nguồn: user
+- [2026-12-23] Thêm cài đặt Watermark (web) là ảnh PNG tải lên, áp cho ảnh tải từ bài đăng và từ link tải về; xếp lại US: tải ảnh, thời hạn link, watermark, thích bài đăng — nguồn: user, prototype web
+- [2026-12-23] Parents App: bỏ "cho phép dùng ảnh trẻ"; App và Email là hai công tắc riêng; bật App/Email không tự bật khung giờ; khung giờ tự chọn (không có Sáng/Trưa/Chiều) — nguồn: user, prototype mobile
+- [2026-12-23] Link tải về theo cách C: hạn cố định từ lúc chia sẻ; mỗi lần Tải xuống kiểm tra Cho phép tải ảnh; tắt thì vẫn mở được nội dung, không có nút Tải xuống; bật lại thì ngày bật là ngày bật lại — nguồn: user
+- [2026-12-23] Thêm US-006 Chọn loại thông báo (6 loại theo SRS: Routines, Fees, Messages, Announcements, Surveys & Consents, Approvals), mặc định Bật, khoá khi App và Email cùng tắt; không mô tả cách lưu theo thiết bị — nguồn: user
+- [2026-12-23] Bỏ lưu lịch sử thay đổi cài đặt trên Parents App — nguồn: user
+- [2026-12-23] Lấy bản track changes user gửi làm gốc: Brand chỉ cho Watermark; tải ảnh, thời hạn link, thích bài đăng chỉ Country/Centre; ưu tiên Centre > Brand > Country > Default; ghi đè, See impact, Remove, Restore to default, Change log — nguồn: user (thay bản Country/Brand/Centre cho cả 4 cài đặt của Claude)
+- [2026-12-23] Bỏ Export ở mọi danh sách; viết gọn BR theo cách mô tả của FRS BBA-87 calculation order (Apply To, Set at, ghi đè, Remove, Restore To Default, Change log); BR chung không lặp lại ở US-002..004 — nguồn: user
+- [2026-12-23] Bản VI và EN đã lên Drive (VI 04:29, EN 04:40 UTC) — nguồn: user duyệt

@@ -1,21 +1,27 @@
 # HANDOFF BBA-181 — FRS-S6-05 · 4.1.4.01 Authorised pickup – create/approve/revoke (181+169+182, BA 3)
 
-- Cập nhật: 2026-12-11
-- Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ a91b05f
+- Cập nhật: 2026-12-23
+- Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ 86e6733
 - Plane: [BBA-181](https://plane.bba.dotb.vn/bba/browse/BBA-181/)
-- Git: projects/bba/Document/FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182_v0.1.md
-- Drive: [FRS-S6-05] Ủy quyền đón trẻ - BBA-181_BBA-169_BBA-182_v0.1.docx trong thư mục Sprint 6 (id trong _drive.json)
+- Git VI: projects/bba/Document/FSD/Sprint 6/FRS-S6-05_Uy_Quyen_Don_Tre_BBA-181_BBA-169_BBA-182_v0.1.md
+- Git EN: projects/bba/Document/FSD/Sprint 6/FRS-S6-05_Authorised_Pickup_BBA-181_BBA-169_BBA-182_v0.1_EN.md
+- Drive: VI trong thư mục Sprint 6, EN trong thư mục EN (id trong projects/bba/_drive.json)
 
 ## Trạng thái
-FRS v0.1 tiếng Việt xong, đã đẩy Drive, chờ user review. 5 US · 14 FR · 11 BR · 2 VAL · 5 DATA · 21 AC; check_fsd PASS.
+v0.1 VI + EN đã lên Drive 22/12, chờ user / sếp duyệt. 6 US · 18 FR · 22 BR · 3 VAL · 6 DATA · 37 AC; check_fsd PASS, 0 cảnh báo.
 
 ## Quyết định quan trọng
-- Viết tiếng Việt, khung FRS S5 (BBA-80_81_82), không thêm thông tin ngoài nguồn (user)
-- Hiệu lực theo SRS: không ngày, không người đón một lần (user)
+- Không có module Pickup: chỉ Children, Contact, Relationship; web chỉ còn tab Relationship và My Approvals (sếp Hải 21/12).
+- Tab Relationship dùng chung mọi quan hệ; dòng chờ duyệt duyệt được; không có lịch sử trong tab.
+- Thêm, sửa, xoá người đón thay phụ huynh trên tab Relationship.
+- Web chọn loại quan hệ; mobile cố định Authorised pickup.
+- Thêm người đón: chọn Contact có sẵn hoặc tạo mới.
 
-## Câu hỏi mở trong FRS
-OQ-01 đón trước khi duyệt (BBA-544) · OQ-02 ai duyệt / dùng BBA-53 · OQ-03 hiệu lực (theo SRS) · OQ-04 nội dung điều khoản · OQ-05 guardian nào gửi, trường Email
+## Câu hỏi mở
+- Thời điểm tạo Contact cho người đón (khi gửi hay khi duyệt) — còn treo từ chat.
 
 ## Việc tiếp theo
-1. User review bản Drive
-2. Sửa theo góp ý (bôi vàng phần sửa), cập nhật Drive (trash bản cũ rồi tải bản mới)
+1. Chờ góp ý trên Drive; tải bản Drive về trước khi sửa, giữ sửa của user.
+
+## Log
+log/ của task · phần 21–22/12: sprint-07/_chung/log/2026-12-18_444bcd4f.md

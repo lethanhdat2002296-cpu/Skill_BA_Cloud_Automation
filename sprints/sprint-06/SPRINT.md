@@ -9,10 +9,10 @@
 | Task | Tiêu đề | Branch | Trạng thái | Cập nhật |
 |---|---|---|---|---|
 | BBA-187 | FRS-S6-15 · 5.4.1.01 Finance report engine (BA 3) |  | Bỏ — không dùng, không thuộc BA 3 (user 16/12) | 2026-12-16 |
-| BBA-156 | FRS-S6-06 · 2.4.1.01 Calendar views + filters (156+157, BA 3) |  | Chờ review | 2026-12-11 |
-| BBA-180 | FRS-S6-08 · 3.8.4.01 Communication settings (BA 3) |  | Chờ review | 2026-12-11 |
-| BBA-181 | FRS-S6-05 · 4.1.4.01 Authorised pickup – create/approve/revoke (181+169+182, BA 3) |  | Chờ review | 2026-12-11 |
-| BBA-67 | FRS-S6-12 · 3.1.1.02 Child record tabs (BA 3) |  | Chờ review | 2026-12-11 |
+| BBA-156 | FRS-S6-06 · 2.4.1.01 Calendar views + filters (156+157, BA 3) | claude/inspiring-noether-t4tdm6 | Chờ duyệt — S6-06 xem/lọc lịch + Public holiday + Quản lý sự kiện + BBA-167 trên Drive (22/12) | 2026-12-23 |
+| BBA-180 | FRS-S6-08 · 3.8.4.01 Communication settings (BA 3) | claude/inspiring-noether-t4tdm6 | Chờ duyệt — VI + EN trên Drive (23/12) | 2026-12-23 |
+| BBA-181 | FRS-S6-05 · 4.1.4.01 Authorised pickup – create/approve/revoke (181+169+182, BA 3) | claude/inspiring-noether-t4tdm6 | Chờ duyệt — VI + EN trên Drive (22/12) | 2026-12-23 |
+| BBA-67 | FRS-S6-12 · 3.1.1.02 Child record tabs (BA 3) | claude/inspiring-noether-t4tdm6 | Chờ duyệt — v0.2 VI + EN trên Drive (22/12) | 2026-12-23 |
 
 ## Chuyển từ sprint-05 (chưa chốt — folder vẫn ở sprint-05/)
 
@@ -50,3 +50,16 @@ Bàn giao: 187 → 18/12 · 156 → 20/12 · 180, 181 → 22/12 · 67 → 24/12 
 - Tên file: `[FRS] BBA-187-5.4.1.01_Finance_Report_Engine_v0.1` · `[FRS] BBA-156_BBA-157_Visit_Calendar_Views_and_Filters_v0.1` · `[FRS] BBA-180-3.8.4.01_Communication_Settings_v0.1` · `[FRS] BBA-181_BBA-169_BBA-182_Authorised_Pickup_Request_Approval_and_Revoke_v0.1` · `[FRS] BBA-67-3.1.1.02_Child_Record_Tabs_v0.1`.
 - Nghiên cứu từng task: `<TASK>/RESEARCH.md` (Plane + BBA input, tab S6, SRS, FRS S4/S5, Let Quill, OQ).
 - BBA input S6 chưa trả lời: BBA-544 (pickup), BBA-545 (photo sharing), BBA-546 (void — BA 1/2).
+
+## Tình trạng tài liệu Sprint 6 (23/12)
+| Task | Tài liệu | VI | EN | Commit |
+|---|---|---|---|---|
+| BBA-180 | FRS-S6-08 Cài đặt trao đổi và chia sẻ nội dung đa phương tiện | Drive 23/12 | Drive 23/12 | edfcc3b |
+| BBA-67 | FRS-S6-12 Các tab tra cứu trong hồ sơ trẻ v0.2 | Drive 22/12 | Drive 22/12 | ee9847e |
+| BBA-181 | FRS-S6-05 Ủy quyền đón trẻ | Drive 22/12 | Drive 22/12 | 86e6733 |
+| BBA-156 | FRS-S6-06 Lịch (xem + lọc) | Drive 22/12 | Drive 22/12 | afe6eb7 |
+| BBA-156 | FRS Danh mục Public holiday | Drive 21/12 | Drive 21/12 | 0419dd2 |
+| BBA-156 | FRS Quản lý sự kiện | Drive 21/12 | — | eb3bfb8 |
+| BBA-156 | FRS API đặt lịch tham quan (BBA-167) | Drive 22/12 | — | c6ee3d1 |
+| BBA-187 | FRS-S6-15 | Bỏ (16/12) | — | — |
+Mọi tài liệu chờ user / sếp Hải duyệt; chưa task nào Chốt.

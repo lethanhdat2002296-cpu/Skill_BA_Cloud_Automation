@@ -25,3 +25,9 @@
 - Tab Relationship của hồ sơ trẻ là màn hình dùng chung cho mọi quan hệ: danh sách quan hệ với vai trò và trạng thái duyệt nếu có; dòng chờ duyệt thì duyệt được; không có lịch sử trong tab.
 - Trên web chỉ còn tab Relationship và My Approvals.
 - [2026-12-21] Giữ thêm, sửa, xóa người đón thay phụ huynh trên tab Relationship (user xác nhận).
+
+## 2026-12-21 → 2026-12-22 — bổ sung (ghi lại 23/12)
+- [2026-12-21] Về lại bản trước khi gộp US-006 theo bản user khôi phục trên Drive — nguồn: user
+- [2026-12-21] Tạo người đón trên web chọn loại quan hệ; trên mobile cố định Authorised pickup — nguồn: user
+- [2026-12-21] EN theo bản VI user sửa trên Drive (bỏ bôi vàng, tách BR-017) — nguồn: user
+- [2026-12-22] Thêm người đón: chọn Contact có sẵn hoặc tạo mới (VI + EN), đã lên Drive 07:15 UTC — nguồn: user

@@ -1,21 +1,30 @@
 # HANDOFF BBA-67 — FRS-S6-12 · 3.1.1.02 Child record tabs (BA 3)
 
-- Cập nhật: 2026-12-11
-- Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ a91b05f
+- Cập nhật: 2026-12-23
+- Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ ee9847e
 - Plane: [BBA-67](https://plane.bba.dotb.vn/bba/browse/BBA-67/)
-- Git: projects/bba/Document/FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67_v0.1.md
-- Drive: [FRS-S6-12] Các tab tra cứu trong hồ sơ trẻ - BBA-67_v0.1.docx trong thư mục Sprint 6 (id trong _drive.json)
+- Git VI (hiện hành): projects/bba/Document/FSD/Sprint 6/FRS-S6-12_Cac_Tab_Tra_Cuu_Trong_Ho_So_Tre_BBA-67_v0.2.md
+- Git EN (hiện hành): projects/bba/Document/FSD/Sprint 6/FRS-S6-12_Child_Record_Lookup_Tabs_BBA-67_v0.2_EN.md
+- Bản v0.1 (VI + EN) còn trong repo để đối chiếu, không phải bản hiện hành.
+- Drive: VI trong thư mục Sprint 6, EN trong thư mục EN (id trong projects/bba/_drive.json)
 
 ## Trạng thái
-FRS v0.1 tiếng Việt xong, đã đẩy Drive, chờ user review. 5 US · 40 FR · 34 BR · 6 VAL · 5 DATA · 53 AC (5 ảnh wireframe); check_fsd PASS.
+v0.2 VI + EN đã lên Drive 22/12, chờ user / sếp duyệt. 4 US · 31 FR · 31 BR · 5 VAL · 4 DATA · 51 AC; check_fsd PASS, 1 cảnh báo (BR-026 chưa có AC).
+
+## Cấu trúc
+US-001 Enrolment (Lịch sử ghi danh, 5 trạng thái theo BR-CLS-13) · US-002 Enrichment · US-003 Attendance · US-004 Finance (chỉ xem, trừ Bill to).
 
 ## Quyết định quan trọng
-- Viết tiếng Việt, khung FRS S5 (BBA-80_81_82), không thêm thông tin ngoài nguồn (user)
-- Dựng từ nháp S4 3.1_Child_Record_Read_Tabs_VI, thêm BR-033 (GIRO khi đổi pháp nhân, BBA-1053), BR-034 (tin nhắn cũ sau chuyển centre, BBA-1054)
+- Các tab chỉ xem; thao tác thuộc module sở hữu.
+- Trạng thái trẻ trong lớp theo FRS CRUD Class (BR-CLS-13): Not start, Inprocess, Temporary withdrawal, Withdrawn, Finished.
+- Bỏ lịch sử, bỏ chi tiết payment; cảnh báo trợ cấp ở tab Finance.
+- Khớp prototype Children (v0.2).
 
-## Câu hỏi mở trong FRS
-OQ-01→17 kế thừa từ nháp S4 · OQ-18 danh sách tab SRS vs prototype · OQ-19 loại số dư tab Finance (BBA-178)
+## Câu hỏi mở
+- BR-026 chưa có AC (check_fsd cảnh báo).
 
 ## Việc tiếp theo
-1. User review bản Drive
-2. Sửa theo góp ý (bôi vàng phần sửa), cập nhật Drive (trash bản cũ rồi tải bản mới)
+1. Chờ góp ý trên Drive; tải bản Drive về trước khi sửa, giữ sửa của user.
+
+## Log
+log/ của task · phần 21–22/12: sprint-07/_chung/log/2026-12-18_444bcd4f.md

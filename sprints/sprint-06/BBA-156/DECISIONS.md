@@ -67,3 +67,9 @@
 - [2026-12-21] Cho tạo sự kiện trùng nhau và trùng ngày Public holiday; lưu Public holiday vẫn huỷ Slot visit, không huỷ sự kiện (sự kiện trùng ngày chỉ hiển thị trong FRS Public holiday) — nguồn: user
 - [2026-12-21] Panel visit chờ confirm / reschedule trên lịch: tạm Pending — nguồn: user
 - [2026-12-21] S6-06 do user định dạng: sửa trực tiếp trên Word của user, không build lại từ md — nguồn: user
+
+## 2026-12-21 → 2026-12-22 — bổ sung (ghi lại 23/12)
+- [2026-12-21] Tách tạo sự kiện ra tài liệu riêng FRS_Quan_Ly_Su_Kien (tạo trong Danh mục sự kiện, Administration) — nguồn: user
+- [2026-12-21] Public holiday: khi lưu chọn giữ hoặc huỷ Slot (VI + EN) — nguồn: user
+- [2026-12-22] BBA-167 (API đặt lịch tham quan): viết lại 2 luồng EMS→Web và Web→EMS (4 US) theo CRUD và Slot; US-001 chọn Từ ngày – Đến ngày, rút gọn BR theo comment — nguồn: user
+- [2026-12-22] FRS-S6-06 bỏ phần tạo / quản lý sự kiện, chỉ còn xem và lọc lịch (VI + EN), đã lên Drive 10:18 UTC — nguồn: user

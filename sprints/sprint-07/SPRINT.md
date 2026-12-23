@@ -17,14 +17,14 @@
 
 ## Chuyển từ sprint-06 (chưa chốt — folder vẫn ở sprint-06/ hoặc sprint-05/)
 
-Trạng thái dưới đây là của harness ngày 11/12; branch `claude/inspiring-noether-t4tdm6` đã đi tiếp (S6-12 v0.2 VI + EN ngày 22/12, S6-08 sửa ngày 23/12).
+Cập nhật 23/12 — chi tiết từng tài liệu ở sprints/sprint-06/SPRINT.md mục "Tình trạng tài liệu Sprint 6".
 
 | Task | Tiêu đề | Branch | Trạng thái | Cập nhật |
 |---|---|---|---|---|
-| BBA-156 | FRS-S6-06 · 2.4.1.01 Calendar views + filters (156+157, BA 3) | claude/inspiring-noether-t4tdm6 | Chờ review | 2026-12-11 |
-| BBA-180 | FRS-S6-08 · 3.8.4.01 Communication settings (BA 3) | claude/inspiring-noether-t4tdm6 | Chờ review | 2026-12-11 |
-| BBA-181 | FRS-S6-05 · 4.1.4.01 Authorised pickup – create/approve/revoke (181+169+182, BA 3) | claude/inspiring-noether-t4tdm6 | Chờ review | 2026-12-11 |
-| BBA-67 | FRS-S6-12 · 3.1.1.02 Child record tabs (BA 3) | claude/inspiring-noether-t4tdm6 | Chờ review | 2026-12-11 |
+| BBA-156 | FRS-S6-06 · 2.4.1.01 Calendar views + filters (156+157, BA 3) | claude/inspiring-noether-t4tdm6 | Chờ duyệt — S6-06 xem/lọc lịch + Public holiday + Quản lý sự kiện + BBA-167 trên Drive (22/12) | 2026-12-23 |
+| BBA-180 | FRS-S6-08 · 3.8.4.01 Communication settings (BA 3) | claude/inspiring-noether-t4tdm6 | Chờ duyệt — VI + EN trên Drive (23/12) | 2026-12-23 |
+| BBA-181 | FRS-S6-05 · 4.1.4.01 Authorised pickup – create/approve/revoke (181+169+182, BA 3) | claude/inspiring-noether-t4tdm6 | Chờ duyệt — VI + EN trên Drive (22/12) | 2026-12-23 |
+| BBA-67 | FRS-S6-12 · 3.1.1.02 Child record tabs (BA 3) | claude/inspiring-noether-t4tdm6 | Chờ duyệt — v0.2 VI + EN trên Drive (22/12) | 2026-12-23 |
 | BBA-145 | Parents App – xem thông tin trẻ & chuyển trẻ |  | Đang review | 2026-12-01 |
 
 ## Phạm vi S7 trên Plane (23/12) — 52 task [BA], chưa task nào gán dat.le
