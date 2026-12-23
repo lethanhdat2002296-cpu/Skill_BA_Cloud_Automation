@@ -1124,6 +1124,19 @@
           "note": "EN v0.2 theo VI đã duyệt; thay 1Q0I4w (đã trash)"
         }
       ]
+    },
+    "FSD/Sprint 6/FRS_Lich_Hoc_Cua_Centre": {
+      "file_id": "1y_VHq7iQKQrjDKQTU5EaPJwId9W5i9BF",
+      "url": "https://drive.google.com/file/d/1y_VHq7iQKQrjDKQTU5EaPJwId9W5i9BF/view",
+      "source_sha256": "40ded88f505c217bb35d65a3abc67bd00a2e1525eec7b86034b1369527935e24",
+      "synced_at": "2026-12-23T08:42:03Z",
+      "history": [
+        {
+          "at": "2026-12-23T08:42:03Z",
+          "file_id": "1y_VHq7iQKQrjDKQTU5EaPJwId9W5i9BF",
+          "note": "FRS lịch học v0.1 tạo mới"
+        }
+      ]
     }
   },
   "folders_used": {
@@ -1768,6 +1781,11 @@
       "at": "2026-12-23T08:26:03Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_EN",
       "note": "EN theo sửa của user ở US-005 bước 1"
+    },
+    {
+      "at": "2026-12-23T08:42:03Z",
+      "file": "FSD/Sprint 6/FRS_Lich_Hoc_Cua_Centre",
+      "note": "FRS lịch học v0.1 tạo mới"
     }
   ]
 }
