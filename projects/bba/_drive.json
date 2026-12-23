@@ -500,13 +500,13 @@
       "synced_at": "2026-11-11 07:40"
     },
     "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
-      "file_id": "1ChulK_cw2oD4kLZqbBQuft2Nh92jw-DR",
-      "url": "https://drive.google.com/file/d/1ChulK_cw2oD4kLZqbBQuft2Nh92jw-DR/view",
+      "file_id": "1vwgvGdbdAgQ3cGJh6TEG9B6eO96JyXPD",
+      "url": "https://drive.google.com/file/d/1vwgvGdbdAgQ3cGJh6TEG9B6eO96JyXPD/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "ca98b0d182122c49236745aa813c3e0e46651e5124ea3fd87c9edc1ef4788a55",
-      "synced_at": "2026-12-22T03:45:31Z",
+      "source_sha256": "2ecc36befa3b82c1417a3c9e9262a6f4dd341612a67179d8f9c67e7597491c4c",
+      "synced_at": "2026-12-23T01:43:06Z",
       "history": [
         {
           "at": "2026-12-21T10:52:09Z",
@@ -552,6 +552,11 @@
           "at": "2026-12-22T03:45:31Z",
           "file_id": "1ChulK_cw2oD4kLZqbBQuft2Nh92jw-DR",
           "note": "S6-08: tách BR xóa theo từng US; thay 1qrZDk (đã trash)"
+        },
+        {
+          "at": "2026-12-23T01:43:06Z",
+          "file_id": "1vwgvGdbdAgQ3cGJh6TEG9B6eO96JyXPD",
+          "note": "Watermark, Parents App mới, bổ sung theo prototype; thay 1ChulK (đã trash)"
         }
       ]
     },
@@ -1648,6 +1653,11 @@
       "at": "2026-12-22T14:25:31Z",
       "file": "FSD/Sprint 6/FRS-S6-12_Child_Record_Lookup_Tabs_BBA-67_EN",
       "note": "EN v0.2 theo VI đã duyệt"
+    },
+    {
+      "at": "2026-12-23T01:43:06Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
+      "note": "Watermark, Parents App mới, bổ sung theo prototype"
     }
   ]
 }
