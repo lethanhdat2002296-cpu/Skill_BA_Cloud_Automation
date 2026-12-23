@@ -1,6 +1,6 @@
 # Sổ thành tích (sinh tự động bởi `tools/career.py render`, không sửa tay)
 
-Cập nhật: 2026-12-23 · 12 mục. Nguồn: `career/achievements.jsonl`.
+Cập nhật: 2026-12-23 · 13 mục. Nguồn: `career/achievements.jsonl`.
 
 ## 2026-12
 
@@ -13,6 +13,16 @@ Cập nhật: 2026-12-23 · 12 mục. Nguồn: `career/achievements.jsonl`.
 - **Bằng chứng:** `projects/bba/Document/FSD/Sprint 7/`
 - **CV (VI):** Viết đặc tả chức năng cho phân hệ ngoại khóa của hệ thống quản lý trường mầm non (4 user story, 17 yêu cầu, 39 tiêu chí nghiệm thu), phát hiện và nêu 9 điểm chưa thống nhất giữa các nguồn yêu cầu.
 - **CV (EN):** Wrote the functional specification for the enrichment module of a preschool management system (4 user stories, 17 requirements, 39 acceptance criteria), surfacing 9 unresolved points across requirement sources.
+
+### Hoàn thành bản nháp 6 FRS của một sprint trước hạn  (★★★★)
+
+- **Ngày:** 2026-12-23 · **Nhóm:** Đặc tả yêu cầu · **Dự án:** bba · **Task:** BBA-209, 211-216, 233, 235
+- **Đã làm:** Viết 5 FRS còn lại của Sprint 7 (duyệt ảnh, thu phí Enrichment, báo cáo tiến bộ, Teacher App, GIRO trên Parents App); đối chiếu quy tắc giữa các tài liệu và nêu chỗ nguồn mâu thuẫn thành câu hỏi mở.
+- **Con số:** 6 FRS, 18 US, 139 AC
+- **Kỹ năng / công cụ:** FRS, business rules, acceptance criteria
+- **Bằng chứng:** `projects/bba/Document/FSD/Sprint 7/`
+- **CV (VI):** Soạn 6 FRS cho một sprint (18 user story, 139 tiêu chí nghiệm thu) trên web và mobile; phát hiện các điểm mâu thuẫn giữa SRS và WBS về cách tính phí, lịch phát hành báo cáo, thu lại GIRO và đưa thành câu hỏi cần chốt.
+- **CV (EN):** Drafted 6 functional specifications for one sprint (18 user stories, 139 acceptance criteria) across web and mobile, surfacing conflicts between the SRS and WBS on billing basis, report release and GIRO retries as decisions to resolve.
 
 ### Skill cv-log — sổ thành tích cho CV  (★★)
 
