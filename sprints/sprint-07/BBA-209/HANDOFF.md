@@ -2,11 +2,11 @@
 
 - Cập nhật: 2026-12-23
 - Sprint/Branch: sprint-07 / claude/blissful-heisenberg-zkkfu5
-- Tài liệu: projects/bba/Document/FSD/Sprint 7/FRS-S7_Du_Lieu_Thu_Phi_Enrichment_BBA-209_v0.1.md (VI) · Drive: chưa đẩy
+- Tài liệu: projects/bba/Document/FSD/Sprint 7/FRS-S7_Du_Lieu_Thu_Phi_Enrichment_BBA-209_v0.1.md (VI) · Drive: v0.1 VI đã đẩy 23/12, thư mục "Sprint 7"
 
 ## Trạng thái
 v0.1 VI: 2 US · 8 FR · 11 BR · 3 VAL · 3 DATA · 21 AC, check_fsd PASS. Chờ user review.
 
 ## Việc tiếp theo
 1. User review, trả lời câu hỏi mở: OQ-001 (buổi đã xếp hay có mặt), OQ-002 (trẻ học ít buổi hơn lớp), OQ-007 (ranh giới BBA-278→283).
-2. User duyệt → hỏi thư mục Drive → đẩy Word VI → dịch EN.
+2. User duyệt → dịch EN (hỏi thư mục Drive khi đẩy bản mới).

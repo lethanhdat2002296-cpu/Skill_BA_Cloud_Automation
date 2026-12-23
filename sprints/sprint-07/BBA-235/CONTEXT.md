@@ -2,7 +2,7 @@
 
 - Sprint: sprint-07 · Branch: claude/blissful-heisenberg-zkkfu5 · Mở: 2026-12-23 · Bàn giao: 03/01/2027
 - Git: projects/bba/Document/FSD/Sprint 7/FRS-S7_Teacher_App_Tao_Bai_Cap_Nhat_Lop_BBA-235_v0.1.md
-- Drive: chưa đẩy (chờ user duyệt và chọn thư mục)
+- Drive: v0.1 VI đã đẩy 23/12, thư mục "Sprint 7" (không ghi link: repo Public)
 
 ## Scope
 **In:** soạn bài một lớp, gắn trẻ, chú thích riêng, người xem, đăng / gửi duyệt, sửa bài bị trả lại.

@@ -2,7 +2,7 @@
 
 - Sprint: sprint-07 · Branch: claude/blissful-heisenberg-zkkfu5 · Mở: 2026-12-23 · Bàn giao: 29/12/2026
 - Git: projects/bba/Document/FSD/Sprint 7/FRS-S7_Du_Lieu_Thu_Phi_Enrichment_BBA-209_v0.1.md
-- Drive: chưa đẩy (chờ user duyệt và chọn thư mục)
+- Drive: v0.1 VI đã đẩy 23/12, thư mục "Sprint 7" (không ghi link: repo Public)
 
 ## Scope
 **In:** tạo khoản phí theo tháng / học kỳ, xem trước, chuyển sang tạo hóa đơn, chặn tính trùng.

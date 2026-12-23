@@ -2,7 +2,7 @@
 
 - Sprint: sprint-07 · Branch: claude/blissful-heisenberg-zkkfu5 · Mở: 2026-12-23 · Bàn giao: 31/12/2026
 - Git: projects/bba/Document/FSD/Sprint 7/FRS-S7_Bao_Cao_Tien_Bo_Va_Duyet_BBA-213_BBA-214_BBA-215_BBA-216_v0.1.md
-- Drive: chưa đẩy (chờ user duyệt và chọn thư mục)
+- Drive: v0.1 VI đã đẩy 23/12, thư mục "Sprint 7" (không ghi link: repo Public)
 
 ## Scope
 **In:** chấm, tổng kết EN + ZH, lưu nháp, gửi, duyệt, trả lại, gửi lại (web).

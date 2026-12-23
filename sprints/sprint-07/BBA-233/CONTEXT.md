@@ -2,7 +2,7 @@
 
 - Sprint: sprint-07 · Branch: claude/blissful-heisenberg-zkkfu5 · Mở: 2026-12-23 · Bàn giao: 04/01/2027
 - Git: projects/bba/Document/FSD/Sprint 7/FRS-S7_Parents_App_Trang_Thai_GIRO_BBA-233_v0.1.md
-- Drive: chưa đẩy (chờ user duyệt và chọn thư mục)
+- Drive: v0.1 VI đã đẩy 23/12, thư mục "Sprint 7" (không ghi link: repo Public)
 
 ## Scope
 **In:** trạng thái mandate, lần trích tiếp theo, banner + lý do thất bại, lần thu lại, nút Pay now.
