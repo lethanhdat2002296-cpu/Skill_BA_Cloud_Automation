@@ -31,3 +31,4 @@
 - [2026-12-23] VI (08:14 UTC) và EN (08:16 UTC) bản mới lên Drive; bản EN trùng tên cũ đã vào thùng rác — nguồn: user duyệt
 - [2026-12-23] BR-017 chốt: đổi Thời gian tải ảnh, Remove, Restore To Default chỉ áp cho bài đăng sau thời điểm lưu — nguồn: user
 - [2026-12-23] User bỏ câu "EMS ghi nhận trạng thái App, Email vào Contact" ở US-005 luồng chính bước 1 (vẫn giữ FR-028); EN dịch theo — nguồn: user sửa trên Drive
+- [2026-12-23] EN bản theo sửa của user lên Drive 08:25 UTC; VI và EN trên Drive khớp nhau — nguồn: user duyệt

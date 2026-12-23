@@ -1,14 +1,14 @@
 # HANDOFF BBA-180 — FRS-S6-08 · 3.8.4.01 Communication settings (BA 3)
 
 - Cập nhật: 2026-12-23
-- Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ 00f8b49
+- Sprint/Branch: sprint-06 / claude/inspiring-noether-t4tdm6 @ ba93d13
 - Plane: [BBA-180](https://plane.bba.dotb.vn/bba/browse/BBA-180/)
 - Git VI: projects/bba/Document/FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180_v0.1.md
 - Git EN: projects/bba/Document/FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_v0.1_EN.md
 - Drive: VI trong thư mục Sprint 6, EN trong thư mục con EN (id trong projects/bba/_drive.json)
 
 ## Trạng thái
-v0.1 VI + EN bản mới lên Drive 23/12 (08:14, 08:16 UTC), chờ user / sếp Hải duyệt. 7 US · 33 FR · 37 BR · 6 VAL · 7 DATA · 57 AC; check_fsd PASS, 2 cảnh báo (một BR chưa có AC; vài FR chưa có AC trực tiếp). Bôi vàng: VI 25 chỗ, EN 111 chỗ (so với bản user duyệt trước); user tự gỡ trên Drive khi đã review.
+v0.1 VI (user sửa trên Drive 08:2x) + EN bản mới lên Drive 23/12 08:25 UTC, chờ user / sếp Hải duyệt. 7 US · 33 FR · 37 BR · 6 VAL · 7 DATA · 57 AC; check_fsd PASS, 2 cảnh báo (một BR chưa có AC; vài FR chưa có AC trực tiếp). Bôi vàng: VI 25 chỗ, EN 111 chỗ (so với bản user duyệt trước); user tự gỡ trên Drive khi đã review.
 
 ## Cấu trúc
 - Web (HQ Admin), cả 4 cài đặt theo Country / Brand / Centre: US-001 Cho phép tải ảnh · US-002 Thời gian tải ảnh · US-003 "Watermark" (PNG) · US-004 Cho phép thích bài đăng.
