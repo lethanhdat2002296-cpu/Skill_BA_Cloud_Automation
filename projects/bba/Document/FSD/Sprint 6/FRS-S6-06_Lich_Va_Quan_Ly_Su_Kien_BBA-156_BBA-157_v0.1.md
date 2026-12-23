@@ -12,24 +12,17 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 
 | Phiên bản | Ngày | Tác giả | Tóm tắt thay đổi | Duyệt |
 |---|---|---|---|---|
-| 0.1 | 17/12/2026 | Business Analysis | Tạo tài liệu. | Chờ xác nhận |
+| 0.1 | 17/12/2026 | Business Analysis | Tạo tài liệu. | ==HaiNguyen== |
 
 # 2. Mục tiêu và bối cảnh
 
-Nhân viên tuyển sinh và nhân viên tại centre dùng chung một lịch để xem lượt tham quan, Open Day, Trial, sự kiện và ngày nghỉ lễ (BBA-156). Người dùng có thể lọc theo centre, người phụ trách (host) và loại mục (BBA-157). Sự kiện của centre, gồm Staff training và Learning journey, hiển thị trên lịch. ==Lịch chỉ dùng để xem và lọc; sự kiện được tạo, sửa, huỷ và xuất theo tài liệu Quản lý sự kiện.==
+Nhân viên tuyển sinh và nhân viên tại centre dùng chung một lịch để xem lượt tham quan, Open Day, Trial, sự kiện và ngày nghỉ lễ (BBA-156). Người dùng có thể lọc theo centre, người phụ trách (host) và loại mục (BBA-157). Sự kiện của centre, gồm Staff training và Learning journey, hiển thị trên lịch.
 
 # 3. Phạm vi
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| Xem Visit, Slot còn trống, Open Day, Trial, sự kiện và ngày nghỉ lễ theo bốn chế độ Day, Week, Month và Agenda. Hỗ trợ điều hướng bằng Today, Prev và Next, đồng thời hiển thị khung hoạt động và các khoảng thời gian không thể đặt lịch (BBA-156). Hiển thị ngày nghỉ lễ từ danh mục Public holiday. Lọc lịch theo centre, host và loại (BBA-157). | Đặt, sửa, huỷ, dời lượt tham quan và ghi kết quả (BBA-158, BBA-160, BBA-161, BBA-162, BBA-164, BBA-165, BBA-168). Khả dụng và sức chứa Slot (BBA-159). Cấu hình Visit Slot Schedule và huỷ Slot (BBA-63, BBA-65). Tạo Open Day. Side panel Not confirmed / Needs reschedule / Waiting to book (2.4.1.03, Phase 2). Danh mục Public holiday (tài liệu riêng). Fire drill (chưa thuộc phase này). ==Tạo, sửa, huỷ, xuất sự kiện (tài liệu Quản lý sự kiện).== Nhập sự kiện từ Excel. Parents App và các thông báo trên ứng dụng di động (phạm vi tài liệu này là web). |
-
-## Các item liên quan
-
-| Mã item / Tính năng | Tên yêu cầu | Liên quan tới BBA-156 / BBA-157 |
-|---|---|---|
-| BBA-63 · 2.8.2.01 | Slot schedules (Visit slot setting) – CRUD | Visit Slot Schedule xác định loại lượt tham quan, ngày lặp, khung giờ, host, ngày hiệu lực và tùy chọn Exclude public holidays theo centre. Hệ thống dùng cấu hình này để tạo các Slot hiển thị trên lịch. |
-| BBA-65 · 2.8.2.03 | Cancel a generated slot | Người dùng không thể đặt lịch vào Slot có trạng thái Pending approve hoặc Canceled. |
+| Xem Visit, Slot còn trống, Open Day, Trial, sự kiện và ngày nghỉ lễ theo bốn chế độ Day, Week, Month và Agenda. Hỗ trợ điều hướng bằng Today, Prev và Next, đồng thời hiển thị khung hoạt động và các khoảng thời gian không thể đặt lịch (BBA-156). Hiển thị ngày nghỉ lễ từ danh mục Public holiday. Lọc lịch theo centre, host và loại (BBA-157). | Đặt, sửa, huỷ, dời lượt tham quan và ghi kết quả (BBA-158, BBA-160, BBA-161, BBA-162, BBA-164, BBA-165, BBA-168). Khả dụng và sức chứa Slot (BBA-159). Cấu hình Visit Slot Schedule và huỷ Slot (BBA-63, BBA-65). Tạo Open Day. Side panel Not confirmed / Needs reschedule / Waiting to book (2.4.1.03, Phase 2). ==Danh mục Public holiday (core feature).== Fire drill (chưa thuộc phase này). ==Quản lý sự kiện (core feature).== |
 
 # 4. Tác nhân, vai trò và quyền truy cập
 
@@ -209,9 +202,9 @@ Là nhân viên tuyển sinh, tôi muốn lọc lịch theo centre, người ph�
 | Loại | Nguồn | Tạo bởi |
 |---|---|---|
 | Visit (tour, tour + trial) | Đặt lịch tham quan (BBA-158) | Người có quyền Book Visit |
-| Trial | Trial session (Phase 2 theo SRS CRM) | Từ Enquiry |
+| Trial | ==Trial session (Phase 2)== | Từ Enquiry |
 | Open Day | Tạo Open Day (ngoài phạm vi tài liệu) | Người có quyền |
-| Event, PTC, Learning journey, Other | ==Quản lý sự kiện (tài liệu riêng)== | Teacher (Event, Learning journey, Other), Centre Director, Centre Admin |
-| Staff training | ==Quản lý sự kiện (tài liệu riêng)== | Centre Director, Centre Admin |
-| Public holiday | Danh mục Public holiday (tài liệu riêng) | Theo danh mục Public holiday |
+| Event, PTC, Learning journey, Other | ==Quản lý sự kiện (core feature)== | ==Teacher, Centre Director, Centre Admin== |
+| Staff training | ==Quản lý sự kiện (core feature)== | Centre Director, Centre Admin |
+| Public holiday | ==Danh mục Public holiday (core feature)== | Theo danh mục Public holiday |
 | Birthday | Ngày sinh của trẻ | Hệ thống tự động hiển thị |

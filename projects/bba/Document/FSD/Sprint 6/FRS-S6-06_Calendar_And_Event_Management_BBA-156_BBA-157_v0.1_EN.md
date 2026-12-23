@@ -12,24 +12,17 @@ Prepared by: Business Analysis     Approved by: Hai Nguyen     Sign-off: BBA
 
 | Version | Date | Author | Change Summary | Approval |
 |---|---|---|---|---|
-| 0.1 | 17/12/2026 | Business Analysis | Document created. | Pending confirmation |
+| 0.1 | 17/12/2026 | Business Analysis | Document created. | ==HaiNguyen== |
 
 # 2. Purpose and Background
 
-Enrolment staff and centre staff share one calendar to view visits, Open Days, Trials, events and public holidays (BBA-156). Users can filter by centre, host and item type (BBA-157). Centre events, including Staff training and Learning journey, are shown on the calendar. ==The calendar is for viewing and filtering only; events are created, edited, cancelled and exported per the Event Management document.==
+Enrolment staff and centre staff share one calendar to view visits, Open Days, Trials, events and public holidays (BBA-156). Users can filter by centre, host and item type (BBA-157). Centre events, including Staff training and Learning journey, are shown on the calendar.
 
 # 3. Scope
 
 | In Scope | Out of Scope |
 |---|---|
-| View Visits, available Slots, Open Days, Trials, events and public holidays in four views: Day, Week, Month and Agenda. Supports navigation with Today, Prev and Next, and shows operating hours and periods that cannot be booked (BBA-156). Show public holidays from the Public holiday list. Filter the calendar by centre, host and type (BBA-157). | Booking, editing, cancelling and rescheduling visits and recording outcomes (BBA-158, BBA-160, BBA-161, BBA-162, BBA-164, BBA-165, BBA-168). Slot availability and capacity (BBA-159). Visit Slot Schedule configuration and Slot cancellation (BBA-63, BBA-65). Creating Open Days. Side panel Not confirmed / Needs reschedule / Waiting to book (2.4.1.03, Phase 2). Public holiday list (separate document). Fire drill (not in this phase). ==Creating, editing, cancelling and exporting events (Event Management document).== Importing events from Excel. Parents App and mobile notifications (this document covers web only). |
-
-## Related Items
-
-| Item ID / Feature | Requirement Name | Relevance to BBA-156 / BBA-157 |
-|---|---|---|
-| BBA-63 · 2.8.2.01 | Slot schedules (Visit slot setting) – CRUD | Visit Slot Schedule defines the visit type, repeat days, time range, host, effective dates and the Exclude public holidays option per centre. The system uses this setting to generate the Slots shown on the calendar. |
-| BBA-65 · 2.8.2.03 | Cancel a generated slot | Users cannot book a Slot whose status is Pending approve or Canceled. |
+| View Visits, available Slots, Open Days, Trials, events and public holidays in four views: Day, Week, Month and Agenda. Supports navigation with Today, Prev and Next, and shows operating hours and periods that cannot be booked (BBA-156). Show public holidays from the Public holiday list. Filter the calendar by centre, host and type (BBA-157). | Booking, editing, cancelling and rescheduling visits and recording outcomes (BBA-158, BBA-160, BBA-161, BBA-162, BBA-164, BBA-165, BBA-168). Slot availability and capacity (BBA-159). Visit Slot Schedule configuration and Slot cancellation (BBA-63, BBA-65). Creating Open Days. Side panel Not confirmed / Needs reschedule / Waiting to book (2.4.1.03, Phase 2). ==Public holiday list (core feature).== Fire drill (not in this phase). ==Event Management (core feature).== |
 
 # 4. Actors, Roles and Access
 
@@ -209,9 +202,9 @@ As an enrolment staff member, I want to filter the calendar by centre, host and 
 | Type | Source | Created by |
 |---|---|---|
 | Visit (tour, tour + trial) | Visit booking (BBA-158) | Users with the Book Visit permission |
-| Trial | Trial session (Phase 2 per SRS CRM) | From Enquiry |
+| Trial | ==Trial session (Phase 2)== | From Enquiry |
 | Open Day | Open Day creation (outside this document) | Users with permission |
-| Event, PTC, Learning journey, Other | ==Event Management (separate document)== | Teacher (Event, Learning journey, Other), Centre Director, Centre Admin |
-| Staff training | ==Event Management (separate document)== | Centre Director, Centre Admin |
-| Public holiday | Public holiday list (separate document) | Per the Public holiday list |
+| Event, PTC, Learning journey, Other | ==Event Management (core feature)== | ==Teacher, Centre Director, Centre Admin== |
+| Staff training | ==Event Management (core feature)== | Centre Director, Centre Admin |
+| Public holiday | ==Public holiday list (core feature)== | Per the Public holiday list |
 | Birthday | Child's date of birth | Shown automatically by the system |
