@@ -18,7 +18,7 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 
 Mỗi country và centre của BBA có cách chia sẻ nội dung với phụ huynh khác nhau. BBA-180 cho HQ Admin cấu hình trên web bốn cài đặt riêng: cho phép tải ảnh, cho phép thích bài đăng, thời hạn hiệu lực của link và watermark trên ảnh tải về. Mỗi cài đặt đặt cho cả country hoặc cho từng centre. Cài đặt tải ảnh và thích bài đăng áp cho bài đăng từ ngày bật; khi tắt, chức năng không dùng được trên mọi bài đăng. Cài đặt của centre được xóa khi không cần; centre bị xóa cài đặt dùng giá trị mặc định của hệ thống. Mọi thay đổi và thao tác xóa được ghi lịch sử.
 
-Trên Parents App, phụ huynh tự cài đặt cho tài khoản của mình: nhận thông báo qua App hoặc Email và nhận thông báo trong khoảng thời gian.
+==Trên Parents App, phụ huynh tự cài đặt cho tài khoản của mình: nhận thông báo qua App, qua Email hoặc cả hai, và nhận thông báo trong khoảng thời gian.==
 
 # 3. Phạm vi
 
@@ -44,7 +44,7 @@ Trên Parents App, phụ huynh tự cài đặt cho tài khoản của mình: nh
 | **Communication settings** | Cho phép thích bài đăng | Bật / tắt thích bài đăng cho cả country hoặc từng centre; áp cho bài đăng từ ngày bật; xóa cài đặt của centre; lịch sử thay đổi. | US-002 · BBA-180 |
 | **Communication settings** | Thời hạn hiệu lực link | Thời hạn theo giờ hoặc ngày cho mọi link nhà trường chia sẻ, đặt cho cả country hoặc từng centre; xóa cài đặt của centre; lịch sử thay đổi. | US-003 · BBA-180 |
 | **Communication settings** | Watermark trên ảnh tải về | Bật / tắt watermark dạng chữ trên ảnh phụ huynh tải về, cho cả country hoặc từng centre; nhập nội dung watermark và xem trước; xóa cài đặt của centre; lịch sử thay đổi. | US-004 · BBA-180 |
-| **Parents App** | Nhận thông báo | Phụ huynh bật / tắt nhận thông báo; khi bật, chọn nhận qua App hoặc qua Email. | US-005 · BBA-180 |
+| **Parents App** | Nhận thông báo | ==Phụ huynh bật / tắt riêng nhận thông báo qua App và qua Email; bật được một hoặc cả hai.== | US-005 · BBA-180  |
 | **Parents App** | Nhận thông báo trong khoảng thời gian | Phụ huynh thêm một hoặc nhiều khung giờ tự chọn để thông báo không hiển thị trên màn hình điện thoại. | US-006 · BBA-180 |
 
 # 6. Yêu cầu chức năng theo User Story
@@ -451,48 +451,49 @@ Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải 
 
 ### User Story
 
-Là phụ huynh, tôi muốn bật / tắt nhận thông báo và chọn nhận qua App hoặc qua Email, để nhận thông báo theo cách thuận tiện cho mình.
+==Là phụ huynh, tôi muốn nhận thông báo qua App, qua Email hoặc cả hai, để nhận thông báo theo cách thuận tiện cho mình.==
 
 ### Functional Requirements
 
 | FR ID | Yêu cầu chức năng |
 |---|---|
-| FR-027 | Bật / tắt Nhận thông báo. |
-| FR-028 | Chọn kiểu nhận thông báo: App hoặc Email. |
+| FR-027 | ==Bật / tắt nhận thông báo qua App.== |
+| FR-028 | ==Bật / tắt nhận thông báo qua Email.== |
 | FR-029 | Xem số thông báo chưa đọc. |
 
 ### Functional Flow - Main
 
-1\. Phụ huynh mở Cài đặt trên Parents App, bật / tắt Nhận thông báo (FR-027, BR-025).
-2\. ==Khi bật, phụ huynh chọn kiểu nhận App hoặc Email; chọn Email thì kiểm tra hoặc sửa email. Hệ thống lưu ngay mỗi thay đổi và báo “Đã lưu cài đặt.” (FR-028, BR-027, BR-028, BR-024).==
-3\. Có thông báo mới khi Nhận thông báo tắt. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-025).
+1\. ==Phụ huynh mở Cài đặt trên Parents App, bật / tắt App (FR-027, BR-025).==
+2\. ==Phụ huynh bật / tắt Email; bật Email thì kiểm tra hoặc sửa email. Hệ thống lưu ngay mỗi thay đổi và báo “Đã lưu cài đặt.” (FR-028, BR-027, BR-028, BR-024).==
+3\. ==Có thông báo mới khi App tắt. Hệ thống không hiển thị thông báo trên màn hình điện thoại; thông báo có trong danh sách thông báo của Parents App (BR-025).==
 4\. Phụ huynh mở Parents App. Hệ thống hiển thị số thông báo đã nhận chưa đọc (FR-029, BR-025).
 
 ### Functional Flow - Alternative
 
-1\. Phụ huynh tắt Nhận thông báo khi Nhận thông báo trong khoảng thời gian đang bật. Hệ thống tắt Nhận thông báo trong khoảng thời gian theo và giữ khoảng thời gian đã lưu (BR-026).
-2\. Phụ huynh bật lại Nhận thông báo. Hệ thống đưa Nhận thông báo trong khoảng thời gian về trạng thái và các khung giờ trước khi tắt (BR-026).
-3\. Phụ huynh chọn kiểu nhận Email. Thông báo mới được gửi tới email phụ huynh đã nhập (FR-028, BR-027).
+1\. ==Phụ huynh tắt cả App và Email khi Nhận thông báo trong khoảng thời gian đang bật. Hệ thống tắt Nhận thông báo trong khoảng thời gian theo và giữ các khung giờ đã lưu (BR-026).==
+2\. ==Phụ huynh bật lại App hoặc Email. Nhận thông báo trong khoảng thời gian vẫn tắt; phụ huynh tự bật khi cần (BR-026, BR-029).==
+3\. ==Phụ huynh bật Email. Thông báo mới được gửi tới email phụ huynh đã nhập (FR-028, BR-027).==
+4\. ==Phụ huynh bật cả App và Email. Thông báo mới hiển thị trên màn hình điện thoại và được gửi tới email (FR-027, FR-028, BR-025, BR-027).==
 
 ### Functional Flow - Exceptions
 
-1\. Phụ huynh chọn Email nhưng để trống email hoặc email sai định dạng. Hệ thống không lưu và báo lỗi (VAL-006).
+1\. ==Phụ huynh bật Email nhưng để trống email hoặc email sai định dạng. Hệ thống không lưu và báo lỗi (VAL-006).==
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
 | BR-024 | Mỗi lần phụ huynh đổi cài đặt trên Parents App được ghi lịch sử gồm phụ huynh, cài đặt, giá trị cũ, giá trị mới và thời điểm. |
-| BR-025 | “Nhận thông báo” mặc định Bật. Khi tắt, thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. |
-| BR-026 | Khi phụ huynh tắt “Nhận thông báo”, “Nhận thông báo trong khoảng thời gian” tắt theo và không chỉnh được; hệ thống giữ các khung giờ đã lưu. Khi phụ huynh bật lại Nhận thông báo, Nhận thông báo trong khoảng thời gian trở về đúng trạng thái và các khung giờ trước khi tắt. |
-| BR-027 | ==Khi Nhận thông báo bật, phụ huynh chọn một kiểu nhận: App hoặc Email; mặc định App. App: thông báo hiển thị trên màn hình điện thoại. Email: thông báo được gửi tới email phụ huynh nhập; email bắt buộc nhập, mặc định email lấy từ contact của phụ huynh. Email phải đúng định dạng: có ký tự @ và tên miền (ví dụ name@example.com). Chưa có email hợp lệ thì hệ thống không gửi email.== |
+| BR-025 | ==“App” mặc định Bật. App bật: thông báo hiển thị trên màn hình điện thoại. App tắt: thông báo không hiển thị trên màn hình điện thoại. Dù App và Email bật hay tắt, thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc.== |
+| BR-026 | ==Khi phụ huynh tắt cả “App” và “Email”, “Nhận thông báo trong khoảng thời gian” tắt theo và không chỉnh được; hệ thống giữ các khung giờ đã lưu. Khi phụ huynh bật lại App hoặc Email, “Nhận thông báo trong khoảng thời gian” vẫn Tắt, không tự bật; phụ huynh bật lại thì dùng các khung giờ đã lưu.== |
+| BR-027 | ==“Email” mặc định Tắt. Phụ huynh bật / tắt App và Email riêng; bật được một hoặc cả hai. Email bật: thông báo được gửi tới email phụ huynh nhập; email bắt buộc nhập, mặc định email lấy từ contact của phụ huynh. Email phải đúng định dạng: có ký tự @ và tên miền (ví dụ name@example.com). Chưa có email hợp lệ thì hệ thống không gửi email.== |
 | BR-028 | ==Mỗi thay đổi trên màn hình cài đặt được lưu ngay khi phụ huynh đổi, không có nút lưu. Sau khi lưu, hệ thống báo “Đã lưu cài đặt.” Giá trị không hợp lệ không được lưu.== |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-006 | Kiểu nhận là Email nhưng email trống hoặc sai định dạng. | ==Không lưu. Email trống: hiển thị “Nhập email để nhận thông báo qua email.” dưới trường Email. Email sai định dạng: hiển thị “Nhập email hợp lệ.”== |
+| VAL-006 | ==Email bật nhưng email trống hoặc sai định dạng.== | ==Không lưu. Email trống: hiển thị “Nhập email để nhận thông báo qua email.” dưới trường Địa chỉ email. Email sai định dạng: hiển thị “Nhập email hợp lệ.”== |
 
 ### UI References
 
@@ -504,26 +505,26 @@ Là phụ huynh, tôi muốn bật / tắt nhận thông báo và chọn nhận 
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Nhận thông báo | Công tắc | — | Bật | BR-025; BR-026 | Tắt thì Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được. |
-| Kiểu nhận | Chọn một | Có khi bật | App | BR-027 | App hoặc Email. Chọn Email thì hiển thị trường Email. |
-| Email | Ô nhập email | Có khi chọn Email | ==Email trong contact của phụ huynh== | VAL-006; BR-027 | ==Lưu khi rời khỏi ô và email hợp lệ.== |
+| App | Công tắc | — | Bật | BR-025; BR-026 | ==Tắt cả App và Email thì Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được.== |
+| Email | Công tắc | — | Tắt | BR-026; BR-027 | ==Bật thì hiển thị trường Địa chỉ email.== |
+| ==Địa chỉ email== | Ô nhập email | ==Có khi bật Email== | ==Email trong contact của phụ huynh== | VAL-006; BR-027 | ==Lưu khi rời khỏi ô và email hợp lệ.== |
 | Số thông báo chưa đọc | Nhãn số | — | — | FR-029; BR-025 | Hiển thị khi phụ huynh mở Parents App. |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-005 | Lưu Nhận thông báo theo phụ huynh: giá trị, kiểu nhận, email, thời điểm đổi. Ghi lịch sử theo BR-024. |
+| DATA-005 | ==Lưu cài đặt nhận thông báo theo phụ huynh: App bật / tắt, Email bật / tắt, email, thời điểm đổi. Ghi lịch sử theo BR-024.== |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-031 | Phụ huynh tắt Nhận thông báo; Parents App có 2 thông báo chưa đọc. | Centre gửi announcement; phụ huynh mở Parents App. | Announcement không hiển thị trên màn hình điện thoại; announcement có trong danh sách thông báo; số thông báo chưa đọc là 3. | FR-027; FR-029; BR-025; DATA-005 |
-| AC-032 | Nhận thông báo trong khoảng thời gian đang bật, khung giờ 06:00–09:00. | Phụ huynh tắt Nhận thông báo, rồi bật lại. | Khi tắt: Nhận thông báo trong khoảng thời gian tắt và không chỉnh được. Khi bật lại: Nhận thông báo trong khoảng thời gian bật, khung giờ 06:00–09:00. | BR-026; BR-029 |
-| AC-033 | Nhận thông báo đang bật, kiểu nhận App. | ==Phụ huynh chọn Email, nhập email; centre gửi announcement.== | Announcement được gửi tới email đã nhập. | FR-028; BR-027; DATA-005  |
-| AC-034 | Phụ huynh chọn kiểu nhận Email. | ==Để trống email.== | ==Không lưu; hiển thị “Nhập email để nhận thông báo qua email.” dưới trường Email.== | VAL-006  |
-| AC-035 | Phụ huynh chọn kiểu nhận Email. | ==Nhập “name@example” rồi rời khỏi ô.== | ==Không lưu; hiển thị “Nhập email hợp lệ.” dưới trường Email.== | VAL-006; BR-027  |
+| AC-031 | ==Phụ huynh tắt App và Email; Parents App có 2 thông báo chưa đọc.== | Centre gửi announcement; phụ huynh mở Parents App. | Announcement không hiển thị trên màn hình điện thoại; announcement có trong danh sách thông báo; số thông báo chưa đọc là 3. | FR-027; FR-029; BR-025; DATA-005  |
+| AC-032 | ==Nhận thông báo trong khoảng thời gian đang bật, khung giờ 06:00–09:00; App bật, Email tắt.== | ==Phụ huynh tắt App, rồi bật lại App.== | ==Khi tắt: Nhận thông báo trong khoảng thời gian tắt và không chỉnh được. Khi bật lại App: Nhận thông báo trong khoảng thời gian vẫn Tắt; phụ huynh bật lên thì khung giờ 06:00–09:00 vẫn còn.== | BR-026; BR-029  |
+| AC-033 | ==App bật, Email tắt.== | ==Phụ huynh bật Email, nhập email; centre gửi announcement.== | ==Announcement hiển thị trên màn hình điện thoại và được gửi tới email đã nhập.== | FR-027; FR-028; BR-027; DATA-005   |
+| AC-034 | ==Phụ huynh bật Email.== | ==Để trống email.== | ==Không lưu; hiển thị “Nhập email để nhận thông báo qua email.” dưới trường Địa chỉ email.== | VAL-006   |
+| AC-035 | ==Phụ huynh bật Email.== | ==Nhập “name@example” rồi rời khỏi ô.== | ==Không lưu; hiển thị “Nhập email hợp lệ.” dưới trường Địa chỉ email.== | VAL-006; BR-027   |
 
 ## 6.6 BBA-180: US-006 - Nhận thông báo trong khoảng thời gian
 
@@ -548,7 +549,7 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 
 1\. ==Phụ huynh chọn thêm khung giờ, nhập giờ bắt đầu, giờ kết thúc của khung giờ mới (FR-031, BR-030).==
 2\. ==Phụ huynh xóa một khung giờ. Khung giờ đó không còn áp dụng; không xóa được khi chỉ còn một khung giờ (FR-031, BR-030).==
-3\. Nhận thông báo đang tắt. Nhận thông báo trong khoảng thời gian tắt và không chỉnh được (FR-030, BR-026, BR-029).
+3\. ==App và Email đều tắt. Nhận thông báo trong khoảng thời gian tắt và không chỉnh được (FR-030, BR-026, BR-029).==
 
 ### Functional Flow - Exceptions
 
@@ -558,9 +559,9 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-029 | Nhận thông báo trong khoảng thời gian mặc định Tắt; chỉ chỉnh được khi Nhận thông báo bật. |
+| BR-029 | ==Nhận thông báo trong khoảng thời gian mặc định Tắt; chỉ chỉnh được khi App hoặc Email bật. Bật App hoặc Email không tự bật Nhận thông báo trong khoảng thời gian.== |
 | BR-030 | ==Phụ huynh tự nhập giờ bắt đầu, giờ kết thúc của từng khung giờ; không có khung giờ mặc định. Giờ bắt đầu sau giờ kết thúc được hiểu là kéo qua ngày hôm sau (ví dụ 21:00–07:00); khung giờ đó hiển thị ghi chú “Kết thúc vào ngày hôm sau”. Các khung giờ không được chồng nhau. Luôn có ít nhất một khung giờ: khi chỉ còn một khung giờ thì không xóa được.== |
-| BR-031 | ==Khi bật, thông báo phát sinh trong một khung giờ đã lưu không hiển thị trên màn hình điện thoại và không được gửi qua email; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. Ngoài các khung giờ đã lưu, thông báo hiển thị theo Nhận thông báo.== |
+| BR-031 | ==Khi bật, thông báo phát sinh trong một khung giờ đã lưu không hiển thị trên màn hình điện thoại và không được gửi qua email; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. Ngoài các khung giờ đã lưu, thông báo hiển thị và gửi theo cài đặt App, Email.== |
 
 ### Validation Rules
 
@@ -578,7 +579,7 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
-| Nhận thông báo trong khoảng thời gian | Công tắc | — | Tắt | BR-026; BR-029 | Không chỉnh được khi Nhận thông báo tắt. |
+| Nhận thông báo trong khoảng thời gian | Công tắc | — | Tắt | BR-026; BR-029 | ==Không chỉnh được khi App và Email đều tắt. Bật App hoặc Email không tự bật công tắc này.== |
 | Khung giờ | Danh sách | Có khi bật | Một khung giờ trống | BR-030 | ==Mỗi dòng có Giờ bắt đầu, Giờ kết thúc và nút xóa khung giờ; ẩn nút xóa khi chỉ còn một khung giờ. Khung giờ kéo qua ngày hôm sau hiển thị “Kết thúc vào ngày hôm sau”.== |
 | Giờ bắt đầu / Giờ kết thúc | Chọn giờ | Có khi bật | Trống | VAL-007; BR-030 | — |
 | Thêm khung giờ | Nút | — | — | FR-031 | Thêm một dòng khung giờ mới. |
@@ -587,18 +588,18 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-006 | Lưu Nhận thông báo trong khoảng thời gian theo phụ huynh: bật / tắt, các khung giờ (giờ bắt đầu, giờ kết thúc), thời điểm đổi. Giữ các khung giờ đã lưu khi Nhận thông báo tắt (BR-026). Ghi lịch sử theo BR-024. |
+| DATA-006 | ==Lưu Nhận thông báo trong khoảng thời gian theo phụ huynh: bật / tắt, các khung giờ (giờ bắt đầu, giờ kết thúc), thời điểm đổi. Giữ các khung giờ đã lưu khi App và Email đều tắt (BR-026). Ghi lịch sử theo BR-024.== |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-036 | Nhận thông báo đang bật. | ==Phụ huynh bật Nhận thông báo trong khoảng thời gian, nhập khung giờ 12:00–13:30, chọn Thêm khung giờ, nhập 21:00–07:00.== | Hai khung giờ 12:00–13:30 và 21:00–07:00 được lưu; không có khung giờ Sáng, Trưa, Chiều. | FR-031; BR-030  |
+| AC-036 | ==App đang bật.== | ==Phụ huynh bật Nhận thông báo trong khoảng thời gian, nhập khung giờ 12:00–13:30, chọn Thêm khung giờ, nhập 21:00–07:00.== | Hai khung giờ 12:00–13:30 và 21:00–07:00 được lưu; không có khung giờ Sáng, Trưa, Chiều. | FR-031; BR-030   |
 | AC-037 | Phụ huynh thêm khung giờ 06:00–09:00 và lưu. | Có thông báo lúc 07:30 và lúc 09:30. | Thông báo 07:30 không hiển thị trên màn hình điện thoại, có trong danh sách thông báo; thông báo 09:30 hiển thị trên màn hình điện thoại. | FR-030; FR-031; BR-031; DATA-006 |
 | AC-038 | Phụ huynh thêm khung giờ 21:00–07:00 và lưu. | Có thông báo lúc 22:30. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-030; BR-031 |
-| AC-039 | Phụ huynh thêm khung giờ. | ==Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00.== | ==Không lưu; hiển thị “Giờ bắt đầu và giờ kết thúc phải khác nhau.”== | VAL-007  |
-| AC-040 | ==Phụ huynh có khung giờ 12:00–14:00.== | ==Thêm khung giờ 13:00–15:00.== | ==Không lưu; hiển thị “Các khung giờ bị chồng nhau. Sửa hoặc xóa một khung giờ.”== | VAL-007; BR-030  |
-| AC-041 | ==Phụ huynh có một khung giờ 21:00–07:00; kiểu nhận Email.== | ==Mở danh sách khung giờ; có thông báo lúc 22:30.== | ==Khung giờ hiển thị “Kết thúc vào ngày hôm sau”, không có nút xóa; không gửi email thông báo lúc 22:30.== | BR-030; BR-031  |
+| AC-039 | Phụ huynh thêm khung giờ. | ==Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00.== | ==Không lưu; hiển thị “Giờ bắt đầu và giờ kết thúc phải khác nhau.”== | VAL-007   |
+| AC-040 | ==Phụ huynh có khung giờ 12:00–14:00.== | ==Thêm khung giờ 13:00–15:00.== | ==Không lưu; hiển thị “Các khung giờ bị chồng nhau. Sửa hoặc xóa một khung giờ.”== | VAL-007; BR-030   |
+| AC-041 | ==Phụ huynh có một khung giờ 21:00–07:00; Email bật.== | ==Mở danh sách khung giờ; có thông báo lúc 22:30.== | ==Khung giờ hiển thị “Kết thúc vào ngày hôm sau”, không có nút xóa; không gửi email thông báo lúc 22:30.== | BR-030; BR-031   |
 
 # 7. Thuật ngữ
 
@@ -621,5 +622,5 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 | Cho phép thích bài đăng | Web, theo country / centre | Công tắc | Không cho phép |
 | Thời hạn hiệu lực link | Web, theo country / centre | Ô nhập số + đơn vị Giờ / Ngày | 7 Ngày |
 | Watermark | Web, theo country / centre | Công tắc + nội dung watermark | Tắt |
-| Nhận thông báo | Parents App, theo phụ huynh | Công tắc + kiểu nhận App / Email + email | Bật, App |
+| Nhận thông báo | Parents App, theo phụ huynh | ==Công tắc App + công tắc Email + email== | ==App Bật, Email Tắt== |
 | Nhận thông báo trong khoảng thời gian | Parents App, theo phụ huynh | Công tắc + danh sách khung giờ (giờ bắt đầu / kết thúc) | Tắt |
