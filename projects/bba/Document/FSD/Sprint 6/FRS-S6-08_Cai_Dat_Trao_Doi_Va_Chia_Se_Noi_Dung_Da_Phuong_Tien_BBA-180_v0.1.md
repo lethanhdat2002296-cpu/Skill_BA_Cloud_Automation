@@ -68,20 +68,20 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh tải ảnh của bà
 
 ### Functional Flow - Main
 
-1\. ==HQ Admin mở Settings › Communication › Cho phép tải ảnh. Hệ thống hiển thị giá trị và cấp áp dụng (Set at) của từng centre (FR-001).==
-2\. ==HQ Admin chọn Set value, chọn cấp áp dụng (Country, Brand hoặc Centre), chọn một hoặc nhiều đối tượng hoặc bật All, bật / tắt công tắc rồi chọn Save (FR-002, BR-001).==
-3\. ==Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị, ghi đè giá trị cũ nếu có, và ghi Change log (FR-002, BR-008, BR-009, BR-004).==
+1\. HQ Admin mở Settings › Communication › Cho phép tải ảnh. Hệ thống hiển thị giá trị và cấp áp dụng (Set at) của từng centre (FR-001).
+2\. HQ Admin chọn Set value, chọn cấp áp dụng (Country, Brand hoặc Centre), chọn một hoặc nhiều đối tượng hoặc bật All, bật / tắt công tắc rồi chọn Save (FR-002, BR-001).
+3\. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị, ghi đè giá trị cũ nếu có, và ghi Change log (FR-002, BR-008, BR-009, BR-004).
 
 ### Functional Flow - Alternative
 
-1\. ==Với cấp Country hoặc Brand, HQ Admin chọn See impact trước khi lưu. Hệ thống hiển thị các centre sẽ đổi giá trị (FR-002, BR-008).==
-2\. ==HQ Admin chọn Update ở dòng All other centres để đổi giá trị mặc định (FR-004, BR-007).==
-3\. ==HQ Admin chọn Remove ở dòng có cài đặt cấp Centre, hoặc Restore to default ở một hoặc nhiều dòng, rồi xác nhận. Hệ thống bỏ cài đặt riêng hoặc đưa centre về giá trị mặc định và ghi Change log (FR-006, BR-011, BR-003, BR-004).==
-4\. ==HQ Admin tìm kiếm, lọc danh sách; chọn View để xem chi tiết hoặc Change log để xem lịch sử của một dòng (FR-001, FR-003, FR-005, BR-006, BR-004).==
+1\. Với cấp Country hoặc Brand, HQ Admin chọn See impact trước khi lưu. Hệ thống hiển thị các centre sẽ đổi giá trị (FR-002, BR-008).
+2\. HQ Admin chọn Update ở dòng All other centres để đổi giá trị mặc định (FR-004, BR-007).
+3\. HQ Admin chọn Remove ở dòng có cài đặt cấp Centre, hoặc Restore to default ở một hoặc nhiều dòng, rồi xác nhận. Hệ thống bỏ cài đặt riêng hoặc đưa centre về giá trị mặc định và ghi Change log (FR-006, BR-011, BR-003, BR-004).
+4\. HQ Admin tìm kiếm, lọc danh sách; chọn View để xem chi tiết hoặc Change log để xem lịch sử của một dòng (FR-001, FR-003, FR-005, BR-006, BR-004).
 
 ### Functional Flow - Exceptions
 
-1\. ==Chưa chọn cấp áp dụng hoặc đối tượng, hoặc người dùng không có quyền với đối tượng đã chọn. Hệ thống không lưu và báo lỗi (VAL-001, VAL-002).==
+1\. Chưa chọn cấp áp dụng hoặc đối tượng, hoặc người dùng không có quyền với đối tượng đã chọn. Hệ thống không lưu và báo lỗi (VAL-001, VAL-002).
 2\. Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).
 3\. Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).
 
@@ -89,8 +89,8 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh tải ảnh của bà
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-001 | Cài đặt lưu theo Apply To: một cấp (Country, Brand hoặc Centre) và một, nhiều hoặc All item của cấp đó. All áp cho mọi item của cấp đó, kể cả item tạo sau khi lưu; trong cùng một cấp, cài đặt của item cụ thể được ưu tiên hơn cài đặt All. Một country có nhiều brand; một brand có thể thuộc nhiều country; một brand có nhiều centre; một centre chỉ thuộc một brand và một country. |
-| BR-002 | Khi bật, phụ huynh tải được ảnh của bài đăng có ngày đăng từ ngày bật, trong thời gian tải ảnh của bài đăng (BR-016); khi tắt, không tải được ảnh của mọi bài đăng. Ngày bật là ngày giá trị đang áp cho centre chuyển từ Tắt sang Bật; đổi cấp mà giá trị vẫn Bật thì giữ ngày bật. |
+| BR-001 | Cài đặt lưu theo Apply To: một cấp (Country, Brand hoặc Centre) và một, nhiều hoặc All item của cấp đó. All áp cho mọi item của cấp đó, kể cả item tạo sau khi lưu; trong cùng một cấp, cài đặt của item cụ thể được ưu tiên hơn cài đặt All. |
+| BR-002 | Khi bật, phụ huynh tải được ảnh của bài đăng có ngày đăng từ ngày bật, trong thời gian tải ảnh của bài đăng (BR-016); khi tắt, không tải được ảnh của mọi bài đăng. Ngày bật là ngày giá trị đang áp cho centre chuyển từ Tắt sang Bật; |
 | BR-003 | Restore To Default trên một hoặc nhiều dòng centre: centre dùng giá trị mặc định (ban đầu: không cho tải ảnh), Set at là Default; chỉ áp cho centre đó. Hệ thống hỏi xác nhận trước. |
 | BR-004 | Mọi thay đổi làm đổi giá trị hoặc Set at của một centre, và mọi lần cập nhật mặc định, được ghi Change log: When, Activity (Setting hoặc Update), From, To (giá trị kèm Set at), Note, By. Note là “Follows the level above” khi Remove, “Restored to default” khi Restore To Default. Change log chỉ xem, không sửa, xóa. |
 | BR-005 | Mỗi centre dùng giá trị của cấp gần nhất có cài đặt, xét lần lượt: Centre → Brand → Country → mặc định. Set at của centre là cấp đó. |
@@ -187,21 +187,21 @@ Là HQ Admin, tôi muốn đặt thời gian phụ huynh còn tải được ả
 
 ### Functional Flow - Main
 
-1\. ==HQ Admin mở Settings › Communication › Thời gian tải ảnh. Hệ thống hiển thị giá trị và cấp áp dụng (Set at) của từng centre (FR-007).==
-2\. ==HQ Admin chọn Set value, chọn cấp áp dụng (Country, Brand hoặc Centre), chọn một hoặc nhiều đối tượng hoặc bật All, nhập số và chọn đơn vị Giờ hoặc Ngày rồi chọn Save (FR-008, BR-001, BR-014).==
-3\. ==Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị, ghi đè giá trị cũ nếu có, và ghi Change log (FR-008, BR-008, BR-009, BR-004).==
+1\. HQ Admin mở Settings › Communication › Thời gian tải ảnh. Hệ thống hiển thị giá trị và cấp áp dụng (Set at) của từng centre (FR-007).
+2\. HQ Admin chọn Set value, chọn cấp áp dụng (Country, Brand hoặc Centre), chọn một hoặc nhiều đối tượng hoặc bật All, nhập số và chọn đơn vị Giờ hoặc Ngày rồi chọn Save (FR-008, BR-001, BR-014).
+3\. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị, ghi đè giá trị cũ nếu có, và ghi Change log (FR-008, BR-008, BR-009, BR-004).
 
 ### Functional Flow - Alternative
 
-1\. ==Với cấp Country hoặc Brand, HQ Admin chọn See impact trước khi lưu. Hệ thống hiển thị các centre sẽ đổi giá trị (FR-008, BR-008).==
-2\. ==HQ Admin chọn Update ở dòng All other centres để đổi giá trị mặc định (FR-010, BR-007).==
-3\. ==HQ Admin chọn Remove ở dòng có cài đặt cấp Centre, hoặc Restore to default ở một hoặc nhiều dòng, rồi xác nhận. Hệ thống bỏ cài đặt riêng hoặc đưa centre về giá trị mặc định và ghi Change log (FR-012, BR-011, BR-019, BR-004).==
-4\. ==HQ Admin tìm kiếm, lọc danh sách; chọn View để xem chi tiết hoặc Change log để xem lịch sử của một dòng (FR-007, FR-009, FR-011, BR-006, BR-004).==
+1\. Với cấp Country hoặc Brand, HQ Admin chọn See impact trước khi lưu. Hệ thống hiển thị các centre sẽ đổi giá trị (FR-008, BR-008).
+2\. HQ Admin chọn Update ở dòng All other centres để đổi giá trị mặc định (FR-010, BR-007).
+3\. HQ Admin chọn Remove ở dòng có cài đặt cấp Centre, hoặc Restore to default ở một hoặc nhiều dòng, rồi xác nhận. Hệ thống bỏ cài đặt riêng hoặc đưa centre về giá trị mặc định và ghi Change log (FR-012, BR-011, BR-019, BR-004).
+4\. HQ Admin tìm kiếm, lọc danh sách; chọn View để xem chi tiết hoặc Change log để xem lịch sử của một dòng (FR-007, FR-009, FR-011, BR-006, BR-004).
 
 ### Functional Flow - Exceptions
 
 1\. Thời gian tải ảnh trống hoặc không phải số nguyên dương. Hệ thống không lưu và báo lỗi (VAL-004).
-2\. ==Chưa chọn cấp áp dụng hoặc đối tượng, hoặc người dùng không có quyền với đối tượng đã chọn. Hệ thống không lưu và báo lỗi (VAL-001, VAL-002).==
+2\. Chưa chọn cấp áp dụng hoặc đối tượng, hoặc người dùng không có quyền với đối tượng đã chọn. Hệ thống không lưu và báo lỗi (VAL-001, VAL-002).
 3\. Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).
 4\. Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).
 
@@ -285,22 +285,22 @@ Là HQ Admin, tôi muốn bật / tắt "Watermark" trên ảnh tải về từ 
 
 ### Functional Flow - Main
 
-1\. ==HQ Admin mở Settings › Communication › "Watermark". Hệ thống hiển thị giá trị và cấp áp dụng (Set at) của từng centre (FR-013).==
-2\. ==HQ Admin chọn Set value, chọn cấp áp dụng (Country, Brand hoặc Centre), chọn một hoặc nhiều đối tượng hoặc bật All, bật công tắc, chọn Upload PNG để tải lên ảnh "Watermark" và xem ảnh xem trước (FR-017) rồi chọn Save (FR-014, BR-001, BR-021).==
-3\. ==Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị, ghi đè giá trị cũ nếu có, và ghi Change log (FR-014, BR-008, BR-009, BR-004).==
+1\. HQ Admin mở Settings › Communication › "Watermark". Hệ thống hiển thị giá trị và cấp áp dụng (Set at) của từng centre (FR-013).
+2\. HQ Admin chọn Set value, chọn cấp áp dụng (Country, Brand hoặc Centre), chọn một hoặc nhiều đối tượng hoặc bật All, bật công tắc, chọn Upload PNG để tải lên ảnh "Watermark" và xem ảnh xem trước (FR-017) rồi chọn Save (FR-014, BR-001, BR-021).
+3\. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị, ghi đè giá trị cũ nếu có, và ghi Change log (FR-014, BR-008, BR-009, BR-004).
 
 ### Functional Flow - Alternative
 
-1\. ==Với cấp Country hoặc Brand, HQ Admin chọn See impact trước khi lưu. Hệ thống hiển thị các centre sẽ đổi giá trị (FR-014, BR-008).==
-2\. ==HQ Admin chọn Replace PNG hoặc Remove PNG để đổi ảnh "Watermark" (FR-014, BR-021).==
-3\. ==HQ Admin chọn Update ở dòng All other centres để đổi giá trị mặc định (FR-016, BR-007).==
-4\. ==HQ Admin chọn Remove ở dòng có cài đặt cấp Centre, hoặc Restore to default ở một hoặc nhiều dòng, rồi xác nhận. Hệ thống bỏ cài đặt riêng hoặc đưa centre về giá trị mặc định và ghi Change log (FR-019, BR-011, BR-022, BR-004).==
-5\. ==HQ Admin tìm kiếm, lọc danh sách; chọn View để xem chi tiết hoặc Change log để xem lịch sử của một dòng (FR-013, FR-015, FR-018, BR-006, BR-004).==
+1\. Với cấp Country hoặc Brand, HQ Admin chọn See impact trước khi lưu. Hệ thống hiển thị các centre sẽ đổi giá trị (FR-014, BR-008).
+2\. HQ Admin chọn Replace PNG hoặc Remove PNG để đổi ảnh "Watermark" (FR-014, BR-021).
+3\. HQ Admin chọn Update ở dòng All other centres để đổi giá trị mặc định (FR-016, BR-007).
+4\. HQ Admin chọn Remove ở dòng có cài đặt cấp Centre, hoặc Restore to default ở một hoặc nhiều dòng, rồi xác nhận. Hệ thống bỏ cài đặt riêng hoặc đưa centre về giá trị mặc định và ghi Change log (FR-019, BR-011, BR-022, BR-004).
+5\. HQ Admin tìm kiếm, lọc danh sách; chọn View để xem chi tiết hoặc Change log để xem lịch sử của một dòng (FR-013, FR-015, FR-018, BR-006, BR-004).
 
 ### Functional Flow - Exceptions
 
-1\. ==Bật "Watermark" nhưng chưa tải lên ảnh, hoặc file không phải PNG hợp lệ hay lớn hơn 2 MB. Hệ thống không nhận file hoặc không lưu và báo lỗi (VAL-005).==
-2\. ==Chưa chọn cấp áp dụng hoặc đối tượng, hoặc người dùng không có quyền với đối tượng đã chọn. Hệ thống không lưu và báo lỗi (VAL-001, VAL-002).==
+1\. Bật "Watermark" nhưng chưa tải lên ảnh, hoặc file không phải PNG hợp lệ hay lớn hơn 2 MB. Hệ thống không nhận file hoặc không lưu và báo lỗi (VAL-005).
+2\. Chưa chọn cấp áp dụng hoặc đối tượng, hoặc người dùng không có quyền với đối tượng đã chọn. Hệ thống không lưu và báo lỗi (VAL-001, VAL-002).
 3\. Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).
 4\. Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).
 
@@ -334,7 +334,7 @@ Là HQ Admin, tôi muốn bật / tắt "Watermark" trên ảnh tải về từ 
 | All | Công tắc | — | Tắt | BR-001 | Bật thì áp cho mọi đối tượng của cấp đã chọn trong phạm vi người dùng; không chọn được Đối tượng áp dụng. |
 | Đối tượng áp dụng | Chọn nhiều, có tìm kiếm và Select all | Có khi chưa bật All | Trống | VAL-001; BR-001; BR-009 | Danh sách country, brand, centre theo cấp đã chọn, trong phạm vi người dùng. Đối tượng đã có cài đặt vẫn chọn được; lưu thì ghi đè. |
 | See impact | Nút trong form Set value | — | Hiện khi cấp áp dụng là Country hoặc Brand | BR-008 | Hiển thị số centre và danh sách centre sẽ đổi giá trị: Centre, From, To. Chưa lưu. |
-| "Watermark" | Công tắc | — | Tắt | BR-021 | Bật thì hiển thị trường Ảnh "Watermark" và ảnh xem trước.  |
+| "Watermark" | Công tắc | — | Tắt | BR-021 | Bật thì hiển thị trường Ảnh "Watermark" và ảnh xem trước. |
 | Ảnh "Watermark" | Tải lên file; nút Upload PNG / Replace PNG, Remove PNG | Có khi bật | Trống | VAL-005; BR-021 | Chỉ nhận file .png. Có ảnh thì hiển thị ảnh và tên file, nút đổi thành Replace PNG, có thêm nút Remove PNG. Ghi chú: “PNG tối đa 2 MB. Khuyến nghị nền trong suốt, chiều rộng 500–1000 px.” |
 | Xem trước | Ảnh mẫu | — | — | FR-017; BR-020 | Hiển thị ảnh mẫu có ảnh "Watermark" ở góc dưới bên phải; ghi chú “Góc dưới bên phải · 15% chiều rộng ảnh · độ mờ 30%”. |
 | Change log | Nút trên từng dòng, gồm dòng All other centres | — | — | FR-018; BR-004 | Mở danh sách các lần thay đổi của dòng, mới nhất trước: When, Activity, From, To, Note, By. |
@@ -383,20 +383,20 @@ Là HQ Admin, tôi muốn bật / tắt việc phụ huynh thích bài đăng ch
 
 ### Functional Flow - Main
 
-1\. ==HQ Admin mở Settings › Communication › Cho phép thích bài đăng. Hệ thống hiển thị giá trị và cấp áp dụng (Set at) của từng centre (FR-020).==
-2\. ==HQ Admin chọn Set value, chọn cấp áp dụng (Country, Brand hoặc Centre), chọn một hoặc nhiều đối tượng hoặc bật All, bật / tắt công tắc rồi chọn Save (FR-021, BR-001).==
-3\. ==Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị, ghi đè giá trị cũ nếu có, và ghi Change log (FR-021, BR-008, BR-009, BR-004).==
+1\. HQ Admin mở Settings › Communication › Cho phép thích bài đăng. Hệ thống hiển thị giá trị và cấp áp dụng (Set at) của từng centre (FR-020).
+2\. HQ Admin chọn Set value, chọn cấp áp dụng (Country, Brand hoặc Centre), chọn một hoặc nhiều đối tượng hoặc bật All, bật / tắt công tắc rồi chọn Save (FR-021, BR-001).
+3\. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị, ghi đè giá trị cũ nếu có, và ghi Change log (FR-021, BR-008, BR-009, BR-004).
 
 ### Functional Flow - Alternative
 
-1\. ==Với cấp Country hoặc Brand, HQ Admin chọn See impact trước khi lưu. Hệ thống hiển thị các centre sẽ đổi giá trị (FR-021, BR-008).==
-2\. ==HQ Admin chọn Update ở dòng All other centres để đổi giá trị mặc định (FR-023, BR-007).==
-3\. ==HQ Admin chọn Remove ở dòng có cài đặt cấp Centre, hoặc Restore to default ở một hoặc nhiều dòng, rồi xác nhận. Hệ thống bỏ cài đặt riêng hoặc đưa centre về giá trị mặc định và ghi Change log (FR-025, BR-011, BR-025, BR-004).==
-4\. ==HQ Admin tìm kiếm, lọc danh sách; chọn View để xem chi tiết hoặc Change log để xem lịch sử của một dòng (FR-020, FR-022, FR-024, BR-006, BR-004).==
+1\. Với cấp Country hoặc Brand, HQ Admin chọn See impact trước khi lưu. Hệ thống hiển thị các centre sẽ đổi giá trị (FR-021, BR-008).
+2\. HQ Admin chọn Update ở dòng All other centres để đổi giá trị mặc định (FR-023, BR-007).
+3\. HQ Admin chọn Remove ở dòng có cài đặt cấp Centre, hoặc Restore to default ở một hoặc nhiều dòng, rồi xác nhận. Hệ thống bỏ cài đặt riêng hoặc đưa centre về giá trị mặc định và ghi Change log (FR-025, BR-011, BR-025, BR-004).
+4\. HQ Admin tìm kiếm, lọc danh sách; chọn View để xem chi tiết hoặc Change log để xem lịch sử của một dòng (FR-020, FR-022, FR-024, BR-006, BR-004).
 
 ### Functional Flow - Exceptions
 
-1\. ==Chưa chọn cấp áp dụng hoặc đối tượng, hoặc người dùng không có quyền với đối tượng đã chọn. Hệ thống không lưu và báo lỗi (VAL-001, VAL-002).==
+1\. Chưa chọn cấp áp dụng hoặc đối tượng, hoặc người dùng không có quyền với đối tượng đã chọn. Hệ thống không lưu và báo lỗi (VAL-001, VAL-002).
 2\. Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).
 3\. Cập nhật giá trị mặc định nhưng giá trị không đổi. Hệ thống không lưu và báo lỗi (VAL-003).
 
@@ -463,16 +463,16 @@ Là phụ huynh, tôi muốn nhận thông báo qua App, qua Email hoặc cả h
 
 ### Functional Flow - Main
 
-1\. ==Phụ huynh mở Cài đặt trên Parents App, bật / tắt App và Email (FR-026, FR-027, BR-027, BR-029).==
-2\. ==Bật Email thì Parents App hiển thị email trong Contact của phụ huynh trên EMS, không sửa được. Hệ thống lưu ngay mỗi thay đổi và báo “Đã lưu cài đặt.” (FR-027, BR-029, BR-030).==
+1\. Phụ huynh mở Cài đặt trên Parents App, bật / tắt App và Email (FR-026, FR-027, BR-027, BR-029).
+2\. Bật Email thì Parents App hiển thị email trong Contact của phụ huynh trên EMS, không sửa được. Hệ thống lưu ngay mỗi thay đổi và báo “Đã lưu cài đặt.” (FR-027, BR-029, BR-030).
 
 ### Functional Flow - Alternative
 
-1\. ==Phụ huynh tắt cả App và Email. Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được; bật lại App hoặc Email thì vẫn Tắt (BR-028, BR-035).==
+1\. Phụ huynh tắt cả App và Email. Nhận thông báo trong khoảng thời gian tắt theo và không chỉnh được; bật lại App hoặc Email thì vẫn Tắt (BR-028, BR-035).
 
 ### Functional Flow - Exceptions
 
-1\. ==Contact của phụ huynh chưa có email. Hệ thống không gửi email (BR-029).==
+1\. Contact của phụ huynh chưa có email. Hệ thống không gửi email (BR-029).
 
 ### Business Rules
 
@@ -541,7 +541,7 @@ Là phụ huynh, tôi muốn bật / tắt từng loại thông báo, để ch�
 
 ### Functional Flow - Exceptions
 
-==Không có.==
+Không có.
 
 ### Business Rules
 
@@ -576,7 +576,7 @@ Là phụ huynh, tôi muốn bật / tắt từng loại thông báo, để ch�
 |---|---|---|---|---|
 | AC-045 | Phụ huynh chưa đổi loại thông báo nào. | Phụ huynh mở Cài đặt trên Parents App. | Hiển thị sáu loại Routines, Fees, Messages, Announcements, Surveys & Consents, Approvals; tất cả Bật. | FR-029; BR-031 |
 | AC-046 | App bật, Email bật; Fees tắt, Messages bật; Parents App có 0 thông báo chưa đọc. | Centre phát hành một invoice và gửi một message cho phụ huynh. | Thông báo invoice không hiển thị trên màn hình điện thoại, không gửi email, có trong danh sách thông báo; thông báo message hiển thị trên màn hình điện thoại và được gửi tới email; số thông báo chưa đọc là 2. | FR-029; BR-032; BR-033 |
-| AC-047 | Messages bật; Nhận thông báo trong khoảng thời gian bật với khung giờ 21:00–07:00. | Centre gửi message lúc 22:00. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-033; BR-037 |
+| AC-047 | ==Messages bật; Nhận thông báo trong khoảng thời gian bật với khung giờ 21:00–23:00.== | Centre gửi message lúc 22:00. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-033; BR-037  |
 | AC-048 | App bật, Email tắt; Fees tắt, các loại khác bật. | Phụ huynh tắt App, rồi bật lại App. | Khi tắt: các công tắc loại thông báo không chỉnh được. Khi bật lại: Fees Tắt, các loại khác Bật. | BR-034 |
 | AC-049 | Routines đang bật. | Phụ huynh tắt Routines. | Hiển thị “Đã lưu cài đặt.”; Routines hiển thị Tắt. | FR-029; BR-030; DATA-006 |
 
@@ -600,26 +600,26 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 
 ### Functional Flow - Alternative
 
-1\. ==Phụ huynh chọn Thêm khung giờ và nhập giờ của khung giờ mới, hoặc xóa một khung giờ; không xóa được khi chỉ còn một khung giờ (FR-031, BR-036).==
+1\. Phụ huynh chọn Thêm khung giờ và nhập giờ của khung giờ mới, hoặc xóa một khung giờ; không xóa được khi chỉ còn một khung giờ (FR-031, BR-036).
 2\. App và Email đều tắt. Nhận thông báo trong khoảng thời gian tắt và không chỉnh được (FR-030, BR-028, BR-035).
 
 ### Functional Flow - Exceptions
 
-1\. Một khung giờ thiếu giờ bắt đầu, giờ kết thúc, giờ bắt đầu bằng giờ kết thúc, hoặc các khung giờ chồng nhau. Hệ thống không lưu và báo lỗi (VAL-006).
+1\. ==Một khung giờ thiếu giờ bắt đầu, giờ kết thúc, giờ bắt đầu không trước giờ kết thúc, hoặc các khung giờ chồng nhau. Hệ thống không lưu và báo lỗi (VAL-006).==
 
 ### Business Rules
 
 | BR ID | Quy tắc |
 |---|---|
 | BR-035 | Nhận thông báo trong khoảng thời gian mặc định Tắt; chỉ chỉnh được khi App hoặc Email bật. Bật App hoặc Email không tự bật Nhận thông báo trong khoảng thời gian. |
-| BR-036 | Phụ huynh tự nhập giờ bắt đầu, giờ kết thúc của từng khung giờ; không có khung giờ mặc định. Giờ bắt đầu sau giờ kết thúc được hiểu là kéo qua ngày hôm sau (ví dụ 21:00–07:00); khung giờ đó hiển thị ghi chú “Kết thúc vào ngày hôm sau”. Các khung giờ không được chồng nhau. Luôn có ít nhất một khung giờ: khi chỉ còn một khung giờ thì không xóa được. |
+| BR-036 | ==Phụ huynh tự nhập giờ bắt đầu, giờ kết thúc của từng khung giờ; không có khung giờ mặc định. Giờ bắt đầu phải trước giờ kết thúc trong cùng một ngày; không đặt được khung giờ qua ngày hôm sau. Các khung giờ không được chồng nhau. Luôn có ít nhất một khung giờ: khi chỉ còn một khung giờ thì không xóa được.== |
 | BR-037 | Khi bật, thông báo phát sinh trong một khung giờ đã lưu không hiển thị trên màn hình điện thoại và không được gửi qua email; thông báo vẫn có trong danh sách thông báo của Parents App và được tính vào số thông báo chưa đọc. Ngoài các khung giờ đã lưu, thông báo hiển thị và gửi theo cài đặt App, Email. |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-006 | Nhận thông báo trong khoảng thời gian bật nhưng một khung giờ thiếu giờ bắt đầu, giờ kết thúc; giờ bắt đầu bằng giờ kết thúc; hoặc các khung giờ chồng nhau. | Không lưu. Hiển thị dưới danh sách khung giờ: “Nhập giờ bắt đầu và giờ kết thúc.”; “Giờ bắt đầu và giờ kết thúc phải khác nhau.”; “Các khung giờ bị chồng nhau. Sửa hoặc xóa một khung giờ.” |
+| VAL-006 | ==Nhận thông báo trong khoảng thời gian bật nhưng một khung giờ thiếu giờ bắt đầu, giờ kết thúc; giờ bắt đầu không trước giờ kết thúc; hoặc các khung giờ chồng nhau.== | ==Không lưu. Hiển thị dưới danh sách khung giờ: “Nhập giờ bắt đầu và giờ kết thúc.”; “Giờ bắt đầu phải trước giờ kết thúc.”; “Các khung giờ bị chồng nhau. Sửa hoặc xóa một khung giờ.”== |
 
 ### UI References
 
@@ -632,7 +632,7 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | Nhận thông báo trong khoảng thời gian | Công tắc | — | Tắt | BR-028; BR-035 | Không chỉnh được khi App và Email đều tắt. Bật App hoặc Email không tự bật công tắc này. |
-| Khung giờ | Danh sách | Có khi bật | Một khung giờ trống | BR-036 | Mỗi dòng có Giờ bắt đầu, Giờ kết thúc và nút xóa khung giờ; ẩn nút xóa khi chỉ còn một khung giờ. Khung giờ kéo qua ngày hôm sau hiển thị “Kết thúc vào ngày hôm sau”. |
+| Khung giờ | Danh sách | Có khi bật | Một khung giờ trống | BR-036 | ==Mỗi dòng có Giờ bắt đầu, Giờ kết thúc và nút xóa khung giờ; ẩn nút xóa khi chỉ còn một khung giờ.== |
 | Giờ bắt đầu / Giờ kết thúc | Chọn giờ | Có khi bật | Trống | VAL-006; BR-036 | — |
 | Thêm khung giờ | Nút | — | — | FR-031 | Thêm một dòng khung giờ mới. |
 
@@ -646,12 +646,12 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-050 | App đang bật. | Phụ huynh bật Nhận thông báo trong khoảng thời gian, nhập khung giờ 12:00–13:30, chọn Thêm khung giờ, nhập 21:00–07:00. | Hai khung giờ 12:00–13:30 và 21:00–07:00 được lưu; không có khung giờ Sáng, Trưa, Chiều. | FR-031; BR-036 |
+| AC-050 | App đang bật. | ==Phụ huynh bật Nhận thông báo trong khoảng thời gian, nhập khung giờ 12:00–13:30, chọn Thêm khung giờ, nhập 21:00–23:00.== | ==Hai khung giờ 12:00–13:30 và 21:00–23:00 được lưu; không có khung giờ Sáng, Trưa, Chiều.== | FR-031; BR-036  |
 | AC-051 | Phụ huynh thêm khung giờ 06:00–09:00 và lưu. | Có thông báo lúc 07:30 và lúc 09:30. | Thông báo 07:30 không hiển thị trên màn hình điện thoại, có trong danh sách thông báo; thông báo 09:30 hiển thị trên màn hình điện thoại. | FR-030; FR-031; BR-037; DATA-007 |
-| AC-052 | Phụ huynh thêm khung giờ 21:00–07:00 và lưu. | Có thông báo lúc 22:30. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-036; BR-037 |
-| AC-053 | Phụ huynh thêm khung giờ. | Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00. | Không lưu; hiển thị “Giờ bắt đầu và giờ kết thúc phải khác nhau.” | VAL-006 |
+| AC-052 | ==Phụ huynh thêm khung giờ 21:00–23:00 và lưu.== | Có thông báo lúc 22:30. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-036; BR-037  |
+| AC-053 | Phụ huynh thêm khung giờ. | ==Nhập giờ bắt đầu 21:00, giờ kết thúc 07:00.== | ==Không lưu; hiển thị “Giờ bắt đầu phải trước giờ kết thúc.”== | VAL-006; BR-036  |
 | AC-054 | Phụ huynh có khung giờ 12:00–14:00. | Thêm khung giờ 13:00–15:00. | Không lưu; hiển thị “Các khung giờ bị chồng nhau. Sửa hoặc xóa một khung giờ.” | VAL-006; BR-036 |
-| AC-055 | Phụ huynh có một khung giờ 21:00–07:00; Email bật. | Mở danh sách khung giờ; có thông báo lúc 22:30. | Khung giờ hiển thị “Kết thúc vào ngày hôm sau”, không có nút xóa; không gửi email thông báo lúc 22:30. | BR-036; BR-037 |
+| AC-055 | ==Phụ huynh có một khung giờ 21:00–23:00; Email bật.== | Mở danh sách khung giờ; có thông báo lúc 22:30. | ==Khung giờ không có nút xóa; không gửi email thông báo lúc 22:30.== | BR-036; BR-037  |
 
 # 7. Thuật ngữ
 
