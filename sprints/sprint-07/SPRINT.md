@@ -40,4 +40,4 @@ Trạng thái dưới đây là của harness ngày 11/12; branch `claude/inspir
 
 - BBA input cần trước sprint (theo mô tả cycle): file mẫu báo cáo Taidii cho nhóm 5.4.1.
 - Ngày của item cha trên Plane còn là 04/01 → 15/01/2027, lệch với cycle.
-- Liên quan FRS S6 của BA 3: BBA-211, 212, 235 dùng cài đặt của FRS-S6-08 (BBA-180).
+- Liên quan FRS S6 của BA 3: BBA-180 (FRS-S6-08) là đầu vào cho BBA-211 (nguồn: CONTEXT BBA-180).
