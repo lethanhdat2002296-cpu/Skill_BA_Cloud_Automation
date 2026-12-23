@@ -32,11 +32,23 @@ Cập nhật 23/12 — chi tiết từng tài liệu ở sprints/sprint-06/SPRIN
 12 task [BA] (BBA-207 → 216, 233, 235) đều Backlog, chưa gán ai.
 
 - Ngày của item cha trên Plane còn là 04/01 → 15/01/2027, lệch với cycle.
-- Liên quan FRS S6 của BA 3: BBA-180 (FRS-S6-08) là đầu vào cho BBA-211 (nguồn: CONTEXT BBA-180).
+- Liên quan FRS S6 của BA 3: BBA-180 (FRS-S6-08, bản 23/12) KHÔNG có công tắc bật/tắt duyệt ảnh; route duyệt ảnh ở BBA-53, công tắc ở SRS Administration + CD App 8.2 (BBA-237).
 
 ## Điểm cần chốt cho FRS của BA 3 (theo cột "Chi tiết yêu cầu", tab S7)
 - BBA-208: có làm học bù không — SRS Phase 1 để ngoài phạm vi, WBS thì có.
 - BBA-209: tính phí theo buổi đã xếp hay đã tham dự, cách xử lý học bù — SRS tính theo buổi đã xếp, kể cả buổi vắng.
 - BBA-213: giới hạn ký tự phần tổng kết — WBS có giới hạn, SRS Learning không giới hạn.
-- Phụ thuộc: 211 ← 180 (S6) · 235 ← 211 · 209 ← 207/208/210 · 233 ← 91, 224 (BA 1, bàn giao 29/12).
+- Phụ thuộc: 211 ← 53, 71 · 235 ← 211 · 209 ← 207/208/210 · 233 ← 91, 224 (BA 1, bàn giao 29/12).
 - File có ô ngày bị đảo ngày/tháng (vd. 2027-03-01 = 03/01/2027).
+
+## Tài liệu tham khảo trước khi viết (tra 23/12)
+| FRS | SRS | FRS đã có | Chưa có / chưa mở được |
+|---|---|---|---|
+| 210+207+208 | Learning P5, 7.1–7.3, BR-LRN-033→039 | S6-12 US-002 (BBA-67); CRUD Class, CRUD Năm học–Học kỳ (Drive); Lịch học centre, Public holiday (S6) | BBA-137→141 Withdrawal (long.pham) không mở được Drive |
+| 211+212 | Learning 3.1, 4.1, BR-LRN-007→016; CD App 3.5, 8.2; Administration (Photo review) | BBA-53 (Photos), BBA-50, BBA-71, BBA-180 | BBA-137, BBA-143 không mở được; SRS không có thời hạn giữ ảnh; BBA-545 chưa trả lời |
+| 209 | Learning P6, 7.4, BR-LRN-040→046; Fees 3.1–3.3, BR-FEE-011 | FRS 210+207+208; BBA-84; Public holiday; BBA-88 | BBA-125/129 (chưa thấy link); BBA-128 Todo; trùng ranh giới BBA-278→283 (S8) |
+| 213→216 | Learning P3, 5.1, BR-LRN-017→028; Teacher App 4.4, BR-TCH-037→043; CD App 3.6 | BBA-114, 115, 117, 53; CRUD Năm học–Học kỳ; BBA-538 (đã trả lời) | — |
+| 235 | Teacher App P2, 4.2, BR-TCH-029→036; Learning 3.1 | FRS 211+212; BBA-71, 180, 114 | BBA-545 chưa trả lời |
+| 233 | Parents App 2.1, 7.1–7.2, BR-PAR-010/011/041→044; Fees 4.1–4.2, BR-FEE-029→036 | BBA-91, BBA-145 | BBA-222/224 (BA 1, 29/12), BBA-234 (BA 1, 02/01) |
+
+BBA-538 (09/12): mọi brand dùng Emerging / Developing / Proficient + cột Remarks; mục chưa chấm vẫn hiện cho phụ huynh; phát hành theo học kỳ (semester).
