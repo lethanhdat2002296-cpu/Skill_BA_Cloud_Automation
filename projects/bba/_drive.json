@@ -1054,13 +1054,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_EN": {
-      "file_id": "1gztPbxYiCAzNsY_59VWvnZIbU5mLsint",
-      "url": "https://drive.google.com/file/d/1gztPbxYiCAzNsY_59VWvnZIbU5mLsint/view",
+      "file_id": "1HJn10rWmIU3dCcQE-hA706cv3Irw_zDq",
+      "url": "https://drive.google.com/file/d/1HJn10rWmIU3dCcQE-hA706cv3Irw_zDq/view",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[FRS-S6-08] Communication and Media Sharing Settings - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "4db8a1d7b3a9ecc6b5bd3b3e053befd6b0e2f5598778510eaa4c56eb9179fafb",
-      "synced_at": "2026-12-23T08:18:46Z",
+      "source_sha256": "6ebb9dde64e50538d033afc8ed4d7c2063444505ca603298560eb4ff1b84f55f",
+      "synced_at": "2026-12-23T08:26:03Z",
       "history": [
         {
           "at": "2026-12-22T03:50:01Z",
@@ -1081,6 +1081,11 @@
           "at": "2026-12-23T08:18:46Z",
           "file_id": "1gztPbxYiCAzNsY_59VWvnZIbU5mLsint",
           "note": "EN theo VI: flow rút gọn, khung giờ trong ngày, ghi nhận vào Contact; thay 1zVxZN (đã trash)"
+        },
+        {
+          "at": "2026-12-23T08:26:03Z",
+          "file_id": "1HJn10rWmIU3dCcQE-hA706cv3Irw_zDq",
+          "note": "EN theo sửa của user ở US-005 bước 1; thay 1gztPb (đã trash)"
         }
       ]
     },
@@ -1758,6 +1763,11 @@
       "at": "2026-12-23T08:18:46Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_EN",
       "note": "EN theo VI: flow rút gọn, khung giờ trong ngày, ghi nhận vào Contact"
+    },
+    {
+      "at": "2026-12-23T08:26:03Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_EN",
+      "note": "EN theo sửa của user ở US-005 bước 1"
     }
   ]
 }
