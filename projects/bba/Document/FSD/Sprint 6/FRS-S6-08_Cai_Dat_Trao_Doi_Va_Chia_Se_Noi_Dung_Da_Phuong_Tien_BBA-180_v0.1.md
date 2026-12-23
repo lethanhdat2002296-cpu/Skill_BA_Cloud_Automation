@@ -24,7 +24,7 @@ Mỗi country và centre của BBA có cách chia sẻ nội dung với phụ hu
 
 | Trong phạm vi | Ngoài phạm vi |
 |---|---|
-| **Web:** bốn cài đặt riêng, đặt cho cả country hoặc từng centre: cho phép tải ảnh, cho phép thích bài đăng (áp cho bài đăng từ ngày bật), thời hạn hiệu lực của link theo giờ hoặc ngày, watermark dạng chữ trên ảnh tải về; danh sách cài đặt có tìm kiếm, lọc, xuất; xem chi tiết; cập nhật giá trị mặc định; khôi phục cài đặt của một hoặc nhiều centre về mặc định; lịch sử thay đổi. Parents **App:** phụ huynh bật / tắt nhận thông báo và chọn nhận qua App hoặc Email; bật / tắt nhận thông báo trong khoảng thời gian với một hoặc nhiều khung giờ tự chọn. | Người được đăng bài và duyệt bài trước khi đăng. Giới hạn video và tệp đính kèm. Danh mục announcement, inquiry. Giờ hoạt động, trả lời tự động ngoài giờ. Cảnh báo School Admin. Đăng class update, Gallery, announcement, message. Phân quyền vai trò (Roles & permissions). Màn cài đặt trên Centre Director App. Cài đặt web ở cấp khác country và centre. |
+| ==**Web:** bốn cài đặt riêng, đặt cho cả country hoặc từng centre: cho phép tải ảnh, cho phép thích bài đăng (áp cho bài đăng từ ngày bật), thời hạn hiệu lực của link theo giờ hoặc ngày, watermark là ảnh PNG trên ảnh tải về; danh sách cài đặt có tìm kiếm, lọc, xuất; xem chi tiết; cập nhật giá trị mặc định; khôi phục cài đặt của một hoặc nhiều centre về mặc định; lịch sử thay đổi. Parents **App:** phụ huynh bật / tắt nhận thông báo và chọn nhận qua App hoặc Email; bật / tắt nhận thông báo trong khoảng thời gian với một hoặc nhiều khung giờ tự chọn.== | Người được đăng bài và duyệt bài trước khi đăng. Giới hạn video và tệp đính kèm. Danh mục announcement, inquiry. Giờ hoạt động, trả lời tự động ngoài giờ. Cảnh báo School Admin. Đăng class update, Gallery, announcement, message. Phân quyền vai trò (Roles & permissions). Màn cài đặt trên Centre Director App. Cài đặt web ở cấp khác country và centre.  |
 
 # 4. Tác nhân, vai trò và quyền truy cập
 
@@ -43,8 +43,8 @@ Mỗi country và centre của BBA có cách chia sẻ nội dung với phụ hu
 | **Communication settings** | Cho phép tải ảnh | Bật / tắt tải ảnh cho cả country hoặc từng centre; áp cho bài đăng từ ngày bật; xóa cài đặt của centre; lịch sử thay đổi. | US-001 · BBA-180 |
 | **Communication settings** | Cho phép thích bài đăng | Bật / tắt thích bài đăng cho cả country hoặc từng centre; áp cho bài đăng từ ngày bật; xóa cài đặt của centre; lịch sử thay đổi. | US-002 · BBA-180 |
 | **Communication settings** | Thời hạn hiệu lực link | Thời hạn theo giờ hoặc ngày cho mọi link nhà trường chia sẻ, đặt cho cả country hoặc từng centre; xóa cài đặt của centre; lịch sử thay đổi. | US-003 · BBA-180 |
-| **Communication settings** | Watermark trên ảnh tải về | Bật / tắt watermark dạng chữ trên ảnh phụ huynh tải về, cho cả country hoặc từng centre; nhập nội dung watermark và xem trước; xóa cài đặt của centre; lịch sử thay đổi. | US-004 · BBA-180 |
-| **Parents App** | Nhận thông báo | ==Phụ huynh bật / tắt riêng nhận thông báo qua App và qua Email; bật được một hoặc cả hai.== | US-005 · BBA-180  |
+| **Communication settings** | Watermark trên ảnh tải về | ==Bật / tắt watermark là ảnh PNG trên ảnh phụ huynh tải về, cho cả country hoặc từng centre; tải lên ảnh watermark và xem trước; xóa cài đặt của centre; lịch sử thay đổi.== | US-004 · BBA-180  |
+| **Parents App** | Nhận thông báo | ==Phụ huynh bật / tắt riêng nhận thông báo qua App và qua Email; bật được một hoặc cả hai.== | US-005 · BBA-180   |
 | **Parents App** | Nhận thông báo trong khoảng thời gian | Phụ huynh thêm một hoặc nhiều khung giờ tự chọn để thông báo không hiển thị trên màn hình điện thoại. | US-006 · BBA-180 |
 
 # 6. Yêu cầu chức năng theo User Story
@@ -350,7 +350,7 @@ Là HQ Admin, tôi muốn đặt thời hạn hiệu lực cho link nhà trườ
 
 ### User Story
 
-Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải về, cho cả country hoặc cho từng centre, để ảnh của nhà trường khi được tải về luôn có tên nhà trường.
+==Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải về, cho cả country hoặc cho từng centre, để ảnh của nhà trường khi được tải về luôn có logo của nhà trường.==
 
 ### Functional Requirements
 
@@ -366,16 +366,16 @@ Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải 
 
 ### Functional Flow - Main
 
-1\. HQ Admin mở Settings › Communication › Watermark. Hệ thống hiển thị trạng thái và nội dung watermark của từng centre (FR-020).
-2\. HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin bật công tắc và nhập nội dung watermark. Hệ thống cập nhật ảnh xem trước theo nội dung đang nhập (FR-021, FR-024, BR-001, BR-020).
+1\. ==HQ Admin mở Settings › Communication › Watermark. Hệ thống hiển thị trạng thái và tên file ảnh watermark của từng centre (FR-020).==
+2\. ==HQ Admin chọn country; chọn thêm centre khi cấu hình riêng cho centre. HQ Admin bật công tắc và chọn Upload PNG để tải lên ảnh watermark. Hệ thống hiển thị ảnh đã tải lên và cập nhật ảnh xem trước (FR-021, FR-024, BR-001, BR-020).==
 3\. HQ Admin chọn Save. Hệ thống hiển thị bước xác nhận; HQ Admin chọn Confirm. Hệ thống lưu giá trị cho các centre áp dụng và ghi lịch sử (FR-021, BR-004, BR-008).
-4\. Phụ huynh tải ảnh của bài đăng ở centre đang bật Watermark. Hệ thống thêm nội dung watermark vào bản ảnh tải về; ảnh trong bài đăng giữ nguyên (BR-019).
+4\. ==Phụ huynh tải ảnh của bài đăng ở centre đang bật Watermark. Hệ thống thêm ảnh watermark vào bản ảnh tải về; ảnh trong bài đăng giữ nguyên (BR-019).==
 
 ### Functional Flow - Alternative
 
 1\. HQ Admin chọn country và bật All. Hệ thống áp giá trị cho mọi centre của country đó (FR-021, BR-001).
 2\. Cho phép tải ảnh của centre đang tắt. Phụ huynh không tải được ảnh; danh sách hiển thị Watermark của centre là không áp dụng (BR-021).
-3\. HQ Admin đổi nội dung watermark. Ảnh tải về sau thời điểm lưu dùng nội dung mới (FR-021, BR-019).
+3\. ==HQ Admin chọn Replace PNG để đổi ảnh watermark, hoặc Remove để bỏ ảnh đã tải lên rồi tải ảnh khác. Ảnh tải về sau thời điểm lưu dùng ảnh watermark mới (FR-021, BR-019, BR-020).==
 4\. HQ Admin mở lịch sử. Hệ thống hiển thị các lần thay đổi, mới nhất trước (FR-025, BR-004).
 5\. HQ Admin chọn Restore to default ở một dòng, hoặc chọn nhiều dòng rồi chọn Restore to default. Hệ thống hiển thị hộp xác nhận gồm giá trị mặc định và các centre bị ảnh hưởng. HQ Admin xác nhận; hệ thống xóa cài đặt của các centre đã chọn khỏi danh sách, centre theo mặc định của hệ thống; hệ thống ghi lịch sử (FR-026, BR-022, BR-004).
 6\. HQ Admin chọn Cancel ở hộp xác nhận. Hệ thống đóng hộp xác nhận, không xóa (FR-026).
@@ -385,7 +385,7 @@ Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải 
 
 ### Functional Flow - Exceptions
 
-1\. Bật Watermark nhưng chưa nhập nội dung. Hệ thống không lưu và báo lỗi (VAL-005).
+1\. ==Bật Watermark nhưng chưa tải lên ảnh, hoặc file tải lên không phải PNG hợp lệ hay lớn hơn 2 MB. Hệ thống không nhận file hoặc không lưu và báo lỗi (VAL-005).==
 2\. Chưa chọn country, chưa chọn centre và chưa bật All, hoặc người dùng không có quyền với country, centre đã chọn. Hệ thống không lưu và báo lỗi (VAL-001).
 3\. Người dùng không có quyền xóa cài đặt của centre đã chọn. Hệ thống không xóa và báo lỗi (VAL-002).
 4\. Cài đặt bị người khác thay đổi trong lúc đang sửa. Hệ thống không lưu và báo lỗi (BR-010).
@@ -395,8 +395,8 @@ Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải 
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-019 | Watermark là nội dung chữ đặt ở góc dưới bên phải của bản ảnh phụ huynh tải về. Ảnh trong bài đăng và Gallery giữ nguyên, không có watermark. Watermark theo cài đặt của centre tại thời điểm phụ huynh tải ảnh, áp cho ảnh của mọi bài đăng. |
-| BR-020 | Khi bật Watermark, nội dung watermark bắt buộc nhập. Khi tắt, ảnh tải về không có watermark. |
+| BR-019 | ==Watermark là ảnh PNG đặt ở góc dưới bên phải của bản ảnh phụ huynh tải về, rộng bằng 15% chiều rộng ảnh, độ mờ 30%. Ảnh trong bài đăng và Gallery giữ nguyên, không có watermark. Watermark theo cài đặt của centre tại thời điểm phụ huynh tải ảnh, áp cho ảnh của mọi bài đăng.== |
+| BR-020 | ==Khi bật Watermark, ảnh watermark bắt buộc tải lên. File phải là PNG, dung lượng tối đa 2 MB; khuyến nghị nền trong suốt, chiều rộng 500–1000 px. Khi tắt, ảnh tải về không có watermark.== |
 | BR-021 | Bật Watermark không bật Cho phép tải ảnh. Khi Cho phép tải ảnh của centre tắt, cài đặt Watermark được giữ nhưng không áp dụng. |
 | BR-022 | Khi khôi phục về mặc định, hệ thống hỏi xác nhận trước, hiển thị giá trị mặc định và các centre bị ảnh hưởng. Sau khi xóa, cài đặt biến mất khỏi danh sách và cơ sở theo giá trị mặc định hiện tại (ban đầu: Watermark tắt). Lịch sử ghi lại lần xóa này. |
 | BR-023 | Mỗi quốc gia chỉ được thiết lập chung cho tất cả cơ sở hoặc riêng cho từng cơ sở, không cho phép tạo trùng cài đặt đã có. |
@@ -405,7 +405,7 @@ Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải 
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-005 | Watermark bật nhưng nội dung watermark trống. | Không lưu. Hiển thị “Nhập nội dung watermark.” dưới trường Nội dung watermark. |
+| VAL-005 | ==Watermark bật nhưng chưa tải lên ảnh; file không phải PNG hợp lệ; file lớn hơn 2 MB.== | ==Không lưu. Hiển thị dưới trường Ảnh watermark: “Tải lên ảnh PNG.”; “Chọn ảnh PNG hợp lệ.”; “Ảnh PNG phải từ 2 MB trở xuống.”== |
 
 ### UI References
 
@@ -420,9 +420,9 @@ Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải 
 | Country | Chọn | Có | — | VAL-001; BR-001 | Chỉ country trong phạm vi người dùng. |
 | All | Công tắc | — | Tắt | BR-001; BR-009 | Bật thì áp cho mọi centre của country; không chọn được Centre. |
 | Centre | Chọn nhiều, có tìm kiếm và Select all | Có khi chưa bật All | Trống | VAL-001; BR-001; BR-009 | Centre của country đã chọn; centre đã có cài đặt không chọn được. |
-| Watermark | Công tắc | — | Tắt | BR-020; BR-021 | Bật thì hiển thị trường Nội dung watermark và ảnh xem trước. |
-| Nội dung watermark | Ô nhập chữ | Có khi bật | Trống; gợi ý “e.g. Small Wonder Preschool” | VAL-005; BR-020 | Ảnh xem trước cập nhật khi người dùng nhập. |
-| Xem trước | Ảnh mẫu | — | — | FR-024 | Hiển thị ảnh mẫu có nội dung watermark ở góc dưới bên phải. |
+| Watermark | Công tắc | — | Tắt | BR-020; BR-021 | ==Bật thì hiển thị trường Ảnh watermark và ảnh xem trước.== |
+| ==Ảnh watermark== | ==Tải lên file; nút Upload PNG / Replace PNG, Remove== | Có khi bật | Trống | VAL-005; BR-020 | ==Chỉ nhận file .png. Có ảnh thì hiển thị ảnh và tên file, nút đổi thành Replace PNG, có thêm nút Remove. Ghi chú: “PNG tối đa 2 MB. Khuyến nghị nền trong suốt, chiều rộng 500–1000 px.”== |
+| Xem trước | Ảnh mẫu | — | — | FR-024; BR-019 | ==Hiển thị ảnh mẫu có ảnh watermark ở góc dưới bên phải; ghi chú “Góc dưới bên phải · 15% chiều rộng ảnh · độ mờ 30%”.== |
 | Lịch sử | Nút | — | — | FR-025; BR-004 | Mở danh sách các lần thay đổi, mới nhất trước. |
 | Restore to default | Mục trong menu của dòng; nút khi chọn nhiều dòng | — | — | FR-026; BR-022; VAL-002 | Mở hộp xác nhận gồm giá trị mặc định, số centre bị ảnh hưởng và danh sách centre, với nút Cancel, Restore to default. |
 | Tìm kiếm, bộ lọc Country / Centre / Level, Export | Ô tìm kiếm; chọn; nút | — | All countries; All centres; All levels | BR-006 | Lọc danh sách; Export tải danh sách đang hiển thị. |
@@ -434,17 +434,17 @@ Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải 
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-004 | Lưu cài đặt Watermark theo centre: bật / tắt, nội dung watermark, người đổi, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-022). Ghi lịch sử theo BR-004; giá trị trong lịch sử gồm trạng thái và nội dung watermark. Lưu giá trị mặc định: giá trị, người đổi, thời điểm; ghi lịch sử theo BR-007. |
+| DATA-004 | ==Lưu cài đặt Watermark theo centre: bật / tắt, ảnh watermark (file PNG, tên file), người đổi, thời điểm. Khi xoá, bỏ giá trị do người dùng đặt của centre và dùng giá trị mặc định (BR-022). Ghi lịch sử theo BR-004; giá trị trong lịch sử gồm trạng thái và tên file ảnh watermark. Lưu giá trị mặc định: giá trị, người đổi, thời điểm; ghi lịch sử theo BR-007.== |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-025 | Country Singapore có centre C1, C2, C3; Cho phép tải ảnh của C1 đang bật. | HQ Admin chọn Singapore, bật All, bật Watermark, nhập “Small Wonder Preschool” và lưu; phụ huynh của C1 tải ảnh của một bài đăng. | C1, C2, C3 hiển thị Bật · Small Wonder Preschool; ảnh tải về có chữ “Small Wonder Preschool” ở góc dưới bên phải; ảnh trong bài đăng không có watermark; lịch sử có dòng thay đổi của từng centre. | FR-020; FR-021; BR-001; BR-019; BR-004; DATA-004 |
-| AC-026 | HQ Admin đang bật Watermark. | Nhập “Small Wonder Tampines”. | Ảnh xem trước hiển thị “Small Wonder Tampines” ở góc dưới bên phải ngay khi nhập. | FR-024 |
-| AC-027 | HQ Admin bật Watermark. | Để trống nội dung watermark và lưu. | Không lưu; hiển thị “Nhập nội dung watermark.” | VAL-005; BR-020 |
-| AC-028 | C2 bật Watermark; Cho phép tải ảnh của C2 tắt. | Phụ huynh của C2 mở bài đăng; HQ Admin mở danh sách Watermark. | Bài đăng không có chức năng tải ảnh; dòng C2 hiển thị Watermark không áp dụng, vẫn giữ nội dung đã lưu. | BR-021 |
-| AC-029 | C1 bật Watermark “Small Wonder Preschool” do HQ Admin đặt. | HQ Admin đổi nội dung thành “Small Wonder Tampines” và lưu; phụ huynh của C1 tải lại ảnh. | Ảnh tải về có chữ “Small Wonder Tampines”; lịch sử có dòng: giá trị cũ Bật · Small Wonder Preschool, giá trị mới Bật · Small Wonder Tampines. | FR-021; FR-025; BR-019; BR-004 |
+| AC-025 | Country Singapore có centre C1, C2, C3; Cho phép tải ảnh của C1 đang bật. | ==HQ Admin chọn Singapore, bật All, bật Watermark, tải lên “logo.png” và lưu; phụ huynh của C1 tải ảnh của một bài đăng.== | ==C1, C2, C3 hiển thị Bật · PNG · logo.png; ảnh tải về có logo ở góc dưới bên phải; ảnh trong bài đăng không có watermark; lịch sử có dòng thay đổi của từng centre.== | FR-020; FR-021; BR-001; BR-019; BR-004; DATA-004  |
+| AC-026 | HQ Admin đang bật Watermark. | ==Tải lên “logo.png”.== | ==Trường Ảnh watermark hiển thị ảnh và tên logo.png, nút Replace PNG, Remove; ảnh xem trước hiển thị logo ở góc dưới bên phải.== | FR-024; BR-019  |
+| AC-027 | HQ Admin bật Watermark. | ==Không tải lên ảnh và lưu; sau đó tải lên “logo.jpg”; sau đó tải lên “big.png” 3 MB.== | ==Lần 1: không lưu, hiển thị “Tải lên ảnh PNG.” Lần 2: không nhận file, hiển thị “Chọn ảnh PNG hợp lệ.” Lần 3: không nhận file, hiển thị “Ảnh PNG phải từ 2 MB trở xuống.”== | VAL-005; BR-020  |
+| AC-028 | C2 bật Watermark; Cho phép tải ảnh của C2 tắt. | Phụ huynh của C2 mở bài đăng; HQ Admin mở danh sách Watermark. | ==Bài đăng không có chức năng tải ảnh; dòng C2 hiển thị Watermark không áp dụng, vẫn giữ ảnh watermark đã lưu.== | BR-021  |
+| AC-029 | ==C1 bật Watermark “logo.png” do HQ Admin đặt.== | ==HQ Admin chọn Replace PNG, tải lên “logo-tampines.png” và lưu; phụ huynh của C1 tải lại ảnh.== | ==Ảnh tải về có logo mới; lịch sử có dòng: giá trị cũ Bật · PNG · logo.png, giá trị mới Bật · PNG · logo-tampines.png.== | FR-021; FR-025; BR-019; BR-004  |
 | AC-030 | C1 bật Watermark do HQ Admin đặt. | HQ Admin chọn Restore to default ở dòng C1 và xác nhận; phụ huynh của C1 tải ảnh. | Dòng C1 không còn trong danh sách; ảnh tải về không có watermark; lịch sử có dòng Xóa của C1. | FR-026; BR-022; BR-004; DATA-004 |
 
 ## 6.5 BBA-180: US-005 - Nhận thông báo (Push notifications)
@@ -520,11 +520,11 @@ Là HQ Admin, tôi muốn bật / tắt watermark trên ảnh phụ huynh tải 
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-031 | ==Phụ huynh tắt App và Email; Parents App có 2 thông báo chưa đọc.== | Centre gửi announcement; phụ huynh mở Parents App. | Announcement không hiển thị trên màn hình điện thoại; announcement có trong danh sách thông báo; số thông báo chưa đọc là 3. | FR-027; FR-029; BR-025; DATA-005  |
-| AC-032 | ==Nhận thông báo trong khoảng thời gian đang bật, khung giờ 06:00–09:00; App bật, Email tắt.== | ==Phụ huynh tắt App, rồi bật lại App.== | ==Khi tắt: Nhận thông báo trong khoảng thời gian tắt và không chỉnh được. Khi bật lại App: Nhận thông báo trong khoảng thời gian vẫn Tắt; phụ huynh bật lên thì khung giờ 06:00–09:00 vẫn còn.== | BR-026; BR-029  |
-| AC-033 | ==App bật, Email tắt.== | ==Phụ huynh bật Email, nhập email; centre gửi announcement.== | ==Announcement hiển thị trên màn hình điện thoại và được gửi tới email đã nhập.== | FR-027; FR-028; BR-027; DATA-005   |
-| AC-034 | ==Phụ huynh bật Email.== | ==Để trống email.== | ==Không lưu; hiển thị “Nhập email để nhận thông báo qua email.” dưới trường Địa chỉ email.== | VAL-006   |
-| AC-035 | ==Phụ huynh bật Email.== | ==Nhập “name@example” rồi rời khỏi ô.== | ==Không lưu; hiển thị “Nhập email hợp lệ.” dưới trường Địa chỉ email.== | VAL-006; BR-027   |
+| AC-031 | ==Phụ huynh tắt App và Email; Parents App có 2 thông báo chưa đọc.== | Centre gửi announcement; phụ huynh mở Parents App. | Announcement không hiển thị trên màn hình điện thoại; announcement có trong danh sách thông báo; số thông báo chưa đọc là 3. | FR-027; FR-029; BR-025; DATA-005   |
+| AC-032 | ==Nhận thông báo trong khoảng thời gian đang bật, khung giờ 06:00–09:00; App bật, Email tắt.== | ==Phụ huynh tắt App, rồi bật lại App.== | ==Khi tắt: Nhận thông báo trong khoảng thời gian tắt và không chỉnh được. Khi bật lại App: Nhận thông báo trong khoảng thời gian vẫn Tắt; phụ huynh bật lên thì khung giờ 06:00–09:00 vẫn còn.== | BR-026; BR-029   |
+| AC-033 | ==App bật, Email tắt.== | ==Phụ huynh bật Email, nhập email; centre gửi announcement.== | ==Announcement hiển thị trên màn hình điện thoại và được gửi tới email đã nhập.== | FR-027; FR-028; BR-027; DATA-005    |
+| AC-034 | ==Phụ huynh bật Email.== | ==Để trống email.== | ==Không lưu; hiển thị “Nhập email để nhận thông báo qua email.” dưới trường Địa chỉ email.== | VAL-006    |
+| AC-035 | ==Phụ huynh bật Email.== | ==Nhập “name@example” rồi rời khỏi ô.== | ==Không lưu; hiển thị “Nhập email hợp lệ.” dưới trường Địa chỉ email.== | VAL-006; BR-027    |
 
 ## 6.6 BBA-180: US-006 - Nhận thông báo trong khoảng thời gian
 
@@ -594,12 +594,12 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-036 | ==App đang bật.== | ==Phụ huynh bật Nhận thông báo trong khoảng thời gian, nhập khung giờ 12:00–13:30, chọn Thêm khung giờ, nhập 21:00–07:00.== | Hai khung giờ 12:00–13:30 và 21:00–07:00 được lưu; không có khung giờ Sáng, Trưa, Chiều. | FR-031; BR-030   |
+| AC-036 | ==App đang bật.== | ==Phụ huynh bật Nhận thông báo trong khoảng thời gian, nhập khung giờ 12:00–13:30, chọn Thêm khung giờ, nhập 21:00–07:00.== | Hai khung giờ 12:00–13:30 và 21:00–07:00 được lưu; không có khung giờ Sáng, Trưa, Chiều. | FR-031; BR-030    |
 | AC-037 | Phụ huynh thêm khung giờ 06:00–09:00 và lưu. | Có thông báo lúc 07:30 và lúc 09:30. | Thông báo 07:30 không hiển thị trên màn hình điện thoại, có trong danh sách thông báo; thông báo 09:30 hiển thị trên màn hình điện thoại. | FR-030; FR-031; BR-031; DATA-006 |
 | AC-038 | Phụ huynh thêm khung giờ 21:00–07:00 và lưu. | Có thông báo lúc 22:30. | Thông báo không hiển thị trên màn hình điện thoại, có trong danh sách thông báo. | BR-030; BR-031 |
-| AC-039 | Phụ huynh thêm khung giờ. | ==Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00.== | ==Không lưu; hiển thị “Giờ bắt đầu và giờ kết thúc phải khác nhau.”== | VAL-007   |
-| AC-040 | ==Phụ huynh có khung giờ 12:00–14:00.== | ==Thêm khung giờ 13:00–15:00.== | ==Không lưu; hiển thị “Các khung giờ bị chồng nhau. Sửa hoặc xóa một khung giờ.”== | VAL-007; BR-030   |
-| AC-041 | ==Phụ huynh có một khung giờ 21:00–07:00; Email bật.== | ==Mở danh sách khung giờ; có thông báo lúc 22:30.== | ==Khung giờ hiển thị “Kết thúc vào ngày hôm sau”, không có nút xóa; không gửi email thông báo lúc 22:30.== | BR-030; BR-031   |
+| AC-039 | Phụ huynh thêm khung giờ. | ==Nhập giờ bắt đầu 21:00, giờ kết thúc 21:00.== | ==Không lưu; hiển thị “Giờ bắt đầu và giờ kết thúc phải khác nhau.”== | VAL-007    |
+| AC-040 | ==Phụ huynh có khung giờ 12:00–14:00.== | ==Thêm khung giờ 13:00–15:00.== | ==Không lưu; hiển thị “Các khung giờ bị chồng nhau. Sửa hoặc xóa một khung giờ.”== | VAL-007; BR-030    |
+| AC-041 | ==Phụ huynh có một khung giờ 21:00–07:00; Email bật.== | ==Mở danh sách khung giờ; có thông báo lúc 22:30.== | ==Khung giờ hiển thị “Kết thúc vào ngày hôm sau”, không có nút xóa; không gửi email thông báo lúc 22:30.== | BR-030; BR-031    |
 
 # 7. Thuật ngữ
 
@@ -610,7 +610,7 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 | Link chia sẻ | Link nhà trường gửi tới phụ huynh hoặc giáo viên: link tải về, link bài đăng hoặc link khác. |
 | Thời điểm chia sẻ | Thời điểm hệ thống tạo link để nhà trường gửi tới phụ huynh hoặc giáo viên; thời hạn hiệu lực link tính từ thời điểm này. |
 | Nhận thông báo trong khoảng thời gian | Các khung giờ phụ huynh tự chọn để thông báo không hiển thị trên màn hình điện thoại; thông báo vẫn có trong Parents App. |
-| Watermark | Nội dung chữ thêm vào bản ảnh phụ huynh tải về; ảnh trong bài đăng không thay đổi. |
+| Watermark | ==Ảnh PNG (thường là logo) thêm vào bản ảnh phụ huynh tải về; ảnh trong bài đăng không thay đổi.== |
 
 # 8. Phụ lục
 
@@ -621,6 +621,6 @@ Là phụ huynh, tôi muốn chọn các khung giờ thông báo không hiển t
 | Cho phép tải ảnh | Web, theo country / centre | Công tắc | Không cho phép |
 | Cho phép thích bài đăng | Web, theo country / centre | Công tắc | Không cho phép |
 | Thời hạn hiệu lực link | Web, theo country / centre | Ô nhập số + đơn vị Giờ / Ngày | 7 Ngày |
-| Watermark | Web, theo country / centre | Công tắc + nội dung watermark | Tắt |
+| Watermark | Web, theo country / centre | ==Công tắc + ảnh watermark (PNG)== | Tắt  |
 | Nhận thông báo | Parents App, theo phụ huynh | ==Công tắc App + công tắc Email + email== | ==App Bật, Email Tắt== |
 | Nhận thông báo trong khoảng thời gian | Parents App, theo phụ huynh | Công tắc + danh sách khung giờ (giờ bắt đầu / kết thúc) | Tắt |
