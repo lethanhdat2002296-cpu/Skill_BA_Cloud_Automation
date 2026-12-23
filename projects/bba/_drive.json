@@ -687,13 +687,13 @@
       "synced_at": "2026-12-15 07:54"
     },
     "FSD/Sprint 6/FRS-S6-06_Calendar_And_Event_Management_BBA-156_BBA-157_EN": {
-      "file_id": "17o3EV3NFHybZzJ-MRuhDtMSe0toFPd7J",
-      "url": "https://drive.google.com/file/d/17o3EV3NFHybZzJ-MRuhDtMSe0toFPd7J/view",
+      "file_id": "1VqZ8Z6ksHrLZu3EUwNtdrq2LmvSZMorE",
+      "url": "https://drive.google.com/file/d/1VqZ8Z6ksHrLZu3EUwNtdrq2LmvSZMorE/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Calendar and Event Management - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "61d5d1d314b5f08778774b3f6eef4552059783ce75be0c7bbff03eef5f785612",
-      "synced_at": "2026-12-22T10:18:46Z",
+      "source_sha256": "2ca5958ec6f6887e27768d51c1daf6211523d083ac8243db2e4c92c628171c15",
+      "synced_at": "2026-12-23T09:22:03Z",
       "history": [
         {
           "at": "2026-12-18T08:10:00Z",
@@ -719,6 +719,11 @@
           "at": "2026-12-22T10:18:46Z",
           "file_id": "17o3EV3NFHybZzJ-MRuhDtMSe0toFPd7J",
           "note": "Removed event management; view and filter only; thay 1RYWvt (đã trash)"
+        },
+        {
+          "at": "2026-12-23T09:22:03Z",
+          "file_id": "1VqZ8Z6ksHrLZu3EUwNtdrq2LmvSZMorE",
+          "note": "theo bản sếp sửa; thay 17o3EV (đã trash)"
         }
       ]
     },
@@ -857,13 +862,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157": {
-      "file_id": "1qZVaBxvcZpZi-UjnSzjZ2isS9ADjE-Ro",
-      "url": "https://drive.google.com/file/d/1qZVaBxvcZpZi-UjnSzjZ2isS9ADjE-Ro/view",
+      "file_id": "1YaA9uG8RxzYWkin48SNLLuy2AlX9vJ0x",
+      "url": "https://drive.google.com/file/d/1YaA9uG8RxzYWkin48SNLLuy2AlX9vJ0x/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-06] Lịch và quản lý sự kiện - BBA-156_BBA-157_v0.1.docx",
       "version": "",
-      "source_sha256": "c0e1e0d1f33933392c95fdb91a9379a2c06bf540ebc32f67597a93f4159ad9eb",
-      "synced_at": "2026-12-22T10:18:46Z",
+      "source_sha256": "d09a5f89cf8391b87cfe52950cee061ca9fd79c042ebdb7d47397d71419c9e26",
+      "synced_at": "2026-12-23T09:22:03Z",
       "history": [
         {
           "at": "2026-12-15T09:30:02Z",
@@ -935,6 +940,11 @@
           "at": "2026-12-22T10:18:46Z",
           "file_id": "1qZVaBxvcZpZi-UjnSzjZ2isS9ADjE-Ro",
           "note": "Bỏ tạo/quản lý sự kiện, chỉ còn xem và lọc lịch; thay 1X1dve (đã trash)"
+        },
+        {
+          "at": "2026-12-23T09:22:03Z",
+          "file_id": "1YaA9uG8RxzYWkin48SNLLuy2AlX9vJ0x",
+          "note": "theo bản sếp sửa; thay 1qZVaB (đã trash)"
         }
       ]
     },
@@ -1135,6 +1145,19 @@
           "at": "2026-12-23T08:42:03Z",
           "file_id": "1y_VHq7iQKQrjDKQTU5EaPJwId9W5i9BF",
           "note": "FRS lịch học v0.1 tạo mới"
+        }
+      ]
+    },
+    "FSD/Sprint 6/FRS_School_Schedules_EN": {
+      "file_id": "1MK003BGCKpP-zTi8eh-aWpeL3VM4NP8i",
+      "url": "https://drive.google.com/file/d/1MK003BGCKpP-zTi8eh-aWpeL3VM4NP8i/view",
+      "source_sha256": "4f06b58a7e029f6612cb90badaaf97f39b40480901408d74e599139f944e91b5",
+      "synced_at": "2026-12-23T09:22:03Z",
+      "history": [
+        {
+          "at": "2026-12-23T09:22:03Z",
+          "file_id": "1MK003BGCKpP-zTi8eh-aWpeL3VM4NP8i",
+          "note": "FRS School schedules EN v0.1 tạo mới"
         }
       ]
     }
@@ -1786,6 +1809,21 @@
       "at": "2026-12-23T08:42:03Z",
       "file": "FSD/Sprint 6/FRS_Lich_Hoc_Cua_Centre",
       "note": "FRS lịch học v0.1 tạo mới"
+    },
+    {
+      "at": "2026-12-23T09:22:03Z",
+      "file": "FSD/Sprint 6/FRS-S6-06_Lich_Va_Quan_Ly_Su_Kien_BBA-156_BBA-157",
+      "note": "theo bản sếp sửa"
+    },
+    {
+      "at": "2026-12-23T09:22:03Z",
+      "file": "FSD/Sprint 6/FRS-S6-06_Calendar_And_Event_Management_BBA-156_BBA-157_EN",
+      "note": "theo bản sếp sửa"
+    },
+    {
+      "at": "2026-12-23T09:22:03Z",
+      "file": "FSD/Sprint 6/FRS_School_Schedules_EN",
+      "note": "FRS School schedules EN v0.1 tạo mới"
     }
   ]
 }
