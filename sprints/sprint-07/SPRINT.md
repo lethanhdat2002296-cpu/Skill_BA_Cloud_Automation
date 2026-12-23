@@ -13,7 +13,7 @@
 | BBA-209 | Enrichment billing feed (BA 3) · bàn giao 29/12 | claude/blissful-heisenberg-zkkfu5 | Chờ user review — v0.1 VI 23/12 | 2026-12-23 |
 | BBA-213 | Progress reports and Centre Director review (213+214+215+216, BA 3) · bàn giao 31/12 | claude/blissful-heisenberg-zkkfu5 | Chờ user review — v0.1 VI 23/12 | 2026-12-23 |
 | BBA-235 | Teacher App — Class update posts (BA 3) · bàn giao 03/01 | claude/blissful-heisenberg-zkkfu5 | Chờ user review — v0.1 VI 23/12 | 2026-12-23 |
-| BBA-233 | Parent App — GIRO status and failed deductions (BA 3) · bàn giao 04/01 |  | Chưa bắt đầu | 2026-12-23 |
+| BBA-233 | Parent App — GIRO status and failed deductions (BA 3) · bàn giao 04/01 | claude/blissful-heisenberg-zkkfu5 | Chờ user review — v0.1 VI 23/12 | 2026-12-23 |
 
 ## Chuyển từ sprint-06 (chưa chốt — folder vẫn ở sprint-06/ hoặc sprint-05/)
 
