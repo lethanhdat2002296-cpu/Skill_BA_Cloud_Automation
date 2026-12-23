@@ -500,13 +500,13 @@
       "synced_at": "2026-11-11 07:40"
     },
     "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
-      "file_id": "1NdXJYygZbvKAS1iZIE0eTtKdezS4eykT",
-      "url": "https://drive.google.com/file/d/1NdXJYygZbvKAS1iZIE0eTtKdezS4eykT/view",
+      "file_id": "1T3aQiJpS4EsTTQpJiH99w1oU2WqGQnOd",
+      "url": "https://drive.google.com/file/d/1T3aQiJpS4EsTTQpJiH99w1oU2WqGQnOd/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "e5971c23a8d6604f9b241a9dd509743c476b271913041e9f86af0765cb6d2b18",
-      "synced_at": "2026-12-23T08:00:00Z",
+      "source_sha256": "cd2049fe557d252710635000dce2e3392060be37a4b5c4ea422930729b275db7",
+      "synced_at": "2026-12-23T08:14:22Z",
       "history": [
         {
           "at": "2026-12-21T10:52:09Z",
@@ -587,6 +587,11 @@
           "at": "2026-12-23T08:00:00Z",
           "file_id": "1NdXJYygZbvKAS1iZIE0eTtKdezS4eykT",
           "note": "bỏ BR-022, AC-032; flow rút gọn; thay 1Y_h7e (đã trash)"
+        },
+        {
+          "at": "2026-12-23T08:14:22Z",
+          "file_id": "1T3aQiJpS4EsTTQpJiH99w1oU2WqGQnOd",
+          "note": "khung giờ không qua ngày; ghi nhận App, Email, loại thông báo vào Contact; thay 1NdXJY (đã trash)"
         }
       ]
     },
@@ -1738,6 +1743,11 @@
       "at": "2026-12-23T08:00:00Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_EN",
       "note": "EN: thời gian tải ảnh, Country/Brand/Centre, email từ Contact"
+    },
+    {
+      "at": "2026-12-23T08:14:22Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
+      "note": "khung giờ không qua ngày; ghi nhận App, Email, loại thông báo vào Contact"
     }
   ]
 }
