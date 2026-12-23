@@ -500,13 +500,13 @@
       "synced_at": "2026-11-11 07:40"
     },
     "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180": {
-      "file_id": "1Y_h7eChl5Xq-UTAHJGVfve90UW7JUDa6",
-      "url": "https://drive.google.com/file/d/1Y_h7eChl5Xq-UTAHJGVfve90UW7JUDa6/view",
+      "file_id": "1NdXJYygZbvKAS1iZIE0eTtKdezS4eykT",
+      "url": "https://drive.google.com/file/d/1NdXJYygZbvKAS1iZIE0eTtKdezS4eykT/view",
       "folder_id": "1QD0VbfRixpy0bH14ZX-1BuVL4UPixXwo",
       "title": "[FRS-S6-08] Cài đặt trao đổi và chia sẻ nội dung đa phương tiện - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "24e4c2dc52b6729b713fc0c7f2990e9bfa05c666557422ae9c8ebbe9aa2480f2",
-      "synced_at": "2026-12-23T07:28:07Z",
+      "source_sha256": "e5971c23a8d6604f9b241a9dd509743c476b271913041e9f86af0765cb6d2b18",
+      "synced_at": "2026-12-23T08:00:00Z",
       "history": [
         {
           "at": "2026-12-21T10:52:09Z",
@@ -582,6 +582,11 @@
           "at": "2026-12-23T07:28:07Z",
           "file_id": "1Y_h7eChl5Xq-UTAHJGVfve90UW7JUDa6",
           "note": "thời gian tải ảnh, Country/Brand/Centre mọi cài đặt, email từ Contact; thay 1c2BhD (đã trash)"
+        },
+        {
+          "at": "2026-12-23T08:00:00Z",
+          "file_id": "1NdXJYygZbvKAS1iZIE0eTtKdezS4eykT",
+          "note": "bỏ BR-022, AC-032; flow rút gọn; thay 1Y_h7e (đã trash)"
         }
       ]
     },
@@ -1044,13 +1049,13 @@
       ]
     },
     "FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_EN": {
-      "file_id": "1LDEAY4z-ztPy1qoChozrKbD0wmBhmlu2",
-      "url": "https://drive.google.com/file/d/1LDEAY4z-ztPy1qoChozrKbD0wmBhmlu2/view",
+      "file_id": "1zVxZNY_wMTNC7Es8WNDwgyCt2_5Dvm04",
+      "url": "https://drive.google.com/file/d/1zVxZNY_wMTNC7Es8WNDwgyCt2_5Dvm04/view",
       "folder_id": "1w5UfEUdgcQ4YDN_fyuHq7tfoAhzAD5g-",
       "title": "[FRS-S6-08] Communication and Media Sharing Settings - BBA-180_v0.1.docx",
       "version": "",
-      "source_sha256": "7455b776a286b7d61c930c43f2fbe17b7a958904eb8045e172bfdde3d8258650",
-      "synced_at": "2026-12-23T04:40:51Z",
+      "source_sha256": "8108c325ed1c99539e7340424ea21afe99404f7ef8eb9114d96b136d92adc71d",
+      "synced_at": "2026-12-23T08:00:00Z",
       "history": [
         {
           "at": "2026-12-22T03:50:01Z",
@@ -1061,6 +1066,11 @@
           "at": "2026-12-23T04:40:51Z",
           "file_id": "1LDEAY4z-ztPy1qoChozrKbD0wmBhmlu2",
           "note": "EN theo bản VI 23/12 (Brand cho Watermark, bỏ Export, BR gọn); thay 12Rjss (đã trash)"
+        },
+        {
+          "at": "2026-12-23T08:00:00Z",
+          "file_id": "1zVxZNY_wMTNC7Es8WNDwgyCt2_5Dvm04",
+          "note": "EN: thời gian tải ảnh, Country/Brand/Centre, email từ Contact; thay 1LDEAY (đã trash)"
         }
       ]
     },
@@ -1718,6 +1728,16 @@
       "at": "2026-12-23T07:28:07Z",
       "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
       "note": "thời gian tải ảnh, Country/Brand/Centre mọi cài đặt, email từ Contact"
+    },
+    {
+      "at": "2026-12-23T08:00:00Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Cai_Dat_Trao_Doi_Va_Chia_Se_Noi_Dung_Da_Phuong_Tien_BBA-180",
+      "note": "bỏ BR-022, AC-032; flow rút gọn"
+    },
+    {
+      "at": "2026-12-23T08:00:00Z",
+      "file": "FSD/Sprint 6/FRS-S6-08_Communication_And_Media_Sharing_Settings_BBA-180_EN",
+      "note": "EN: thời gian tải ảnh, Country/Brand/Centre, email từ Contact"
     }
   ]
 }
