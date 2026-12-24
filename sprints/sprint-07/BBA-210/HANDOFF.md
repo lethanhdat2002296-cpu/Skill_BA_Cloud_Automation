@@ -5,7 +5,7 @@
 - Tài liệu: projects/bba/Document/FSD/Sprint 7/FRS-S7_Lop_Enrichment_…_v0.3.md (VI) · Drive: v0.3 VI, thư mục "Sprint 7" (v0.2 vào thùng rác)
 
 ## Trạng thái
-v0.3 VI: 4 US · 21 FR · 30 BR · 26 VAL · 5 DATA · 72 AC · 11 OQ, check_fsd PASS (4 cảnh báo nhảy số do mã đã bỏ), 204 chỗ bôi vàng.
+v0.3 VI: 4 US · 21 FR · 30 BR · 26 VAL · 5 DATA · 78 AC · 12 OQ, check_fsd PASS 0 cảnh báo, mã liên tục, 236 chỗ bôi vàng.
 
 ## Việc tiếp theo
 1. User review v0.3 trên Drive. Kiểm tra file Drive có bị sửa hoặc có comment mới không trước khi dựng lại Word.
