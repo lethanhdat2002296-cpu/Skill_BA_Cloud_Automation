@@ -516,19 +516,19 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 
 # 7. Câu hỏi mở
 
-| OQ | Người chốt | Câu hỏi | Bản nháp đang viết theo |
-|---|---|---|---|
-| OQ-005 | BBA | Xác nhận trẻ của centre khác không được học lớp Enrichment của centre này. | ==Giữ: chỉ nhận trẻ cùng centre, cùng brand, tới khi có xác nhận lại.== |
-| OQ-007 | ==Hai Nguyen== | ==Xác nhận ngày Public Holiday không có buổi và không tính phí. Lớp đã tạo rồi mới khai thêm Public Holiday thì buổi trùng ngày đó xử lý thế nào?== | ==Không có buổi, không tính phí. Trường hợp khai thêm sau khi tạo lớp: chưa có quy tắc.== |
-| OQ-008 | BBA | Trẻ chuyển sang Graduated thì đăng ký Enrichment kết thúc ngày nào? | Chưa có quy tắc. |
-| OQ-009 | Hai Nguyen | Xác nhận: lớp có trạng thái Active / Closed; không có Provider; chặn trùng theo tên lớp, centre và học kỳ; chỉ xóa lớp chưa sử dụng; không điểm danh trước ngày học. | Như BR-003, BR-006, VAL-003, VAL-011. |
-| OQ-010 | ==Hai Nguyen== | ==Người dùng nhập số buổi nhiều hơn số buổi của học kỳ: có cho xếp buổi sau ngày cuối học kỳ và tính phí các buổi đó không?== | ==Cảnh báo, cho lưu, có tính phí (BR-028, VAL-019).== |
-| OQ-011 | ==Hai Nguyen== | ==Có cho sửa số buổi gợi ý không? Khi giảm số buổi, lớp có kết thúc ngay sau buổi cuối mới không?== | ==Cho sửa; lớp kết thúc sau buổi cuối (BR-003, BR-028).== |
-| OQ-013 | ==Hai Nguyen== | ==Ngoài tính phí theo buổi, có thêm cách tính phí theo tháng không?== | ==Chỉ tính theo buổi (BR-004).== |
-| OQ-014 | BBA | ==Trial (học thử) và Make-up (học bù) có được tính là một buổi đã học không? Buổi Trial, Make-up có tính phí không?== | ==Có tính vào tổng số buổi đã học; học phí không đổi (BR-034, BR-035).== |
-| OQ-019 | ==Tài chính BBA== | ==Học phí tính theo mọi buổi đã xếp hay chỉ buổi trẻ có học? Gia đình đã đóng đủ thì các buổi trẻ không học có hoàn tiền không? Buổi trong thời gian trẻ tạm nghỉ tính thế nào?== | ==Tính theo buổi đã xếp, kể cả buổi vắng; chưa có hoàn tiền (BR-025).== |
-| OQ-020 | ==Hai Nguyen== | ==Trong năm trạng thái ở BR-011, trạng thái nào có trong danh sách điểm danh? Khi mở lại buổi cũ, trẻ nay đã Withdrawn có còn hiển thị không?== | ==Chắc chắn: Withdrawn không có trong các buổi sau ngày rút khỏi lớp. Buổi cũ vẫn giữ kết quả của trẻ. Temporary withdrawal, Finished: chờ xác nhận.== |
-| OQ-021 | ==Hai Nguyen== | ==Mỗi trạng thái ở BR-011 đổi khi nào? Trẻ thôi học ở centre hoặc lớp đóng thì trạng thái của trẻ trong lớp là gì?== | ==Chỉ có quy tắc cho Withdrawn (BR-012). Các trạng thái khác chờ xác nhận.== |
+| OQ | Người chốt | Câu hỏi | Bản nháp đang viết theo | Trả lời |
+|---|---|---|---|---|
+| OQ-005 | BBA | Xác nhận trẻ của centre khác không được học lớp Enrichment của centre này. | ==Giữ: chỉ nhận trẻ cùng centre, cùng brand, tới khi có xác nhận lại.== |  |
+| OQ-007 | ==Hai Nguyen== | ==Xác nhận ngày Public Holiday không có buổi và không tính phí. Lớp đã tạo rồi mới khai thêm Public Holiday thì buổi trùng ngày đó xử lý thế nào?== | ==Không có buổi, không tính phí. Trường hợp khai thêm sau khi tạo lớp: chưa có quy tắc.== |  |
+| OQ-008 | BBA | Trẻ chuyển sang Graduated thì đăng ký Enrichment kết thúc ngày nào? | Chưa có quy tắc. |  |
+| OQ-009 | Hai Nguyen | Xác nhận: lớp có trạng thái Active / Closed; không có Provider; chặn trùng theo tên lớp, centre và học kỳ; chỉ xóa lớp chưa sử dụng; không điểm danh trước ngày học. | Như BR-003, BR-006, VAL-003, VAL-011. |  |
+| OQ-010 | ==Hai Nguyen== | ==Người dùng nhập số buổi nhiều hơn số buổi của học kỳ: có cho xếp buổi sau ngày cuối học kỳ và tính phí các buổi đó không?== | ==Cảnh báo, cho lưu, có tính phí (BR-028, VAL-019).== |  |
+| OQ-011 | ==Hai Nguyen== | ==Có cho sửa số buổi gợi ý không? Khi giảm số buổi, lớp có kết thúc ngay sau buổi cuối mới không?== | ==Cho sửa; lớp kết thúc sau buổi cuối (BR-003, BR-028).== |  |
+| OQ-013 | ==Hai Nguyen== | ==Ngoài tính phí theo buổi, có thêm cách tính phí theo tháng không?== | ==Chỉ tính theo buổi (BR-004).== |  |
+| OQ-014 | BBA | ==Trial (học thử) và Make-up (học bù) có được tính là một buổi đã học không? Buổi Trial, Make-up có tính phí không?== | ==Có tính vào tổng số buổi đã học; học phí không đổi (BR-034, BR-035).== |  |
+| OQ-019 | ==Tài chính BBA== | ==Học phí tính theo mọi buổi đã xếp hay chỉ buổi trẻ có học? Gia đình đã đóng đủ thì các buổi trẻ không học có hoàn tiền không? Buổi trong thời gian trẻ tạm nghỉ tính thế nào?== | ==Tính theo buổi đã xếp, kể cả buổi vắng; chưa có hoàn tiền (BR-025).== |  |
+| OQ-020 | ==Hai Nguyen== | ==Trong năm trạng thái ở BR-011, trạng thái nào có trong danh sách điểm danh? Khi mở lại buổi cũ, trẻ nay đã Withdrawn có còn hiển thị không?== | ==Chắc chắn: Withdrawn không có trong các buổi sau ngày rút khỏi lớp. Buổi cũ vẫn giữ kết quả của trẻ. Temporary withdrawal, Finished: chờ xác nhận.== |  |
+| OQ-021 | ==Hai Nguyen== | ==Mỗi trạng thái ở BR-011 đổi khi nào? Trẻ thôi học ở centre hoặc lớp đóng thì trạng thái của trẻ trong lớp là gì?== | ==Chỉ có quy tắc cho Withdrawn (BR-012). Các trạng thái khác chờ xác nhận.== |  |
 
 # 8. Thuật ngữ
 

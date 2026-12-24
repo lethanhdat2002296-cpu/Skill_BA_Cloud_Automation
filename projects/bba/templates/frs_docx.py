@@ -12,6 +12,8 @@ Markdown đầu vào:
     bằng dòng trống thành 3 đoạn bìa (dự án / tính năng, mã tài liệu / phiên bản, người soạn).
   - "# " Heading 1, "## " Heading 2, "### " Heading 3, bảng Markdown, đoạn văn,
     ảnh ![](path). "==…==" thành highlight vàng, "**…**" thành in đậm.
+  - Format user chốt 24/12/2026: bước "1\\. …" thành danh sách đánh số thật của Word;
+    bảng FR / BR / Data thu hẹp cột mã; bảng Câu hỏi mở có cột "Trả lời".
 """
 import copy
 import re
@@ -20,8 +22,9 @@ from pathlib import Path
 
 import docx
 from docx.enum.text import WD_COLOR_INDEX
+from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from docx.shared import Inches
+from docx.shared import Inches, Twips
 
 TPL, SRC, OUT, FOOTER = sys.argv[1:5]
 d = docx.Document(TPL)
@@ -109,9 +112,69 @@ def widen(t, ncol):
                 tw.set(qn("w:w"), w)
 
 
+# Độ rộng cột (twips) theo ô đầu của bảng; tổng bằng bề ngang trang 8640.
+WIDTHS = {("FR ID", 2): [840, 7800], ("BR ID", 2): [840, 7800], ("ID", 2): [1050, 7590],
+          ("OQ", 5): [953, 1311, 3396, 1490, 1490]}
+
+
+def set_widths(t, ws):
+    for g, w in zip(t.find(qn("w:tblGrid")).findall(qn("w:gridCol")), ws):
+        g.set(qn("w:w"), str(w))
+    for tr in t.findall(qn("w:tr")):
+        for tc, w in zip(tr.findall(qn("w:tc")), ws):
+            pr = tc.get_or_add_tcPr()
+            pr.width = Twips(w)
+
+
+def new_el(tag, **attrs):
+    e = OxmlElement(tag)
+    for k, v in attrs.items():
+        e.set(qn("w:" + k), str(v))
+    return e
+
+
+NUMBERING = d.part.numbering_part.element
+ABS_ID = max([int(a.get(qn("w:abstractNumId"))) for a in NUMBERING.findall(qn("w:abstractNum"))], default=0) + 1
+_abs = new_el("w:abstractNum", abstractNumId=ABS_ID)
+_lvl = new_el("w:lvl", ilvl=0)
+for _e in (new_el("w:start", val=1), new_el("w:numFmt", val="decimal"), new_el("w:lvlText", val="%1."), new_el("w:lvlJc", val="left")):
+    _lvl.append(_e)
+_abs.append(_lvl)
+NUMBERING.insert(0, _abs)
+
+
+def new_list():
+    """Danh sách mới, đánh số lại từ 1."""
+    nid = max([int(n.get(qn("w:numId"))) for n in NUMBERING.findall(qn("w:num"))], default=0) + 1
+    num = new_el("w:num", numId=nid)
+    num.append(new_el("w:abstractNumId", val=ABS_ID))
+    ov = new_el("w:lvlOverride", ilvl=0)
+    ov.append(new_el("w:startOverride", val=1))
+    num.append(ov)
+    NUMBERING.append(num)
+    return nid
+
+
+def step(text, nid, last):
+    p = fill(copy.deepcopy(proto["normal"]), text)
+    pf = docx.text.paragraph.Paragraph(p, d._body).paragraph_format
+    pf.left_indent, pf.first_line_indent = Twips(720), Twips(-360)
+    if not last:
+        pf.space_after = Twips(0)
+    npr = p.pPr.get_or_add_numPr()
+    npr.get_or_add_ilvl().val = 0
+    npr.get_or_add_numId().val = nid
+    add(p)
+
+
+STEP = re.compile(r"^(\d+)\\?\. (.*)$")
+
+
 def table(rows):
     ncol = len(rows[0])
     src = next((t for k, t in tbl_special.items() if rows[0][0].startswith(k) and len(docx.table.Table(t, d._body).columns) == ncol), None)
+    if rows[0][0] == "OQ":
+        src = tbl_by_cols[4]  # giữ nền xanh khi có thêm cột "Trả lời"
     src = src if src is not None else tbl_by_cols.get(ncol, tbl_by_cols[min(tbl_by_cols, key=lambda c: abs(c - ncol))])
     t = copy.deepcopy(src)
     widen(t, ncol)
@@ -125,6 +188,9 @@ def table(rows):
         for ci, tc in enumerate(tcs):
             cell_text(tc, row[ci] if ci < len(row) else "")
         t.append(tr)
+    ws = WIDTHS.get((rows[0][0], ncol))
+    if ws:
+        set_widths(t, ws)
     add(t)
 
 
@@ -169,6 +235,11 @@ while i < len(lines):
             p = fill(copy.deepcopy(proto["normal"]), "")
             add(p)
             docx.text.paragraph.Paragraph(p, d._body).add_run().add_picture(str(img), width=Inches(6.0))
+    elif STEP.match(l):
+        num, text = STEP.match(l).groups()
+        if num == "1":
+            list_id = new_list()
+        step(text, list_id, not (i + 1 < len(lines) and STEP.match(lines[i + 1])))
     else:
         para("normal", l.replace("\\.", "."))
     i += 1
