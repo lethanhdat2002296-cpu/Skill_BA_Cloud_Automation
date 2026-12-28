@@ -18,7 +18,7 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 | 0.2 | 23/12/2026 | Business Analysis | Chuyển BBA-210 từ danh mục khóa sang quản lý lớp theo centre và học kỳ: lịch học, số buổi, học phí theo buổi, đóng lớp, lịch sử chung. BBA-207: đăng ký tại lớp, thêm nhập danh sách, giới hạn sĩ số, cảnh báo trẻ sắp rời centre, tổng số buổi đã học. BBA-208: thêm Trial, Make-up, điểm danh hàng loạt với bốn trạng thái. Bỏ: danh mục khóa dùng chung, Provider, Levels trên form, trạng thái Inactive, chọn khóa và khoản phí khi thêm trẻ, OQ-002. | Chờ xác nhận |
 | 0.3 | 24/12/2026 | Business Analysis | Cập nhật theo góp ý trên Doc và prototype. Public Holiday không có buổi; bắt buộc nhập học phí; HQ Enrichment team được điểm danh, giáo viên chỉ sửa điểm danh trong giờ học; nhập danh sách bỏ qua dòng lỗi và chặn dòng sai tên lớp; hôm nay tính theo giờ của centre. Bỏ: Programme, level, Next session, sửa khoản phí và số buổi mỗi tuần, cách tính theo học kỳ và theo gói, quy tắc tự đổi trạng thái đăng ký, hiển thị trong hồ sơ trẻ. | Chờ xác nhận |
 | 0.4 | 28/12/2026 | Business Analysis | Mô tả lại các màn theo giao diện mới. Lớp: chọn Centre và tự lấy Brand, thêm phòng học, ngày bắt đầu và ngày kết thúc, tùy chọn bỏ qua Public Holiday; buổi trùng ngày lễ tự dời sang ngày học kế tiếp. Phí: chọn cách tính phí và khoản phí của Fees & Payments (BBA-84), giá tự hiển thị. Đăng ký: gắn khoản phí của lớp. Điểm danh: hiển thị dị ứng của trẻ. Bỏ: ô Brand trên form, ô nhập học phí mỗi buổi, bảng Charges by child (chuyển sang BBA-209), OQ-010, OQ-013, OQ-019. | Chờ xác nhận |
-| ==0.5== | ==28/12/2026== | ==Business Analysis== | ==Người dùng tự nhập ngày bắt đầu, ngày kết thúc và số buổi; hệ thống xếp lịch theo các giá trị đã nhập. Thêm Level: mỗi lớp một level, giá lấy theo level của lớp, chỉ thêm trẻ cùng level. Không hiển thị ngày tra giá. Bỏ: điền sẵn ngày theo học kỳ, gợi ý số buổi, quy tắc mỗi trẻ giữ khoản phí riêng, Fee item trong chi tiết đăng ký của trẻ.== | ==Chờ xác nhận== |
+| ==0.5== | ==28/12/2026== | ==Business Analysis== | ==Người dùng tự nhập ngày bắt đầu, ngày kết thúc và số buổi; hệ thống xếp lịch theo các giá trị đã nhập. Thêm Level: mỗi lớp chọn một level hoặc All levels; giá lấy theo level; lớp một level chỉ nhận trẻ cùng level. Không hiển thị ngày tra giá. Bỏ: điền sẵn ngày theo học kỳ, gợi ý số buổi, quy tắc mỗi trẻ giữ khoản phí riêng, Fee item trong chi tiết đăng ký của trẻ.== | ==Chờ xác nhận== |
 
 # 2. Mục tiêu và bối cảnh
 
@@ -192,11 +192,11 @@ Là HQ Enrichment team, tôi muốn tạo và quản lý lớp Enrichment theo c
 | BR ID | Quy tắc |
 |---|---|
 | BR-004 | Học kỳ lấy từ năm học của centre; centre không có năm học riêng thì dùng năm học chung của brand. Form tạo không hiển thị học kỳ đã kết thúc. |
-| BR-005 | ==Mỗi lớp có đúng một level. Danh sách level được cấu hình, mặc định gồm 6 level: Infant Care, Playgroup, Pre-Nursery, Nursery, K1, K2. Form chỉ hiển thị các level mà centre đã chọn cung cấp.== |
+| BR-005 | ==Mỗi lớp chọn một level, hoặc chọn All levels khi lớp áp dụng cho mọi level. Danh sách level được cấu hình, mặc định gồm 6 level: Infant Care, Playgroup, Pre-Nursery, Nursery, K1, K2. Form chỉ hiển thị All levels và các level mà centre đã chọn cung cấp.== |
 | BR-006 | ==Người dùng nhập ngày bắt đầu, ngày kết thúc và số buổi. Ngày bắt đầu và ngày kết thúc nằm trong cùng học kỳ đã chọn. Hệ thống xếp lịch từ ngày bắt đầu, theo các thứ đã chọn, cho đủ số buổi đã nhập. Ví dụ: lớp học thứ Hai, bắt đầu 08/12, nhập 3 buổi thì học các ngày 14/12, 21/12, 28/12. Số buổi nhiều hơn số ngày học tới ngày kết thúc thì các buổi còn lại xếp tiếp sau ngày kết thúc. Mỗi ngày học có một buổi, các ngày học cùng một khung giờ.== |
 | BR-007 | ==Tùy chọn Exclude public holidays được bật sẵn. Buổi trùng Public Holiday của nước nơi có centre tự dời sang ngày học kế tiếp, kể cả khi vượt ngày kết thúc; số buổi không đổi. Ví dụ: lớp học thứ Hai, Tư, Sáu từ 31/08 tới 11/09, nhập 6 buổi, nghỉ lễ 02/09 thì vẫn có 6 buổi, buổi cuối là 14/09. Tắt tùy chọn thì lớp vẫn học vào ngày lễ.== |
 | BR-008 | Lớp có một cách tính phí: Per session, Per month, Per term hoặc Per package. Khoản phí tạo ở Fees & Payments (BBA-84); form lớp chỉ chọn khoản phí, không nhập số tiền. Danh sách chỉ có khoản phí đang Active, thuộc nhóm Enrichment, của centre đó hoặc dùng chung (Global), và có đơn vị khớp cách tính phí: Session, Month hoặc Term. Đổi cách tính phí hoặc centre mà khoản phí không còn khớp thì hệ thống xóa khoản phí đã chọn. |
-| BR-009 | ==Hệ thống hiển thị giá đang có hiệu lực của khoản phí, chưa gồm thuế, theo tiền tệ của nước. Giá lấy theo level của lớp. Có cả giá của centre và giá của brand thì dùng giá của centre. Màn hình không hiển thị ngày tra giá. Giá đặt riêng theo loại chương trình hoặc quốc tịch thì hiển thị “Varies by child”. Chưa có giá hiệu lực thì hiển thị “No effective price”.== |
+| BR-009 | ==Hệ thống hiển thị giá đang có hiệu lực của khoản phí, chưa gồm thuế, theo tiền tệ của nước. Giá lấy theo level của lớp; lớp All levels thì lấy theo level của từng trẻ. Có cả giá của centre và giá của brand thì dùng giá của centre. Màn hình không hiển thị ngày tra giá. Giá khác nhau giữa các trẻ, do lớp All levels có giá riêng theo level hoặc do giá đặt riêng theo loại chương trình, quốc tịch, thì hiển thị “Varies by child”. Chưa có giá hiệu lực thì hiển thị “No effective price”.== |
 | BR-010 | Lớp có trạng thái Active hoặc Closed. Lớp mới tạo là Active. Lớp tự chuyển Closed sau ngày của buổi học cuối cùng. |
 | BR-011 | ==Lớp đã có đăng ký hoặc điểm danh thì khóa Centre, Level, Term, Start date, Price model; HQ Enrichment team và HQ Admin vẫn sửa được các trường còn lại. Khi đổi thứ học, giờ học hoặc tùy chọn ngày lễ, lịch mới áp dụng từ ngày kế tiếp. Ví dụ: ngày 13/01 đổi từ thứ Ba sang thứ Năm thì các buổi thứ Ba đã qua giữ nguyên, từ 14/01 lớp học thứ Năm.== |
 | BR-012 | Đóng lớp có hiệu lực ngay; ngày đóng là ngày học cuối và không có buổi sau. Điểm danh đã ghi được giữ nguyên. Lớp Closed chỉ xem: không sửa lớp, không thêm, nhập, sửa, kết thúc đăng ký. |
@@ -238,7 +238,7 @@ Là HQ Enrichment team, tôi muốn tạo và quản lý lớp Enrichment theo c
 | Class name | Văn bản | Có | Trống | VAL-002; VAL-003 | Tối đa 150 ký tự; bỏ khoảng trắng ở hai đầu. |
 | Course type | Chọn | Có | Enrichment | VAL-002 | Hiện có một giá trị: Enrichment. |
 | Centre | Chọn, có tìm kiếm | Có | Trống | BR-011; VAL-002; VAL-004 | Chọn một centre; hệ thống tự lấy Brand, nước và tiền tệ theo centre. |
-| ==Level== | ==Chọn, có tìm kiếm== | ==Có== | ==Trống== | ==BR-005; BR-009; BR-011; VAL-002; VAL-004== | ==Chọn một trong các level ở BR-005. Chưa chọn Centre thì chưa có danh sách. Đổi Level thì hiển thị lại giá.== |
+| ==Level== | ==Chọn, có tìm kiếm== | ==Có== | ==Trống== | ==BR-005; BR-009; BR-011; VAL-002; VAL-004== | ==Chọn All levels hoặc một level ở BR-005. Chưa chọn Centre thì chưa có danh sách. Đổi Level thì hiển thị lại giá.== |
 | Trainer | Chọn, có tìm kiếm | Có | Trống | VAL-002; VAL-004 | Chọn một người trong danh sách giáo viên. |
 | Classroom | Văn bản, có gợi ý | Không | Trống | — | Tối đa 100 ký tự. Gõ tên phòng hoặc chọn từ các phòng đã dùng ở centre đó. |
 | Description | Văn bản nhiều dòng | Không | Trống | — | Mô tả lớp. |
@@ -280,8 +280,8 @@ Là HQ Enrichment team, tôi muốn tạo và quản lý lớp Enrichment theo c
 | AC-019 | Art Studio là Active, có 3 trẻ đang học và đã có điểm danh. | HQ Enrichment team chọn Close class và xác nhận ngày 26/02/2027. | Art Studio là Closed; không có buổi sau 26/02/2027; điểm danh đã ghi còn nguyên; không có Edit, Add child, Import. | FR-008; BR-012 |
 | AC-020 | Swimming chưa có đăng ký và chưa có điểm danh. | HQ Enrichment team chọn Delete và xác nhận. | Swimming không còn trong danh sách; lịch sử chung có dòng xóa. | FR-009; BR-013 |
 | AC-021 | Hôm nay là 23/12/2026. Centre có Term 4 · 2026 kết thúc 11/12/2026 và Term 1 · 2027. | HQ Enrichment team mở danh sách Term khi tạo lớp. | Không có Term 4 · 2026; có Term 1 · 2027. | BR-004 |
-| AC-022 | ==Khoản phí Music & movement ở Small Wonder Tampines có giá K1 là SGD 24, giá Nursery là SGD 22.== | ==HQ Enrichment team tạo lớp ở centre này, chọn khoản phí này với Level K1, sau đó đổi Level thành Nursery.== | ==Mỗi lần chỉ chọn được một level; Fee per session hiển thị SGD 24.00, sau đó SGD 22.00.== | ==BR-005; BR-009== |
-| AC-023 | ==Small Wonder Tampines chỉ cung cấp Nursery, K1, K2.== | ==HQ Enrichment team tạo lớp, chọn centre này và mở danh sách Level.== | ==Danh sách chỉ có Nursery, K1, K2; chọn được một level.== | BR-005 |
+| AC-022 | ==Khoản phí Music & movement ở Small Wonder Tampines có giá K1 là SGD 24, giá Nursery là SGD 22.== | ==HQ Enrichment team tạo lớp ở centre này, chọn khoản phí này với Level K1, sau đó đổi thành Nursery, rồi đổi thành All levels.== | ==Fee per session hiển thị SGD 24.00, sau đó SGD 22.00, cuối cùng là “Varies by child”.== | ==BR-005; BR-009== |
+| AC-023 | ==Small Wonder Tampines chỉ cung cấp Nursery, K1, K2.== | ==HQ Enrichment team tạo lớp, chọn centre này và mở danh sách Level.== | ==Danh sách có All levels, Nursery, K1, K2; chỉ chọn được một giá trị.== | BR-005 |
 | AC-024 | ==Form tạo Swimming như AC-010.== | HQ Enrichment team nhập Number of sessions 22, Save rồi mở lại lớp. | Hiển thị 2 buổi sau 12/03/2027: 15/03/2027, 17/03/2027; lớp được lưu với 22 buổi; End date vẫn là 12/03/2027; Overview có Last session 17/03/2027. | ==BR-006; VAL-013== |
 | AC-025 | Form ở AC-024 đang có Number of sessions 22, chưa lưu. | HQ Enrichment team chọn thêm thứ Sáu. | Number of sessions vẫn là 22; buổi cuối là 22/02/2027; không còn dòng buổi sau End date. | BR-006 |
 | AC-026 | Hôm nay là 24/08/2026. Học kỳ có Public Holiday duy nhất là 02/09/2026. | ==HQ Enrichment team tạo lớp học thứ Hai, thứ Tư, thứ Sáu, Start date 31/08/2026, End date 11/09/2026, nhập 6 buổi.== | ==Lớp có 6 buổi; buổi cuối là 14/09/2026; hiển thị ngày lễ được bỏ qua 02/09/2026; lưu được.== | BR-007; VAL-013 |
@@ -348,7 +348,7 @@ Là HQ Enrichment team, tôi muốn thêm trẻ vào lớp Enrichment và kết 
 |---|---|
 | BR-015 | Chỉ HQ Enrichment team và HQ Admin thêm, nhập, sửa, kết thúc đăng ký, tại tab Students của lớp. |
 | BR-016 | Chỉ thêm, nhập, sửa, kết thúc đăng ký khi lớp Active. Trẻ đã nghỉ lớp hoặc đã học xong lớp chỉ xem được, menu chỉ còn View. Thêm trẻ có hiệu lực ngay, không qua bước duyệt. |
-| BR-017 | ==Chỉ thêm được trẻ cùng brand, cùng centre với lớp và chưa rời centre. Trẻ phải cùng level với lớp.== |
+| BR-017 | ==Chỉ thêm được trẻ cùng brand, cùng centre với lớp và chưa rời centre. Lớp chọn một level thì trẻ phải cùng level với lớp. Lớp chọn All levels thì nhận trẻ ở mọi level.== |
 | BR-018 | Ngày bắt đầu nằm trong thời gian học của lớp và không sau ngày rời centre của trẻ. Ngày bắt đầu không cần trùng thứ học: lớp học thứ Ba, trẻ bắt đầu thứ Tư 06/01 thì buổi đầu tiên của trẻ là thứ Ba 12/01. |
 | BR-019 | Trẻ chưa bắt đầu, đang học hoặc tạm nghỉ đều giữ một chỗ. Số trẻ giữ chỗ không vượt sĩ số tối đa vào bất kỳ ngày nào. Ví dụ: lớp tối đa 12 có 10 trẻ đang học, 1 trẻ tạm nghỉ, 1 trẻ tuần sau bắt đầu thì lớp đã hết chỗ. |
 | BR-020 | Một trẻ học được nhiều lớp cùng lúc. Trẻ đã nghỉ một lớp vẫn thêm lại được vào lớp đó, với ngày bắt đầu sau ngày kết thúc cũ. Lần học trước giữ nguyên trong danh sách. |
@@ -423,24 +423,25 @@ Là HQ Enrichment team, tôi muốn thêm trẻ vào lớp Enrichment và kết 
 | AC-048 | Enrichment Trainer của lớp, rồi người dùng chỉ có quyền xem mở tab Students của một lớp Active. | Hai người dùng xem danh sách trẻ. | Cả hai không có Add child, Import, Edit, End enrolment. | BR-015 |
 | AC-049 | Ethan đã rút khỏi lớp Mandarin Explorers ngày 26/01/2027. Hôm nay là 27/01/2027. | HQ Enrichment team mở menu ⋯ ở dòng của Ethan. | Menu chỉ có View. | BR-016 |
 | AC-050 | ==Hana học K1 ở Small Wonder Bukit Timah; ở Small Wonder Tampines, Chloe học Nursery, Ethan học K1. Swimming là lớp K1 ở Small Wonder Tampines.== | HQ Enrichment team mở danh sách Child của lớp Swimming. | ==Có Ethan; không có Hana, không có Chloe.== | BR-017 |
-| AC-051 | Noah đã thôi học ở centre. | HQ Enrichment team tìm Noah trong Add child. | Không có Noah trong danh sách chọn. | BR-017 |
-| AC-052 | Sophia có ngày rời centre 31/01/2027. Hôm nay là 04/01/2027. | HQ Enrichment team thêm Sophia vào Mandarin Explorers với Start date 02/02/2027; sau đó đổi thành 05/01/2027. | Khi chọn Sophia, hiển thị cảnh báo ở VAL-022; Start date 02/02/2027 không lưu, hiển thị “Ngày bắt đầu không được sau ngày học cuối của trẻ ở centre.”; Start date 05/01/2027 lưu được. | BR-018; VAL-019; VAL-022 |
-| AC-053 | Mandarin Explorers có buổi cuối ngày 09/03/2027. | HQ Enrichment team thêm Amira với Start date 10/03/2027. | Không lưu; hiển thị “Chọn ngày trong thời gian học của lớp.” | BR-018; VAL-019 |
-| AC-054 | Mandarin Explorers học thứ Ba. Hôm nay là 04/01/2027. | HQ Enrichment team thêm Zara với Start date thứ Tư 06/01/2027. | Lưu được; buổi đầu tiên có Zara là 12/01/2027. | BR-018 |
-| AC-055 | Swimming có Capacity 3, có Ethan và Noah đang học, Rayyan tuần sau bắt đầu. | HQ Enrichment team thêm Amira, Start date sau ngày bắt đầu của Rayyan. | Không lưu; hiển thị “Lớp không còn chỗ trong khoảng ngày này.” | BR-019; VAL-021 |
-| AC-056 | Ethan đang học Mandarin Explorers. | HQ Enrichment team thêm Ethan vào lớp Speech & Drama. | Tab Students của cả hai lớp đều có Ethan. | BR-020 |
-| AC-057 | Ethan đã rời lớp Mandarin Explorers ngày 26/01/2027. | HQ Enrichment team thêm Ethan vào lại lớp này, Start date 02/03/2027. | Ethan có thêm một dòng mới; dòng cũ giữ End date 26/01/2027. | BR-020 |
-| AC-058 | Lớp chỉ còn 1 chỗ. File có 2 trẻ đủ điều kiện. | HQ Enrichment team tải file lên và chọn Import. | Dòng thứ hai báo “Lớp không còn chỗ trong khoảng ngày này.”; chỉ trẻ ở dòng thứ nhất được thêm. | BR-021; VAL-023 |
-| AC-059 | File có một dòng hợp lệ của Sophia, trẻ có ngày rời centre 31/01/2027. | HQ Enrichment team tải file lên và chọn Import. | Dòng có cảnh báo ở VAL-022; nhập được. | BR-021; VAL-022 |
-| AC-060 | Form Add child đã chọn trẻ; form End enrolment của Ethan đang mở. | HQ Enrichment team để trống Start date ở form thứ nhất, End date ở form thứ hai và chọn Save, Confirm. | Cả hai không lưu; “Trường này là bắt buộc.” hiển thị dưới trường trống. | VAL-016 |
-| AC-061 | Khoản phí của lớp đã bị Finance chuyển sang Inactive. | HQ Enrichment team thêm một trẻ vào lớp. | Không lưu; hiển thị “Chọn một khoản phí đang hoạt động cho lớp trước khi thêm trẻ.” | VAL-017 |
-| AC-062 | ==Lớp K1 ở Small Wonder Tampines. Hana học K1 ở Small Wonder Bukit Timah; Chloe học Nursery ở Small Wonder Tampines.== | ==HQ Enrichment team nhập danh sách có Hana và Chloe vào lớp này.== | ==Dòng của Hana và dòng của Chloe báo “Kiểm tra centre, brand và level của trẻ.” và không được nhập.== | VAL-018; VAL-023 |
-| AC-063 | Mandarin Explorers học thứ Ba. Sophia có ngày rời centre 31/01/2027. | HQ Enrichment team thêm Sophia với Start date thứ Tư 27/01/2027. | Không lưu; hiển thị “Không có buổi học nào trong khoảng ngày này.” | VAL-019 |
-| AC-064 | Ethan có đăng ký trong lớp Mandarin Explorers, End date 26/01/2027. | HQ Enrichment team nhập danh sách có Ethan với Start date 2027-01-26. | Dòng của Ethan báo “Trẻ đã có trong lớp này.” và không được nhập. | VAL-020 |
-| AC-065 | File có dòng 1 mã trẻ không tồn tại, dòng 2 thiếu Class name, dòng 3 có Start date 05/01/2027. | HQ Enrichment team tải file lên. | Ba dòng lần lượt báo “Không tìm thấy mã trẻ.”, “Thiếu tên lớp.”, “Dùng định dạng YYYY-MM-DD.”; hiển thị “Không có dòng hợp lệ để nhập.”; nút Import tắt. | VAL-023; VAL-024 |
-| AC-066 | File có hai dòng cùng một mã trẻ hợp lệ. | HQ Enrichment team tải file lên và chọn Import. | Dòng thứ hai báo “Mã trẻ bị lặp.”; trẻ được thêm một lần theo dòng thứ nhất. | VAL-023 |
-| AC-067 | Form Import đang mở. | HQ Enrichment team tải lên một file PDF. | Không có dòng nào được đọc; hiển thị “Không đọc được file. Dùng file CSV, TXT hoặc XLSX.” | VAL-024 |
-| AC-068 | Đăng ký của Ethan bắt đầu 05/01/2027. | HQ Enrichment team kết thúc đăng ký với End date 04/01/2027. | Không lưu; hiển thị “Ngày kết thúc không được trước ngày bắt đầu.” | VAL-025 |
+| AC-051 | ==Art club là lớp All levels ở Small Wonder Tampines. Chloe học Nursery, Ethan học K1 ở centre này.== | ==HQ Enrichment team thêm Chloe, sau đó nhập danh sách có Ethan.== | ==Cả hai trẻ được thêm vào lớp.== | BR-017 |
+| AC-052 | Noah đã thôi học ở centre. | HQ Enrichment team tìm Noah trong Add child. | Không có Noah trong danh sách chọn. | BR-017 |
+| AC-053 | Sophia có ngày rời centre 31/01/2027. Hôm nay là 04/01/2027. | HQ Enrichment team thêm Sophia vào Mandarin Explorers với Start date 02/02/2027; sau đó đổi thành 05/01/2027. | Khi chọn Sophia, hiển thị cảnh báo ở VAL-022; Start date 02/02/2027 không lưu, hiển thị “Ngày bắt đầu không được sau ngày học cuối của trẻ ở centre.”; Start date 05/01/2027 lưu được. | BR-018; VAL-019; VAL-022 |
+| AC-054 | Mandarin Explorers có buổi cuối ngày 09/03/2027. | HQ Enrichment team thêm Amira với Start date 10/03/2027. | Không lưu; hiển thị “Chọn ngày trong thời gian học của lớp.” | BR-018; VAL-019 |
+| AC-055 | Mandarin Explorers học thứ Ba. Hôm nay là 04/01/2027. | HQ Enrichment team thêm Zara với Start date thứ Tư 06/01/2027. | Lưu được; buổi đầu tiên có Zara là 12/01/2027. | BR-018 |
+| AC-056 | Swimming có Capacity 3, có Ethan và Noah đang học, Rayyan tuần sau bắt đầu. | HQ Enrichment team thêm Amira, Start date sau ngày bắt đầu của Rayyan. | Không lưu; hiển thị “Lớp không còn chỗ trong khoảng ngày này.” | BR-019; VAL-021 |
+| AC-057 | Ethan đang học Mandarin Explorers. | HQ Enrichment team thêm Ethan vào lớp Speech & Drama. | Tab Students của cả hai lớp đều có Ethan. | BR-020 |
+| AC-058 | Ethan đã rời lớp Mandarin Explorers ngày 26/01/2027. | HQ Enrichment team thêm Ethan vào lại lớp này, Start date 02/03/2027. | Ethan có thêm một dòng mới; dòng cũ giữ End date 26/01/2027. | BR-020 |
+| AC-059 | Lớp chỉ còn 1 chỗ. File có 2 trẻ đủ điều kiện. | HQ Enrichment team tải file lên và chọn Import. | Dòng thứ hai báo “Lớp không còn chỗ trong khoảng ngày này.”; chỉ trẻ ở dòng thứ nhất được thêm. | BR-021; VAL-023 |
+| AC-060 | File có một dòng hợp lệ của Sophia, trẻ có ngày rời centre 31/01/2027. | HQ Enrichment team tải file lên và chọn Import. | Dòng có cảnh báo ở VAL-022; nhập được. | BR-021; VAL-022 |
+| AC-061 | Form Add child đã chọn trẻ; form End enrolment của Ethan đang mở. | HQ Enrichment team để trống Start date ở form thứ nhất, End date ở form thứ hai và chọn Save, Confirm. | Cả hai không lưu; “Trường này là bắt buộc.” hiển thị dưới trường trống. | VAL-016 |
+| AC-062 | Khoản phí của lớp đã bị Finance chuyển sang Inactive. | HQ Enrichment team thêm một trẻ vào lớp. | Không lưu; hiển thị “Chọn một khoản phí đang hoạt động cho lớp trước khi thêm trẻ.” | VAL-017 |
+| AC-063 | ==Lớp K1 ở Small Wonder Tampines. Hana học K1 ở Small Wonder Bukit Timah; Chloe học Nursery ở Small Wonder Tampines.== | ==HQ Enrichment team nhập danh sách có Hana và Chloe vào lớp này.== | ==Dòng của Hana và dòng của Chloe báo “Kiểm tra centre, brand và level của trẻ.” và không được nhập.== | VAL-018; VAL-023 |
+| AC-064 | Mandarin Explorers học thứ Ba. Sophia có ngày rời centre 31/01/2027. | HQ Enrichment team thêm Sophia với Start date thứ Tư 27/01/2027. | Không lưu; hiển thị “Không có buổi học nào trong khoảng ngày này.” | VAL-019 |
+| AC-065 | Ethan có đăng ký trong lớp Mandarin Explorers, End date 26/01/2027. | HQ Enrichment team nhập danh sách có Ethan với Start date 2027-01-26. | Dòng của Ethan báo “Trẻ đã có trong lớp này.” và không được nhập. | VAL-020 |
+| AC-066 | File có dòng 1 mã trẻ không tồn tại, dòng 2 thiếu Class name, dòng 3 có Start date 05/01/2027. | HQ Enrichment team tải file lên. | Ba dòng lần lượt báo “Không tìm thấy mã trẻ.”, “Thiếu tên lớp.”, “Dùng định dạng YYYY-MM-DD.”; hiển thị “Không có dòng hợp lệ để nhập.”; nút Import tắt. | VAL-023; VAL-024 |
+| AC-067 | File có hai dòng cùng một mã trẻ hợp lệ. | HQ Enrichment team tải file lên và chọn Import. | Dòng thứ hai báo “Mã trẻ bị lặp.”; trẻ được thêm một lần theo dòng thứ nhất. | VAL-023 |
+| AC-068 | Form Import đang mở. | HQ Enrichment team tải lên một file PDF. | Không có dòng nào được đọc; hiển thị “Không đọc được file. Dùng file CSV, TXT hoặc XLSX.” | VAL-024 |
+| AC-069 | Đăng ký của Ethan bắt đầu 05/01/2027. | HQ Enrichment team kết thúc đăng ký với End date 04/01/2027. | Không lưu; hiển thị “Ngày kết thúc không được trước ngày bắt đầu.” | VAL-025 |
 
 ## 6.4 BBA-208: US-004 - Điểm danh Enrichment theo buổi
 
@@ -541,25 +542,25 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-069 | Lớp Mandarin Explorers học thứ Ba 15:30–16:15. Hôm nay là 13/01/2027. | Mei Ling Chua mở tab Attendance, tháng 01/2027. | Session có 4 buổi: 05/01, 12/01, 19/01, 26/01/2027, giờ 15:30–16:15; buổi 12/01/2027 được chọn sẵn. | FR-016; BR-025; DATA-005 |
-| AC-070 | Ethan học lớp Mandarin Explorers và có dị ứng sữa trong hồ sơ. | Mei Ling Chua mở một buổi có Ethan và form điểm danh của buổi đó. | Dưới tên Ethan hiển thị dị ứng sữa ở cả hai nơi. | FR-016; FR-017 |
-| AC-071 | Buổi 12/01/2027 có 4 trẻ, chưa điểm danh. | Mei Ling Chua chọn Mark all as Present, đổi Noah thành Absent và Save. | Buổi là Taken; 3 trẻ Present, Noah Absent; tổng số buổi đã học của 3 trẻ tăng 1, của Noah không đổi; buổi 05/01/2027 không đổi; lịch sử có người điểm danh và thời điểm. | FR-017; FR-018; FR-020; FR-021; BR-027; DATA-004 |
-| AC-072 | Buổi 12/01/2027 học 15:30–16:15, đã lưu, Noah là Absent. Thời điểm hiện tại là 16:00 cùng ngày. | Mei Ling Chua đổi Noah thành Present, nhập lý do “Ghi nhầm” và Save. | Noah là Present; lịch sử có người sửa, thời điểm, Absent → Present, “Ghi nhầm”. | FR-019; FR-020; BR-029; DATA-004 |
-| AC-073 | Buổi 12/01/2027 học 15:30–16:15, đã lưu điểm danh. Thời điểm hiện tại là 16:16 cùng ngày. | Mei Ling Chua, rồi HQ Enrichment team mở buổi này. | Mei Ling Chua không có Edit attendance; HQ Enrichment team có Edit attendance và sửa được. | FR-019; BR-024 |
-| AC-074 | Amira có 4 buổi đã lưu trong lớp: Present, Trial, Make-up, Absent. | Mở tab Students và tab Attendance. | Tổng số buổi đã học của Amira là 3 ở cả hai tab. | FR-021; BR-031 |
-| AC-075 | Ethan rút khỏi Mandarin Explorers, End date 26/01/2027. | Mở buổi 26/01/2027 và buổi 02/02/2027. | Buổi 26/01/2027 có Ethan; buổi 02/02/2027 không có Ethan. | BR-023; BR-026 |
-| AC-076 | Mandarin Explorers có buổi 12/01/2027 đã qua, chưa điểm danh. | HQ Enrichment team, HQ Admin, rồi người dùng chỉ có quyền xem mở buổi này. | HQ Enrichment team và HQ Admin có Take attendance; người dùng chỉ có quyền xem thì không. | BR-024 |
-| AC-077 | Buổi 12/01/2027 học 15:30–16:15, chưa điểm danh. Thời điểm hiện tại là 17:00 cùng ngày. | Mei Ling Chua chọn Take attendance, điểm danh đủ trẻ và Save, sau đó mở lại buổi. | Điểm danh được lưu, buổi là Taken; Mei Ling Chua không có Edit attendance. | BR-024 |
-| AC-078 | Swimming học thứ Hai và thứ Tư, bật Exclude public holidays; End date 12/03/2027; ngày 08/02/2027 là Public Holiday khi tạo lớp. | Người dùng mở tab Attendance, tháng 02/2027, sau đó tháng 03/2027. | Tháng 02/2027 không có buổi 08/02/2027; tháng 03/2027 có buổi 15/03/2027. | BR-025 |
-| AC-079 | Lớp học thứ Năm, buổi 24/12/2026 có 3 trẻ. Ngày 30/12/2026 lớp thêm 1 trẻ có Start date 31/12/2026. | Mở buổi 31/12/2026, sau đó mở lại buổi 24/12/2026. | Buổi 31/12/2026 có 4 trẻ; buổi 24/12/2026 có 3 trẻ. | BR-026 |
-| AC-080 | Buổi 12/01/2027 đã lưu, Amira là Make-up, tổng số buổi đã học là 3. | HQ Admin đổi Amira thành Absent, nhập lý do và Save. | Tổng số buổi đã học là 2; lịch học của lớp không đổi; không có buổi cần bù được tạo. | BR-028; BR-031 |
-| AC-081 | Ethan có mặt ở centre ngày 12/01/2027 và Absent ở buổi Mandarin Explorers cùng ngày. | Xem điểm danh của centre ngày 12/01/2027. | Ethan có mặt; dữ liệu điểm danh của centre không đổi. | BR-030 |
-| AC-082 | Swimming bắt đầu từ 04/01/2027. | Người dùng chọn tháng 12/2026. | Hiển thị “Không có buổi học trong tháng này.”; không có Take attendance. | VAL-026 |
-| AC-083 | Mandarin Explorers có buổi 05/01/2027; mọi trẻ của lớp bắt đầu từ 12/01/2027. | Mei Ling Chua chọn buổi 05/01/2027. | Hiển thị “Không có trẻ trong buổi này.”; không có Take attendance. | VAL-026 |
-| AC-084 | Hôm nay là 13/01/2027. | Mei Ling Chua, rồi HQ Admin chọn buổi 19/01/2027. | Cả hai không điểm danh được; hiển thị “Chưa tới ngày học của buổi này.” | VAL-027 |
-| AC-085 | Buổi 19/01/2027 có 4 trẻ; hôm nay là 19/01/2027. | Mei Ling Chua điểm danh 3 trẻ rồi chọn Save. | Không lưu; hiển thị “Còn 1 trẻ chưa điểm danh.” | VAL-028 |
-| AC-086 | Buổi 12/01/2027 đã lưu, đang trong giờ học. | Mei Ling Chua đổi Noah thành Present, để trống lý do và Save. | Không lưu; hiển thị “Nhập lý do sửa điểm danh.” | VAL-029 |
-| AC-087 | Mei Ling Chua mở form Edit attendance lúc 16:10 của buổi học 15:30–16:15. | Mei Ling Chua chọn Save lúc 16:16. | Không lưu; hiển thị “Đã hết giờ học. Liên hệ HQ để sửa điểm danh.” | VAL-030 |
+| AC-070 | Lớp Mandarin Explorers học thứ Ba 15:30–16:15. Hôm nay là 13/01/2027. | Mei Ling Chua mở tab Attendance, tháng 01/2027. | Session có 4 buổi: 05/01, 12/01, 19/01, 26/01/2027, giờ 15:30–16:15; buổi 12/01/2027 được chọn sẵn. | FR-016; BR-025; DATA-005 |
+| AC-071 | Ethan học lớp Mandarin Explorers và có dị ứng sữa trong hồ sơ. | Mei Ling Chua mở một buổi có Ethan và form điểm danh của buổi đó. | Dưới tên Ethan hiển thị dị ứng sữa ở cả hai nơi. | FR-016; FR-017 |
+| AC-072 | Buổi 12/01/2027 có 4 trẻ, chưa điểm danh. | Mei Ling Chua chọn Mark all as Present, đổi Noah thành Absent và Save. | Buổi là Taken; 3 trẻ Present, Noah Absent; tổng số buổi đã học của 3 trẻ tăng 1, của Noah không đổi; buổi 05/01/2027 không đổi; lịch sử có người điểm danh và thời điểm. | FR-017; FR-018; FR-020; FR-021; BR-027; DATA-004 |
+| AC-073 | Buổi 12/01/2027 học 15:30–16:15, đã lưu, Noah là Absent. Thời điểm hiện tại là 16:00 cùng ngày. | Mei Ling Chua đổi Noah thành Present, nhập lý do “Ghi nhầm” và Save. | Noah là Present; lịch sử có người sửa, thời điểm, Absent → Present, “Ghi nhầm”. | FR-019; FR-020; BR-029; DATA-004 |
+| AC-074 | Buổi 12/01/2027 học 15:30–16:15, đã lưu điểm danh. Thời điểm hiện tại là 16:16 cùng ngày. | Mei Ling Chua, rồi HQ Enrichment team mở buổi này. | Mei Ling Chua không có Edit attendance; HQ Enrichment team có Edit attendance và sửa được. | FR-019; BR-024 |
+| AC-075 | Amira có 4 buổi đã lưu trong lớp: Present, Trial, Make-up, Absent. | Mở tab Students và tab Attendance. | Tổng số buổi đã học của Amira là 3 ở cả hai tab. | FR-021; BR-031 |
+| AC-076 | Ethan rút khỏi Mandarin Explorers, End date 26/01/2027. | Mở buổi 26/01/2027 và buổi 02/02/2027. | Buổi 26/01/2027 có Ethan; buổi 02/02/2027 không có Ethan. | BR-023; BR-026 |
+| AC-077 | Mandarin Explorers có buổi 12/01/2027 đã qua, chưa điểm danh. | HQ Enrichment team, HQ Admin, rồi người dùng chỉ có quyền xem mở buổi này. | HQ Enrichment team và HQ Admin có Take attendance; người dùng chỉ có quyền xem thì không. | BR-024 |
+| AC-078 | Buổi 12/01/2027 học 15:30–16:15, chưa điểm danh. Thời điểm hiện tại là 17:00 cùng ngày. | Mei Ling Chua chọn Take attendance, điểm danh đủ trẻ và Save, sau đó mở lại buổi. | Điểm danh được lưu, buổi là Taken; Mei Ling Chua không có Edit attendance. | BR-024 |
+| AC-079 | Swimming học thứ Hai và thứ Tư, bật Exclude public holidays; End date 12/03/2027; ngày 08/02/2027 là Public Holiday khi tạo lớp. | Người dùng mở tab Attendance, tháng 02/2027, sau đó tháng 03/2027. | Tháng 02/2027 không có buổi 08/02/2027; tháng 03/2027 có buổi 15/03/2027. | BR-025 |
+| AC-080 | Lớp học thứ Năm, buổi 24/12/2026 có 3 trẻ. Ngày 30/12/2026 lớp thêm 1 trẻ có Start date 31/12/2026. | Mở buổi 31/12/2026, sau đó mở lại buổi 24/12/2026. | Buổi 31/12/2026 có 4 trẻ; buổi 24/12/2026 có 3 trẻ. | BR-026 |
+| AC-081 | Buổi 12/01/2027 đã lưu, Amira là Make-up, tổng số buổi đã học là 3. | HQ Admin đổi Amira thành Absent, nhập lý do và Save. | Tổng số buổi đã học là 2; lịch học của lớp không đổi; không có buổi cần bù được tạo. | BR-028; BR-031 |
+| AC-082 | Ethan có mặt ở centre ngày 12/01/2027 và Absent ở buổi Mandarin Explorers cùng ngày. | Xem điểm danh của centre ngày 12/01/2027. | Ethan có mặt; dữ liệu điểm danh của centre không đổi. | BR-030 |
+| AC-083 | Swimming bắt đầu từ 04/01/2027. | Người dùng chọn tháng 12/2026. | Hiển thị “Không có buổi học trong tháng này.”; không có Take attendance. | VAL-026 |
+| AC-084 | Mandarin Explorers có buổi 05/01/2027; mọi trẻ của lớp bắt đầu từ 12/01/2027. | Mei Ling Chua chọn buổi 05/01/2027. | Hiển thị “Không có trẻ trong buổi này.”; không có Take attendance. | VAL-026 |
+| AC-085 | Hôm nay là 13/01/2027. | Mei Ling Chua, rồi HQ Admin chọn buổi 19/01/2027. | Cả hai không điểm danh được; hiển thị “Chưa tới ngày học của buổi này.” | VAL-027 |
+| AC-086 | Buổi 19/01/2027 có 4 trẻ; hôm nay là 19/01/2027. | Mei Ling Chua điểm danh 3 trẻ rồi chọn Save. | Không lưu; hiển thị “Còn 1 trẻ chưa điểm danh.” | VAL-028 |
+| AC-087 | Buổi 12/01/2027 đã lưu, đang trong giờ học. | Mei Ling Chua đổi Noah thành Present, để trống lý do và Save. | Không lưu; hiển thị “Nhập lý do sửa điểm danh.” | VAL-029 |
+| AC-088 | Mei Ling Chua mở form Edit attendance lúc 16:10 của buổi học 15:30–16:15. | Mei Ling Chua chọn Save lúc 16:16. | Không lưu; hiển thị “Đã hết giờ học. Liên hệ HQ để sửa điểm danh.” | VAL-030 |
 
 # 7. Câu hỏi mở
 
@@ -576,14 +577,14 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 | OQ-022 | BBA | Sửa Start date hoặc End date của trẻ làm mất buổi trẻ đã được điểm danh: chặn hay cho lưu? | Chưa có quy tắc. |  |
 | OQ-024 | ==Tài chính BBA== | ==Khoản phí gắn theo lớp hay chọn riêng cho từng trẻ? Nếu theo lớp, đổi khoản phí khi lớp đã có trẻ thì áp dụng từ khi nào?== | ==Khoản phí gắn theo lớp (BR-008); chưa có quy tắc về ngày áp dụng khi đổi.== |  |
 | OQ-025 | Tài chính BBA | Cách tính phí Per package dùng đơn vị nào của khoản phí? Danh sách đơn vị ở BBA-84 chưa có Package. | Có lựa chọn Per package; chưa có đơn vị khớp. |  |
-| OQ-026 | ==Tài chính BBA== | ==Cùng một khoản phí vừa có giá riêng cho level của lớp, vừa có giá không ghi level: dùng giá nào?== | ==Chưa có quy tắc.== |  |
-| OQ-027 | ==BBA== | ==Trẻ lên level khi đang học thì có tiếp tục học lớp cũ không?== | ==Chưa có quy tắc.== |  |
+| OQ-026 | ==Tài chính BBA== | ==Cùng một khoản phí vừa có giá riêng cho level, vừa có giá không ghi level: dùng giá nào?== | ==Chưa có quy tắc.== |  |
+| OQ-027 | ==BBA== | ==Trẻ đang học lớp chọn một level mà lên level khác thì có tiếp tục học lớp đó không?== | ==Chưa có quy tắc.== |  |
 
 # 8. Thuật ngữ
 
 | Thuật ngữ | Định nghĩa trong FRS này |
 |---|---|
-| Lớp Enrichment (Course / Class) | ==Lớp ngoại khóa của một centre trong một học kỳ, một level, có thứ học, giờ học, trainer, phòng học, sĩ số và khoản phí. Trên màn hình, danh sách lớp nằm ở tab Courses.== |
+| Lớp Enrichment (Course / Class) | ==Lớp ngoại khóa của một centre trong một học kỳ, cho một level hoặc mọi level, có thứ học, giờ học, trainer, phòng học, sĩ số và khoản phí. Trên màn hình, danh sách lớp nằm ở tab Courses.== |
 | Đăng ký (Enrolment) | Việc một trẻ học một lớp Enrichment từ ngày bắt đầu tới ngày kết thúc. |
 | Buổi (Session) | Một lần học của lớp vào một ngày cụ thể. |
 | Thời gian học của lớp | Từ ngày bắt đầu của lớp tới ngày của buổi cuối đã lưu. |
