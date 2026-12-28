@@ -6,7 +6,7 @@ Tính năng: Quản lý lớp Enrichment; đăng ký trẻ vào lớp; điểm d
 
 Mã tài liệu: FRS-S7_BBA-210_BBA-207_BBA-208
 
-==Phiên bản: 0.9     Trạng thái: Chờ xác nhận     Ngày: 28/12/2026==
+==Phiên bản: 0.9.1     Trạng thái: Chờ xác nhận     Ngày: 28/12/2026==
 
 Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nhận: BBA
 
@@ -22,7 +22,8 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 | 0.6 | 28/12/2026 | Business Analysis | Thêm: không cho hai lớp dùng cùng phòng học trùng ngày và giờ, kèm gợi ý ngày bắt đầu còn trống; cột Classroom và Sessions ở danh sách lớp; khóa Fee item khi lớp đã có đăng ký hoặc điểm danh. Sửa: chỉ còn hai cách tính phí Per session và Per month; điểm danh là căn cứ tính phí của lớp Per session. Bỏ: Per term, Per package, OQ-024, OQ-025. | Chờ xác nhận |
 | 0.7 | 28/12/2026 | Business Analysis | Đối chiếu với prototype. Thêm: lịch sử chung giữ đủ các dòng của lớp đã xóa; trẻ đang tạm nghỉ không có trong danh sách của buổi; điểm danh các buổi đã qua của lớp đã đóng. Sửa: khoản phí chọn theo nhóm Enrichment, không giới hạn đơn vị; lớp đã có đăng ký hoặc điểm danh thì giữ khoản phí, kể cả khi khoản phí bị ngừng. Bỏ: cách tính phí (Price model). | Chờ xác nhận |
 | 0.8 | 28/12/2026 | Business Analysis | Viết lại theo prototype mới nhất. Điểm danh dùng cùng kết quả với điểm danh ở centre: Not Marked, Present, Absent, On leave; trẻ có đơn nghỉ đã duyệt tự là On leave; chỉ Present tính vào tổng số buổi đã học. Danh sách của buổi có cả trẻ đang tạm nghỉ, thêm cột Status của trẻ. Thêm: buổi trở về Not taken khi có trẻ được thêm muộn; thông báo khi Save mà không có thay đổi; xóa Level khi đổi Centre. Bỏ: Trial, Make-up. | Chờ xác nhận |
-| ==0.9== | ==28/12/2026== | ==Business Analysis== | ==Điểm danh lưu được cho từng trẻ, không cần đủ cả buổi. Hết giờ học, giáo viên chỉ điểm danh được trẻ còn thiếu, mỗi trẻ một lần; trẻ đã điểm danh bị khóa. HQ sửa được mọi lúc và phải nhập lý do. Trẻ đang tạm nghỉ vẫn hiển thị nhưng không bắt buộc điểm danh. Thêm: số trẻ đã điểm danh của buổi. Bỏ: chặn lưu khi còn trẻ chưa điểm danh; lý do khi bổ sung trẻ chưa điểm danh.== | ==Chờ xác nhận== |
+| 0.9 | 28/12/2026 | Business Analysis | Điểm danh lưu được cho từng trẻ, không cần đủ cả buổi. Hết giờ học, giáo viên chỉ điểm danh được trẻ còn thiếu, mỗi trẻ một lần; trẻ đã điểm danh bị khóa. HQ sửa được mọi lúc và phải nhập lý do. Trẻ đang tạm nghỉ vẫn hiển thị nhưng không bắt buộc điểm danh. Thêm: số trẻ đã điểm danh của buổi. Bỏ: chặn lưu khi còn trẻ chưa điểm danh; lý do khi bổ sung trẻ chưa điểm danh. | Chờ xác nhận |
+| ==0.9.1== | ==28/12/2026== | ==Business Analysis== | ==Viết gọn quy tắc kết quả điểm danh (BR-028). Bỏ: nhãn Taken / Not taken và số trẻ đã điểm danh của buổi.== | ==Chờ xác nhận== |
 
 # 2. Mục tiêu và bối cảnh
 
@@ -40,7 +41,7 @@ HQ Enrichment team quản lý lớp Enrichment của từng centre theo học k�
 |---|---|---|
 | HQ Enrichment team | Mọi lớp Enrichment. | Xem, tạo, sửa, đóng, xóa lớp; thêm, nhập, sửa, kết thúc đăng ký của trẻ; điểm danh và sửa điểm danh. |
 | HQ Admin | Mọi lớp Enrichment. | Mọi quyền của HQ Enrichment team. |
-| Enrichment Trainer | Lớp Enrichment được giao. | ==Xem lớp và đăng ký; điểm danh lớp mình; sửa điểm danh trong giờ học; sau giờ học điểm danh các trẻ còn thiếu.== |
+| Enrichment Trainer | Lớp Enrichment được giao. | Xem lớp và đăng ký; điểm danh lớp mình; sửa điểm danh trong giờ học; sau giờ học điểm danh các trẻ còn thiếu. |
 | Người dùng chỉ có quyền xem | Mọi lớp Enrichment. | Xem lớp, đăng ký, điểm danh, lịch sử. |
 | Hệ thống | Mọi lớp và đăng ký Enrichment. | Xếp lịch học, đóng lớp sau buổi cuối, tính tổng số buổi đã học, ghi lịch sử. |
 
@@ -471,7 +472,7 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 | FR ID | Functional Requirement |
 |---|---|
 | FR-017 | Chọn buổi của lớp theo tháng và xem danh sách trẻ của buổi. |
-| FR-018 | ==Điểm danh Present, Absent hoặc On leave cho từng trẻ của buổi; lưu được khi còn trẻ chưa điểm danh.== |
+| FR-018 | Điểm danh Present, Absent hoặc On leave cho từng trẻ của buổi; lưu được khi còn trẻ chưa điểm danh. |
 | FR-019 | Điểm danh hàng loạt cả buổi với một kết quả Present, Absent hoặc On leave (Mark all as). |
 | FR-020 | Tự điền On leave cho trẻ có đơn nghỉ đã duyệt vào ngày của buổi. |
 | FR-021 | Sửa điểm danh đã lưu. |
@@ -486,18 +487,18 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 
 ### Functional Flow - Alternative
 
-1\. ==Enrichment Trainer chỉ chọn kết quả cho một hoặc vài trẻ rồi chọn Save. Các trẻ còn lại vẫn là Not Marked (FR-018, BR-028).==
+1\. Enrichment Trainer chỉ chọn kết quả cho một hoặc vài trẻ rồi chọn Save. Các trẻ còn lại vẫn là Not Marked (FR-018, BR-028).
 2\. Trẻ có đơn nghỉ đã duyệt vẫn tới học. Enrichment Trainer đổi On leave thành Present (FR-018, BR-029).
 3\. Trong giờ học, Enrichment Trainer chọn Edit attendance ở buổi đã điểm danh, sửa, nhập lý do rồi chọn Save (FR-021, BR-031).
 4\. Sau giờ học, HQ Enrichment team hoặc HQ Admin sửa điểm danh theo cùng các bước (FR-021, BR-025).
-5\. ==Hết giờ học mà còn trẻ chưa điểm danh, hoặc có trẻ được thêm muộn. Enrichment Trainer điểm danh các trẻ đó; trẻ đã điểm danh chỉ xem (FR-018, BR-025, BR-028).==
+5\. Hết giờ học mà còn trẻ chưa điểm danh, hoặc có trẻ được thêm muộn. Enrichment Trainer điểm danh các trẻ đó; trẻ đã điểm danh chỉ xem (FR-018, BR-025, BR-028).
 6\. Enrichment Trainer chọn Cancel. Điểm danh giữ nguyên (FR-018, FR-021).
 
 ### Functional Flow - Exceptions
 
-1\. ==Người dùng chọn Save khi chưa điểm danh trẻ nào. Hệ thống không lưu và báo lỗi (VAL-030).==
+1\. Người dùng chọn Save khi chưa điểm danh trẻ nào. Hệ thống không lưu và báo lỗi (VAL-030).
 2\. Thiếu lý do khi sửa điểm danh. Hệ thống không lưu và báo lỗi (VAL-031).
-3\. ==Người dùng đổi kết quả đã lưu về Not Marked. Hệ thống không lưu và báo lỗi (VAL-032).==
+3\. Người dùng đổi kết quả đã lưu về Not Marked. Hệ thống không lưu và báo lỗi (VAL-032).
 4\. Buổi chưa tới ngày học. Hệ thống không cho điểm danh (VAL-029).
 5\. Enrichment Trainer sửa điểm danh sau giờ học. Hệ thống không lưu và báo lỗi (VAL-033).
 6\. Tháng không có buổi hoặc buổi không có trẻ. Hệ thống hiển thị thông báo, không có thao tác điểm danh (VAL-028).
@@ -507,13 +508,13 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-025 | ==Enrichment Trainer điểm danh lớp từ đầu ngày học. Trong giờ học, Enrichment Trainer điểm danh và sửa được mọi trẻ. Hết giờ học, Enrichment Trainer chỉ điểm danh được các trẻ chưa có kết quả, mỗi trẻ một lần; trẻ đã có kết quả thì chỉ xem. Ví dụ: buổi có 4 trẻ, trong giờ đã điểm danh 2 trẻ; hết giờ thì giáo viên chỉ điểm danh được 2 trẻ còn lại. HQ Enrichment team và HQ Admin điểm danh, sửa điểm danh của mọi lớp, kể cả sau giờ học. Người dùng chỉ có quyền xem không điểm danh.== |
+| BR-025 | Enrichment Trainer điểm danh lớp từ đầu ngày học. Trong giờ học, Enrichment Trainer điểm danh và sửa được mọi trẻ. Hết giờ học, Enrichment Trainer chỉ điểm danh được các trẻ chưa có kết quả, mỗi trẻ một lần; trẻ đã có kết quả thì chỉ xem. Ví dụ: buổi có 4 trẻ, trong giờ đã điểm danh 2 trẻ; hết giờ thì giáo viên chỉ điểm danh được 2 trẻ còn lại. HQ Enrichment team và HQ Admin điểm danh, sửa điểm danh của mọi lớp, kể cả sau giờ học. Người dùng chỉ có quyền xem không điểm danh. |
 | BR-026 | Buổi của lớp lấy theo lịch đã lưu của lớp ở BR-006, BR-007, BR-012, BR-013. Lớp bật Exclude public holidays không có buổi vào ngày lễ; buổi được dời hiển thị ở ngày mới. |
-| BR-027 | ==Danh sách điểm danh của một buổi gồm các trẻ có trong lớp vào ngày của buổi đó, theo ngày bắt đầu của từng trẻ. Ví dụ: buổi 24/12 lớp có 3 trẻ; ngày 30/12 thêm 1 trẻ bắt đầu học 31/12 thì buổi 31/12 có 4 trẻ, mở lại buổi 24/12 vẫn là 3 trẻ. Trẻ đang tạm nghỉ ở centre vẫn có trong danh sách, với Status là Temporary withdrawal, nhưng không bắt buộc điểm danh. Trẻ Withdrawn không có trong các buổi sau ngày rút khỏi lớp. Status là trạng thái của trẻ trong lớp vào ngày của buổi, theo BR-023.== |
-| BR-028 | ==Mỗi trẻ trong buổi có một kết quả điểm danh: Not Marked, Present, Absent hoặc On leave, cùng tên với điểm danh ở centre. Not Marked là chưa điểm danh. Nhãn Taken hoặc Not taken của buổi nằm cạnh ô chọn Session ở tab Attendance: đã lưu đủ kết quả của mọi trẻ là Taken, còn thiếu là Not taken; trẻ đang tạm nghỉ không tính vào điều kiện này. Khi mới điểm danh một phần, cạnh nhãn có số trẻ đã điểm danh trên số trẻ phải điểm danh, ví dụ 2 / 4. Thêm trẻ vào lớp với ngày bắt đầu trước một buổi đã điểm danh thì buổi đó trở về Not taken, kết quả đã lưu của các trẻ khác giữ nguyên.== |
-| BR-029 | ==Present là trẻ có mặt; Absent là trẻ vắng; On leave là trẻ nghỉ có phép. Trẻ có đơn nghỉ đã duyệt vào ngày của buổi thì hệ thống tự điền On leave; người điểm danh đổi được sang kết quả khác trước khi lưu. Chọn Save thì On leave tự điền được lưu cùng các trẻ khác. Đơn nghỉ được duyệt sau khi đã lưu điểm danh thì kết quả đã lưu giữ nguyên.== |
-| BR-030 | ==Mark all as đặt một kết quả cho mọi trẻ của buổi, trừ: trẻ có đơn nghỉ đã duyệt là On leave; trẻ đang tạm nghỉ giữ nguyên; trẻ bị khóa theo BR-025 giữ nguyên. Ví dụ: buổi có 9 trẻ, 2 trẻ có đơn nghỉ, 1 trẻ tạm nghỉ; chọn Present thì 6 trẻ là Present, 2 trẻ là On leave, trẻ tạm nghỉ vẫn là Not Marked.== |
-| BR-031 | ==Sửa kết quả đã lưu của một trẻ phải có lý do, kể cả khi HQ Enrichment team hoặc HQ Admin sửa. Điểm danh lần đầu cho trẻ chưa có kết quả thì không cần lý do. Kết quả đã lưu không đổi về Not Marked được.== |
+| BR-027 | Danh sách điểm danh của một buổi gồm các trẻ có trong lớp vào ngày của buổi đó, theo ngày bắt đầu của từng trẻ. Ví dụ: buổi 24/12 lớp có 3 trẻ; ngày 30/12 thêm 1 trẻ bắt đầu học 31/12 thì buổi 31/12 có 4 trẻ, mở lại buổi 24/12 vẫn là 3 trẻ. Trẻ đang tạm nghỉ ở centre vẫn có trong danh sách, với Status là Temporary withdrawal, nhưng không bắt buộc điểm danh. Trẻ Withdrawn không có trong các buổi sau ngày rút khỏi lớp. Status là trạng thái của trẻ trong lớp vào ngày của buổi, theo BR-023. |
+| BR-028 | ==Mỗi trẻ trong buổi có một kết quả điểm danh: Not Marked (chưa điểm danh), Present, Absent hoặc On leave. Trẻ chưa được chọn kết quả vẫn là Not Marked. Trẻ được thêm muộn vào buổi đã điểm danh là Not Marked; kết quả của các trẻ khác giữ nguyên.== |
+| BR-029 | Present là trẻ có mặt; Absent là trẻ vắng; On leave là trẻ nghỉ có phép. Trẻ có đơn nghỉ đã duyệt vào ngày của buổi thì hệ thống tự điền On leave; người điểm danh đổi được sang kết quả khác trước khi lưu. Chọn Save thì On leave tự điền được lưu cùng các trẻ khác. Đơn nghỉ được duyệt sau khi đã lưu điểm danh thì kết quả đã lưu giữ nguyên. |
+| BR-030 | Mark all as đặt một kết quả cho mọi trẻ của buổi, trừ: trẻ có đơn nghỉ đã duyệt là On leave; trẻ đang tạm nghỉ giữ nguyên; trẻ bị khóa theo BR-025 giữ nguyên. Ví dụ: buổi có 9 trẻ, 2 trẻ có đơn nghỉ, 1 trẻ tạm nghỉ; chọn Present thì 6 trẻ là Present, 2 trẻ là On leave, trẻ tạm nghỉ vẫn là Not Marked. |
+| BR-031 | Sửa kết quả đã lưu của một trẻ phải có lý do, kể cả khi HQ Enrichment team hoặc HQ Admin sửa. Điểm danh lần đầu cho trẻ chưa có kết quả thì không cần lý do. Kết quả đã lưu không đổi về Not Marked được. |
 | BR-032 | Điểm danh Enrichment lưu trong luồng Enrichment riêng, không tính vào điểm danh của centre. |
 | BR-033 | Tổng số buổi đã học của trẻ = số buổi đã lưu có kết quả Present của trẻ trong lớp, tính tới hôm nay. Absent, On leave và Not Marked không được tính. Tổng không phụ thuộc tháng đang xem, giống nhau ở tab Students và tab Attendance. Sửa kết quả thì tổng tính lại theo giá trị mới. |
 
@@ -523,10 +524,10 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 |---|---|---|
 | VAL-028 | Tháng đang chọn không có buổi; buổi đang chọn không có trẻ. | Không có thao tác điểm danh. Hiển thị: “Không có buổi học trong tháng này.” hoặc “Không có trẻ trong buổi này.” |
 | VAL-029 | Buổi có ngày học sau hôm nay. | Không mở điểm danh. Hiển thị: “Chưa tới ngày học của buổi này.” |
-| VAL-030 | ==Save khi chưa điểm danh trẻ nào và buổi chưa có kết quả nào được lưu.== | ==Không lưu. Hiển thị: “Điểm danh ít nhất một trẻ.”== |
-| VAL-031 | ==Sửa kết quả đã lưu nhưng chưa nhập lý do.== | Không lưu. Hiển thị: “Nhập lý do sửa điểm danh.” |
-| VAL-032 | ==Đổi kết quả đã lưu của một trẻ về Not Marked.== | ==Không lưu. Hiển thị dưới trẻ đó: “Chọn một giá trị trong danh sách.”== |
-| VAL-033 | ==Enrichment Trainer lưu thay đổi của kết quả đã lưu sau giờ kết thúc buổi học.== | Không lưu. Hiển thị: “Đã hết giờ học. Liên hệ HQ để sửa điểm danh.” |
+| VAL-030 | Save khi chưa điểm danh trẻ nào và buổi chưa có kết quả nào được lưu. | Không lưu. Hiển thị: “Điểm danh ít nhất một trẻ.” |
+| VAL-031 | Sửa kết quả đã lưu nhưng chưa nhập lý do. | Không lưu. Hiển thị: “Nhập lý do sửa điểm danh.” |
+| VAL-032 | Đổi kết quả đã lưu của một trẻ về Not Marked. | Không lưu. Hiển thị dưới trẻ đó: “Chọn một giá trị trong danh sách.” |
+| VAL-033 | Enrichment Trainer lưu thay đổi của kết quả đã lưu sau giờ kết thúc buổi học. | Không lưu. Hiển thị: “Đã hết giờ học. Liên hệ HQ để sửa điểm danh.” |
 
 ### UI References
 
@@ -542,15 +543,14 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 | **Tab Attendance** |  |  |  |  |  |
 | Month | Chọn tháng | — | Tháng hiện tại | FR-017; VAL-028 | Lọc danh sách buổi. |
 | Session | Chọn | — | Buổi gần nhất không sau hôm nay trong tháng; không có thì buổi đầu tháng | FR-017; BR-026 | Ngày và khung giờ của buổi. |
-| Trạng thái buổi | Nhãn | — | Not taken | BR-028 | ==Not taken hoặc Taken, nằm cạnh ô Session. Khi mới điểm danh một phần thì có thêm số trẻ đã điểm danh, ví dụ 2 / 4.== |
 | Bảng trẻ của buổi | Bảng | — | Tên trẻ A–Z | FR-020; BR-027; BR-028; BR-033 | Cột: Child name (kèm dị ứng của trẻ, chữ đỏ), Main class, Status, Sessions attended in class, Attendance. Trẻ chưa có kết quả thì Attendance là Not Marked, hoặc On leave khi có đơn nghỉ đã duyệt. |
-| Take attendance / Edit attendance | Nút | — | Theo quyền, ngày học và trạng thái buổi | BR-025; VAL-029 | Mở form điểm danh của buổi. Take attendance hiện khi buổi Not taken, Edit attendance hiện khi buổi Taken. Edit attendance ẩn với Enrichment Trainer sau giờ học. |
+| Take attendance / Edit attendance | Nút | — | ==Theo quyền, ngày học và kết quả của các trẻ== | BR-025; VAL-029 | ==Mở form điểm danh của buổi. Take attendance hiện khi còn trẻ chưa điểm danh, không tính trẻ đang tạm nghỉ. Edit attendance hiện khi đã điểm danh đủ. Edit attendance ẩn với Enrichment Trainer sau giờ học.== |
 | **Form Session register** |  |  |  |  |  |
 | Class / Session | Text | — | Buổi đang chọn | FR-018 | Tên lớp; ngày và khung giờ. Chỉ đọc. |
 | Students | Bảng | — | Tên trẻ A–Z | FR-018 | Số trẻ của buổi; Child name (kèm dị ứng), Main class, Status, Attendance. |
-| Attendance | Chọn một | — | ==Kết quả đã lưu; Not Marked; On leave khi có đơn nghỉ đã duyệt== | ==BR-025; BR-028; BR-029; VAL-030; VAL-032== | ==Not Marked, Present, Absent, On leave. Chọn cho từng trẻ; trẻ để Not Marked thì điểm danh sau. Chỉ đọc với Enrichment Trainer khi đã hết giờ học và trẻ đã có kết quả.== |
+| Attendance | Chọn một | — | Kết quả đã lưu; Not Marked; On leave khi có đơn nghỉ đã duyệt | BR-025; BR-028; BR-029; VAL-030; VAL-032 | Not Marked, Present, Absent, On leave. Chọn cho từng trẻ; trẻ để Not Marked thì điểm danh sau. Chỉ đọc với Enrichment Trainer khi đã hết giờ học và trẻ đã có kết quả. |
 | Mark all as | Chọn một | — | Trống | FR-019; BR-030 | Present, Absent, On leave. Đặt một kết quả theo BR-030; đổi lại được từng trẻ trước khi lưu. |
-| Reason for change | Văn bản nhiều dòng | ==Có khi sửa kết quả đã lưu== | Trống | BR-031; VAL-031 | ==Lý do sửa điểm danh. Hiện khi buổi có kết quả đã lưu mà người dùng sửa được.== |
+| Reason for change | Văn bản nhiều dòng | Có khi sửa kết quả đã lưu | Trống | BR-031; VAL-031 | Lý do sửa điểm danh. Hiện khi buổi có kết quả đã lưu mà người dùng sửa được. |
 | Cancel / Save | Nút | — | — | FR-018; FR-021 | Cancel không lưu; Save lưu điểm danh. |
 | History | Danh sách | — | Mới nhất trước | FR-022 | Ở tab History của lớp: người điểm danh, người sửa, thời điểm, giá trị cũ, giá trị mới, lý do. |
 
@@ -567,20 +567,20 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 |---|---|---|---|---|
 | AC-077 | Lớp Mandarin Explorers học thứ Ba 15:30–16:15. Hôm nay là 13/01/2027. | Mei Ling Chua mở tab Attendance, tháng 01/2027. | Session có 4 buổi: 05/01, 12/01, 19/01, 26/01/2027, giờ 15:30–16:15; buổi 12/01/2027 được chọn sẵn. | FR-017; BR-026; DATA-005 |
 | AC-078 | Ethan học lớp Mandarin Explorers và có dị ứng sữa trong hồ sơ. | Mei Ling Chua mở một buổi có Ethan và form điểm danh của buổi đó. | Dưới tên Ethan hiển thị dị ứng sữa ở cả hai nơi. | FR-017; FR-018 |
-| AC-079 | Buổi 12/01/2027 có 4 trẻ, chưa điểm danh. | Mei Ling Chua chọn Mark all as Present, đổi Noah thành Absent và Save. | Buổi là Taken; 3 trẻ Present, Noah Absent; tổng số buổi đã học của 3 trẻ tăng 1, của Noah không đổi; buổi 05/01/2027 không đổi; lịch sử có người điểm danh và thời điểm. | FR-018; FR-019; FR-022; FR-023; BR-028; DATA-004 |
-| AC-080 | ==Buổi 19/01/2027 học 15:30–16:15, có 4 trẻ, chưa điểm danh. Thời điểm hiện tại là 15:40 cùng ngày.== | ==Mei Ling Chua chỉ chọn Ethan là Present rồi Save.== | ==Ethan là Present, tổng số buổi đã học của Ethan tăng 1; 3 trẻ còn lại là Not Marked; buổi là Not taken, 1 / 4 và vẫn có Take attendance.== | ==FR-018; BR-028== |
-| AC-081 | Buổi 19/01/2027 có 4 trẻ, chưa điểm danh; Grace có đơn nghỉ đã duyệt ngày 19/01/2027. | Mei Ling Chua mở buổi, chọn Take attendance, chọn Mark all as Present rồi Save. | Trước khi điểm danh, Grace là On leave, 3 trẻ còn lại là Not Marked, buổi là Not taken. Sau khi lưu, 3 trẻ là Present, Grace là On leave, buổi là Taken; tổng số buổi đã học của Grace không đổi. | FR-019; FR-020; BR-028; BR-029; BR-030; BR-033 |
+| AC-079 | Buổi 12/01/2027 có 4 trẻ, chưa điểm danh. | Mei Ling Chua chọn Mark all as Present, đổi Noah thành Absent và Save. | ==3 trẻ là Present, Noah là Absent; không còn Take attendance; tổng số buổi đã học của 3 trẻ tăng 1, của Noah không đổi; buổi 05/01/2027 không đổi; lịch sử có người điểm danh và thời điểm.== | FR-018; FR-019; FR-022; FR-023; BR-028; DATA-004 |
+| AC-080 | Buổi 19/01/2027 học 15:30–16:15, có 4 trẻ, chưa điểm danh. Thời điểm hiện tại là 15:40 cùng ngày. | Mei Ling Chua chỉ chọn Ethan là Present rồi Save. | ==Ethan là Present, tổng số buổi đã học của Ethan tăng 1; 3 trẻ còn lại là Not Marked; vẫn có Take attendance.== | FR-018; BR-028 |
+| AC-081 | Buổi 19/01/2027 có 4 trẻ, chưa điểm danh; Grace có đơn nghỉ đã duyệt ngày 19/01/2027. | Mei Ling Chua mở buổi, chọn Take attendance, chọn Mark all as Present rồi Save. | ==Trước khi điểm danh, Grace là On leave, 3 trẻ còn lại là Not Marked. Sau khi lưu, 3 trẻ là Present, Grace là On leave; tổng số buổi đã học của Grace không đổi.== | FR-019; FR-020; BR-028; BR-029; BR-030; BR-033 |
 | AC-082 | Buổi 12/01/2027 học 15:30–16:15, đã lưu, Noah là Absent. Thời điểm hiện tại là 16:00 cùng ngày. | Mei Ling Chua đổi Noah thành Present, nhập lý do “Ghi nhầm” và Save. | Noah là Present; lịch sử có người sửa, thời điểm, Absent → Present, “Ghi nhầm”. | FR-021; FR-022; BR-031; DATA-004 |
 | AC-083 | Buổi 12/01/2027 học 15:30–16:15, đã lưu điểm danh. Thời điểm hiện tại là 16:16 cùng ngày. | Mei Ling Chua, rồi HQ Enrichment team mở buổi này. | Mei Ling Chua không có Edit attendance; HQ Enrichment team có Edit attendance và sửa được. | FR-021; BR-025 |
 | AC-084 | Amira có 4 buổi đã lưu trong lớp: Present, Present, Absent, On leave. | Mở tab Students và tab Attendance. | Tổng số buổi đã học của Amira là 2 ở cả hai tab. | FR-023; BR-033 |
-| AC-085 | Art Studio đã đóng ngày 26/02/2027, còn buổi 19/02/2027 chưa điểm danh. Hôm nay là 01/03/2027. | Enrichment Trainer của lớp điểm danh đủ trẻ và Save, sau đó mở lại buổi; HQ Admin mở cùng buổi. | Điểm danh được lưu, buổi là Taken; Enrichment Trainer không có Edit attendance; HQ Admin có Edit attendance và sửa được. | BR-013; BR-025 |
-| AC-086 | ==Mandarin Explorers học thứ Ba, buổi 19/01/2027 có 4 trẻ. Rayyan tạm nghỉ ở centre từ 18/01/2027 tới 24/01/2027. Hôm nay là 19/01/2027.== | ==Mei Ling Chua mở buổi 19/01/2027, chọn Mark all as Present và Save; sau đó mở buổi 26/01/2027.== | ==Buổi 19/01/2027 có Rayyan với Status là Temporary withdrawal, Attendance là Not Marked; 3 trẻ còn lại là Present; buổi là Taken. Buổi 26/01/2027 có Rayyan với Status là Inprocess.== | ==BR-023; BR-027; BR-028; BR-030== |
+| AC-085 | Art Studio đã đóng ngày 26/02/2027, còn buổi 19/02/2027 chưa điểm danh. Hôm nay là 01/03/2027. | Enrichment Trainer của lớp điểm danh đủ trẻ và Save, sau đó mở lại buổi; HQ Admin mở cùng buổi. | ==Điểm danh được lưu; Enrichment Trainer không có Edit attendance; HQ Admin có Edit attendance và sửa được.== | BR-013; BR-025 |
+| AC-086 | Mandarin Explorers học thứ Ba, buổi 19/01/2027 có 4 trẻ. Rayyan tạm nghỉ ở centre từ 18/01/2027 tới 24/01/2027. Hôm nay là 19/01/2027. | Mei Ling Chua mở buổi 19/01/2027, chọn Mark all as Present và Save; sau đó mở buổi 26/01/2027. | ==Buổi 19/01/2027 có Rayyan với Status là Temporary withdrawal, Attendance là Not Marked; 3 trẻ còn lại là Present; không còn Take attendance. Buổi 26/01/2027 có Rayyan với Status là Inprocess.== | BR-023; BR-027; BR-028; BR-030 |
 | AC-087 | Ethan rút khỏi Mandarin Explorers, End date 26/01/2027. | Mở buổi 26/01/2027 và buổi 02/02/2027. | Buổi 26/01/2027 có Ethan; buổi 02/02/2027 không có Ethan. | BR-024; BR-027 |
 | AC-088 | Mandarin Explorers có buổi 12/01/2027 đã qua, chưa điểm danh. | HQ Enrichment team, HQ Admin, rồi người dùng chỉ có quyền xem mở buổi này. | HQ Enrichment team và HQ Admin có Take attendance; người dùng chỉ có quyền xem thì không. | BR-025 |
-| AC-089 | Buổi 12/01/2027 học 15:30–16:15, chưa điểm danh. Thời điểm hiện tại là 17:00 cùng ngày. | Mei Ling Chua chọn Take attendance, điểm danh đủ trẻ và Save, sau đó mở lại buổi. | Điểm danh được lưu, buổi là Taken; Mei Ling Chua không có Edit attendance. | BR-025 |
-| AC-090 | ==Buổi 12/01/2027 học 15:30–16:15, có 4 trẻ; trong giờ học Mei Ling Chua đã lưu Ethan là Present, Noah là Absent. Thời điểm hiện tại là 17:00 cùng ngày.== | ==Mei Ling Chua chọn Take attendance, chọn Mark all as Present và Save, sau đó mở lại buổi.== | ==Ethan và Noah chỉ đọc và giữ kết quả cũ; 2 trẻ còn lại là Present; buổi là Taken; Mei Ling Chua không có Edit attendance.== | ==BR-025; BR-030== |
-| AC-091 | ==Như AC-090, trước khi Mei Ling Chua điểm danh bổ sung.== | ==HQ Enrichment team mở buổi, đổi Noah thành Present, chọn kết quả cho 2 trẻ còn lại, để trống lý do và Save; sau đó nhập lý do và Save.== | ==Lần đầu không lưu, hiển thị “Nhập lý do sửa điểm danh.” Lần sau lưu được; lịch sử có Absent → Present của Noah, lý do, người sửa và thời điểm.== | ==BR-025; BR-031; VAL-031== |
-| AC-092 | ==Buổi 12/01/2027 học 15:30–16:15, đã lưu, 3 trẻ là Present. Ngày 13/01/2027, HQ Enrichment team thêm Zara vào lớp với Start date 12/01/2027.== | ==Mei Ling Chua mở buổi 12/01/2027, chọn Take attendance, chọn Zara là Present và Save.== | ==Trước khi lưu: buổi là Not taken, 3 / 4; Zara là Not Marked và chọn được; 3 trẻ kia là Present và chỉ đọc; không có ô Reason for change. Sau khi lưu: Zara là Present, buổi là Taken.== | ==BR-025; BR-028; BR-031== |
+| AC-089 | Buổi 12/01/2027 học 15:30–16:15, chưa điểm danh. Thời điểm hiện tại là 17:00 cùng ngày. | Mei Ling Chua chọn Take attendance, điểm danh đủ trẻ và Save, sau đó mở lại buổi. | ==Điểm danh được lưu; Mei Ling Chua không có Edit attendance.== | BR-025 |
+| AC-090 | Buổi 12/01/2027 học 15:30–16:15, có 4 trẻ; trong giờ học Mei Ling Chua đã lưu Ethan là Present, Noah là Absent. Thời điểm hiện tại là 17:00 cùng ngày. | Mei Ling Chua chọn Take attendance, chọn Mark all as Present và Save, sau đó mở lại buổi. | ==Ethan và Noah chỉ đọc và giữ kết quả cũ; 2 trẻ còn lại là Present; Mei Ling Chua không có Edit attendance.== | BR-025; BR-030 |
+| AC-091 | Như AC-090, trước khi Mei Ling Chua điểm danh bổ sung. | HQ Enrichment team mở buổi, đổi Noah thành Present, chọn kết quả cho 2 trẻ còn lại, để trống lý do và Save; sau đó nhập lý do và Save. | Lần đầu không lưu, hiển thị “Nhập lý do sửa điểm danh.” Lần sau lưu được; lịch sử có Absent → Present của Noah, lý do, người sửa và thời điểm. | BR-025; BR-031; VAL-031 |
+| AC-092 | Buổi 12/01/2027 học 15:30–16:15, đã lưu, 3 trẻ là Present. Ngày 13/01/2027, HQ Enrichment team thêm Zara vào lớp với Start date 12/01/2027. | Mei Ling Chua mở buổi 12/01/2027, chọn Take attendance, chọn Zara là Present và Save. | ==Trước khi lưu: Zara là Not Marked và chọn được; 3 trẻ kia là Present và chỉ đọc; không có ô Reason for change. Sau khi lưu: Zara là Present; Mei Ling Chua không có Edit attendance.== | BR-025; BR-028; BR-031 |
 | AC-093 | Swimming học thứ Hai và thứ Tư, bật Exclude public holidays; End date 12/03/2027; ngày 08/02/2027 là Public Holiday khi tạo lớp. | Người dùng mở tab Attendance, tháng 02/2027, sau đó tháng 03/2027. | Tháng 02/2027 không có buổi 08/02/2027; tháng 03/2027 có buổi 15/03/2027. | BR-026 |
 | AC-094 | Lớp học thứ Năm, buổi 24/12/2026 có 3 trẻ. Ngày 30/12/2026 lớp thêm 1 trẻ có Start date 31/12/2026. | Mở buổi 31/12/2026, sau đó mở lại buổi 24/12/2026. | Buổi 31/12/2026 có 4 trẻ; buổi 24/12/2026 có 3 trẻ. | BR-027 |
 | AC-095 | Như AC-081; Grace vẫn tới học ngày 19/01/2027. | Mei Ling Chua đổi Grace từ On leave thành Present, điểm danh các trẻ còn lại và Save. | Grace là Present; tổng số buổi đã học của Grace tăng 1. | BR-029; BR-033 |
@@ -590,10 +590,10 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 | AC-099 | Swimming bắt đầu từ 04/01/2027. | Người dùng chọn tháng 12/2026. | Hiển thị “Không có buổi học trong tháng này.”; không có Take attendance. | VAL-028 |
 | AC-100 | Mandarin Explorers có buổi 05/01/2027; mọi trẻ của lớp bắt đầu từ 12/01/2027. | Mei Ling Chua chọn buổi 05/01/2027. | Hiển thị “Không có trẻ trong buổi này.”; không có Take attendance. | VAL-028 |
 | AC-101 | Hôm nay là 13/01/2027. | Mei Ling Chua, rồi HQ Admin chọn buổi 19/01/2027. | Cả hai không điểm danh được; hiển thị “Chưa tới ngày học của buổi này.” | VAL-029 |
-| AC-102 | ==Buổi 19/01/2027 chưa có kết quả nào được lưu, không trẻ nào có đơn nghỉ.== | ==Mei Ling Chua chọn Take attendance, không chọn trẻ nào và Save.== | ==Không lưu; hiển thị “Điểm danh ít nhất một trẻ.”== | VAL-030 |
+| AC-102 | Buổi 19/01/2027 chưa có kết quả nào được lưu, không trẻ nào có đơn nghỉ. | Mei Ling Chua chọn Take attendance, không chọn trẻ nào và Save. | Không lưu; hiển thị “Điểm danh ít nhất một trẻ.” | VAL-030 |
 | AC-103 | Buổi 12/01/2027 đã lưu, đang trong giờ học. | Mei Ling Chua đổi Noah thành Present, để trống lý do và Save. | Không lưu; hiển thị “Nhập lý do sửa điểm danh.” | VAL-031 |
-| AC-104 | ==Buổi 12/01/2027 đã lưu, Noah là Absent, đang trong giờ học.== | ==Mei Ling Chua đổi Noah về Not Marked, nhập lý do và Save.== | ==Không lưu; hiển thị “Chọn một giá trị trong danh sách.” dưới Noah.== | VAL-032 |
-| AC-105 | ==Mei Ling Chua mở form Edit attendance lúc 16:10 của buổi học 15:30–16:15, đổi Noah từ Absent thành Present.== | Mei Ling Chua chọn Save lúc 16:16. | Không lưu; hiển thị “Đã hết giờ học. Liên hệ HQ để sửa điểm danh.” | VAL-033 |
+| AC-104 | Buổi 12/01/2027 đã lưu, Noah là Absent, đang trong giờ học. | Mei Ling Chua đổi Noah về Not Marked, nhập lý do và Save. | Không lưu; hiển thị “Chọn một giá trị trong danh sách.” dưới Noah. | VAL-032 |
+| AC-105 | Mei Ling Chua mở form Edit attendance lúc 16:10 của buổi học 15:30–16:15, đổi Noah từ Absent thành Present. | Mei Ling Chua chọn Save lúc 16:16. | Không lưu; hiển thị “Đã hết giờ học. Liên hệ HQ để sửa điểm danh.” | VAL-033 |
 
 # 7. Thuật ngữ
 
@@ -607,5 +607,4 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 | Khoản phí (Fee item) | Khoản thu do Finance tạo ở Fees & Payments, có mã, nhóm, đơn vị và giá theo ngày hiệu lực. |
 | Main class | Lớp chính của trẻ ở centre. |
 | Not Marked / Present / Absent / On leave | Chưa điểm danh / có mặt / vắng / nghỉ có phép theo đơn nghỉ đã duyệt. |
-| Taken / Not taken | ==Buổi đã lưu đủ kết quả của mọi trẻ, không tính trẻ đang tạm nghỉ / buổi còn trẻ chưa có kết quả.== |
 | Luồng Enrichment | Dữ liệu điểm danh Enrichment, tách khỏi điểm danh của centre. |
