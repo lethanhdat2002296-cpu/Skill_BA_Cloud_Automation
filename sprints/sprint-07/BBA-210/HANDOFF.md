@@ -10,7 +10,7 @@ v0.5 VI: 4 US · 21 FR · 31 BR · 30 VAL · 5 DATA · 88 AC · 13 OQ, check_fsd
 ## Việc tiếp theo
 1. User đồng ý → thay v0.3 trên Drive bằng v0.5 (kiểm tra comment mới trước).
 2. Các chỗ prototype còn khác tài liệu: chờ user sửa prototype hoặc đổi quyết định.
-3. BBA-209: user đã sửa Word trên Drive 23/12 → kéo về trước. Viết lại theo màn Billing trong từng lớp (prototype sprint7/class-billing.js): 4 cách tính phí, tính theo phần kỳ, tạm nghỉ không tính phí.
+3. BBA-210 cần thêm từ prototype 28/12 (chưa vào v0.5): chặn trùng phòng học, khóa khoản phí khi lớp đã dùng (bỏ OQ-024).
 4. User duyệt → dịch EN.
 
 (Quyết định đã chốt: .harness/sprints/sprint-07/BBA-210/DECISIONS.md)

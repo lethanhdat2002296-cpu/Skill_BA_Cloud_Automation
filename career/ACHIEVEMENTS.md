@@ -1,8 +1,15 @@
 # Sổ thành tích (sinh tự động bởi `tools/career.py render`, không sửa tay)
 
-Cập nhật: 2026-12-23 · 14 mục. Nguồn: `career/achievements.jsonl`.
+Cập nhật: 2026-12-28 · 15 mục. Nguồn: `career/achievements.jsonl`.
 
 ## 2026-12
+
+### Đặc tả tính phí lớp ngoại khóa theo phần kỳ  (★★★★)
+
+- **Ngày:** 2026-12-28 · **Nhóm:** Phân tích & làm rõ nghiệp vụ · **Dự án:** —
+- **Đã làm:** FRS BBA-209 v0.2: đối chiếu 10 FRS tài chính và prototype
+- **CV (VI):** Đặc tả tính phí lớp ngoại khóa theo buổi, tháng, học kỳ, gồm tính theo phần kỳ và tạm nghỉ; đối chiếu hơn 10 đặc tả tài chính, chỉ ra điểm mâu thuẫn cần chốt; 18 quy tắc, 32 tiêu chí nghiệm thu.
+- **CV (EN):** Specified extracurricular billing per session, month and term, including proration and leave, reconciling 10+ finance specifications and surfacing conflicts for sign-off; 18 business rules and 32 acceptance criteria.
 
 ### Đặc tả quản lý lớp ngoại khóa theo học kỳ  (★★★★)
 
