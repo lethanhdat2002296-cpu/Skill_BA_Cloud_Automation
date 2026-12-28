@@ -1,6 +1,6 @@
 # Sổ thành tích (sinh tự động bởi `tools/career.py render`, không sửa tay)
 
-Cập nhật: 2026-12-28 · 15 mục. Nguồn: `career/achievements.jsonl`.
+Cập nhật: 2026-12-28 · 16 mục. Nguồn: `career/achievements.jsonl`.
 
 ## 2026-12
 
@@ -10,6 +10,13 @@ Cập nhật: 2026-12-28 · 15 mục. Nguồn: `career/achievements.jsonl`.
 - **Đã làm:** FRS BBA-209 v0.2: đối chiếu 10 FRS tài chính và prototype
 - **CV (VI):** Đặc tả tính phí lớp ngoại khóa theo buổi, tháng, học kỳ, gồm tính theo phần kỳ và tạm nghỉ; đối chiếu hơn 10 đặc tả tài chính, chỉ ra điểm mâu thuẫn cần chốt; 18 quy tắc, 32 tiêu chí nghiệm thu.
 - **CV (EN):** Specified extracurricular billing per session, month and term, including proration and leave, reconciling 10+ finance specifications and surfacing conflicts for sign-off; 18 business rules and 32 acceptance criteria.
+
+### Hoàn tất đặc tả lớp ngoại khóa song ngữ  (★★★★)
+
+- **Ngày:** 2026-12-28 · **Nhóm:** Phân tích & làm rõ nghiệp vụ · **Dự án:** —
+- **Đã làm:** FRS BBA-210/207/208: bản VI đã rà soát và bản EN, đẩy Drive
+- **CV (VI):** Hoàn tất đặc tả quản lý lớp ngoại khóa, đăng ký và điểm danh bằng tiếng Việt và tiếng Anh: 4 user story, 33 quy tắc nghiệp vụ, 105 tiêu chí nghiệm thu, đối chiếu với prototype đang chạy.
+- **CV (EN):** Delivered a bilingual functional specification for extracurricular class management, enrolment and attendance: 4 user stories, 33 business rules and 105 acceptance criteria, verified against a live prototype.
 
 ### Đặc tả quản lý lớp ngoại khóa theo học kỳ  (★★★★)
 

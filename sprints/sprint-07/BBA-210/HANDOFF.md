@@ -11,6 +11,6 @@ v0.9.1 VI: 4 US · 23 FR · 33 BR · 33 VAL · 5 DATA · 105 AC, check_fsd PASS,
 1. Câu hỏi mở nằm ở OPEN-QUESTIONS.md. Prototype cần bỏ nhãn Taken và bỏ bắt buộc điểm danh trẻ tạm nghỉ.
 2. Các chỗ prototype còn khác tài liệu: chờ user sửa prototype hoặc đổi quyết định.
 3. v0.6 đã có trùng phòng học, khóa khoản phí. Prototype cần bỏ Per term, Per package.
-4. User duyệt → dịch EN.
+4. Đã có bản EN (Drive: Sprint 7 › EN).
 
 (Quyết định đã chốt: .harness/sprints/sprint-07/BBA-210/DECISIONS.md)

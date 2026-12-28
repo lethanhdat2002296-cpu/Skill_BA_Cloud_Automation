@@ -43,3 +43,5 @@
 - 28/12/2026 (user) — Không có nhãn Taken / Not taken và số trẻ đã điểm danh ở tab Attendance; tài liệu v0.9.1 đã bỏ, prototype còn nhãn.
 
 - 28/12/2026 (user) — Bản trên Drive luôn ghi version 0.1, ngày 23/12/2026, bảng lịch sử một dòng (Duyệt: HaiNguyen), không bôi vàng, tên file _v0.1. Nội dung = v0.9.1 trên git; git vẫn đánh số nội bộ.
+
+- 28/12/2026 — Bản tiếng Anh v0.1 dịch từ bản VI đang ở Drive (nội dung v0.9.1), đã đẩy vào thư mục EN trong Sprint 7. Sửa bản VI thì phải sửa cả bản EN.
