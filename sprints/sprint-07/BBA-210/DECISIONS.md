@@ -30,3 +30,5 @@
 - 28/12/2026 (user) — Mỗi lớp chỉ có một level (thay chốt 24/12 "không có level"). Đã đưa vào v0.5: giá theo level của lớp. Chỉ thêm trẻ cùng level là suy ra của BA, chờ chốt ở OQ-027.
 
 - 28/12/2026 (user) — Chặn trẻ khác level với lớp. Danh sách level theo CRUD Class: Infant Care, Playgroup, Pre-Nursery, Nursery, K1, K2; chỉ hiện level centre cung cấp.
+
+- 28/12/2026 (user) — Lớp áp dụng cho mọi level thì không chặn trẻ khác level: Level có thêm lựa chọn All levels. Giá của lớp All levels lấy theo level của từng trẻ là suy ra của BA, chờ user xác nhận.
