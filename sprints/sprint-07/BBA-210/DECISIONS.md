@@ -41,3 +41,5 @@
 - 28/12/2026 (user) — Trẻ tạm nghỉ: hiện tên, không bắt buộc điểm danh. Hết giờ học, giáo viên chỉ điểm danh trẻ còn thiếu, mỗi trẻ một lần; trẻ đã có kết quả bị khóa. HQ sửa được, phải có lý do. Điểm danh hàng loạt và từng trẻ. → v0.9. Prototype ef1b161 đã có, trừ phần trẻ tạm nghỉ.
 
 - 28/12/2026 (user) — Không có nhãn Taken / Not taken và số trẻ đã điểm danh ở tab Attendance; tài liệu v0.9.1 đã bỏ, prototype còn nhãn.
+
+- 28/12/2026 (user) — Bản trên Drive luôn ghi version 0.1, ngày 23/12/2026, bảng lịch sử một dòng (Duyệt: HaiNguyen), không bôi vàng, tên file _v0.1. Nội dung = v0.9.1 trên git; git vẫn đánh số nội bộ.
