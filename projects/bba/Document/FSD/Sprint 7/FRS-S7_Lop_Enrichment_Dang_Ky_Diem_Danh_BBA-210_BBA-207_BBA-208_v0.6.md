@@ -200,10 +200,10 @@ Là HQ Enrichment team, tôi muốn tạo và quản lý lớp Enrichment theo c
 | BR-006 | Người dùng nhập ngày bắt đầu, ngày kết thúc và số buổi. Ngày bắt đầu và ngày kết thúc nằm trong cùng học kỳ đã chọn. Hệ thống xếp lịch từ ngày bắt đầu, theo các thứ đã chọn, cho đủ số buổi đã nhập. Ví dụ: lớp học thứ Hai, bắt đầu 08/12, nhập 3 buổi thì học các ngày 14/12, 21/12, 28/12. Số buổi nhiều hơn số ngày học tới ngày kết thúc thì các buổi còn lại xếp tiếp sau ngày kết thúc. Mỗi ngày học có một buổi, các ngày học cùng một khung giờ. |
 | BR-007 | Tùy chọn Exclude public holidays được bật sẵn. Buổi trùng Public Holiday của nước nơi có centre tự dời sang ngày học kế tiếp, kể cả khi vượt ngày kết thúc; số buổi không đổi. Ví dụ: lớp học thứ Hai, Tư, Sáu từ 31/08 tới 11/09, nhập 6 buổi, nghỉ lễ 02/09 thì vẫn có 6 buổi, buổi cuối là 14/09. Tắt tùy chọn thì lớp vẫn học vào ngày lễ. |
 | BR-008 | ==Trong cùng centre, hai lớp không dùng cùng một phòng học khi trùng ngày và giờ chồng nhau. Hệ thống so theo ngày của từng buổi, kể cả buổi dời vì ngày lễ; khi sửa lớp chỉ so các buổi sau hôm nay. Ví dụ: phòng A đã có lớp thứ Ba, thứ Năm 09:00–10:00. Lớp mới cùng thời gian học 09:30–10:30 ở phòng A thì không lưu được; học 10:00–11:00 hoặc đổi sang phòng B thì lưu được. Phòng trống lại từ sau buổi cuối của lớp đang dùng, hoặc khi lớp đó đóng hay bị xóa. Không nhập phòng học thì không kiểm tra.== |
-| BR-009 | ==Lớp có một cách tính phí: Per session hoặc Per month. Khoản phí tạo ở Fees & Payments (BBA-84); form lớp chỉ chọn khoản phí, không nhập số tiền. Danh sách chỉ có khoản phí đang Active, thuộc nhóm Enrichment, của centre đó hoặc dùng chung (Global), và có đơn vị khớp cách tính phí: Session hoặc Month. Đổi cách tính phí hoặc centre mà khoản phí không còn khớp thì hệ thống xóa khoản phí đã chọn.== |
+| BR-009 | ==Khoản phí tạo ở Fees & Payments (BBA-84); form lớp chỉ chọn khoản phí, không nhập số tiền. Danh sách chỉ có khoản phí đang Active, thuộc nhóm Enrichment, của centre đó hoặc dùng chung (Global). Đổi centre mà khoản phí không còn khớp thì hệ thống xóa khoản phí đã chọn.== |
 | BR-010 | Hệ thống hiển thị giá đang có hiệu lực của khoản phí, chưa gồm thuế, theo tiền tệ của nước. Giá lấy theo level của lớp; lớp All levels thì lấy theo level của từng trẻ. Có cả giá của centre và giá của brand thì dùng giá của centre. Màn hình không hiển thị ngày tra giá. Giá khác nhau giữa các trẻ, do lớp All levels có giá riêng theo level hoặc do giá đặt riêng theo loại chương trình, quốc tịch, thì hiển thị “Varies by child”. Chưa có giá hiệu lực thì hiển thị “No effective price”. |
 | BR-011 | Lớp có trạng thái Active hoặc Closed. Lớp mới tạo là Active. Lớp tự chuyển Closed sau ngày của buổi học cuối cùng. |
-| BR-012 | ==Lớp đã có đăng ký hoặc điểm danh thì khóa Centre, Level, Term, Start date, Price model, Fee item; HQ Enrichment team và HQ Admin vẫn sửa được các trường còn lại. Riêng khi Finance ngừng khoản phí của lớp thì chọn được khoản phí khác thay thế. Khi đổi thứ học, giờ học hoặc tùy chọn ngày lễ, lịch mới áp dụng từ ngày kế tiếp. Ví dụ: ngày 13/01 đổi từ thứ Ba sang thứ Năm thì các buổi thứ Ba đã qua giữ nguyên, từ 14/01 lớp học thứ Năm.== |
+| BR-012 | ==Lớp đã có đăng ký hoặc điểm danh thì khóa Centre, Level, Term, Start date, Price model, Fee item; HQ Enrichment team và HQ Admin vẫn sửa được các trường còn lại. Khi đổi thứ học, giờ học hoặc tùy chọn ngày lễ, lịch mới áp dụng từ ngày kế tiếp. Ví dụ: ngày 13/01 đổi từ thứ Ba sang thứ Năm thì các buổi thứ Ba đã qua giữ nguyên, từ 14/01 lớp học thứ Năm.== |
 | BR-013 | Đóng lớp có hiệu lực ngay; ngày đóng là ngày học cuối và không có buổi sau. Điểm danh đã ghi được giữ nguyên. Lớp Closed chỉ xem: không sửa lớp, không thêm, nhập, sửa, kết thúc đăng ký. |
 | BR-014 | Chỉ xóa được lớp chưa từng có đăng ký và chưa có điểm danh. |
 | BR-015 | “Hôm nay” và giờ học tính theo giờ địa phương của nước nơi có centre. |
@@ -500,7 +500,7 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 | BR-026 | Buổi của lớp lấy theo lịch đã lưu của lớp ở BR-006, BR-007, BR-012, BR-013. Lớp bật Exclude public holidays không có buổi vào ngày lễ; buổi được dời hiển thị ở ngày mới. |
 | BR-027 | Danh sách điểm danh của một buổi gồm các trẻ có trong lớp vào ngày của buổi đó, theo ngày bắt đầu của từng trẻ. Ví dụ: buổi 24/12 lớp có 3 trẻ; ngày 30/12 thêm 1 trẻ bắt đầu học 31/12 thì buổi 31/12 có 4 trẻ, mở lại buổi 24/12 vẫn là 3 trẻ. Trẻ Withdrawn không có trong các buổi sau ngày rút khỏi lớp. |
 | BR-028 | Mỗi trẻ trong buổi có một trạng thái điểm danh: Present, Absent, Trial hoặc Make-up. Nhãn Taken hoặc Not taken của buổi nằm cạnh ô chọn Session ở tab Attendance: đủ kết quả của mọi trẻ là Taken, còn thiếu là Not taken. |
-| BR-029 | ==Present là trẻ có mặt; Absent là trẻ vắng; Trial là buổi trẻ học thử; Make-up là buổi trẻ học bù cho buổi đã vắng. Trial và Make-up chỉ là nhãn điểm danh của trẻ đã có trong danh sách của buổi: không tạo hay trừ số buổi cần bù. Lớp Per session tính phí theo điểm danh: Present, Trial, Make-up được tính một buổi, Absent không được tính (BBA-209).== |
+| BR-029 | ==Present là trẻ có mặt; Absent là trẻ vắng; Trial là buổi trẻ học thử; Make-up là buổi trẻ học bù cho buổi đã vắng. Trial và Make-up chỉ là nhãn điểm danh của trẻ đã có trong danh sách của buổi: không tạo hay trừ số buổi cần bù.== |
 | BR-030 | Sửa điểm danh đã lưu phải có lý do. |
 | BR-031 | Điểm danh Enrichment lưu trong luồng Enrichment riêng, không tính vào điểm danh của centre. |
 | BR-032 | Tổng số buổi đã học của trẻ = số buổi đã lưu có kết quả Present, Trial hoặc Make-up của trẻ trong lớp, tính tới hôm nay. Absent và chưa điểm danh không được tính. Tổng không phụ thuộc tháng đang xem, giống nhau ở tab Students và tab Attendance. Sửa kết quả thì tổng tính lại theo giá trị mới. |
@@ -572,24 +572,7 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ theo từng buổi của 
 | AC-092 | Buổi 12/01/2027 đã lưu, đang trong giờ học. | Mei Ling Chua đổi Noah thành Present, để trống lý do và Save. | Không lưu; hiển thị “Nhập lý do sửa điểm danh.” | VAL-030 |
 | AC-093 | Mei Ling Chua mở form Edit attendance lúc 16:10 của buổi học 15:30–16:15. | Mei Ling Chua chọn Save lúc 16:16. | Không lưu; hiển thị “Đã hết giờ học. Liên hệ HQ để sửa điểm danh.” | VAL-031 |
 
-# 7. Câu hỏi mở
-
-| OQ | Người chốt | Câu hỏi | Bản nháp đang viết theo | Trả lời |
-|---|---|---|---|---|
-| OQ-005 | BBA | Xác nhận trẻ của centre khác không được học lớp Enrichment của centre này. | Giữ: chỉ nhận trẻ cùng centre, cùng brand, tới khi có xác nhận lại. |  |
-| OQ-007 | Hai Nguyen | Lớp đã tạo rồi mới khai thêm Public Holiday thì buổi trùng ngày đó có tự dời không? | Không tự dời. Mở Edit rồi Save thì lịch từ ngày kế tiếp được tính lại (BR-007). |  |
-| OQ-008 | BBA | Trẻ chuyển sang Graduated thì đăng ký Enrichment kết thúc ngày nào? | Chưa có quy tắc. |  |
-| OQ-009 | Hai Nguyen | Xác nhận: lớp có trạng thái Active / Closed; không có Provider; chặn trùng theo tên lớp, centre và học kỳ; chỉ xóa lớp chưa sử dụng; không điểm danh trước ngày học. | Như BR-011, BR-014, VAL-003, VAL-028. |  |
-| OQ-011 | Hai Nguyen | Nhập số buổi ít hơn số ngày học tới ngày kết thúc: lớp có kết thúc ngay sau buổi cuối không? | Có; lớp kết thúc sau buổi cuối (BR-006, BR-011). |  |
-| OQ-014 | BBA | Trial (học thử) và Make-up (học bù) có được tính là một buổi đã học không? | Có tính vào tổng số buổi đã học (BR-029, BR-032). |  |
-| OQ-020 | Hai Nguyen | Trong năm trạng thái ở BR-023, trạng thái nào có trong danh sách điểm danh? Khi mở lại buổi cũ, trẻ nay đã Withdrawn có còn hiển thị không? | Chắc chắn: Withdrawn không có trong các buổi sau ngày rút khỏi lớp. Buổi cũ vẫn giữ kết quả của trẻ. Temporary withdrawal, Finished: chờ xác nhận. |  |
-| OQ-021 | Hai Nguyen | Mỗi trạng thái ở BR-023 đổi khi nào? Trẻ thôi học ở centre hoặc lớp đóng thì trạng thái của trẻ trong lớp là gì? | Chỉ có quy tắc cho Withdrawn (BR-024). Các trạng thái khác chờ xác nhận. |  |
-| OQ-022 | BBA | Sửa Start date hoặc End date của trẻ làm mất buổi trẻ đã được điểm danh: chặn hay cho lưu? | Chưa có quy tắc. |  |
-| OQ-026 | Tài chính BBA | Cùng một khoản phí vừa có giá riêng cho level, vừa có giá không ghi level: dùng giá nào? | Chưa có quy tắc. |  |
-| OQ-027 | BBA | Trẻ đang học lớp chọn một level mà lên level khác thì có tiếp tục học lớp đó không? | Chưa có quy tắc. |  |
-| OQ-028 | ==BBA== | ==Một trainer có hai lớp trùng giờ, hoặc một trẻ học hai lớp trùng giờ: có chặn không?== | ==Không chặn; hiện chỉ chặn trùng phòng học (BR-008).== |  |
-
-# 8. Thuật ngữ
+# 7. Thuật ngữ
 
 | Thuật ngữ | Định nghĩa trong FRS này |
 |---|---|
