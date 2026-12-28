@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | BBA-210 | Enrichment classes, child assignment and attendance (210+207+208, BA 3) | claude/blissful-heisenberg-zkkfu5 | Chờ duyệt — v0.5 VI trên git, Drive còn v0.3 | 2026-12-28 |
 | BBA-211 | Gallery photo approval and removal (211+212, BA 3) · bàn giao 28/12 | claude/blissful-heisenberg-zkkfu5 | Chờ duyệt — v0.1 VI trên Drive 23/12 | 2026-12-23 |
-| BBA-209 | Enrichment billing feed (BA 3) · bàn giao 29/12 | claude/blissful-heisenberg-zkkfu5 | Chờ duyệt — v0.1 VI trên Drive 23/12 | 2026-12-23 |
+| BBA-209 | Enrichment billing feed (BA 3) | claude/blissful-heisenberg-zkkfu5 | Chờ duyệt — v0.2 VI trên git, Drive còn v0.1 | 2026-12-28 |
 | BBA-213 | Progress reports and Centre Director review (213+214+215+216, BA 3) · bàn giao 31/12 | claude/blissful-heisenberg-zkkfu5 | Chờ duyệt — v0.1 VI trên Drive 23/12 | 2026-12-23 |
 | BBA-235 | Teacher App — Class update posts (BA 3) · bàn giao 03/01 | claude/blissful-heisenberg-zkkfu5 | Chờ duyệt — v0.1 VI trên Drive 23/12 | 2026-12-23 |
 | BBA-233 | Parent App — GIRO status and failed deductions (BA 3) · bàn giao 04/01 | claude/blissful-heisenberg-zkkfu5 | Chờ duyệt — v0.1 VI trên Drive 23/12 | 2026-12-23 |
