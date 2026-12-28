@@ -39,3 +39,5 @@
 - Chờ user chốt: trẻ tạm nghỉ có bắt buộc điểm danh; trainer sửa được kết quả trẻ khác khi buổi mở lại do thêm trẻ muộn; ghim #16 (giáo viên điểm danh từng trẻ).
 
 - 28/12/2026 (user) — Trẻ tạm nghỉ: hiện tên, không bắt buộc điểm danh. Hết giờ học, giáo viên chỉ điểm danh trẻ còn thiếu, mỗi trẻ một lần; trẻ đã có kết quả bị khóa. HQ sửa được, phải có lý do. Điểm danh hàng loạt và từng trẻ. → v0.9. Prototype ef1b161 đã có, trừ phần trẻ tạm nghỉ.
+
+- 28/12/2026 (user) — Không có nhãn Taken / Not taken và số trẻ đã điểm danh ở tab Attendance; tài liệu v0.9.1 đã bỏ, prototype còn nhãn.
