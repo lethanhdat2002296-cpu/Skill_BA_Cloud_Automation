@@ -19,3 +19,7 @@
 
 - 24/12/2026 (user) — Phí Enrichment bám BBA-84, không theo SRS Learning: lớp chọn khoản phí (nhóm Enrichment, đơn vị Session), giá tự hiển thị, không nhập số tiền. Thay quyết định "nhập học phí ở lớp".
 - 24/12/2026 — v0.4: BR-003 ghi rõ bảng Charges by child nằm ở tab Overview; BR-007 viết lại dễ hiểu. AC từ 022 trở đi dịch +2 so với v0.3 (AC-101→022, AC-102→023).
+
+- 28/12/2026 (user) — Viết lại các US theo prototype mới (repo Prototype_Web, main d25f87e) và góp ý ghim trên prototype. v0.4 viết đè bản nháp 24/12, chỗ bôi vàng tính so với v0.3 trên Drive.
+- 28/12/2026 (ghim của user) — Ngày bắt đầu / kết thúc trong cùng học kỳ; buổi trùng ngày lễ tự dời sang ngày học kế tiếp, vượt ngày kết thúc vẫn lưu; thêm cách tính theo tháng; thêm phòng học; BBA-210/207/208 không có phần tính phí (thuộc BBA-209, tài liệu và màn riêng).
+- 28/12/2026 — Giữ quyết định 24/12 ở chỗ prototype chưa sửa: bỏ level, bỏ Programme, không sửa khoản phí / số buổi mỗi tuần của trẻ, import bỏ dòng sai, HQ Enrichment team được điểm danh, giáo viên chỉ sửa trong giờ học.
