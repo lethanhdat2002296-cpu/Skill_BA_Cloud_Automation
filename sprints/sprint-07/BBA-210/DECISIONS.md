@@ -23,3 +23,6 @@
 - 28/12/2026 (user) — Viết lại các US theo prototype mới (repo Prototype_Web, main d25f87e) và góp ý ghim trên prototype. v0.4 viết đè bản nháp 24/12, chỗ bôi vàng tính so với v0.3 trên Drive.
 - 28/12/2026 (ghim của user) — Ngày bắt đầu / kết thúc trong cùng học kỳ; buổi trùng ngày lễ tự dời sang ngày học kế tiếp, vượt ngày kết thúc vẫn lưu; thêm cách tính theo tháng; thêm phòng học; BBA-210/207/208 không có phần tính phí (thuộc BBA-209, tài liệu và màn riêng).
 - 28/12/2026 — Giữ quyết định 24/12 ở chỗ prototype chưa sửa: bỏ level, bỏ Programme, không sửa khoản phí / số buổi mỗi tuần của trẻ, import bỏ dòng sai, HQ Enrichment team được điểm danh, giáo viên chỉ sửa trong giờ học.
+
+- 28/12/2026 (user, 4 comment trên v0.4) — Bỏ điền sẵn ngày theo học kỳ và gợi ý số buổi: người dùng tự nhập. Không hiển thị ngày tra giá. Bỏ quy tắc "mỗi trẻ giữ khoản phí riêng" vì chỉ có ở prototype; WBS 3.3.1.01 có nêu khoản phí khi gán trẻ nhưng không có quy tắc này → OQ-024.
+- 28/12/2026 — Chưa làm, chờ user: ghim trên prototype "Bổ sung thêm Level, bảng giá lấy theo level" ngược với chốt 24/12 (không có level).
