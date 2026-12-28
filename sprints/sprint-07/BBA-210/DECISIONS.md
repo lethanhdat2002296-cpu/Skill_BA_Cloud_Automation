@@ -34,3 +34,6 @@
 - 28/12/2026 (user) — Lớp áp dụng cho mọi level thì không chặn trẻ khác level: Level có thêm lựa chọn All levels. Giá của lớp All levels lấy theo level của từng trẻ là suy ra của BA, chờ user xác nhận.
 
 - 28/12/2026 — v0.6: chặn trùng phòng học, cột Classroom + Sessions, khóa Fee item (bỏ OQ-024), chỉ Per session / Per month (bỏ OQ-025). Prototype còn 4 cách tính phí, chưa sửa.
+
+- 28/12/2026 — v0.7 (user viết): bỏ Price model, khoản phí mọi đơn vị, lớp đã dùng giữ khoản phí. v0.8: theo prototype ca8b69d; điểm danh Not Marked / Present / Absent / On leave, bỏ Trial, Make-up; chỉ Present tính tổng buổi.
+- Chờ user chốt: trẻ tạm nghỉ có bắt buộc điểm danh; trainer sửa được kết quả trẻ khác khi buổi mở lại do thêm trẻ muộn; ghim #16 (giáo viên điểm danh từng trẻ).
