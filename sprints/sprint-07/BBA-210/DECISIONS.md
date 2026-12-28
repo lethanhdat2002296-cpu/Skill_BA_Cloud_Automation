@@ -28,3 +28,5 @@
 - 28/12/2026 — Chưa làm, chờ user: ghim trên prototype "Bổ sung thêm Level, bảng giá lấy theo level" ngược với chốt 24/12 (không có level).
 
 - 28/12/2026 (user) — Mỗi lớp chỉ có một level (thay chốt 24/12 "không có level"). Đã đưa vào v0.5: giá theo level của lớp. Chỉ thêm trẻ cùng level là suy ra của BA, chờ chốt ở OQ-027.
+
+- 28/12/2026 (user) — Chặn trẻ khác level với lớp. Danh sách level theo CRUD Class: Infant Care, Playgroup, Pre-Nursery, Nursery, K1, K2; chỉ hiện level centre cung cấp.
