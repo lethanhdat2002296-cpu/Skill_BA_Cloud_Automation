@@ -26,3 +26,5 @@
 
 - 28/12/2026 (user, 4 comment trên v0.4) — Bỏ điền sẵn ngày theo học kỳ và gợi ý số buổi: người dùng tự nhập. Không hiển thị ngày tra giá. Bỏ quy tắc "mỗi trẻ giữ khoản phí riêng" vì chỉ có ở prototype; WBS 3.3.1.01 có nêu khoản phí khi gán trẻ nhưng không có quy tắc này → OQ-024.
 - 28/12/2026 — Chưa làm, chờ user: ghim trên prototype "Bổ sung thêm Level, bảng giá lấy theo level" ngược với chốt 24/12 (không có level).
+
+- 28/12/2026 (user) — Mỗi lớp chỉ có một level (thay chốt 24/12 "không có level"). Đã đưa vào v0.5: giá theo level của lớp. Chỉ thêm trẻ cùng level là suy ra của BA, chờ chốt ở OQ-027.
