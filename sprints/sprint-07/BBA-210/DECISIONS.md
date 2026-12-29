@@ -45,3 +45,6 @@
 - 28/12/2026 (user) — Bản trên Drive luôn ghi version 0.1, ngày 23/12/2026, bảng lịch sử một dòng (Duyệt: HaiNguyen), không bôi vàng, tên file _v0.1. Nội dung = v0.9.1 trên git; git vẫn đánh số nội bộ.
 
 - 28/12/2026 — Bản tiếng Anh v0.1 dịch từ bản VI đang ở Drive (nội dung v0.9.1), đã đẩy vào thư mục EN trong Sprint 7. Sửa bản VI thì phải sửa cả bản EN.
+
+- 29/12/2026 — v0.10 viết theo file HTML user gửi (= prototype caf41bd). Lớp gắn chương trình; nhiều level; gợi ý ngày, số buổi; giờ riêng từng buổi; chặn trùng trainer; 4 trạng thái lớp; đóng lớp có lý do; không xóa lớp; điểm danh trong bảng, mọi vai trò xem được lớp, luôn có lý do (ghim #33 của user, thay quyết định 28/12 về khóa sau giờ học).
+- 29/12/2026 — Tài liệu mới: CRUD Chương trình ngoại khóa (v0.1). Chờ user chốt: vai trò chỉ xem có được điểm danh không; lý do kết thúc đăng ký có bắt buộc không. Bản EN trên Drive đang cũ, chờ VI được duyệt.
