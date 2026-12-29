@@ -50,3 +50,5 @@
 - 29/12/2026 — Tài liệu mới: CRUD Chương trình ngoại khóa (v0.1). Chờ user chốt: vai trò chỉ xem có được điểm danh không; lý do kết thúc đăng ký có bắt buộc không. Bản EN trên Drive đang cũ, chờ VI được duyệt.
 
 - 29/12/2026 (user, comment Word) — Đường dẫn Learning › Enrichment, tab Enrichment classes (theo lovable). Không dùng từ Course: Course là chương trình; nút tạo là Create Enrichment. Điểm danh chỉ có Present, Absent, bỏ On leave (thay quyết định 28/12). → v0.11. Prototype còn Course và On leave.
+
+- 29/12/2026 (user) — Người dùng chỉ có quyền xem KHÔNG điểm danh. Điểm danh: HQ Enrichment team, HQ Admin, trainer của lớp. Prototype đang cho vai trò Read only điểm danh, cần sửa.
