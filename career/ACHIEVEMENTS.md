@@ -1,8 +1,16 @@
 # Sổ thành tích (sinh tự động bởi `tools/career.py render`, không sửa tay)
 
-Cập nhật: 2026-12-28 · 16 mục. Nguồn: `career/achievements.jsonl`.
+Cập nhật: 2026-12-29 · 17 mục. Nguồn: `career/achievements.jsonl`.
 
 ## 2026-12
+
+### Đặc tả danh mục chương trình ngoại khóa và mở rộng quản lý lớp  (★★★★)
+
+- **Ngày:** 2026-12-29 · **Nhóm:** Phân tích & làm rõ nghiệp vụ · **Dự án:** —
+- **Đã làm:** Viết mới FRS CRUD danh mục chương trình ngoại khóa; viết lại FRS quản lý lớp, ghi danh, điểm danh theo prototype mới, qua hai vòng góp ý; bản song ngữ VI/EN.
+- **Con số:** 2 FRS, 8 user story, 31 FR, 124 AC
+- **CV (VI):** Đặc tả danh mục chương trình ngoại khóa và quy trình mở lớp, ghi danh, điểm danh: 2 FRS, 8 user story, 31 yêu cầu chức năng, 124 acceptance criteria, đối chiếu trực tiếp với prototype.
+- **CV (EN):** Specified an extracurricular programme catalogue and the class, enrolment and attendance workflow built on it: 2 specifications, 8 user stories, 31 functional requirements and 124 acceptance criteria, checked against a working prototype.
 
 ### Đặc tả tính phí lớp ngoại khóa theo phần kỳ  (★★★★)
 
