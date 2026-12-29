@@ -48,3 +48,5 @@
 
 - 29/12/2026 — v0.10 viết theo file HTML user gửi (= prototype caf41bd). Lớp gắn chương trình; nhiều level; gợi ý ngày, số buổi; giờ riêng từng buổi; chặn trùng trainer; 4 trạng thái lớp; đóng lớp có lý do; không xóa lớp; điểm danh trong bảng, mọi vai trò xem được lớp, luôn có lý do (ghim #33 của user, thay quyết định 28/12 về khóa sau giờ học).
 - 29/12/2026 — Tài liệu mới: CRUD Chương trình ngoại khóa (v0.1). Chờ user chốt: vai trò chỉ xem có được điểm danh không; lý do kết thúc đăng ký có bắt buộc không. Bản EN trên Drive đang cũ, chờ VI được duyệt.
+
+- 29/12/2026 (user, comment Word) — Đường dẫn Learning › Enrichment, tab Enrichment classes (theo lovable). Không dùng từ Course: Course là chương trình; nút tạo là Create Enrichment. Điểm danh chỉ có Present, Absent, bỏ On leave (thay quyết định 28/12). → v0.11. Prototype còn Course và On leave.
