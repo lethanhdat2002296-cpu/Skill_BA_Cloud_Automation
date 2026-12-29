@@ -54,3 +54,5 @@
 - 29/12/2026 (user) — Người dùng chỉ có quyền xem KHÔNG điểm danh. Điểm danh: HQ Enrichment team, HQ Admin, trainer của lớp. Prototype đang cho vai trò Read only điểm danh, cần sửa.
 
 - 29/12/2026 — Drive: đã thay bản VI (Sprint 7) và bản EN (thư mục EN) bằng nội dung v0.11, nhãn 0.1; thêm CRUD Chương trình ngoại khóa (user: không cần dịch). Prototype còn trỏ link Drive cũ.
+
+- 29/12/2026 (user) — v0.12: viết rõ tab Overview, giữ trong US-001: thêm BR-004 (mã BR cũ từ 004 tăng 1), 2 AC. Drive còn nội dung v0.11, chờ user đồng ý thay VI + EN.
