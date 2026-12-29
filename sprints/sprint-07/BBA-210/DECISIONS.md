@@ -52,3 +52,5 @@
 - 29/12/2026 (user, comment Word) — Đường dẫn Learning › Enrichment, tab Enrichment classes (theo lovable). Không dùng từ Course: Course là chương trình; nút tạo là Create Enrichment. Điểm danh chỉ có Present, Absent, bỏ On leave (thay quyết định 28/12). → v0.11. Prototype còn Course và On leave.
 
 - 29/12/2026 (user) — Người dùng chỉ có quyền xem KHÔNG điểm danh. Điểm danh: HQ Enrichment team, HQ Admin, trainer của lớp. Prototype đang cho vai trò Read only điểm danh, cần sửa.
+
+- 29/12/2026 — Drive: đã thay bản VI (Sprint 7) và bản EN (thư mục EN) bằng nội dung v0.11, nhãn 0.1; thêm CRUD Chương trình ngoại khóa (user: không cần dịch). Prototype còn trỏ link Drive cũ.
