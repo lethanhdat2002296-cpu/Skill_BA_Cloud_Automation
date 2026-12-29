@@ -25,7 +25,7 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 | 0.9 | 28/12/2026 | Business Analysis | Điểm danh lưu được cho từng trẻ, không cần đủ cả buổi. Hết giờ học, giáo viên chỉ điểm danh được trẻ còn thiếu, mỗi trẻ một lần; trẻ đã điểm danh bị khóa. HQ sửa được mọi lúc và phải nhập lý do. Trẻ đang tạm nghỉ vẫn hiển thị nhưng không bắt buộc điểm danh. Thêm: số trẻ đã điểm danh của buổi. Bỏ: chặn lưu khi còn trẻ chưa điểm danh; lý do khi bổ sung trẻ chưa điểm danh. | Chờ xác nhận |
 | 0.9.1 | 28/12/2026 | Business Analysis | Viết gọn quy tắc kết quả điểm danh (BR-028). Bỏ: nhãn Taken / Not taken và số trẻ đã điểm danh của buổi. | Chờ xác nhận |
 | 0.10 | 29/12/2026 | Business Analysis | Cập nhật theo prototype ngày 29/12/2026. Lớp: chọn chương trình ngoại khóa; chọn một hoặc nhiều level; gợi ý ngày và số buổi theo học kỳ; giờ riêng cho từng buổi; chặn trùng giờ của trainer; bốn trạng thái Not started, In progress, Ended, Closed; đóng lớp phải có lý do. Đăng ký: cảnh báo trẻ trùng giờ ở lớp khác; lý do kết thúc. Điểm danh: làm ngay trong bảng, không giới hạn vai trò và giờ học, luôn phải có lý do. Bỏ: xóa lớp, mô tả trên form lớp, khoản phí ở Overview, form điểm danh riêng. | Chờ xác nhận |
-| ==0.11== | ==29/12/2026== | ==Business Analysis== | ==Sửa theo góp ý của BA. Đường dẫn là Learning › Enrichment, tab Enrichment classes; đổi các tên Course thành Enrichment hoặc class; nút tạo là Create Enrichment. Điểm danh chỉ còn Present, Absent. Bỏ: On leave và các quy tắc theo đơn nghỉ.== | ==Chờ xác nhận== |
+| ==0.11== | ==29/12/2026== | ==Business Analysis== | ==Sửa theo góp ý của BA. Đường dẫn là Learning › Enrichment, tab Enrichment classes; đổi các tên Course thành Enrichment hoặc class; nút tạo là Create Enrichment. Điểm danh chỉ còn Present, Absent; người dùng chỉ có quyền xem không điểm danh. Bỏ: On leave và các quy tắc theo đơn nghỉ.== | ==Chờ xác nhận== |
 
 # 2. Mục tiêu và bối cảnh
 
@@ -44,7 +44,7 @@ HQ Enrichment team mở lớp Enrichment từ các chương trình ngoại khóa
 | HQ Enrichment team | Mọi lớp Enrichment. | Xem, tạo, sửa, đóng lớp; thêm, nhập, sửa, kết thúc đăng ký của trẻ; điểm danh và sửa điểm danh. |
 | HQ Admin | Mọi lớp Enrichment. | Mọi quyền của HQ Enrichment team. |
 | Enrichment Trainer | Lớp Enrichment được giao. | Xem lớp và đăng ký; điểm danh và sửa điểm danh lớp mình. |
-| Người dùng chỉ có quyền xem | Mọi lớp Enrichment. | Xem lớp, đăng ký, lịch sử; điểm danh và sửa điểm danh. |
+| Người dùng chỉ có quyền xem | Mọi lớp Enrichment. | ==Xem lớp, đăng ký, điểm danh, lịch sử.== |
 | Hệ thống | Mọi lớp và đăng ký Enrichment. | Gợi ý và xếp lịch học, xác định trạng thái lớp, tính tổng số buổi đã học, ghi lịch sử. |
 
 # 5. Tổng quan và phân rã tính năng
@@ -517,7 +517,7 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ ngay trong danh sách c�
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-028 | Người dùng xem được lớp thì điểm danh và sửa điểm danh được, không phân biệt vai trò và giờ học. Buổi được điểm danh từ ngày học trở đi, gồm cả các buổi đã qua của lớp. Enrichment Trainer chỉ xem được lớp của mình nên chỉ điểm danh lớp của mình. |
+| BR-028 | ==HQ Enrichment team, HQ Admin điểm danh và sửa điểm danh của mọi lớp; Enrichment Trainer điểm danh và sửa điểm danh lớp của mình. Không giới hạn theo giờ học. Người dùng chỉ có quyền xem không điểm danh. Buổi được điểm danh từ ngày học trở đi, gồm cả các buổi đã qua của lớp.== |
 | BR-029 | Buổi của lớp lấy theo lịch đã lưu của lớp ở BR-007, BR-008, BR-009, BR-015, BR-016. Lớp bật Exclude public holidays không có buổi vào ngày lễ. Giờ của buổi là giờ riêng nếu có, không thì là giờ chung của lớp. |
 | BR-030 | Danh sách điểm danh của một buổi gồm các trẻ có trong lớp vào ngày của buổi đó, theo ngày bắt đầu của từng trẻ. Ví dụ: buổi 24/12 lớp có 3 trẻ; ngày 30/12 thêm 1 trẻ bắt đầu học 31/12 thì buổi 31/12 có 4 trẻ, mở lại buổi 24/12 vẫn là 3 trẻ. Trẻ đang tạm nghỉ ở centre vẫn có trong danh sách, với Status là Temporary withdrawal, nhưng không bắt buộc điểm danh. Trẻ Withdrawn không có trong các buổi sau ngày rút khỏi lớp. Status là trạng thái của trẻ trong lớp vào ngày của buổi, theo BR-026. |
 | BR-031 | ==Mỗi trẻ trong buổi có một kết quả điểm danh: Not Marked (chưa điểm danh), Present hoặc Absent. Điểm danh được từng trẻ, không cần đủ cả buổi; trẻ chưa có kết quả vẫn là Not Marked. Trẻ được thêm muộn vào buổi đã điểm danh là Not Marked; kết quả của các trẻ khác giữ nguyên.== |
@@ -552,10 +552,10 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ ngay trong danh sách c�
 | Session | Chọn | — | Buổi gần nhất không sau hôm nay trong tháng; không có thì buổi đầu tháng | FR-017; BR-029 | Ngày và giờ của buổi. |
 | Số liệu của buổi | Text | — | — | FR-023; BR-037 | Total students, Attendance recorded, Not Marked. |
 | Bảng trẻ của buổi | Bảng | — | Tên trẻ A–Z | ==FR-017; BR-030; BR-031; BR-036== | Cột: ô chọn, Child name (kèm dị ứng của trẻ, chữ đỏ), Main class, Status, Sessions attended in class, Attendance, Reason for change, Actions. Reason for change là lý do của lần lưu gần nhất. |
-| Edit | Nút | — | Hiện khi buổi đã tới ngày học | FR-018; BR-028; VAL-030 | Mở ô chọn kết quả và ô lý do ngay trên dòng; các dòng khác tạm khóa. Chọn vào kết quả ở cột Attendance cũng mở như Edit. |
+| Edit | Nút | — | ==Hiện khi có quyền và buổi đã tới ngày học== | FR-018; BR-028; VAL-030 | Mở ô chọn kết quả và ô lý do ngay trên dòng; các dòng khác tạm khóa. Chọn vào kết quả ở cột Attendance cũng mở như Edit. |
 | Attendance | Chọn một | Có | ==Kết quả đã lưu, hoặc Not Marked== | BR-031; BR-032; VAL-032 | ==Not Marked, Present, Absent.== |
 | ✓ / × | Nút | — | Hiện trên dòng đang sửa | FR-018; FR-020 | ✓ lưu kết quả của trẻ; × bỏ thay đổi. |
-| Ô chọn | Checkbox | — | Không chọn | BR-033 | Chọn từng trẻ hoặc chọn tất cả ở tiêu đề. |
+| Ô chọn | Checkbox | — | ==Không chọn; hiện khi có quyền== | ==BR-028; BR-033== | Chọn từng trẻ hoặc chọn tất cả ở tiêu đề. |
 | Mark selected as | Chọn một | — | Trống; hiện khi đã chọn trẻ | FR-019; BR-033 | ==Present, Absent. Hiển thị số trẻ đã chọn.== |
 | Reason for change | Văn bản | Có | Trống | BR-034; VAL-031 | Lý do của lần điểm danh; ở trên dòng khi sửa từng trẻ, ở dưới bảng khi điểm danh hàng loạt. |
 | Cancel / Save | Nút | — | Hiện khi đã chọn kết quả hàng loạt | FR-019 | Cancel không lưu; Save lưu kết quả của các trẻ đã chọn. |
@@ -581,7 +581,7 @@ Là Enrichment Trainer, tôi muốn điểm danh trẻ ngay trong danh sách c�
 | AC-088 | Art Studio đã đóng ngày 26/02/2027, còn buổi 19/02/2027 chưa điểm danh. Hôm nay là 01/03/2027. | HQ Enrichment team mở tab Attendance của Art Studio; sau đó chọn buổi 19/02/2027, điểm danh một trẻ và lưu. | Tab mở sẵn tháng 02/2027, buổi 26/02/2027. Điểm danh của buổi 19/02/2027 được lưu. | BR-016; BR-028 |
 | AC-089 | Mandarin Explorers học thứ Ba, buổi 19/01/2027 có 4 trẻ. Rayyan tạm nghỉ ở centre từ 18/01/2027 tới 24/01/2027. Hôm nay là 19/01/2027. | Mei Ling Chua mở buổi 19/01/2027, chọn tất cả, chọn Mark selected as Present, nhập lý do và Save; sau đó mở buổi 26/01/2027. | Buổi 19/01/2027 có Rayyan với Status là Temporary withdrawal, không có ô chọn, Attendance là Not Marked; 3 trẻ còn lại là Present; số liệu của buổi là 4, 3, 1. Buổi 26/01/2027 có Rayyan với Status là Inprocess. | BR-026; BR-030; BR-033; BR-037 |
 | AC-090 | Ethan rút khỏi Mandarin Explorers, End date 26/01/2027. | Mở buổi 26/01/2027 và buổi 02/02/2027. | Buổi 26/01/2027 có Ethan; buổi 02/02/2027 không có Ethan. | BR-027; BR-030 |
-| AC-091 | Mandarin Explorers có buổi 12/01/2027 đã qua, chưa điểm danh. Hôm nay là 15/01/2027. | HQ Enrichment team, HQ Admin, Mei Ling Chua là trainer của lớp, rồi người dùng chỉ có quyền xem mở buổi này. | Cả bốn người dùng có Edit và ô chọn. | BR-028 |
+| AC-091 | Mandarin Explorers có buổi 12/01/2027 đã qua, chưa điểm danh. Hôm nay là 15/01/2027. | HQ Enrichment team, HQ Admin, Mei Ling Chua là trainer của lớp, rồi người dùng chỉ có quyền xem mở buổi này. | ==Ba người dùng đầu có Edit và ô chọn; người dùng chỉ có quyền xem thấy kết quả điểm danh, không có Edit và ô chọn.== | BR-028 |
 | AC-092 | Swimming học thứ Hai và thứ Tư, bật Exclude public holidays; ngày 08/02/2027 là Public Holiday khi tạo lớp. | Người dùng mở tab Attendance, tháng 02/2027. | Không có buổi 08/02/2027. | BR-029 |
 | AC-093 | Lớp học thứ Năm, buổi 24/12/2026 có 3 trẻ. Ngày 30/12/2026 lớp thêm 1 trẻ có Start date 31/12/2026. | Mở buổi 31/12/2026, sau đó mở lại buổi 24/12/2026. | Buổi 31/12/2026 có 4 trẻ; buổi 24/12/2026 có 3 trẻ. | BR-030 |
 | AC-094 | Buổi 12/01/2027 đã lưu, 3 trẻ là Present. Ngày 13/01/2027, HQ Enrichment team thêm Zara vào lớp với Start date 12/01/2027. | Mei Ling Chua mở buổi 12/01/2027. | Zara là Not Marked; 3 trẻ kia vẫn là Present; số liệu của buổi là 4, 3, 1. | BR-031; BR-037 |
