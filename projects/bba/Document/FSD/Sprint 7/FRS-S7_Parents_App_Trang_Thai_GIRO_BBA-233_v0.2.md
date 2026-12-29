@@ -129,8 +129,8 @@ Là phụ huynh, tôi muốn biết GIRO của con đã dùng được chưa và
 | AC-005 | ==Hóa đơn tháng 01/2027 của Emma, SGD 850, nằm trong một lệnh trích GIRO đã gửi ngân hàng, ngày trích 05/01/2027, chưa có kết quả.== | ==Phụ huynh của Emma mở Fees rồi mở Payment.== | ==Next deduction: 05/01/2027, GIRO, SGD 850; hóa đơn hiển thị “Being collected by GIRO”; Payment có thông báo khóa, không có nút thanh toán.== | FR-002; FR-003; BR-003; BR-004 |
 | AC-006 | ==Hóa đơn SGD 560 của Ethan có hai lệnh trích ngày 05/01/2027: CDA SGD 460, GIRO SGD 100; chưa có kết quả.== | ==Phụ huynh của Ethan mở Fees.== | ==Next deduction có hai dòng: CDA SGD 460 và GIRO SGD 100, cùng hóa đơn.== | ==FR-002; BR-003== |
 | AC-007 | ==Payment của Emma gồm 2 hóa đơn: một hóa đơn đang được trích, một hóa đơn đã quá hạn và không nằm trong đợt thu.== | ==Phụ huynh của Emma mở Payment.== | ==Payment có thông báo khóa, không có nút thanh toán cho cả hai hóa đơn.== | ==FR-003; BR-004== |
-| AC-008 | ==Hóa đơn của Emma nằm trong đợt thu còn là Draft.== | ==Phụ huynh của Emma mở Fees.== | ==Hiển thị “Chưa có lần trích tiền nào được lên lịch.”== | ==BR-003; VAL-001== |
-| AC-009 | ==Thiết bị mất kết nối.== | ==Phụ huynh mở Fees.== | ==Hiển thị “Chưa tải được thông tin GIRO. Thử lại.” và nút Retry.== | VAL-002 |
+| AC-008 | Hóa đơn của Emma nằm trong đợt thu còn là Draft. | Phụ huynh của Emma mở Fees. | Hiển thị “Chưa có lần trích tiền nào được lên lịch.” | BR-003; VAL-001 |
+| AC-009 | Thiết bị mất kết nối. | Phụ huynh mở Fees. | Hiển thị “Chưa tải được thông tin GIRO. Thử lại.” và nút Retry. | VAL-002 |
 
 ## 6.2 BBA-233: US-002 - Xử lý trích tiền thất bại
 
