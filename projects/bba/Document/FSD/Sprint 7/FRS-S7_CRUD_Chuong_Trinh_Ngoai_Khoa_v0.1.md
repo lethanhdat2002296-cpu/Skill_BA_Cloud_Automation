@@ -360,7 +360,7 @@ Là HQ Enrichment team, tôi muốn xóa chương trình tạo nhầm, để dan
 | Thuật ngữ | Định nghĩa trong FRS này |
 |---|---|
 | Chương trình ngoại khóa (Enrichment programme) | Nội dung ngoại khóa của một centre, dùng để mở nhiều lớp. |
-| Lớp Enrichment (Course / Class) | Lớp được mở từ một chương trình trong một học kỳ, có level, trainer, lịch học, sĩ số và khoản phí riêng. |
+| Lớp Enrichment (Class) | Lớp được mở từ một chương trình trong một học kỳ, có level, trainer, lịch học, sĩ số và khoản phí riêng. |
 | Active / Inactive | Chương trình đang dùng để mở lớp / đã ngừng, không mở được lớp mới. |
 | Open classes | Các lớp chưa bắt đầu hoặc đang học. |
 | Chương trình đã được dùng | Chương trình đã có ít nhất một lớp từng chọn. |
