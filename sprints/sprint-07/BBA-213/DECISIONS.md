@@ -25,3 +25,5 @@
 - 30/12/2026 (user) — Bỏ hẳn tùy chọn "Chỉ điền chỗ còn trống" khi chấm hàng loạt: mức điểm, tổng kết đã nhập thay phần đang có; No change / để trống thì giữ (BR-016). Prototype còn ô này.
 
 - 30/12/2026 — Drive: đã thay bản 23/12 bằng nội dung v0.4 (nhãn 0.1). FRS nội bộ Phát hành báo cáo và BBA-235 chưa đưa lên.
+
+- 30/12/2026 — Đã dịch bản EN từ v0.4 (đúng bản trên Drive); thông báo lỗi lấy tiếng Anh của prototype, riêng chữ ký lấy từ trang mẫu lovable. EN CHƯA lên Drive.
