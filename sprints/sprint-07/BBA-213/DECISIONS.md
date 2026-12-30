@@ -16,3 +16,5 @@
 - 30/12/2026 (user) — Remarks chỉ bắt buộc khi Rating scale đặt mức điểm đó là bắt buộc nhập Remarks (FR-006, BR-013).
 
 - 30/12/2026 (user) — Ngôn ngữ báo cáo KHÔNG chọn; báo cáo tự hiển thị theo ngôn ngữ của từng trẻ (FR-008, BR-012), thay ghim #7. Nơi lưu ngôn ngữ của trẻ: OQ-009. Prototype còn ô chọn Report language.
+
+- 30/12/2026 (user) — Nộp báo cáo phải có chữ ký (BR-018). Cách ký theo trang mẫu lovable: nhập họ tên đầy đủ vào Signature. BA suy ra: ký một lần khi nộp hàng loạt, nộp lại phải ký lại. OQ-010 hỏi BBA. Prototype chưa có ô này.
