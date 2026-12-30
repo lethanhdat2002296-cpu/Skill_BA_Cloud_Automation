@@ -9,3 +9,5 @@
 - 30/12/2026 (prototype mới) — hoạt động không tạo album; ảnh vào album đã chọn, album lớp, album trẻ, album lĩnh vực.
 - Prototype còn lệch: album không bắt buộc ("No album"), hỏi xác nhận khi đổi lớp, chỉ chọn hoạt động do HQ quản lý.
 - Điểm chưa chốt, giữ ngoài tài liệu: ai được đăng (BBA-545); số tệp tối đa, dung lượng theo brand; consent template nào là media consent; ghi chú từng trẻ bắt buộc hay không.
+
+- 30/12/2026 — Drive: thay bản VI 23/12 ở Sprint 7, thêm bản EN vào thư mục EN (nội dung v0.3, nhãn 0.1).
