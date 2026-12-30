@@ -199,7 +199,7 @@ Là Teacher, tôi muốn xem lại bài trước khi gửi và biết ai sẽ du
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-010 | ==Centre bật duyệt ảnh: giáo viên chọn Send for review, bài ở trạng thái Waiting for review và phụ huynh chưa thấy cho tới khi bài được duyệt. Centre tắt duyệt ảnh: giáo viên chọn Post, bài được đăng ngay, không cần duyệt.== |
+| BR-010 | ==Centre bật duyệt ảnh: bài ở trạng thái Waiting for review và phụ huynh chưa thấy cho tới khi bài được duyệt. Centre tắt duyệt ảnh: bài được đăng ngay, không cần duyệt.== |
 | BR-011 | Bài đã đăng có trạng thái Posted, hiển thị trên bảng tin của người xem đã chọn; phụ huynh thuộc nhóm người xem nhận thông báo trong ứng dụng. Bài Event hiển thị cho phụ huynh theo lớp của con. |
 | BR-012 | ==Khi bài là Posted, mỗi ảnh, video vào: album đã chọn; album của lớp; album của từng trẻ được gắn trong ảnh; album của từng lĩnh vực được gắn. Hoạt động không tạo album. Ví dụ: bài Class có 5 ảnh, gắn 10 trẻ, 5 lĩnh vực, chọn 1 album thì cả 5 ảnh có trong album đã chọn, album của lớp, album của mỗi trẻ (10 album) và của mỗi lĩnh vực (5 album). Bài chờ duyệt hoặc bị trả lại chưa vào album. Bài Tagged children only thì ảnh chỉ hiển thị cho phụ huynh của trẻ được gắn, ở mọi album.== |
 

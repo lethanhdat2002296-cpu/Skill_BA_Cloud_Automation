@@ -197,7 +197,7 @@ As a Teacher, I want to review the update before sending it and know who will ap
 
 | BR ID | Rule |
 |---|---|
-| BR-010 | Photo review on: the teacher selects Send for review, the update is Waiting for review and parents do not see it until it is approved. Photo review off: the teacher selects Post and the update is posted immediately, with no approval needed. |
+| BR-010 | Photo review on: the update is Waiting for review and parents do not see it until it is approved. Photo review off: the update is posted immediately, with no approval needed. |
 | BR-011 | A posted update has the status Posted and shows in the feed of the selected audience; parents in the audience receive an in-app notification. An Event update shows to parents according to their child’s class. |
 | BR-012 | When an update is Posted, each photo and video goes into: the selected album; the class album; the album of each child tagged in the photo; the album of each tagged learning domain. Activities do not create albums. Example: for a Class update with 5 photos, 10 tagged children, 5 learning domains and 1 selected album, all 5 photos are in the selected album, the class album, each child’s album (10 albums) and each learning domain’s album (5 albums). Updates waiting for review or sent back are not in any album. For a Tagged children only update, photos show only to parents of the tagged children, in every album. |
 
