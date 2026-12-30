@@ -6,3 +6,5 @@
 - Chờ chốt: BBA-117 (Held/Released) lệch với ngày phát hành tự động; WBS yêu cầu tổng kết cả Anh và Trung; duyệt hàng loạt ngoài phạm vi SRS; ai viết tổng kết tiếng Trung (theo prototype: các giáo viên của báo cáo).
 
 - 30/12/2026 chiều — v0.3: duyệt, trả lại nằm ở ⋯ của trẻ và của lớp, bỏ tab Report approvals (#34, #36, #38); Remark required theo mức điểm (#33); Child status (#35); thêm OQ-008 cách tính 3 tháng (#29). Phát hành báo cáo tách thành FRS nội bộ riêng (user), theo #37, #40, #41. BBA-115 cần thêm cờ Remark required.
+
+- 30/12/2026 (user) — Bổ sung BR-LRN-027 vào v0.3 (FR-006, BR-011, AC-011): giáo viên hiện tại của lớp xem báo cáo các kỳ trước của trẻ, kể cả ở lớp cũ, qua ⋯ › Past reports, chỉ xem. Prototype chưa có lệnh này.
