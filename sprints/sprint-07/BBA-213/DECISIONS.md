@@ -14,3 +14,5 @@
 - 30/12/2026 (user) — Không cho xóa báo cáo của lớp (BR-009). Giáo viên chấm: cấu hình đơn giản, chỉ chọn danh sách, không set từng domain; user coi BR-LRN-019 là linh hoạt, không cần sửa SRS. User đang sửa bản Word riêng (BR-008 dạng dòng) — cần lấy file của user trước lần sửa sau.
 
 - 30/12/2026 (user) — Remarks chỉ bắt buộc khi Rating scale đặt mức điểm đó là bắt buộc nhập Remarks (FR-006, BR-013).
+
+- 30/12/2026 (user) — Ngôn ngữ báo cáo KHÔNG chọn; báo cáo tự hiển thị theo ngôn ngữ của từng trẻ (FR-008, BR-012), thay ghim #7. Nơi lưu ngôn ngữ của trẻ: OQ-009. Prototype còn ô chọn Report language.
