@@ -1,2 +1,6 @@
 # Quyết định — BBA-213 (append-only)
 
+
+- 30/12/2026 — v0.2 viết lại theo prototype Progress reports (a414327) và ghim của user #1–#32. Báo cáo do giáo viên chủ nhiệm / HQ Admin tạo theo lớp và kỳ; mỗi tháng một báo cáo; nhiều giáo viên; một ngôn ngữ, một tổng kết mỗi trẻ; bỏ Skip; 6 trạng thái; ngày phát hành = ngày cuối kỳ (#25, #26).
+- Ghim #29–#32 (còn mở trên prototype) đã viết vào tài liệu: trẻ chưa đủ 3 tháng không hiển thị; danh sách bỏ lọc trạng thái, lọc kỳ và các ô số.
+- Chờ chốt: BBA-117 (Held/Released) lệch với ngày phát hành tự động; WBS yêu cầu tổng kết cả Anh và Trung; duyệt hàng loạt ngoài phạm vi SRS; ai viết tổng kết tiếng Trung (theo prototype: các giáo viên của báo cáo).
