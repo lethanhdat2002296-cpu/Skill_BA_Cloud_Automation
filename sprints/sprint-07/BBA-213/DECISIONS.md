@@ -10,3 +10,5 @@
 - 30/12/2026 (user) — Bổ sung BR-LRN-027 vào v0.3 (FR-006, BR-011, AC-011): giáo viên hiện tại của lớp xem báo cáo các kỳ trước của trẻ, kể cả ở lớp cũ, qua ⋯ › Past reports, chỉ xem. Prototype chưa có lệnh này.
 
 - 30/12/2026 (user) — KHÔNG phân công giáo viên theo domain. Lớp đông thì thêm giáo viên vào chấm phụ; mọi giáo viên của báo cáo chấm mọi trẻ, mọi lĩnh vực, viết tổng kết. Thay BR-LRN-019 của SRS và cách phân công trên prototype. Bỏ OQ-005.
+
+- 30/12/2026 (user) — Không cho xóa báo cáo của lớp (BR-009). Giáo viên chấm: cấu hình đơn giản, chỉ chọn danh sách, không set từng domain; user coi BR-LRN-019 là linh hoạt, không cần sửa SRS. User đang sửa bản Word riêng (BR-008 dạng dòng) — cần lấy file của user trước lần sửa sau.
