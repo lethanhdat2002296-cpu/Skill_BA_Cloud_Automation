@@ -1,8 +1,16 @@
 # Sổ thành tích (sinh tự động bởi `tools/career.py render`, không sửa tay)
 
-Cập nhật: 2026-12-29 · 17 mục. Nguồn: `career/achievements.jsonl`.
+Cập nhật: 2026-12-30 · 18 mục. Nguồn: `career/achievements.jsonl`.
 
 ## 2026-12
+
+### Đặc tả báo cáo tiến bộ của trẻ và quy trình duyệt  (★★★★)
+
+- **Ngày:** 2026-12-30 · **Nhóm:** Phân tích & làm rõ nghiệp vụ · **Dự án:** —
+- **Đã làm:** Viết lại FRS báo cáo tiến bộ theo prototype và nhiều vòng góp ý: tạo báo cáo theo lớp và kỳ, chấm từng trẻ và hàng loạt, ký, nộp, duyệt, trả lại, công bố theo ngày phát hành; đối chiếu với SRS và các FRS liên quan để phát hiện quy tắc lệch.
+- **Con số:** 5 user story, 21 FR, 28 business rule, 48 AC
+- **CV (VI):** Đặc tả báo cáo tiến bộ của trẻ và quy trình duyệt nhiều bước: 5 user story, 21 yêu cầu chức năng, 28 quy tắc nghiệp vụ, 48 acceptance criteria, đối chiếu với prototype và các tài liệu liên quan.
+- **CV (EN):** Specified child progress reports and their multi-step approval workflow: 5 user stories, 21 functional requirements, 28 business rules and 48 acceptance criteria, reconciled with the prototype and related specifications.
 
 ### Đặc tả danh mục chương trình ngoại khóa và mở rộng quản lý lớp  (★★★★)
 

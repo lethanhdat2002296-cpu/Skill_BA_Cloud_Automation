@@ -23,3 +23,5 @@
 - Điểm chưa chốt, giữ ngoài tài liệu: giới hạn ký tự tổng kết; BBA-117 Held/Released lệch ngày phát hành tự động; WBS cần tổng kết Anh và Trung; trẻ thôi học / chuyển lớp giữa kỳ; duyệt hàng loạt ngoài phạm vi SRS; ngôn ngữ của trẻ lấy ở đâu; chữ ký gõ tên hay vẽ, CD có ký không, phụ huynh có thấy không.
 
 - 30/12/2026 (user) — Bỏ hẳn tùy chọn "Chỉ điền chỗ còn trống" khi chấm hàng loạt: mức điểm, tổng kết đã nhập thay phần đang có; No change / để trống thì giữ (BR-016). Prototype còn ô này.
+
+- 30/12/2026 — Drive: đã thay bản 23/12 bằng nội dung v0.4 (nhãn 0.1). FRS nội bộ Phát hành báo cáo và BBA-235 chưa đưa lên.
