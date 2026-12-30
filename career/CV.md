@@ -1,6 +1,6 @@
 # CV — điểm nổi bật (sinh tự động, chọn từ sổ thành tích)
 
-Cập nhật: 2026-12-30 · chọn 8/18 mục · giai đoạn 2026-10 → 2026-12.
+Cập nhật: 2026-12-30 · chọn 8/19 mục · giai đoạn 2026-10 → 2026-12.
 Cách chọn: mỗi nhóm năng lực lấy mục điểm cao nhất (≥ 3★), rồi bù các mục 4–5★, tối đa 8 dòng.
 
 ## Tiếng Việt
@@ -37,5 +37,5 @@ Python (4), FRS (4), Claude Code (2), Git (2), Pandoc (2), User Story (2), Accep
 | Mô hình hoá quy trình | 1 | 5★ |
 | Tự động hoá công việc BA | 3 | 5★ |
 | Review & kiểm soát chất lượng | 1 | 3★ |
-| Phân tích & làm rõ nghiệp vụ | 7 | 4★ |
+| Phân tích & làm rõ nghiệp vụ | 8 | 4★ |
 | Phối hợp & quy trình làm việc | 1 | 4★ |

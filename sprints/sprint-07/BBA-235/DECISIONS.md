@@ -11,3 +11,6 @@
 - Điểm chưa chốt, giữ ngoài tài liệu: ai được đăng (BBA-545); số tệp tối đa, dung lượng theo brand; consent template nào là media consent; ghi chú từng trẻ bắt buộc hay không.
 
 - 30/12/2026 — Drive: thay bản VI 23/12 ở Sprint 7, thêm bản EN vào thư mục EN (nội dung v0.3, nhãn 0.1).
+
+- 30/12/2026 (user hỏi nguồn BR-010) — Nút Send for review / Post: SRS Teacher App mục tạo bài + prototype. Câu "cài đặt nằm trên web (BBA-237)" là SUY RA và SAI: SRS Administration cho bật/tắt trên web, SRS Centre Director App 8.2 (BBA-237) cho Centre Director bật/tắt trên CD App. Chờ user đồng ý sửa BR-010 (VI + EN + Drive).
+- SRS Teacher App ghi "A new tag becomes an album", BR-012 theo prototype mới: hoạt động không tạo album.

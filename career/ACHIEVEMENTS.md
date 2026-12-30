@@ -1,6 +1,6 @@
 # Sổ thành tích (sinh tự động bởi `tools/career.py render`, không sửa tay)
 
-Cập nhật: 2026-12-30 · 18 mục. Nguồn: `career/achievements.jsonl`.
+Cập nhật: 2026-12-30 · 19 mục. Nguồn: `career/achievements.jsonl`.
 
 ## 2026-12
 
@@ -11,6 +11,14 @@ Cập nhật: 2026-12-30 · 18 mục. Nguồn: `career/achievements.jsonl`.
 - **Con số:** 5 user story, 21 FR, 28 business rule, 48 AC
 - **CV (VI):** Đặc tả báo cáo tiến bộ của trẻ và quy trình duyệt nhiều bước: 5 user story, 21 yêu cầu chức năng, 28 quy tắc nghiệp vụ, 48 acceptance criteria, đối chiếu với prototype và các tài liệu liên quan.
 - **CV (EN):** Specified child progress reports and their multi-step approval workflow: 5 user stories, 21 functional requirements, 28 business rules and 48 acceptance criteria, reconciled with the prototype and related specifications.
+
+### Đặc tả Teacher App tạo bài cập nhật lớp, song ngữ  (★★★)
+
+- **Ngày:** 2026-12-30 · **Nhóm:** Phân tích & làm rõ nghiệp vụ · **Dự án:** —
+- **Đã làm:** Viết FRS cho giáo viên tạo bài cập nhật kèm ảnh, video trên ứng dụng di động, gửi duyệt hoặc đăng, sửa bài bị trả lại; cập nhật theo góp ý và prototype, dịch sang tiếng Anh.
+- **Con số:** 3 user story, 14 FR, 14 business rule, 29 AC, 2 ngôn ngữ
+- **CV (VI):** Đặc tả tính năng tạo và gửi duyệt bài cập nhật lớp trên ứng dụng di động cho giáo viên: 3 user story, 14 yêu cầu chức năng, 14 quy tắc nghiệp vụ, 29 acceptance criteria, song ngữ Việt – Anh.
+- **CV (EN):** Specified a mobile feature for teachers to create class updates and submit them for review: 3 user stories, 14 functional requirements, 14 business rules and 29 acceptance criteria, in Vietnamese and English.
 
 ### Đặc tả danh mục chương trình ngoại khóa và mở rộng quản lý lớp  (★★★★)
 
