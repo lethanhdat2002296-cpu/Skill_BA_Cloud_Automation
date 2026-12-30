@@ -188,7 +188,7 @@ Là giáo viên của báo cáo, tôi muốn chấm từng trẻ hoặc cả l�
 
 | FR ID | Functional Requirement |
 |---|---|
-| FR-006 | ==Chấm từng mục tiêu theo thang điểm và ghi Remarks; bắt buộc Remarks ở mức điểm có yêu cầu.== |
+| FR-006 | ==Chấm từng mục tiêu theo Rating scale và ghi Remarks. Remarks chỉ bắt buộc khi Rating scale đặt mức điểm đó là bắt buộc nhập Remarks.== |
 | FR-007 | Viết nhận xét theo lĩnh vực và tổng kết. |
 | FR-008 | Chọn ngôn ngữ của báo cáo cho từng trẻ. |
 | FR-009 | Chấm hàng loạt cho cả lớp hoặc các trẻ đã chọn. |
@@ -218,7 +218,7 @@ Là giáo viên của báo cáo, tôi muốn chấm từng trẻ hoặc cả l�
 | BR ID | Quy tắc |
 |---|---|
 | BR-012 | Báo cáo của mỗi trẻ theo một ngôn ngữ và dùng checklist của ngôn ngữ đó; checklist mỗi ngôn ngữ là bộ mục tiêu riêng, không phải bản dịch. Hệ thống chọn sẵn ngôn ngữ của báo cáo kỳ trước; trẻ chưa có báo cáo thì chọn sẵn tiếng Anh. Giáo viên chủ nhiệm và HQ Admin đổi được khi báo cáo chưa nộp hoặc bị trả lại; phần đã chấm của ngôn ngữ cũ được giữ và hiển thị lại khi đổi về. |
-| BR-013 | ==Mức điểm chỉ gồm các mức của thang điểm. Mục tiêu chưa chọn mức là chưa chấm. Remarks không bắt buộc, trừ khi mức điểm được đặt Remark required ở thang điểm (BBA-115): thiếu Remarks thì vẫn lưu nháp được, không nộp và không duyệt được. Báo cáo đã có nội dung giữ phiên bản checklist và thang điểm lúc bắt đầu chấm.== |
+| BR-013 | ==Mức điểm chỉ gồm các mức của thang điểm. Mục tiêu chưa chọn mức là chưa chấm. Remarks chỉ bắt buộc khi Rating scale (BBA-115) đặt mức điểm đó là bắt buộc nhập Remarks; các mức khác nhập hay không tùy giáo viên. Thiếu Remarks bắt buộc thì vẫn lưu nháp được, không nộp và không duyệt được. Báo cáo đã có nội dung giữ phiên bản checklist và thang điểm lúc bắt đầu chấm.== |
 | BR-014 | ==Giáo viên của báo cáo và HQ Admin chấm, nhận xét, viết tổng kết được ở mọi phần của báo cáo chưa nộp hoặc bị trả lại. Giáo viên của lớp không được chọn vào báo cáo thì chỉ xem. Hai người cùng sửa một báo cáo thì mỗi lần lưu chỉ ghi phần người đó đã đổi, giữ phần người kia đã lưu.== |
 | BR-015 | ==Mỗi báo cáo có một tổng kết, viết theo ngôn ngữ của báo cáo. Ô nhập không giới hạn ký tự và hiển thị số ký tự đã nhập. Nhận xét theo lĩnh vực không bắt buộc.== |
 | BR-016 | ==Chấm hàng loạt làm theo từng ngôn ngữ, áp cho các báo cáo Not started, Draft, Returned. Mỗi mục tiêu chọn một mức chung hoặc giữ No change; tổng kết chung không bắt buộc. Mặc định chỉ điền chỗ còn trống; bỏ tùy chọn này thì thay cả phần đã có. Chấm lại hàng loạt được nhiều lần. Form nêu các mức điểm cần Remarks. Viết riêng, gồm cả Remarks, thì mở báo cáo của từng trẻ.== |
@@ -248,7 +248,7 @@ Là giáo viên của báo cáo, tôi muốn chấm từng trẻ hoặc cả l�
 | Report language | Chọn | Có | Theo BR-012 | FR-008; BR-012 | Hiện khi lớp có checklist của nhiều ngôn ngữ. Đổi ngôn ngữ có hộp xác nhận nêu ngôn ngữ cũ, mới và checklist mới. |
 | Bảng mục tiêu | Bảng | — | Mỗi lĩnh vực một bảng | FR-006; BR-014 | ==Cột: Sub-domain, Objective, Rating, Remarks.== |
 | Rating | Chọn | Có khi nộp | Chưa chọn | BR-013 | Các mức của thang điểm. |
-| Remarks | Văn bản | ==Có khi mức điểm yêu cầu== | Trống | ==BR-013; VAL-008== | ==Ghi chú của giáo viên cho mục tiêu. Khi mức điểm đã chọn cần Remarks, ô hiển thị “Bắt buộc ghi chú”.== |
+| Remarks | Văn bản | ==Có khi Rating scale đặt bắt buộc== | Trống | ==BR-013; VAL-008== | ==Ghi chú của giáo viên cho mục tiêu. Chọn mức điểm được đặt bắt buộc nhập Remarks thì ô hiển thị “Bắt buộc ghi chú”.== |
 | Domain comment | Văn bản nhiều dòng | Không | Trống | FR-007; BR-014 | Nhận xét theo lĩnh vực. |
 | Summary | Văn bản nhiều dòng | Có khi nộp | Trống | FR-007; BR-015 | Tên ô kèm ngôn ngữ, ví dụ Summary (English); có số ký tự; ô tự giãn theo nội dung. |
 | Edit | Nút | — | Hiện khi có quyền và báo cáo chấm được | BR-014; BR-017 | Chuyển từ xem sang sửa. |
@@ -272,7 +272,7 @@ Là giáo viên của báo cáo, tôi muốn chấm từng trẻ hoặc cả l�
 |---|---|---|---|---|
 | AC-016 | Báo cáo tiếng Anh của Ethan có 20 mục tiêu, Not started; thang điểm có Beginning, Developing, Proficient. | Giáo viên chủ nhiệm chọn Edit, chấm 5 mục tiêu, ghi Remarks cho một mục tiêu và Save draft. | Ô Rating chỉ có ba mức của thang; báo cáo là Draft, Objectives là 5 / 20; Last edited by là giáo viên chủ nhiệm. | FR-006; FR-010; BR-008; BR-013; DATA-003 |
 | AC-017 | Báo cáo của Ethan bắt đầu chấm với checklist v3; HQ công bố v4 trong kỳ. | Giáo viên mở lại báo cáo của Ethan. | Báo cáo vẫn theo mục tiêu của v3. | BR-013 |
-| AC-018 | ==Thang điểm có mức Not taught yet đặt Remark required.== | ==Giáo viên chọn Not taught yet cho mục tiêu 4, để trống Remarks và Save draft; sau đó chủ nhiệm nộp báo cáo.== | ==Ô Remarks hiển thị “Bắt buộc ghi chú”. Save draft lưu được. Nộp thì không thực hiện, hiển thị “Còn thiếu 1 ghi chú bắt buộc.”; chọn vào thì tới ô Remarks của mục tiêu 4.== | ==FR-006; BR-013; BR-018; VAL-008== |
+| AC-018 | ==Rating scale đặt Not taught yet là bắt buộc nhập Remarks; Developing không đặt.== | ==Giáo viên chọn Developing cho mục tiêu 3, Not taught yet cho mục tiêu 4, để trống Remarks ở cả hai và Save draft; sau đó chủ nhiệm nộp báo cáo.== | ==Chỉ ô Remarks của mục tiêu 4 hiển thị “Bắt buộc ghi chú”. Save draft lưu được. Nộp thì không thực hiện, hiển thị “Còn thiếu 1 ghi chú bắt buộc.”; chọn vào thì tới ô Remarks của mục tiêu 4.== | ==FR-006; BR-013; BR-018; VAL-008== |
 | AC-019 | ==Báo cáo của Sunbeams có Priya là giáo viên chủ nhiệm và Mei chấm phụ. Kim là giáo viên của Sunbeams, không được chọn vào báo cáo.== | ==Priya, Mei, Kim và HQ Admin lần lượt mở báo cáo của Ethan.== | ==Priya, Mei và HQ Admin sửa được mọi lĩnh vực và tổng kết; Kim chỉ xem.== | ==BR-007; BR-014== |
 | AC-020 | ==Priya và Mei cùng mở báo cáo của Ethan để sửa.== | ==Mei chấm Numeracy và Save draft; sau đó Priya chấm Literacy và Save draft.== | ==Báo cáo có cả điểm Numeracy của Mei và điểm Literacy của Priya; Last edited by là Priya.== | ==FR-006; FR-010; BR-014== |
 | AC-021 | Giáo viên chủ nhiệm nhập tổng kết dài 4.000 ký tự, để trống nhận xét theo lĩnh vực. | Giáo viên chọn Save draft rồi mở lại báo cáo. | Tổng kết còn đủ; số ký tự hiển thị là 4.000. | FR-007; FR-010; BR-015 |
@@ -319,7 +319,7 @@ Là giáo viên chủ nhiệm, tôi muốn nộp từng báo cáo hoặc cả l�
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-018 | ==Báo cáo đủ điều kiện nộp khi mọi mục tiêu có mức điểm, mọi mức điểm yêu cầu Remarks đã có Remarks và có tổng kết. Nhận xét theo lĩnh vực không bắt buộc.== |
+| BR-018 | ==Báo cáo đủ điều kiện nộp khi mọi mục tiêu có mức điểm, mọi Remarks bắt buộc theo Rating scale đã được nhập và có tổng kết. Nhận xét theo lĩnh vực không bắt buộc.== |
 | BR-019 | ==Chỉ giáo viên chủ nhiệm của lớp và HQ Admin nộp báo cáo, khi báo cáo đủ điều kiện theo BR-018. Lớp có nhiều giáo viên chủ nhiệm thì người nào cũng nộp được.== |
 | BR-020 | Báo cáo Submitted chỉ xem đối với giáo viên và HQ Admin. Centre Director của centre nhận thông báo trong hệ thống. |
 | BR-021 | Nộp hàng loạt chỉ nộp báo cáo đủ điều kiện ở trạng thái Draft, Returned. Báo cáo chưa đủ giữ nguyên và hiển thị phần thiếu. Centre Director nhận một thông báo nêu lớp, kỳ và số báo cáo. |
@@ -544,4 +544,4 @@ Là Centre Director, tôi muốn trả lại báo cáo kèm nhận xét, để g
 | Not started / Draft | Chưa có nội dung / đã có nội dung, chưa nộp. |
 | Submitted / Returned | Chờ Centre Director duyệt / bị trả lại để sửa. |
 | Approved / Published | Đã duyệt, chờ ngày phát hành / đã công bố cho phụ huynh. |
-| Remarks | ==Ghi chú của giáo viên cạnh từng mục tiêu, bắt buộc ở các mức điểm có yêu cầu.== |
+| Remarks | ==Ghi chú của giáo viên cạnh từng mục tiêu, chỉ bắt buộc khi Rating scale đặt mức điểm đó là bắt buộc nhập Remarks.== |
