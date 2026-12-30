@@ -21,3 +21,5 @@
 
 - 30/12/2026 (user, file Word) — v0.4 gộp bản user chỉnh tay: CHỈ HQ Admin tạo báo cáo và phân công giáo viên; mọi giáo viên được phân công chấm mọi trẻ; bỏ hiển thị mờ kỳ đã có báo cáo; bỏ câu HQ Released sớm; không nhắc tài liệu nội bộ trong FRS. Phần câu hỏi trong tài liệu chỉ giữ OQ-008 (3 tháng), không thêm lại.
 - Điểm chưa chốt, giữ ngoài tài liệu: giới hạn ký tự tổng kết; BBA-117 Held/Released lệch ngày phát hành tự động; WBS cần tổng kết Anh và Trung; trẻ thôi học / chuyển lớp giữa kỳ; duyệt hàng loạt ngoài phạm vi SRS; ngôn ngữ của trẻ lấy ở đâu; chữ ký gõ tên hay vẽ, CD có ký không, phụ huynh có thấy không.
+
+- 30/12/2026 (user) — Bỏ hẳn tùy chọn "Chỉ điền chỗ còn trống" khi chấm hàng loạt: mức điểm, tổng kết đã nhập thay phần đang có; No change / để trống thì giữ (BR-016). Prototype còn ô này.
