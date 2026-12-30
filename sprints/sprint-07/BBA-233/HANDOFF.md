@@ -9,4 +9,4 @@ v0.2 VI: 2 US · 7 FR · 10 BR · 3 VAL · 2 DATA · 24 AC, check_fsd PASS. Ch�
 
 ## Việc tiếp theo
 1. User review v0.2. Còn mở: OQ-003, 004, 005, 006.
-2. User duyệt → dịch EN (hỏi thư mục Drive khi đẩy bản mới).
+2. Bản EN đã có (Drive, thư mục EN); sửa VI thì cập nhật EN theo.
