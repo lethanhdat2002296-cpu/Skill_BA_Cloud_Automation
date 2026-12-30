@@ -16,7 +16,7 @@ Người soạn: Business Analysis     Người duyệt: Hai Nguyen     Xác nh�
 |---|---|---|---|---|
 | 0.1 | 23/12/2026 | Business Analysis | Tạo tài liệu cho BBA-213, BBA-214, BBA-215, BBA-216. | Chờ xác nhận |
 | 0.2 | 30/12/2026 | Business Analysis | Viết lại theo prototype và góp ý của BA tới 30/12: báo cáo tạo theo lớp và kỳ; nhiều giáo viên, phân công theo lĩnh vực; mỗi báo cáo của trẻ theo một ngôn ngữ; chấm, nộp, duyệt hàng loạt; sáu trạng thái mới; ngày phát hành là ngày cuối kỳ. Bỏ: Skip kèm lý do; trạng thái Part-way, Ready to send, Scheduled; báo cáo các kỳ trước trong báo cáo của trẻ; hai tổng kết Anh, Trung trong một báo cáo; OQ-003. | Chờ xác nhận |
-| ==0.3== | ==30/12/2026== | ==Business Analysis== | ==Cập nhật theo prototype chiều 30/12: duyệt, trả lại nằm trong menu ⋯ của từng trẻ và của lớp; Centre Director lưu phần sửa mà chưa cần duyệt; mức điểm bắt buộc có Remarks; thêm Child status; ngày phát hành riêng theo tài liệu nội bộ Phát hành báo cáo; thêm OQ-008; giáo viên của lớp xem được báo cáo các kỳ trước của trẻ (BR-LRN-027 của SRS Learning); giáo viên thêm vào để chấm phụ, không phân công theo lĩnh vực. Bỏ: tab Report approvals, Approve all, phân công theo lĩnh vực, xóa báo cáo của lớp, chọn và đổi ngôn ngữ của báo cáo, OQ-005.== | ==Chờ xác nhận== |
+| ==0.3== | ==30/12/2026== | ==Business Analysis== | ==Cập nhật theo prototype chiều 30/12: duyệt, trả lại nằm trong menu ⋯ của từng trẻ và của lớp; Centre Director lưu phần sửa mà chưa cần duyệt; mức điểm bắt buộc có Remarks; thêm Child status; ngày phát hành riêng theo tài liệu nội bộ Phát hành báo cáo; thêm chữ ký của người nộp; thêm OQ-008, OQ-009, OQ-010; giáo viên của lớp xem được báo cáo các kỳ trước của trẻ (BR-LRN-027 của SRS Learning); giáo viên thêm vào để chấm phụ, không phân công theo lĩnh vực. Bỏ: tab Report approvals, Approve all, phân công theo lĩnh vực, xóa báo cáo của lớp, chọn và đổi ngôn ngữ của báo cáo, OQ-005.== | ==Chờ xác nhận== |
 
 # 2. Mục tiêu và bối cảnh
 
@@ -294,23 +294,23 @@ Là giáo viên chủ nhiệm, tôi muốn nộp từng báo cáo hoặc cả l�
 
 | FR ID | Functional Requirement |
 |---|---|
-| FR-011 | Kiểm tra báo cáo đủ nội dung trước khi nộp. |
+| FR-011 | ==Kiểm tra báo cáo đủ nội dung và có chữ ký trước khi nộp.== |
 | FR-012 | Nộp báo cáo của một trẻ. |
 | FR-013 | Nộp hàng loạt cho cả lớp hoặc các trẻ đã chọn. |
 
 ### Functional Flow - Main
 
-1\. Giáo viên chủ nhiệm mở báo cáo của trẻ và chọn Submit report. Hệ thống kiểm tra đủ nội dung (FR-011, BR-018, BR-019).
+1\. ==Giáo viên chủ nhiệm mở báo cáo của trẻ, ký tên ở ô Signature và chọn Submit report. Hệ thống kiểm tra đủ nội dung và chữ ký (FR-011, BR-018, BR-019).==
 2\. Giáo viên chủ nhiệm xác nhận. Hệ thống chuyển báo cáo sang Submitted và thông báo cho Centre Director (FR-012, BR-020).
 
 ### Functional Flow - Alternative
 
-1\. Giáo viên chủ nhiệm chọn Submit whole class, hoặc chọn các trẻ rồi chọn Submit selected. Hệ thống liệt kê báo cáo đủ và chưa đủ, chỉ nộp các báo cáo đủ (FR-013, BR-021).
+1\. ==Giáo viên chủ nhiệm chọn Submit whole class, hoặc chọn các trẻ rồi chọn Submit selected. Hệ thống liệt kê báo cáo đủ và chưa đủ; giáo viên ký tên một lần rồi nộp các báo cáo đủ (FR-013, BR-021).==
 2\. Giáo viên chủ nhiệm chọn Cancel ở hộp xác nhận. Báo cáo giữ nguyên trạng thái (FR-012, FR-013).
 
 ### Functional Flow - Exceptions
 
-1\. Báo cáo còn thiếu nội dung. Hệ thống không nộp và chỉ ra phần thiếu (VAL-008).
+1\. ==Báo cáo còn thiếu nội dung hoặc chưa ký. Hệ thống không nộp và chỉ ra phần thiếu (VAL-008).==
 2\. Nộp hàng loạt khi chưa báo cáo nào đủ. Hệ thống không nộp và nêu lý do (VAL-009).
 3\. Báo cáo đã được người khác xử lý. Hệ thống không lưu và hiển thị trạng thái mới nhất (VAL-010).
 
@@ -318,16 +318,16 @@ Là giáo viên chủ nhiệm, tôi muốn nộp từng báo cáo hoặc cả l�
 
 | BR ID | Quy tắc |
 |---|---|
-| BR-018 | ==Báo cáo đủ điều kiện nộp khi mọi mục tiêu có mức điểm, mọi Remarks bắt buộc theo Rating scale đã được nhập và có tổng kết. Nhận xét theo lĩnh vực không bắt buộc.== |
+| BR-018 | ==Báo cáo đủ điều kiện nộp khi mọi mục tiêu có mức điểm, mọi Remarks bắt buộc theo Rating scale đã được nhập, có tổng kết và có chữ ký của người nộp. Người nộp ký bằng cách nhập họ tên đầy đủ vào ô Signature. Nhận xét theo lĩnh vực không bắt buộc. Lưu nháp không cần chữ ký.== |
 | BR-019 | ==Chỉ giáo viên chủ nhiệm của lớp và HQ Admin nộp báo cáo, khi báo cáo đủ điều kiện theo BR-018. Lớp có nhiều giáo viên chủ nhiệm thì người nào cũng nộp được.== |
 | BR-020 | Báo cáo Submitted chỉ xem đối với giáo viên và HQ Admin. Centre Director của centre nhận thông báo trong hệ thống. |
-| BR-021 | Nộp hàng loạt chỉ nộp báo cáo đủ điều kiện ở trạng thái Draft, Returned. Báo cáo chưa đủ giữ nguyên và hiển thị phần thiếu. Centre Director nhận một thông báo nêu lớp, kỳ và số báo cáo. |
+| BR-021 | ==Nộp hàng loạt chỉ nộp báo cáo đủ điều kiện ở trạng thái Draft, Returned. Người nộp ký một lần trong hộp Submit reports, chữ ký áp cho mọi báo cáo được nộp. Báo cáo chưa đủ giữ nguyên và hiển thị phần thiếu. Centre Director nhận một thông báo nêu lớp, kỳ và số báo cáo.== |
 
 ### Validation Rules
 
 | VAL ID | Điều kiện | Phản hồi của hệ thống |
 |---|---|---|
-| VAL-008 | Nộp hoặc duyệt báo cáo còn thiếu nội dung theo BR-018. | ==Không thực hiện. Hiển thị: “Còn {n} mục tiêu chưa chấm.”, “Còn thiếu {n} ghi chú bắt buộc.”, “Thiếu tổng kết.” theo phần thiếu; chọn vào thì tới đúng chỗ thiếu.== |
+| VAL-008 | Nộp hoặc duyệt báo cáo còn thiếu nội dung theo BR-018. | ==Không thực hiện. Hiển thị: “Còn {n} mục tiêu chưa chấm.”, “Còn thiếu {n} ghi chú bắt buộc.”, “Thiếu tổng kết.”, “Ký tên trước khi nộp báo cáo.” theo phần thiếu; chọn vào thì tới đúng chỗ thiếu.== |
 | VAL-009 | Nộp hàng loạt nhưng không có báo cáo nào đủ điều kiện. | Không nộp. Hiển thị: “Chưa có báo cáo nào đủ để nộp.” |
 | VAL-010 | Báo cáo đã đổi trạng thái từ khi mở. | Không lưu. Hiển thị: “Báo cáo này đã được xử lý.” và trạng thái mới nhất. |
 
@@ -342,24 +342,25 @@ Là giáo viên chủ nhiệm, tôi muốn nộp từng báo cáo hoặc cả l�
 
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
+| ==Signature== | ==Văn bản== | ==Có khi nộp== | ==Trống; hiện với người được nộp== | ==BR-018; VAL-008== | ==Ở cuối báo cáo, nhập họ tên đầy đủ để ký.== |
 | Submit report | Nút + hộp xác nhận | — | Hiện với người được nộp theo BR-019 | FR-012; VAL-008 | Hộp xác nhận nêu tên trẻ, kỳ, tên Centre Director; nút Cancel, Submit. Nội dung vừa nhập được lưu cùng lúc nộp. |
 | Phần còn thiếu | Danh sách liên kết | — | Hiện khi còn thiếu | VAL-008 | Chọn để tới đúng chỗ thiếu. |
-| Hộp Submit reports | Bảng | — | — | FR-013; BR-021; VAL-009 | Nêu lớp, kỳ, Centre Director. Cột: Child, Report language, Status, Result. Result là Submitted hoặc phần còn thiếu. Nút Submit kèm số báo cáo sẽ nộp. |
+| Hộp Submit reports | Bảng | — | — | FR-013; BR-021; VAL-009 | ==Nêu lớp, kỳ, Centre Director. Cột: Child, Report language, Status, Result. Result là Submitted hoặc phần còn thiếu. Có ô Signature, bắt buộc. Nút Submit kèm số báo cáo sẽ nộp.== |
 
 ### Data and Audit
 
 | ID | Yêu cầu |
 |---|---|
-| DATA-004 | Lưu mỗi lần nộp và nộp lại: người nộp, thời điểm, nội dung báo cáo lúc nộp. |
+| DATA-004 | ==Lưu mỗi lần nộp và nộp lại: người nộp, chữ ký, thời điểm, nội dung báo cáo lúc nộp.== |
 
 ### Acceptance Criteria
 
 | AC ID | Given | When | Then | Quy tắc liên quan |
 |---|---|---|---|---|
-| AC-030 | Báo cáo của Ethan là Draft, đủ 20 / 20 mục tiêu và tổng kết, không có Remarks. | Giáo viên chủ nhiệm chọn Submit report và xác nhận. | Trạng thái là Submitted; Centre Director nhận thông báo; giáo viên chỉ xem được báo cáo. | FR-011; FR-012; BR-018; BR-020; DATA-004 |
+| AC-030 | Báo cáo của Ethan là Draft, đủ 20 / 20 mục tiêu và tổng kết, không có Remarks. | ==Giáo viên chủ nhiệm nhập họ tên ở Signature, chọn Submit report và xác nhận.== | ==Trạng thái là Submitted; báo cáo có chữ ký và thời điểm nộp; Centre Director nhận thông báo; giáo viên chỉ xem được báo cáo.== | FR-011; FR-012; BR-018; BR-020; DATA-004 |
 | AC-031 | Sunbeams có Priya là giáo viên chủ nhiệm và Mei. | Priya và Mei mở báo cáo Draft của Ethan để sửa. | Priya có Submit report; Mei chỉ có Save draft. | BR-019 |
-| AC-032 | Lớp có 5 báo cáo: 2 Draft đủ nội dung, 1 Returned đủ nội dung, 1 Draft thiếu 5 mục tiêu và tổng kết, 1 Not started. | Giáo viên chủ nhiệm chọn Submit whole class và xác nhận. | Hộp xác nhận nêu 3 báo cáo sẽ nộp và phần thiếu của 2 báo cáo còn lại. 3 báo cáo thành Submitted, 2 báo cáo kia không đổi; Centre Director nhận một thông báo. | FR-013; BR-021 |
-| AC-033 | Báo cáo của Noah còn 2 mục tiêu chưa chấm, chưa có tổng kết. | Giáo viên chủ nhiệm chọn Submit report. | Không nộp; hiển thị “Còn 2 mục tiêu chưa chấm.” và “Thiếu tổng kết.”; chọn dòng đầu thì tới mục tiêu chưa chấm. | FR-011; VAL-008 |
+| AC-032 | Lớp có 5 báo cáo: 2 Draft đủ nội dung, 1 Returned đủ nội dung, 1 Draft thiếu 5 mục tiêu và tổng kết, 1 Not started. | ==Giáo viên chủ nhiệm chọn Submit whole class, ký tên một lần và xác nhận.== | ==Hộp xác nhận nêu 3 báo cáo sẽ nộp và phần thiếu của 2 báo cáo còn lại. 3 báo cáo thành Submitted và có cùng chữ ký, 2 báo cáo kia không đổi; Centre Director nhận một thông báo.== | FR-013; BR-021 |
+| AC-033 | ==Báo cáo của Noah còn 2 mục tiêu chưa chấm, chưa có tổng kết, chưa ký.== | Giáo viên chủ nhiệm chọn Submit report. | ==Không nộp; hiển thị “Còn 2 mục tiêu chưa chấm.”, “Thiếu tổng kết.” và “Ký tên trước khi nộp báo cáo.”; chọn dòng đầu thì tới mục tiêu chưa chấm.== | FR-011; VAL-008 |
 | AC-034 | Mọi báo cáo chấm được của lớp còn thiếu tổng kết. | Giáo viên chủ nhiệm chọn Submit whole class. | Không nộp; hiển thị “Chưa có báo cáo nào đủ để nộp.” | VAL-009 |
 | AC-035 | Hai giáo viên chủ nhiệm cùng mở báo cáo của Ethan; một người đã nộp. | Người còn lại chọn Save draft. | Không lưu; hiển thị “Báo cáo này đã được xử lý.” và trạng thái Submitted. | VAL-010 |
 
@@ -419,7 +420,7 @@ Là giáo viên chủ nhiệm, tôi muốn nộp từng báo cáo hoặc cả l�
 | Trường / Thành phần | Kiểu | Bắt buộc | Mặc định / Trạng thái | Kiểm tra | Hành vi |
 |---|---|---|---|---|---|
 | **Báo cáo đang duyệt** |  |  |  |  |  |
-| Nội dung báo cáo | Form | — | Nội dung đã nộp | ==FR-014; FR-015; BR-024== | Như báo cáo của trẻ ở US-002, thêm Sent by, Last edited by, trạng thái Held hoặc Released của kỳ. |
+| Nội dung báo cáo | Form | — | Nội dung đã nộp | ==FR-014; FR-015; BR-024== | ==Như báo cáo của trẻ ở US-002, thêm chữ ký của người nộp, Sent by, Last edited by, trạng thái Held hoặc Released của kỳ.== |
 | Thông báo ngày phát hành | Text | — | Theo BR-023 | BR-023 | ==“Duyệt xong báo cáo được công bố ngay cho phụ huynh.” hoặc ngày, giờ phụ huynh xem được báo cáo.== |
 | ==Save changes== | ==Nút== | — | — | ==FR-015; BR-024; VAL-005== | ==Lưu phần đã sửa, giữ trạng thái Submitted.== |
 | Approve | Nút + hộp xác nhận | — | — | FR-016; VAL-008; VAL-010 | ==Hộp xác nhận nêu tên trẻ, kỳ, trạng thái sau khi duyệt; nút Cancel, Approve. Có ở menu ⋯ của trẻ và trong báo cáo đang mở.== |
@@ -484,7 +485,7 @@ Là Centre Director, tôi muốn trả lại báo cáo kèm nhận xét, để g
 | BR ID | Quy tắc |
 |---|---|
 | BR-027 | ==Trả lại báo cáo bắt buộc có nhận xét. Nội dung Centre Director vừa sửa được lưu cùng nhận xét. Báo cáo Returned mở lại cho các giáo viên của báo cáo sửa, kể cả khi kỳ đã Released.== |
-| BR-028 | Nộp lại theo BR-018, BR-019. Báo cáo giữ trạng thái Returned và nhận xét tới khi được nộp lại, kể cả khi giáo viên đã lưu nháp. Nhận xét của mọi lần trả lại được giữ trong lịch sử. |
+| BR-028 | ==Nộp lại theo BR-018, BR-019 và phải ký lại. Báo cáo giữ trạng thái Returned và nhận xét tới khi được nộp lại, kể cả khi giáo viên đã lưu nháp. Nhận xét của mọi lần trả lại được giữ trong lịch sử.== |
 
 ### Validation Rules
 
@@ -532,6 +533,7 @@ Là Centre Director, tôi muốn trả lại báo cáo kèm nhận xét, để g
 | OQ-007 | Hai Nguyen | SRS Learning để duyệt cả lớp một lần ngoài phạm vi Phase 1; prototype đã có duyệt hàng loạt. Có làm trong Sprint 7 không? | Có duyệt hàng loạt. |
 | OQ-008 | ==BBA== | ==Xác định trẻ đã học ở centre ít nhất 3 tháng bằng cách nào?==<br>==a) Tính từ ngày nào: Start date đầu tiên của trẻ ở centre trên Enrolment tab (BBA-67), hay ngày đăng ký?==<br>==b) Tính tới ngày nào: ngày đầu kỳ, ngày tạo báo cáo, hay ngày cuối kỳ?==<br>==c) Trẻ chuyển từ centre khác cùng brand, học lại, hoặc có thời gian tạm nghỉ thì tính thế nào?==<br>==d) Trẻ chưa đủ 3 tháng thì ẩn khỏi danh sách, hay hiển thị kèm lý do?== | ==Tính từ Start date đầu tiên ở centre tới ngày đầu kỳ, không trừ thời gian tạm nghỉ; trẻ chưa đủ thì ẩn. Ví dụ: kỳ bắt đầu 04/01/2027 thì trẻ có Start date từ 04/10/2026 trở về trước có báo cáo.== |
 | OQ-009 | ==BBA== | ==Hệ thống lấy ngôn ngữ của trẻ ở đâu để hiển thị đúng báo cáo?==<br>==a) Lưu ở hồ sơ trẻ, ở lớp hay nơi khác? Tài liệu hồ sơ trẻ (BBA-66, BBA-67) chưa có thông tin này.==<br>==b) Trẻ chưa có thông tin ngôn ngữ thì dùng ngôn ngữ nào?== | ==Ngôn ngữ có sẵn theo từng trẻ; giáo viên không chọn trong báo cáo.== |
+| OQ-010 | ==BBA== | ==Chữ ký trên báo cáo:==<br>==a) Nhập họ tên để ký, hay vẽ hoặc tải ảnh chữ ký?==<br>==b) Centre Director có ký khi duyệt không?==<br>==c) Chữ ký có hiển thị trên báo cáo phụ huynh xem không?== | ==Người nộp nhập họ tên để ký; Centre Director không ký; chưa quy định hiển thị cho phụ huynh.== |
 
 # 8. Thuật ngữ
 
