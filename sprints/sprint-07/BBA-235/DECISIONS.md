@@ -14,3 +14,5 @@
 
 - 30/12/2026 (user hỏi nguồn BR-010) — Nút Send for review / Post: SRS Teacher App mục tạo bài + prototype. Câu "cài đặt nằm trên web (BBA-237)" là SUY RA và SAI: SRS Administration cho bật/tắt trên web, SRS Centre Director App 8.2 (BBA-237) cho Centre Director bật/tắt trên CD App. Chờ user đồng ý sửa BR-010 (VI + EN + Drive).
 - SRS Teacher App ghi "A new tag becomes an album", BR-012 theo prototype mới: hoạt động không tạo album.
+
+- 30/12/2026 (user) — BR-010: bật duyệt → bài Waiting for review, chờ duyệt; tắt duyệt → đăng ngay, không cần duyệt. Đã bỏ câu suy ra về chỗ cài đặt (VI + EN). Drive CHƯA thay.
