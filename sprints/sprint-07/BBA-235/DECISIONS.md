@@ -4,3 +4,8 @@
 - 30/12/2026 — v0.2 theo prototype và ghim mobi-235 #1–#13: Type Class / Event nhiều lớp; camera trong app; giới hạn dung lượng theo brand; domain từ checklist; activity, album theo lớp; ghi chú từng trẻ; ảnh vào album (#13). OQ-001, 002, 004 đã trả lời. Lệch với web: danh mục Activity tags do HQ quản lý; web bắt buộc Caption.
 
 - 30/12/2026 — Prototype 8129f1d: Activity do HQ quản lý, không tạo album; ảnh vào album lớp, album đã chọn, trẻ, lĩnh vực. Tài liệu v0.2 chưa theo (OQ-008, OQ-009), chờ user đồng ý sửa.
+
+- 30/12/2026 (user, 3 comment + chỉnh tay trong Word) — v0.3: giáo viên chỉ chọn lớp mình phụ trách; đổi loại bài / đổi lớp thì reset để chọn lại, không hỏi xác nhận; Teacher App không có chỗ bật tắt duyệt ảnh, chỉ làm theo cài đặt trên web; chọn album BẮT BUỘC; giáo viên được tự thêm hoạt động; bỏ phần câu hỏi mở (không thêm lại).
+- 30/12/2026 (prototype mới) — hoạt động không tạo album; ảnh vào album đã chọn, album lớp, album trẻ, album lĩnh vực.
+- Prototype còn lệch: album không bắt buộc ("No album"), hỏi xác nhận khi đổi lớp, chỉ chọn hoạt động do HQ quản lý.
+- Điểm chưa chốt, giữ ngoài tài liệu: ai được đăng (BBA-545); số tệp tối đa, dung lượng theo brand; consent template nào là media consent; ghi chú từng trẻ bắt buộc hay không.
